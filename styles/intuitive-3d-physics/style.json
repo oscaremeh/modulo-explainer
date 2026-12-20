@@ -1,0 +1,44 @@
+{
+  "id": "intuitive-3d-physics",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 28,
+  "titleEn": "Física 3D intuitiva",
+  "titleZh": "直观三维物理演示",
+  "taglineEn": "Sigue las flechas rojas por un circuito dorado y luego mira dentro del transistor para ver qué pone en movimiento a los electrones.",
+  "taglineZh": "沿着红色箭头追踪金色回路中的电流，再进入晶体管内部，观察电子怎样形成导电沟道。",
+  "palette": [
+    "#000000",
+    "#FFCA22",
+    "#FF1018",
+    "#173DFF",
+    "#28ED42",
+    "#75E5FF"
+  ],
+  "bgm": "cyber_grid",
+  "demoTitleEn": "Cómo el voltaje de compuerta controla la corriente en un MOSFET de canal N",
+  "demoTitleZh": "栅极电压如何控制 N 沟道 MOSFET 的电流",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Orthographic camera",
+    "Phong shading",
+    "Electric field vectors",
+    "Canvas 2D labels"
+  ],
+  "bestForEn": [
+    "Transistores y circuitos",
+    "Campos eléctricos y transporte de carga",
+    "Diagramas de vectores en tres dimensiones"
+  ],
+  "bestForZh": [
+    "晶体管与电路原理",
+    "电场与电荷输运",
+    "三维矢量图解"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "clinical-procedure-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 112,
+  "titleEn": "Procedimientos clínicos y parto en 3D",
+  "titleZh": "临床手术／分娩流程 3D",
+  "taglineEn": "Sigue un parto desde la primera incisión hasta la última puntada, con tomas quirúrgicas de cerca y una línea de tiempo de cuatro etapas.",
+  "taglineZh": "从切口到缝合，用手术特写和四段时间轴讲清剖宫产的过程。",
+  "palette": [
+    "#072A34",
+    "#12666B",
+    "#ECA378",
+    "#D87561",
+    "#FFF6E9"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "Cómo funciona una cesárea",
+  "demoTitleZh": "剖宫产是怎样进行的？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Parametric anatomy",
+    "Deformable tissue layers",
+    "Canvas stage timeline"
+  ],
+  "bestForEn": [
+    "Educación sobre el parto",
+    "Guías de cirugía para pacientes",
+    "Anatomía y procedimientos clínicos"
+  ],
+  "bestForZh": [
+    "分娩科普",
+    "患者术前宣教",
+    "解剖与临床操作讲解"
+  ]
+}

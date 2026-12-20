@@ -1,0 +1,596 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.352,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.375,
+      "text": "Escenario hipotético una distribuidora abre su primera",
+      "words": [
+        {
+          "text": "Escenario",
+          "start": 0.1,
+          "end": 0.637
+        },
+        {
+          "text": "hipotético",
+          "start": 0.65,
+          "end": 1.337
+        },
+        {
+          "text": "una",
+          "start": 1.65,
+          "end": 1.8
+        },
+        {
+          "text": "distribuidora",
+          "start": 1.812,
+          "end": 2.625
+        },
+        {
+          "text": "abre",
+          "start": 2.638,
+          "end": 2.838
+        },
+        {
+          "text": "su",
+          "start": 2.85,
+          "end": 2.988
+        },
+        {
+          "text": "primera",
+          "start": 3.0,
+          "end": 3.375
+        }
+      ]
+    },
+    {
+      "start": 3.388,
+      "end": 6.275,
+      "text": "bodega en Portland Un tren cruza las",
+      "words": [
+        {
+          "text": "bodega",
+          "start": 3.388,
+          "end": 3.775
+        },
+        {
+          "text": "en",
+          "start": 3.788,
+          "end": 3.888
+        },
+        {
+          "text": "Portland",
+          "start": 3.9,
+          "end": 4.45
+        },
+        {
+          "text": "Un",
+          "start": 5.325,
+          "end": 5.487
+        },
+        {
+          "text": "tren",
+          "start": 5.5,
+          "end": 5.725
+        },
+        {
+          "text": "cruza",
+          "start": 5.737,
+          "end": 6.087
+        },
+        {
+          "text": "las",
+          "start": 6.1,
+          "end": 6.275
+        }
+      ]
+    },
+    {
+      "start": 6.287,
+      "end": 9.65,
+      "text": "Rocallosas hasta Denver Luego baja a Dallas",
+      "words": [
+        {
+          "text": "Rocallosas",
+          "start": 6.287,
+          "end": 6.925
+        },
+        {
+          "text": "hasta",
+          "start": 6.938,
+          "end": 7.162
+        },
+        {
+          "text": "Denver",
+          "start": 7.175,
+          "end": 7.625
+        },
+        {
+          "text": "Luego",
+          "start": 8.488,
+          "end": 8.812
+        },
+        {
+          "text": "baja",
+          "start": 8.825,
+          "end": 9.137
+        },
+        {
+          "text": "a",
+          "start": 9.15,
+          "end": 9.188
+        },
+        {
+          "text": "Dallas",
+          "start": 9.2,
+          "end": 9.65
+        }
+      ]
+    },
+    {
+      "start": 9.863,
+      "end": 12.888,
+      "text": "en Texas En Chicago se juntan dos",
+      "words": [
+        {
+          "text": "en",
+          "start": 9.863,
+          "end": 10.05
+        },
+        {
+          "text": "Texas",
+          "start": 10.062,
+          "end": 10.637
+        },
+        {
+          "text": "En",
+          "start": 11.5,
+          "end": 11.662
+        },
+        {
+          "text": "Chicago",
+          "start": 11.675,
+          "end": 12.1
+        },
+        {
+          "text": "se",
+          "start": 12.113,
+          "end": 12.238
+        },
+        {
+          "text": "juntan",
+          "start": 12.25,
+          "end": 12.662
+        },
+        {
+          "text": "dos",
+          "start": 12.675,
+          "end": 12.888
+        }
+      ]
+    },
+    {
+      "start": 12.9,
+      "end": 14.838,
+      "text": "líneas y una grúa mueve la carga",
+      "words": [
+        {
+          "text": "líneas",
+          "start": 12.9,
+          "end": 13.363
+        },
+        {
+          "text": "y",
+          "start": 13.375,
+          "end": 13.488
+        },
+        {
+          "text": "una",
+          "start": 13.5,
+          "end": 13.675
+        },
+        {
+          "text": "grúa",
+          "start": 13.688,
+          "end": 13.963
+        },
+        {
+          "text": "mueve",
+          "start": 13.975,
+          "end": 14.275
+        },
+        {
+          "text": "la",
+          "start": 14.287,
+          "end": 14.387
+        },
+        {
+          "text": "carga",
+          "start": 14.4,
+          "end": 14.838
+        }
+      ]
+    },
+    {
+      "start": 15.7,
+      "end": 17.95,
+      "text": "Atlanta une ambas ramas en el sureste",
+      "words": [
+        {
+          "text": "Atlanta",
+          "start": 15.7,
+          "end": 16.2
+        },
+        {
+          "text": "une",
+          "start": 16.212,
+          "end": 16.45
+        },
+        {
+          "text": "ambas",
+          "start": 16.462,
+          "end": 16.812
+        },
+        {
+          "text": "ramas",
+          "start": 16.825,
+          "end": 17.175
+        },
+        {
+          "text": "en",
+          "start": 17.188,
+          "end": 17.288
+        },
+        {
+          "text": "el",
+          "start": 17.3,
+          "end": 17.387
+        },
+        {
+          "text": "sureste",
+          "start": 17.4,
+          "end": 17.95
+        }
+      ]
+    },
+    {
+      "start": 18.812,
+      "end": 21.487,
+      "text": "Con Newark son seis bodegas ocho rutas",
+      "words": [
+        {
+          "text": "Con",
+          "start": 18.812,
+          "end": 19.0
+        },
+        {
+          "text": "Newark",
+          "start": 19.012,
+          "end": 19.45
+        },
+        {
+          "text": "son",
+          "start": 19.462,
+          "end": 19.712
+        },
+        {
+          "text": "seis",
+          "start": 19.725,
+          "end": 20.013
+        },
+        {
+          "text": "bodegas",
+          "start": 20.025,
+          "end": 20.5
+        },
+        {
+          "text": "ocho",
+          "start": 20.775,
+          "end": 21.012
+        },
+        {
+          "text": "rutas",
+          "start": 21.025,
+          "end": 21.487
+        }
+      ]
+    },
+    {
+      "start": 21.5,
+      "end": 22.475,
+      "text": "y una sola red",
+      "words": [
+        {
+          "text": "y",
+          "start": 21.5,
+          "end": 21.6
+        },
+        {
+          "text": "una",
+          "start": 21.613,
+          "end": 21.812
+        },
+        {
+          "text": "sola",
+          "start": 21.825,
+          "end": 22.15
+        },
+        {
+          "text": "red",
+          "start": 22.163,
+          "end": 22.475
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Escenario",
+      "start": 0.1,
+      "end": 0.637
+    },
+    {
+      "text": "hipotético",
+      "start": 0.65,
+      "end": 1.337
+    },
+    {
+      "text": "una",
+      "start": 1.65,
+      "end": 1.8
+    },
+    {
+      "text": "distribuidora",
+      "start": 1.812,
+      "end": 2.625
+    },
+    {
+      "text": "abre",
+      "start": 2.638,
+      "end": 2.838
+    },
+    {
+      "text": "su",
+      "start": 2.85,
+      "end": 2.988
+    },
+    {
+      "text": "primera",
+      "start": 3.0,
+      "end": 3.375
+    },
+    {
+      "text": "bodega",
+      "start": 3.388,
+      "end": 3.775
+    },
+    {
+      "text": "en",
+      "start": 3.788,
+      "end": 3.888
+    },
+    {
+      "text": "Portland",
+      "start": 3.9,
+      "end": 4.45
+    },
+    {
+      "text": "Un",
+      "start": 5.325,
+      "end": 5.487
+    },
+    {
+      "text": "tren",
+      "start": 5.5,
+      "end": 5.725
+    },
+    {
+      "text": "cruza",
+      "start": 5.737,
+      "end": 6.087
+    },
+    {
+      "text": "las",
+      "start": 6.1,
+      "end": 6.275
+    },
+    {
+      "text": "Rocallosas",
+      "start": 6.287,
+      "end": 6.925
+    },
+    {
+      "text": "hasta",
+      "start": 6.938,
+      "end": 7.162
+    },
+    {
+      "text": "Denver",
+      "start": 7.175,
+      "end": 7.625
+    },
+    {
+      "text": "Luego",
+      "start": 8.488,
+      "end": 8.812
+    },
+    {
+      "text": "baja",
+      "start": 8.825,
+      "end": 9.137
+    },
+    {
+      "text": "a",
+      "start": 9.15,
+      "end": 9.188
+    },
+    {
+      "text": "Dallas",
+      "start": 9.2,
+      "end": 9.65
+    },
+    {
+      "text": "en",
+      "start": 9.863,
+      "end": 10.05
+    },
+    {
+      "text": "Texas",
+      "start": 10.062,
+      "end": 10.637
+    },
+    {
+      "text": "En",
+      "start": 11.5,
+      "end": 11.662
+    },
+    {
+      "text": "Chicago",
+      "start": 11.675,
+      "end": 12.1
+    },
+    {
+      "text": "se",
+      "start": 12.113,
+      "end": 12.238
+    },
+    {
+      "text": "juntan",
+      "start": 12.25,
+      "end": 12.662
+    },
+    {
+      "text": "dos",
+      "start": 12.675,
+      "end": 12.888
+    },
+    {
+      "text": "líneas",
+      "start": 12.9,
+      "end": 13.363
+    },
+    {
+      "text": "y",
+      "start": 13.375,
+      "end": 13.488
+    },
+    {
+      "text": "una",
+      "start": 13.5,
+      "end": 13.675
+    },
+    {
+      "text": "grúa",
+      "start": 13.688,
+      "end": 13.963
+    },
+    {
+      "text": "mueve",
+      "start": 13.975,
+      "end": 14.275
+    },
+    {
+      "text": "la",
+      "start": 14.287,
+      "end": 14.387
+    },
+    {
+      "text": "carga",
+      "start": 14.4,
+      "end": 14.838
+    },
+    {
+      "text": "Atlanta",
+      "start": 15.7,
+      "end": 16.2
+    },
+    {
+      "text": "une",
+      "start": 16.212,
+      "end": 16.45
+    },
+    {
+      "text": "ambas",
+      "start": 16.462,
+      "end": 16.812
+    },
+    {
+      "text": "ramas",
+      "start": 16.825,
+      "end": 17.175
+    },
+    {
+      "text": "en",
+      "start": 17.188,
+      "end": 17.288
+    },
+    {
+      "text": "el",
+      "start": 17.3,
+      "end": 17.387
+    },
+    {
+      "text": "sureste",
+      "start": 17.4,
+      "end": 17.95
+    },
+    {
+      "text": "Con",
+      "start": 18.812,
+      "end": 19.0
+    },
+    {
+      "text": "Newark",
+      "start": 19.012,
+      "end": 19.45
+    },
+    {
+      "text": "son",
+      "start": 19.462,
+      "end": 19.712
+    },
+    {
+      "text": "seis",
+      "start": 19.725,
+      "end": 20.013
+    },
+    {
+      "text": "bodegas",
+      "start": 20.025,
+      "end": 20.5
+    },
+    {
+      "text": "ocho",
+      "start": 20.775,
+      "end": 21.012
+    },
+    {
+      "text": "rutas",
+      "start": 21.025,
+      "end": 21.487
+    },
+    {
+      "text": "y",
+      "start": 21.5,
+      "end": 21.6
+    },
+    {
+      "text": "una",
+      "start": 21.613,
+      "end": 21.812
+    },
+    {
+      "text": "sola",
+      "start": 21.825,
+      "end": 22.15
+    },
+    {
+      "text": "red",
+      "start": 22.163,
+      "end": 22.475
+    }
+  ]
+}

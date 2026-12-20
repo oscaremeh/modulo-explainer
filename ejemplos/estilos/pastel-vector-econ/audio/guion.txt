@@ -1,0 +1,1 @@
+Pides por aplicación una bolsa de totopos del súper. Por ejemplo, en tienda cuesta cuarenta pesos y a domicilio, cincuenta. Mucho de esa diferencia es la última milla: de la tienda a tu puerta. Ahí alguien maneja, se estaciona y entrega pedido por pedido. Son diez pesos, un veinticinco por ciento más, por no ir tú.

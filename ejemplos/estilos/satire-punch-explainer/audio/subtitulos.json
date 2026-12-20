@@ -1,0 +1,519 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.304,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.2,
+      "text": "Tu laptop suena como avión El arreglito",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 0.1,
+          "end": 0.225
+        },
+        {
+          "text": "laptop",
+          "start": 0.237,
+          "end": 0.662
+        },
+        {
+          "text": "suena",
+          "start": 0.675,
+          "end": 0.963
+        },
+        {
+          "text": "como",
+          "start": 0.975,
+          "end": 1.212
+        },
+        {
+          "text": "avión",
+          "start": 1.225,
+          "end": 1.625
+        },
+        {
+          "text": "El",
+          "start": 2.487,
+          "end": 2.688
+        },
+        {
+          "text": "arreglito",
+          "start": 2.7,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "start": 3.212,
+      "end": 6.613,
+      "text": "genial apagar el ventilador Un clic y",
+      "words": [
+        {
+          "text": "genial",
+          "start": 3.212,
+          "end": 3.663
+        },
+        {
+          "text": "apagar",
+          "start": 3.925,
+          "end": 4.325
+        },
+        {
+          "text": "el",
+          "start": 4.338,
+          "end": 4.438
+        },
+        {
+          "text": "ventilador",
+          "start": 4.45,
+          "end": 5.15
+        },
+        {
+          "text": "Un",
+          "start": 6.013,
+          "end": 6.188
+        },
+        {
+          "text": "clic",
+          "start": 6.2,
+          "end": 6.513
+        },
+        {
+          "text": "y",
+          "start": 6.525,
+          "end": 6.613
+        }
+      ]
+    },
+    {
+      "start": 6.625,
+      "end": 10.062,
+      "text": "te llegan tres problemas Sin aire el",
+      "words": [
+        {
+          "text": "te",
+          "start": 6.625,
+          "end": 6.725
+        },
+        {
+          "text": "llegan",
+          "start": 6.737,
+          "end": 7.125
+        },
+        {
+          "text": "tres",
+          "start": 7.138,
+          "end": 7.413
+        },
+        {
+          "text": "problemas",
+          "start": 7.425,
+          "end": 8.125
+        },
+        {
+          "text": "Sin",
+          "start": 8.988,
+          "end": 9.312
+        },
+        {
+          "text": "aire",
+          "start": 9.325,
+          "end": 9.625
+        },
+        {
+          "text": "el",
+          "start": 9.9,
+          "end": 10.062
+        }
+      ]
+    },
+    {
+      "start": 10.075,
+      "end": 13.525,
+      "text": "calor se acumula Para enfriarse el chip",
+      "words": [
+        {
+          "text": "calor",
+          "start": 10.075,
+          "end": 10.412
+        },
+        {
+          "text": "se",
+          "start": 10.425,
+          "end": 10.525
+        },
+        {
+          "text": "acumula",
+          "start": 10.537,
+          "end": 11.137
+        },
+        {
+          "text": "Para",
+          "start": 12.0,
+          "end": 12.2
+        },
+        {
+          "text": "enfriarse",
+          "start": 12.213,
+          "end": 12.787
+        },
+        {
+          "text": "el",
+          "start": 13.062,
+          "end": 13.25
+        },
+        {
+          "text": "chip",
+          "start": 13.262,
+          "end": 13.525
+        }
+      ]
+    },
+    {
+      "start": 13.537,
+      "end": 16.788,
+      "text": "se frena Si sigue caliente se apaga",
+      "words": [
+        {
+          "text": "se",
+          "start": 13.537,
+          "end": 13.688
+        },
+        {
+          "text": "frena",
+          "start": 13.7,
+          "end": 14.112
+        },
+        {
+          "text": "Si",
+          "start": 14.975,
+          "end": 15.213
+        },
+        {
+          "text": "sigue",
+          "start": 15.225,
+          "end": 15.512
+        },
+        {
+          "text": "caliente",
+          "start": 15.525,
+          "end": 16.062
+        },
+        {
+          "text": "se",
+          "start": 16.312,
+          "end": 16.425
+        },
+        {
+          "text": "apaga",
+          "start": 16.438,
+          "end": 16.788
+        }
+      ]
+    },
+    {
+      "start": 16.8,
+      "end": 21.15,
+      "text": "solo Caliente lenta y frita Pero bueno",
+      "words": [
+        {
+          "text": "solo",
+          "start": 16.8,
+          "end": 17.225
+        },
+        {
+          "text": "Caliente",
+          "start": 18.087,
+          "end": 18.637
+        },
+        {
+          "text": "lenta",
+          "start": 18.95,
+          "end": 19.188
+        },
+        {
+          "text": "y",
+          "start": 19.2,
+          "end": 19.238
+        },
+        {
+          "text": "frita",
+          "start": 19.25,
+          "end": 19.7
+        },
+        {
+          "text": "Pero",
+          "start": 20.575,
+          "end": 20.775
+        },
+        {
+          "text": "bueno",
+          "start": 20.788,
+          "end": 21.15
+        }
+      ]
+    },
+    {
+      "start": 21.438,
+      "end": 22.438,
+      "text": "ya no hace ruido",
+      "words": [
+        {
+          "text": "ya",
+          "start": 21.438,
+          "end": 21.575
+        },
+        {
+          "text": "no",
+          "start": 21.587,
+          "end": 21.737
+        },
+        {
+          "text": "hace",
+          "start": 21.75,
+          "end": 21.975
+        },
+        {
+          "text": "ruido",
+          "start": 21.988,
+          "end": 22.438
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Tu",
+      "start": 0.1,
+      "end": 0.225
+    },
+    {
+      "text": "laptop",
+      "start": 0.237,
+      "end": 0.662
+    },
+    {
+      "text": "suena",
+      "start": 0.675,
+      "end": 0.963
+    },
+    {
+      "text": "como",
+      "start": 0.975,
+      "end": 1.212
+    },
+    {
+      "text": "avión",
+      "start": 1.225,
+      "end": 1.625
+    },
+    {
+      "text": "El",
+      "start": 2.487,
+      "end": 2.688
+    },
+    {
+      "text": "arreglito",
+      "start": 2.7,
+      "end": 3.2
+    },
+    {
+      "text": "genial",
+      "start": 3.212,
+      "end": 3.663
+    },
+    {
+      "text": "apagar",
+      "start": 3.925,
+      "end": 4.325
+    },
+    {
+      "text": "el",
+      "start": 4.338,
+      "end": 4.438
+    },
+    {
+      "text": "ventilador",
+      "start": 4.45,
+      "end": 5.15
+    },
+    {
+      "text": "Un",
+      "start": 6.013,
+      "end": 6.188
+    },
+    {
+      "text": "clic",
+      "start": 6.2,
+      "end": 6.513
+    },
+    {
+      "text": "y",
+      "start": 6.525,
+      "end": 6.613
+    },
+    {
+      "text": "te",
+      "start": 6.625,
+      "end": 6.725
+    },
+    {
+      "text": "llegan",
+      "start": 6.737,
+      "end": 7.125
+    },
+    {
+      "text": "tres",
+      "start": 7.138,
+      "end": 7.413
+    },
+    {
+      "text": "problemas",
+      "start": 7.425,
+      "end": 8.125
+    },
+    {
+      "text": "Sin",
+      "start": 8.988,
+      "end": 9.312
+    },
+    {
+      "text": "aire",
+      "start": 9.325,
+      "end": 9.625
+    },
+    {
+      "text": "el",
+      "start": 9.9,
+      "end": 10.062
+    },
+    {
+      "text": "calor",
+      "start": 10.075,
+      "end": 10.412
+    },
+    {
+      "text": "se",
+      "start": 10.425,
+      "end": 10.525
+    },
+    {
+      "text": "acumula",
+      "start": 10.537,
+      "end": 11.137
+    },
+    {
+      "text": "Para",
+      "start": 12.0,
+      "end": 12.2
+    },
+    {
+      "text": "enfriarse",
+      "start": 12.213,
+      "end": 12.787
+    },
+    {
+      "text": "el",
+      "start": 13.062,
+      "end": 13.25
+    },
+    {
+      "text": "chip",
+      "start": 13.262,
+      "end": 13.525
+    },
+    {
+      "text": "se",
+      "start": 13.537,
+      "end": 13.688
+    },
+    {
+      "text": "frena",
+      "start": 13.7,
+      "end": 14.112
+    },
+    {
+      "text": "Si",
+      "start": 14.975,
+      "end": 15.213
+    },
+    {
+      "text": "sigue",
+      "start": 15.225,
+      "end": 15.512
+    },
+    {
+      "text": "caliente",
+      "start": 15.525,
+      "end": 16.062
+    },
+    {
+      "text": "se",
+      "start": 16.312,
+      "end": 16.425
+    },
+    {
+      "text": "apaga",
+      "start": 16.438,
+      "end": 16.788
+    },
+    {
+      "text": "solo",
+      "start": 16.8,
+      "end": 17.225
+    },
+    {
+      "text": "Caliente",
+      "start": 18.087,
+      "end": 18.637
+    },
+    {
+      "text": "lenta",
+      "start": 18.95,
+      "end": 19.188
+    },
+    {
+      "text": "y",
+      "start": 19.2,
+      "end": 19.238
+    },
+    {
+      "text": "frita",
+      "start": 19.25,
+      "end": 19.7
+    },
+    {
+      "text": "Pero",
+      "start": 20.575,
+      "end": 20.775
+    },
+    {
+      "text": "bueno",
+      "start": 20.788,
+      "end": 21.15
+    },
+    {
+      "text": "ya",
+      "start": 21.438,
+      "end": 21.575
+    },
+    {
+      "text": "no",
+      "start": 21.587,
+      "end": 21.737
+    },
+    {
+      "text": "hace",
+      "start": 21.75,
+      "end": 21.975
+    },
+    {
+      "text": "ruido",
+      "start": 21.988,
+      "end": 22.438
+    }
+  ]
+}

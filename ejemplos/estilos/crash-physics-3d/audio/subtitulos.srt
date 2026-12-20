@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,925
+Un auto amarillo toma la curva muy
+
+2
+00:00:01,938 --> 00:00:04,200
+rápido con dos patrullas que lo siguen
+
+3
+00:00:04,213 --> 00:00:07,300
+de cerca Al entrar al túnel frena
+
+4
+00:00:07,312 --> 00:00:09,062
+tarde y roza el muro de lado
+
+5
+00:00:09,925 --> 00:00:12,163
+El muro solo empuja hacia afuera como
+
+6
+00:00:12,175 --> 00:00:14,163
+marca la flecha y el auto sigue
+
+7
+00:00:14,175 --> 00:00:17,700
+avanzando pero desviado Por eso las barreras
+
+8
+00:00:17,712 --> 00:00:19,562
+de carretera desvían al auto en vez
+
+9
+00:00:19,575 --> 00:00:20,725
+de frenarlo de golpe

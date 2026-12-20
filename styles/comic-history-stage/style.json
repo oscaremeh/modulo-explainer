@@ -1,0 +1,46 @@
+{
+  "id": "comic-history-stage",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "titleEn": "Historia con personajes cómicos y mapas",
+  "titleZh": "Q版卡通趣味历史地图",
+  "taglineEn": "Dos ejércitos cruzan Europa por una zanahoria. Un caballo resuelve el pleito.",
+  "taglineZh": "两军为最后一根胡萝卜远征，战马一口定胜负。",
+  "demoTitleEn": "La guerra de la última zanahoria",
+  "demoTitleZh": "最后一根胡萝卜之战",
+  "duration": 24,
+  "fps": 30,
+  "bgm": "editorial_pulse",
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "palette": [
+    "#FAF0E7",
+    "#393536",
+    "#538B34",
+    "#5DAA2A",
+    "#646043",
+    "#3B51B7",
+    "#C31136",
+    "#BC682A"
+  ],
+  "bestForEn": [
+    "Parodias históricas",
+    "Mapas de campañas animados",
+    "Explicaciones de rivalidades"
+  ],
+  "bestForZh": [
+    "历史喜剧",
+    "战局地图动画",
+    "阵营对抗解说"
+  ],
+  "tech": [
+    "Canvas 2D",
+    "Articulated cutouts",
+    "Curved front arrows",
+    "Reaction zooms"
+  ],
+  "order": 84
+}

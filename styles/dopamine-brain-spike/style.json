@@ -1,0 +1,46 @@
+{
+  "id": "dopamine-brain-spike",
+  "order": 90,
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "titleEn": "Diagrama médico de vías neuronales",
+  "titleZh": "神经通路医学图解",
+  "taglineEn": "Sigue a la dopamina a través de una sinapsis y luego compara un pico brusco con una subida gradual.",
+  "taglineZh": "跟随多巴胺穿过突触间隙，再对照尖峰与缓升两条示意曲线。",
+  "palette": [
+    "#000000",
+    "#081478",
+    "#244BFF",
+    "#FFF576",
+    "#48C474",
+    "#FFA36D",
+    "#81E6CA",
+    "#FFFFFF"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Explicaciones del sistema de recompensa",
+    "Ensayos sobre la psicología de los hábitos",
+    "Comparaciones cualitativas de señales"
+  ],
+  "bestForZh": [
+    "奖赏机制科普",
+    "习惯心理学随笔",
+    "定性信号对比"
+  ],
+  "demoTitleEn": "La vía de recompensa de la dopamina",
+  "demoTitleZh": "多巴胺奖赏通路",
+  "tech": [
+    "Three.js perspective projection",
+    "Translucent synaptic cutaway",
+    "Depth-sorted vesicles and membrane proteins",
+    "Animated response curves"
+  ],
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "fps": 30
+}

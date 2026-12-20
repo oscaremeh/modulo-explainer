@@ -1,0 +1,44 @@
+{
+  "id": "nation-animated-chronicle",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 73,
+  "titleEn": "Crónica animada de una nación",
+  "titleZh": "国家动画编年史",
+  "taglineEn": "Los cortesanos estiran las manos sobre la mesa. En el mapa que está debajo, un país desaparece.",
+  "taglineZh": "宫廷人物伸手争夺桌上的地图，一个国家的版图随之消失。",
+  "palette": [
+    "#A32140",
+    "#E6B15B",
+    "#36567B",
+    "#428575",
+    "#EED4A1",
+    "#20151E"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "Polonia • Tres particiones y un regreso",
+  "demoTitleZh": "波兰的三次瓜分与复国",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js perspective projection of a hinged atlas",
+    "Canvas cutout characters with articulated poses",
+    "Shared-edge territorial morphs",
+    "Seeded paper grain and engraved terrain",
+    "Dual-aspect chapter ruler"
+  ],
+  "bestForEn": [
+    "Historias nacionales",
+    "Fronteras que cambian",
+    "Rivalidades entre dinastías"
+  ],
+  "bestForZh": [
+    "国家简史",
+    "疆界变迁",
+    "王朝博弈"
+  ]
+}

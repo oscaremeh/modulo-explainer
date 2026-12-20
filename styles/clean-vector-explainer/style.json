@@ -1,0 +1,44 @@
+{
+  "id": "clean-vector-explainer",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 91,
+  "titleEn": "Explicador vectorial limpio",
+  "titleZh": "极简矢量视觉科普",
+  "taglineEn": "Un corredor diminuto empuja un interruptor gigante. Cada mañana, una señal de color traza cómo se va formando el hábito.",
+  "taglineZh": "小人奋力推动巨型开关，彩色信号沿着每天晨跑的路线，逐渐连成习惯回路。",
+  "palette": [
+    "#B9E6F7",
+    "#162A45",
+    "#FF7848",
+    "#3677F6",
+    "#16B994",
+    "#FFF8E6"
+  ],
+  "bgm": "bento_warm",
+  "demoTitleEn": "Cómo las decisiones que se suman arman un ciclo de hábito",
+  "demoTitleZh": "每天的小决定，如何连成习惯回路",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D vector cutouts",
+    "Two-link inverse kinematics",
+    "Three.js Bézier paths",
+    "Analytical springs",
+    "Multiplane parallax"
+  ],
+  "bestForEn": [
+    "Formación de hábitos y ciencia del comportamiento",
+    "Ciclos de retroalimentación y sistemas de control",
+    "Clases visuales sobre rutinas diarias"
+  ],
+  "bestForZh": [
+    "习惯养成与行为科学",
+    "反馈回路与控制系统",
+    "日常行动的可视化教学"
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.152,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.087,
+      "text": "Esta es la Zancuda una nave de",
+      "words": [
+        {
+          "text": "Esta",
+          "start": 0.1,
+          "end": 0.425
+        },
+        {
+          "text": "es",
+          "start": 0.438,
+          "end": 0.575
+        },
+        {
+          "text": "la",
+          "start": 0.588,
+          "end": 0.65
+        },
+        {
+          "text": "Zancuda",
+          "start": 0.662,
+          "end": 1.212
+        },
+        {
+          "text": "una",
+          "start": 1.488,
+          "end": 1.663
+        },
+        {
+          "text": "nave",
+          "start": 1.675,
+          "end": 1.962
+        },
+        {
+          "text": "de",
+          "start": 1.975,
+          "end": 2.087
+        }
+      ]
+    },
+    {
+      "start": 2.1,
+      "end": 6.025,
+      "text": "carga Para qué patas tan largas Mira",
+      "words": [
+        {
+          "text": "carga",
+          "start": 2.1,
+          "end": 2.538
+        },
+        {
+          "text": "Para",
+          "start": 3.4,
+          "end": 3.612
+        },
+        {
+          "text": "qué",
+          "start": 3.625,
+          "end": 3.763
+        },
+        {
+          "text": "patas",
+          "start": 3.775,
+          "end": 4.125
+        },
+        {
+          "text": "tan",
+          "start": 4.138,
+          "end": 4.3
+        },
+        {
+          "text": "largas",
+          "start": 4.312,
+          "end": 4.862
+        },
+        {
+          "text": "Mira",
+          "start": 5.725,
+          "end": 6.025
+        }
+      ]
+    },
+    {
+      "start": 6.037,
+      "end": 8.075,
+      "text": "el seguro bajo la panza ahí está",
+      "words": [
+        {
+          "text": "el",
+          "start": 6.037,
+          "end": 6.1
+        },
+        {
+          "text": "seguro",
+          "start": 6.112,
+          "end": 6.487
+        },
+        {
+          "text": "bajo",
+          "start": 6.5,
+          "end": 6.737
+        },
+        {
+          "text": "la",
+          "start": 6.75,
+          "end": 6.85
+        },
+        {
+          "text": "panza",
+          "start": 6.862,
+          "end": 7.25
+        },
+        {
+          "text": "ahí",
+          "start": 7.513,
+          "end": 7.788
+        },
+        {
+          "text": "está",
+          "start": 7.8,
+          "end": 8.075
+        }
+      ]
+    },
+    {
+      "start": 8.088,
+      "end": 11.137,
+      "text": "toda su bodega Las patas dejan tres",
+      "words": [
+        {
+          "text": "toda",
+          "start": 8.088,
+          "end": 8.4
+        },
+        {
+          "text": "su",
+          "start": 8.412,
+          "end": 8.55
+        },
+        {
+          "text": "bodega",
+          "start": 8.562,
+          "end": 9.062
+        },
+        {
+          "text": "Las",
+          "start": 9.925,
+          "end": 10.15
+        },
+        {
+          "text": "patas",
+          "start": 10.162,
+          "end": 10.512
+        },
+        {
+          "text": "dejan",
+          "start": 10.525,
+          "end": 10.863
+        },
+        {
+          "text": "tres",
+          "start": 10.875,
+          "end": 11.137
+        }
+      ]
+    },
+    {
+      "start": 11.15,
+      "end": 13.2,
+      "text": "metros libres y la caja mide un",
+      "words": [
+        {
+          "text": "metros",
+          "start": 11.15,
+          "end": 11.513
+        },
+        {
+          "text": "libres",
+          "start": 11.525,
+          "end": 11.963
+        },
+        {
+          "text": "y",
+          "start": 12.2,
+          "end": 12.275
+        },
+        {
+          "text": "la",
+          "start": 12.287,
+          "end": 12.412
+        },
+        {
+          "text": "caja",
+          "start": 12.425,
+          "end": 12.738
+        },
+        {
+          "text": "mide",
+          "start": 12.75,
+          "end": 13.05
+        },
+        {
+          "text": "un",
+          "start": 13.062,
+          "end": 13.2
+        }
+      ]
+    },
+    {
+      "start": 13.213,
+      "end": 16.025,
+      "text": "poco menos La caja entra entre las",
+      "words": [
+        {
+          "text": "poco",
+          "start": 13.213,
+          "end": 13.5
+        },
+        {
+          "text": "menos",
+          "start": 13.512,
+          "end": 14.025
+        },
+        {
+          "text": "La",
+          "start": 14.887,
+          "end": 15.05
+        },
+        {
+          "text": "caja",
+          "start": 15.062,
+          "end": 15.35
+        },
+        {
+          "text": "entra",
+          "start": 15.363,
+          "end": 15.6
+        },
+        {
+          "text": "entre",
+          "start": 15.613,
+          "end": 15.85
+        },
+        {
+          "text": "las",
+          "start": 15.863,
+          "end": 16.025
+        }
+      ]
+    },
+    {
+      "start": 16.038,
+      "end": 17.838,
+      "text": "patas la nave se agacha y la",
+      "words": [
+        {
+          "text": "patas",
+          "start": 16.038,
+          "end": 16.475
+        },
+        {
+          "text": "la",
+          "start": 16.725,
+          "end": 16.838
+        },
+        {
+          "text": "nave",
+          "start": 16.85,
+          "end": 17.138
+        },
+        {
+          "text": "se",
+          "start": 17.15,
+          "end": 17.262
+        },
+        {
+          "text": "agacha",
+          "start": 17.275,
+          "end": 17.637
+        },
+        {
+          "text": "y",
+          "start": 17.65,
+          "end": 17.712
+        },
+        {
+          "text": "la",
+          "start": 17.725,
+          "end": 17.838
+        }
+      ]
+    },
+    {
+      "start": 17.85,
+      "end": 21.275,
+      "text": "engancha Despega con todo sin grúa",
+      "words": [
+        {
+          "text": "engancha",
+          "start": 17.85,
+          "end": 18.425
+        },
+        {
+          "text": "Despega",
+          "start": 19.288,
+          "end": 19.812
+        },
+        {
+          "text": "con",
+          "start": 19.825,
+          "end": 20.05
+        },
+        {
+          "text": "todo",
+          "start": 20.062,
+          "end": 20.425
+        },
+        {
+          "text": "sin",
+          "start": 20.688,
+          "end": 20.9
+        },
+        {
+          "text": "grúa",
+          "start": 20.913,
+          "end": 21.275
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Esta",
+      "start": 0.1,
+      "end": 0.425
+    },
+    {
+      "text": "es",
+      "start": 0.438,
+      "end": 0.575
+    },
+    {
+      "text": "la",
+      "start": 0.588,
+      "end": 0.65
+    },
+    {
+      "text": "Zancuda",
+      "start": 0.662,
+      "end": 1.212
+    },
+    {
+      "text": "una",
+      "start": 1.488,
+      "end": 1.663
+    },
+    {
+      "text": "nave",
+      "start": 1.675,
+      "end": 1.962
+    },
+    {
+      "text": "de",
+      "start": 1.975,
+      "end": 2.087
+    },
+    {
+      "text": "carga",
+      "start": 2.1,
+      "end": 2.538
+    },
+    {
+      "text": "Para",
+      "start": 3.4,
+      "end": 3.612
+    },
+    {
+      "text": "qué",
+      "start": 3.625,
+      "end": 3.763
+    },
+    {
+      "text": "patas",
+      "start": 3.775,
+      "end": 4.125
+    },
+    {
+      "text": "tan",
+      "start": 4.138,
+      "end": 4.3
+    },
+    {
+      "text": "largas",
+      "start": 4.312,
+      "end": 4.862
+    },
+    {
+      "text": "Mira",
+      "start": 5.725,
+      "end": 6.025
+    },
+    {
+      "text": "el",
+      "start": 6.037,
+      "end": 6.1
+    },
+    {
+      "text": "seguro",
+      "start": 6.112,
+      "end": 6.487
+    },
+    {
+      "text": "bajo",
+      "start": 6.5,
+      "end": 6.737
+    },
+    {
+      "text": "la",
+      "start": 6.75,
+      "end": 6.85
+    },
+    {
+      "text": "panza",
+      "start": 6.862,
+      "end": 7.25
+    },
+    {
+      "text": "ahí",
+      "start": 7.513,
+      "end": 7.788
+    },
+    {
+      "text": "está",
+      "start": 7.8,
+      "end": 8.075
+    },
+    {
+      "text": "toda",
+      "start": 8.088,
+      "end": 8.4
+    },
+    {
+      "text": "su",
+      "start": 8.412,
+      "end": 8.55
+    },
+    {
+      "text": "bodega",
+      "start": 8.562,
+      "end": 9.062
+    },
+    {
+      "text": "Las",
+      "start": 9.925,
+      "end": 10.15
+    },
+    {
+      "text": "patas",
+      "start": 10.162,
+      "end": 10.512
+    },
+    {
+      "text": "dejan",
+      "start": 10.525,
+      "end": 10.863
+    },
+    {
+      "text": "tres",
+      "start": 10.875,
+      "end": 11.137
+    },
+    {
+      "text": "metros",
+      "start": 11.15,
+      "end": 11.513
+    },
+    {
+      "text": "libres",
+      "start": 11.525,
+      "end": 11.963
+    },
+    {
+      "text": "y",
+      "start": 12.2,
+      "end": 12.275
+    },
+    {
+      "text": "la",
+      "start": 12.287,
+      "end": 12.412
+    },
+    {
+      "text": "caja",
+      "start": 12.425,
+      "end": 12.738
+    },
+    {
+      "text": "mide",
+      "start": 12.75,
+      "end": 13.05
+    },
+    {
+      "text": "un",
+      "start": 13.062,
+      "end": 13.2
+    },
+    {
+      "text": "poco",
+      "start": 13.213,
+      "end": 13.5
+    },
+    {
+      "text": "menos",
+      "start": 13.512,
+      "end": 14.025
+    },
+    {
+      "text": "La",
+      "start": 14.887,
+      "end": 15.05
+    },
+    {
+      "text": "caja",
+      "start": 15.062,
+      "end": 15.35
+    },
+    {
+      "text": "entra",
+      "start": 15.363,
+      "end": 15.6
+    },
+    {
+      "text": "entre",
+      "start": 15.613,
+      "end": 15.85
+    },
+    {
+      "text": "las",
+      "start": 15.863,
+      "end": 16.025
+    },
+    {
+      "text": "patas",
+      "start": 16.038,
+      "end": 16.475
+    },
+    {
+      "text": "la",
+      "start": 16.725,
+      "end": 16.838
+    },
+    {
+      "text": "nave",
+      "start": 16.85,
+      "end": 17.138
+    },
+    {
+      "text": "se",
+      "start": 17.15,
+      "end": 17.262
+    },
+    {
+      "text": "agacha",
+      "start": 17.275,
+      "end": 17.637
+    },
+    {
+      "text": "y",
+      "start": 17.65,
+      "end": 17.712
+    },
+    {
+      "text": "la",
+      "start": 17.725,
+      "end": 17.838
+    },
+    {
+      "text": "engancha",
+      "start": 17.85,
+      "end": 18.425
+    },
+    {
+      "text": "Despega",
+      "start": 19.288,
+      "end": 19.812
+    },
+    {
+      "text": "con",
+      "start": 19.825,
+      "end": 20.05
+    },
+    {
+      "text": "todo",
+      "start": 20.062,
+      "end": 20.425
+    },
+    {
+      "text": "sin",
+      "start": 20.688,
+      "end": 20.9
+    },
+    {
+      "text": "grúa",
+      "start": 20.913,
+      "end": 21.275
+    }
+  ]
+}

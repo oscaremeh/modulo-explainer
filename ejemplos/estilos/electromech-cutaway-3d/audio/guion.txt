@@ -1,0 +1,1 @@
+El motor del ventilador de una computadora no tiene carbones que se gasten. Sus imanes van en la tapa que gira; las bobinas se quedan quietas. Un pequeño circuito enciende las bobinas por turnos. Así el campo magnético da vueltas y arrastra a los imanes. Y con ellos, las aspas empujan el aire caliente hacia afuera.

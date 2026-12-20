@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,150
+En la Segunda Guerra las flotas se
+
+2
+00:00:02,163 --> 00:00:05,425
+seguían sobre una carta náutica El radar
+
+3
+00:00:05,438 --> 00:00:08,537
+barría el mar y marcaba contactos Cada
+
+4
+00:00:08,550 --> 00:00:10,275
+punto es una posición a una hora
+
+5
+00:00:10,287 --> 00:00:13,062
+exacta Al unir los puntos se ven
+
+6
+00:00:13,075 --> 00:00:16,188
+rumbo y velocidad La línea punteada es
+
+7
+00:00:16,200 --> 00:00:18,587
+la estima dónde estarán si nada cambia
+
+8
+00:00:19,450 --> 00:00:21,862
+Con esa carta se decidía cada movimiento

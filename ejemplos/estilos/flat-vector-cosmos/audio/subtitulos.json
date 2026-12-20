@@ -1,0 +1,693 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.088,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.087,
+      "text": "Por qué sale el arcoíris Un cristal",
+      "words": [
+        {
+          "text": "Por",
+          "start": 0.1,
+          "end": 0.275
+        },
+        {
+          "text": "qué",
+          "start": 0.287,
+          "end": 0.412
+        },
+        {
+          "text": "sale",
+          "start": 0.425,
+          "end": 0.725
+        },
+        {
+          "text": "el",
+          "start": 0.738,
+          "end": 0.838
+        },
+        {
+          "text": "arcoíris",
+          "start": 0.85,
+          "end": 1.6
+        },
+        {
+          "text": "Un",
+          "start": 2.462,
+          "end": 2.612
+        },
+        {
+          "text": "cristal",
+          "start": 2.625,
+          "end": 3.087
+        }
+      ]
+    },
+    {
+      "start": 3.1,
+      "end": 5.387,
+      "text": "nos da la pista Un rayo de",
+      "words": [
+        {
+          "text": "nos",
+          "start": 3.1,
+          "end": 3.275
+        },
+        {
+          "text": "da",
+          "start": 3.288,
+          "end": 3.4
+        },
+        {
+          "text": "la",
+          "start": 3.413,
+          "end": 3.525
+        },
+        {
+          "text": "pista",
+          "start": 3.538,
+          "end": 3.962
+        },
+        {
+          "text": "Un",
+          "start": 4.825,
+          "end": 5.0
+        },
+        {
+          "text": "rayo",
+          "start": 5.013,
+          "end": 5.275
+        },
+        {
+          "text": "de",
+          "start": 5.287,
+          "end": 5.387
+        }
+      ]
+    },
+    {
+      "start": 5.4,
+      "end": 7.188,
+      "text": "luz blanca entra al prisma y sale",
+      "words": [
+        {
+          "text": "luz",
+          "start": 5.4,
+          "end": 5.625
+        },
+        {
+          "text": "blanca",
+          "start": 5.638,
+          "end": 5.938
+        },
+        {
+          "text": "entra",
+          "start": 5.95,
+          "end": 6.188
+        },
+        {
+          "text": "al",
+          "start": 6.2,
+          "end": 6.3
+        },
+        {
+          "text": "prisma",
+          "start": 6.312,
+          "end": 6.763
+        },
+        {
+          "text": "y",
+          "start": 6.775,
+          "end": 6.838
+        },
+        {
+          "text": "sale",
+          "start": 6.85,
+          "end": 7.188
+        }
+      ]
+    },
+    {
+      "start": 7.2,
+      "end": 10.375,
+      "text": "en colores Al cruzar el cristal la",
+      "words": [
+        {
+          "text": "en",
+          "start": 7.2,
+          "end": 7.3
+        },
+        {
+          "text": "colores",
+          "start": 7.312,
+          "end": 7.938
+        },
+        {
+          "text": "Al",
+          "start": 8.8,
+          "end": 8.988
+        },
+        {
+          "text": "cruzar",
+          "start": 9.0,
+          "end": 9.35
+        },
+        {
+          "text": "el",
+          "start": 9.363,
+          "end": 9.463
+        },
+        {
+          "text": "cristal",
+          "start": 9.475,
+          "end": 9.95
+        },
+        {
+          "text": "la",
+          "start": 10.275,
+          "end": 10.375
+        }
+      ]
+    },
+    {
+      "start": 10.387,
+      "end": 12.4,
+      "text": "luz se desvía y cada color se",
+      "words": [
+        {
+          "text": "luz",
+          "start": 10.387,
+          "end": 10.612
+        },
+        {
+          "text": "se",
+          "start": 10.625,
+          "end": 10.725
+        },
+        {
+          "text": "desvía",
+          "start": 10.738,
+          "end": 11.25
+        },
+        {
+          "text": "y",
+          "start": 11.525,
+          "end": 11.625
+        },
+        {
+          "text": "cada",
+          "start": 11.637,
+          "end": 11.9
+        },
+        {
+          "text": "color",
+          "start": 11.912,
+          "end": 12.25
+        },
+        {
+          "text": "se",
+          "start": 12.262,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "start": 12.412,
+      "end": 15.7,
+      "text": "desvía distinto El violeta se dobla más",
+      "words": [
+        {
+          "text": "desvía",
+          "start": 12.412,
+          "end": 12.812
+        },
+        {
+          "text": "distinto",
+          "start": 12.825,
+          "end": 13.425
+        },
+        {
+          "text": "El",
+          "start": 14.287,
+          "end": 14.475
+        },
+        {
+          "text": "violeta",
+          "start": 14.488,
+          "end": 14.913
+        },
+        {
+          "text": "se",
+          "start": 14.925,
+          "end": 15.062
+        },
+        {
+          "text": "dobla",
+          "start": 15.075,
+          "end": 15.375
+        },
+        {
+          "text": "más",
+          "start": 15.387,
+          "end": 15.7
+        }
+      ]
+    },
+    {
+      "start": 15.713,
+      "end": 18.337,
+      "text": "y el rojo menos En el cielo",
+      "words": [
+        {
+          "text": "y",
+          "start": 15.713,
+          "end": 15.812
+        },
+        {
+          "text": "el",
+          "start": 15.825,
+          "end": 15.925
+        },
+        {
+          "text": "rojo",
+          "start": 15.938,
+          "end": 16.238
+        },
+        {
+          "text": "menos",
+          "start": 16.25,
+          "end": 16.762
+        },
+        {
+          "text": "En",
+          "start": 17.625,
+          "end": 17.8
+        },
+        {
+          "text": "el",
+          "start": 17.812,
+          "end": 17.925
+        },
+        {
+          "text": "cielo",
+          "start": 17.938,
+          "end": 18.337
+        }
+      ]
+    },
+    {
+      "start": 18.625,
+      "end": 19.925,
+      "text": "el haz se abre en abanico y",
+      "words": [
+        {
+          "text": "el",
+          "start": 18.625,
+          "end": 18.8
+        },
+        {
+          "text": "haz",
+          "start": 18.812,
+          "end": 18.913
+        },
+        {
+          "text": "se",
+          "start": 18.925,
+          "end": 19.05
+        },
+        {
+          "text": "abre",
+          "start": 19.062,
+          "end": 19.288
+        },
+        {
+          "text": "en",
+          "start": 19.3,
+          "end": 19.4
+        },
+        {
+          "text": "abanico",
+          "start": 19.413,
+          "end": 19.85
+        },
+        {
+          "text": "y",
+          "start": 19.863,
+          "end": 19.925
+        }
+      ]
+    },
+    {
+      "start": 19.938,
+      "end": 22.212,
+      "text": "pinta un arcoíris ante dos amigos",
+      "words": [
+        {
+          "text": "pinta",
+          "start": 19.938,
+          "end": 20.312
+        },
+        {
+          "text": "un",
+          "start": 20.325,
+          "end": 20.475
+        },
+        {
+          "text": "arcoíris",
+          "start": 20.488,
+          "end": 21.113
+        },
+        {
+          "text": "ante",
+          "start": 21.125,
+          "end": 21.363
+        },
+        {
+          "text": "dos",
+          "start": 21.375,
+          "end": 21.613
+        },
+        {
+          "text": "amigos",
+          "start": 21.625,
+          "end": 22.212
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Por",
+      "start": 0.1,
+      "end": 0.275
+    },
+    {
+      "text": "qué",
+      "start": 0.287,
+      "end": 0.412
+    },
+    {
+      "text": "sale",
+      "start": 0.425,
+      "end": 0.725
+    },
+    {
+      "text": "el",
+      "start": 0.738,
+      "end": 0.838
+    },
+    {
+      "text": "arcoíris",
+      "start": 0.85,
+      "end": 1.6
+    },
+    {
+      "text": "Un",
+      "start": 2.462,
+      "end": 2.612
+    },
+    {
+      "text": "cristal",
+      "start": 2.625,
+      "end": 3.087
+    },
+    {
+      "text": "nos",
+      "start": 3.1,
+      "end": 3.275
+    },
+    {
+      "text": "da",
+      "start": 3.288,
+      "end": 3.4
+    },
+    {
+      "text": "la",
+      "start": 3.413,
+      "end": 3.525
+    },
+    {
+      "text": "pista",
+      "start": 3.538,
+      "end": 3.962
+    },
+    {
+      "text": "Un",
+      "start": 4.825,
+      "end": 5.0
+    },
+    {
+      "text": "rayo",
+      "start": 5.013,
+      "end": 5.275
+    },
+    {
+      "text": "de",
+      "start": 5.287,
+      "end": 5.387
+    },
+    {
+      "text": "luz",
+      "start": 5.4,
+      "end": 5.625
+    },
+    {
+      "text": "blanca",
+      "start": 5.638,
+      "end": 5.938
+    },
+    {
+      "text": "entra",
+      "start": 5.95,
+      "end": 6.188
+    },
+    {
+      "text": "al",
+      "start": 6.2,
+      "end": 6.3
+    },
+    {
+      "text": "prisma",
+      "start": 6.312,
+      "end": 6.763
+    },
+    {
+      "text": "y",
+      "start": 6.775,
+      "end": 6.838
+    },
+    {
+      "text": "sale",
+      "start": 6.85,
+      "end": 7.188
+    },
+    {
+      "text": "en",
+      "start": 7.2,
+      "end": 7.3
+    },
+    {
+      "text": "colores",
+      "start": 7.312,
+      "end": 7.938
+    },
+    {
+      "text": "Al",
+      "start": 8.8,
+      "end": 8.988
+    },
+    {
+      "text": "cruzar",
+      "start": 9.0,
+      "end": 9.35
+    },
+    {
+      "text": "el",
+      "start": 9.363,
+      "end": 9.463
+    },
+    {
+      "text": "cristal",
+      "start": 9.475,
+      "end": 9.95
+    },
+    {
+      "text": "la",
+      "start": 10.275,
+      "end": 10.375
+    },
+    {
+      "text": "luz",
+      "start": 10.387,
+      "end": 10.612
+    },
+    {
+      "text": "se",
+      "start": 10.625,
+      "end": 10.725
+    },
+    {
+      "text": "desvía",
+      "start": 10.738,
+      "end": 11.25
+    },
+    {
+      "text": "y",
+      "start": 11.525,
+      "end": 11.625
+    },
+    {
+      "text": "cada",
+      "start": 11.637,
+      "end": 11.9
+    },
+    {
+      "text": "color",
+      "start": 11.912,
+      "end": 12.25
+    },
+    {
+      "text": "se",
+      "start": 12.262,
+      "end": 12.4
+    },
+    {
+      "text": "desvía",
+      "start": 12.412,
+      "end": 12.812
+    },
+    {
+      "text": "distinto",
+      "start": 12.825,
+      "end": 13.425
+    },
+    {
+      "text": "El",
+      "start": 14.287,
+      "end": 14.475
+    },
+    {
+      "text": "violeta",
+      "start": 14.488,
+      "end": 14.913
+    },
+    {
+      "text": "se",
+      "start": 14.925,
+      "end": 15.062
+    },
+    {
+      "text": "dobla",
+      "start": 15.075,
+      "end": 15.375
+    },
+    {
+      "text": "más",
+      "start": 15.387,
+      "end": 15.7
+    },
+    {
+      "text": "y",
+      "start": 15.713,
+      "end": 15.812
+    },
+    {
+      "text": "el",
+      "start": 15.825,
+      "end": 15.925
+    },
+    {
+      "text": "rojo",
+      "start": 15.938,
+      "end": 16.238
+    },
+    {
+      "text": "menos",
+      "start": 16.25,
+      "end": 16.762
+    },
+    {
+      "text": "En",
+      "start": 17.625,
+      "end": 17.8
+    },
+    {
+      "text": "el",
+      "start": 17.812,
+      "end": 17.925
+    },
+    {
+      "text": "cielo",
+      "start": 17.938,
+      "end": 18.337
+    },
+    {
+      "text": "el",
+      "start": 18.625,
+      "end": 18.8
+    },
+    {
+      "text": "haz",
+      "start": 18.812,
+      "end": 18.913
+    },
+    {
+      "text": "se",
+      "start": 18.925,
+      "end": 19.05
+    },
+    {
+      "text": "abre",
+      "start": 19.062,
+      "end": 19.288
+    },
+    {
+      "text": "en",
+      "start": 19.3,
+      "end": 19.4
+    },
+    {
+      "text": "abanico",
+      "start": 19.413,
+      "end": 19.85
+    },
+    {
+      "text": "y",
+      "start": 19.863,
+      "end": 19.925
+    },
+    {
+      "text": "pinta",
+      "start": 19.938,
+      "end": 20.312
+    },
+    {
+      "text": "un",
+      "start": 20.325,
+      "end": 20.475
+    },
+    {
+      "text": "arcoíris",
+      "start": 20.488,
+      "end": 21.113
+    },
+    {
+      "text": "ante",
+      "start": 21.125,
+      "end": 21.363
+    },
+    {
+      "text": "dos",
+      "start": 21.375,
+      "end": 21.613
+    },
+    {
+      "text": "amigos",
+      "start": 21.625,
+      "end": 22.212
+    }
+  ]
+}

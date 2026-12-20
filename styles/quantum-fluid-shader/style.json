@@ -1,0 +1,42 @@
+{
+  "id": "quantum-fluid-shader",
+  "station": "08-creative-brand",
+  "stationTitleEn": "Ensayos de cine y oficio visual",
+  "stationTitleZh": "电影感视觉随笔与先锋美学",
+  "order": 127,
+  "titleEn": "Campo de ondas tornasol",
+  "titleZh": "流光干涉场品牌视觉",
+  "taglineEn": "Shader líquido con deformación de dominio que pasa de una turbulencia orgánica a una interferencia de ondas ordenada.",
+  "taglineZh": "流体片元着色器从有机湍流平滑收敛为双源相干波纹，配大字视觉标题。",
+  "palette": [
+    "#0F1117",
+    "#1B1F2A",
+    "#38BDF8",
+    "#E2E8F0",
+    "#F59E0B"
+  ],
+  "bgm": "minimal_zen",
+  "bestForEn": [
+    "Lanzamientos de IA de frontera y modelos fundacionales",
+    "Conferencias de computación cuántica e investigación",
+    "Videos de marca de lujo para tecnología profunda"
+  ],
+  "bestForZh": [
+    "前沿大模型与推理引擎官宣片",
+    "量子计算与科研突破发布会",
+    "高定科技品牌概念视觉短片"
+  ],
+  "demoTitleEn": "Frontier Model v4 — Arquitectura de ondas cuánticas",
+  "demoTitleZh": "Frontier v4 旗舰模型发布：液态流光与量子相干",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js Physical World",
+    "Instanced silver beads",
+    "Radial standing-wave nodes",
+    "Machined steel and brass"
+  ]
+}

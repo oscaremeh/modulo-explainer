@@ -1,0 +1,45 @@
+{
+  "id": "scale-arena-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "titleEn": "Arena de escalas 3D en estudio oscuro",
+  "titleZh": "纯黑摄影棚级 3D 尺度排队对比",
+  "taglineEn": "Recorre una fila de mundos esculpidos, de Hiperión a Ganímedes, con sus diámetros flotando sobre el piso.",
+  "taglineZh": "镜头沿深灰摄影棚地面横移，从土卫七到木卫三，逐一对比天体直径。",
+  "palette": [
+    "#000000",
+    "#545454",
+    "#343434",
+    "#C0B9B3",
+    "#BABDC4",
+    "#C3B09C",
+    "#F4F4F4"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Diámetros de lunas y planetas",
+    "Ejemplares de historia natural",
+    "Comparaciones de tamaño entre objetos"
+  ],
+  "bestForZh": [
+    "卫星与行星直径对比",
+    "自然史标本展示",
+    "物体尺寸排队对比"
+  ],
+  "demoTitleEn": "¿Qué tan grande es nuestra Luna? 16 mundos a escala",
+  "demoTitleZh": "月球有多大？16 颗天体同尺度对比",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Procedural terrain and crater relief",
+    "Planar reflections",
+    "Perspective tracking"
+  ],
+  "order": 116
+}

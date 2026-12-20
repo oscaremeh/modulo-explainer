@@ -1,0 +1,472 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.584,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.712,
+      "text": "Por ejemplo una boda cien mil pesos",
+      "words": [
+        {
+          "text": "Por",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "ejemplo",
+          "start": 0.275,
+          "end": 0.75
+        },
+        {
+          "text": "una",
+          "start": 1.038,
+          "end": 1.225
+        },
+        {
+          "text": "boda",
+          "start": 1.238,
+          "end": 1.587
+        },
+        {
+          "text": "cien",
+          "start": 1.863,
+          "end": 2.087
+        },
+        {
+          "text": "mil",
+          "start": 2.1,
+          "end": 2.337
+        },
+        {
+          "text": "pesos",
+          "start": 2.35,
+          "end": 2.712
+        }
+      ]
+    },
+    {
+      "start": 2.725,
+      "end": 6.088,
+      "text": "de salón y banquete Luego los extras",
+      "words": [
+        {
+          "text": "de",
+          "start": 2.725,
+          "end": 2.8
+        },
+        {
+          "text": "salón",
+          "start": 2.812,
+          "end": 3.163
+        },
+        {
+          "text": "y",
+          "start": 3.175,
+          "end": 3.225
+        },
+        {
+          "text": "banquete",
+          "start": 3.237,
+          "end": 3.825
+        },
+        {
+          "text": "Luego",
+          "start": 4.688,
+          "end": 5.112
+        },
+        {
+          "text": "los",
+          "start": 5.412,
+          "end": 5.562
+        },
+        {
+          "text": "extras",
+          "start": 5.575,
+          "end": 6.088
+        }
+      ]
+    },
+    {
+      "start": 6.35,
+      "end": 9.575,
+      "text": "música y luces veinte mil Flores y",
+      "words": [
+        {
+          "text": "música",
+          "start": 6.35,
+          "end": 6.787
+        },
+        {
+          "text": "y",
+          "start": 6.8,
+          "end": 6.862
+        },
+        {
+          "text": "luces",
+          "start": 6.875,
+          "end": 7.35
+        },
+        {
+          "text": "veinte",
+          "start": 7.6,
+          "end": 7.875
+        },
+        {
+          "text": "mil",
+          "start": 7.888,
+          "end": 8.2
+        },
+        {
+          "text": "Flores",
+          "start": 9.062,
+          "end": 9.512
+        },
+        {
+          "text": "y",
+          "start": 9.525,
+          "end": 9.575
+        }
+      ]
+    },
+    {
+      "start": 9.588,
+      "end": 13.088,
+      "text": "pastel treinta mil Horas extra del salón",
+      "words": [
+        {
+          "text": "pastel",
+          "start": 9.588,
+          "end": 10.075
+        },
+        {
+          "text": "treinta",
+          "start": 10.35,
+          "end": 10.675
+        },
+        {
+          "text": "mil",
+          "start": 10.688,
+          "end": 10.988
+        },
+        {
+          "text": "Horas",
+          "start": 11.85,
+          "end": 12.188
+        },
+        {
+          "text": "extra",
+          "start": 12.2,
+          "end": 12.487
+        },
+        {
+          "text": "del",
+          "start": 12.5,
+          "end": 12.662
+        },
+        {
+          "text": "salón",
+          "start": 12.675,
+          "end": 13.088
+        }
+      ]
+    },
+    {
+      "start": 13.35,
+      "end": 16.312,
+      "text": "cuarenta mil Los extras casi igualan a",
+      "words": [
+        {
+          "text": "cuarenta",
+          "start": 13.35,
+          "end": 13.75
+        },
+        {
+          "text": "mil",
+          "start": 13.762,
+          "end": 14.05
+        },
+        {
+          "text": "Los",
+          "start": 14.912,
+          "end": 15.137
+        },
+        {
+          "text": "extras",
+          "start": 15.15,
+          "end": 15.525
+        },
+        {
+          "text": "casi",
+          "start": 15.537,
+          "end": 15.85
+        },
+        {
+          "text": "igualan",
+          "start": 15.863,
+          "end": 16.262
+        },
+        {
+          "text": "a",
+          "start": 16.275,
+          "end": 16.312
+        }
+      ]
+    },
+    {
+      "start": 16.325,
+      "end": 18.712,
+      "text": "la fiesta el total casi se duplica",
+      "words": [
+        {
+          "text": "la",
+          "start": 16.325,
+          "end": 16.425
+        },
+        {
+          "text": "fiesta",
+          "start": 16.438,
+          "end": 16.875
+        },
+        {
+          "text": "el",
+          "start": 17.125,
+          "end": 17.3
+        },
+        {
+          "text": "total",
+          "start": 17.312,
+          "end": 17.7
+        },
+        {
+          "text": "casi",
+          "start": 17.712,
+          "end": 18.037
+        },
+        {
+          "text": "se",
+          "start": 18.05,
+          "end": 18.175
+        },
+        {
+          "text": "duplica",
+          "start": 18.188,
+          "end": 18.712
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Por",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "ejemplo",
+      "start": 0.275,
+      "end": 0.75
+    },
+    {
+      "text": "una",
+      "start": 1.038,
+      "end": 1.225
+    },
+    {
+      "text": "boda",
+      "start": 1.238,
+      "end": 1.587
+    },
+    {
+      "text": "cien",
+      "start": 1.863,
+      "end": 2.087
+    },
+    {
+      "text": "mil",
+      "start": 2.1,
+      "end": 2.337
+    },
+    {
+      "text": "pesos",
+      "start": 2.35,
+      "end": 2.712
+    },
+    {
+      "text": "de",
+      "start": 2.725,
+      "end": 2.8
+    },
+    {
+      "text": "salón",
+      "start": 2.812,
+      "end": 3.163
+    },
+    {
+      "text": "y",
+      "start": 3.175,
+      "end": 3.225
+    },
+    {
+      "text": "banquete",
+      "start": 3.237,
+      "end": 3.825
+    },
+    {
+      "text": "Luego",
+      "start": 4.688,
+      "end": 5.112
+    },
+    {
+      "text": "los",
+      "start": 5.412,
+      "end": 5.562
+    },
+    {
+      "text": "extras",
+      "start": 5.575,
+      "end": 6.088
+    },
+    {
+      "text": "música",
+      "start": 6.35,
+      "end": 6.787
+    },
+    {
+      "text": "y",
+      "start": 6.8,
+      "end": 6.862
+    },
+    {
+      "text": "luces",
+      "start": 6.875,
+      "end": 7.35
+    },
+    {
+      "text": "veinte",
+      "start": 7.6,
+      "end": 7.875
+    },
+    {
+      "text": "mil",
+      "start": 7.888,
+      "end": 8.2
+    },
+    {
+      "text": "Flores",
+      "start": 9.062,
+      "end": 9.512
+    },
+    {
+      "text": "y",
+      "start": 9.525,
+      "end": 9.575
+    },
+    {
+      "text": "pastel",
+      "start": 9.588,
+      "end": 10.075
+    },
+    {
+      "text": "treinta",
+      "start": 10.35,
+      "end": 10.675
+    },
+    {
+      "text": "mil",
+      "start": 10.688,
+      "end": 10.988
+    },
+    {
+      "text": "Horas",
+      "start": 11.85,
+      "end": 12.188
+    },
+    {
+      "text": "extra",
+      "start": 12.2,
+      "end": 12.487
+    },
+    {
+      "text": "del",
+      "start": 12.5,
+      "end": 12.662
+    },
+    {
+      "text": "salón",
+      "start": 12.675,
+      "end": 13.088
+    },
+    {
+      "text": "cuarenta",
+      "start": 13.35,
+      "end": 13.75
+    },
+    {
+      "text": "mil",
+      "start": 13.762,
+      "end": 14.05
+    },
+    {
+      "text": "Los",
+      "start": 14.912,
+      "end": 15.137
+    },
+    {
+      "text": "extras",
+      "start": 15.15,
+      "end": 15.525
+    },
+    {
+      "text": "casi",
+      "start": 15.537,
+      "end": 15.85
+    },
+    {
+      "text": "igualan",
+      "start": 15.863,
+      "end": 16.262
+    },
+    {
+      "text": "a",
+      "start": 16.275,
+      "end": 16.312
+    },
+    {
+      "text": "la",
+      "start": 16.325,
+      "end": 16.425
+    },
+    {
+      "text": "fiesta",
+      "start": 16.438,
+      "end": 16.875
+    },
+    {
+      "text": "el",
+      "start": 17.125,
+      "end": 17.3
+    },
+    {
+      "text": "total",
+      "start": 17.312,
+      "end": 17.7
+    },
+    {
+      "text": "casi",
+      "start": 17.712,
+      "end": 18.037
+    },
+    {
+      "text": "se",
+      "start": 18.05,
+      "end": 18.175
+    },
+    {
+      "text": "duplica",
+      "start": 18.188,
+      "end": 18.712
+    }
+  ]
+}

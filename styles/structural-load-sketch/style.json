@@ -1,0 +1,44 @@
+{
+  "id": "structural-load-sketch",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 107,
+  "titleEn": "Bocetos de cargas estructurales",
+  "titleZh": "建筑结构受力简图课堂",
+  "taglineEn": "Sigue una carga a través de una sección de concreto con flechas de fuerza, diagramas de flexión y un corte que gira.",
+  "taglineZh": "从混凝土剖面的受力箭头读到弯矩图，再转动三维切片看清荷载如何传递。",
+  "palette": [
+    "#0B4067",
+    "#1C618D",
+    "#A6592E",
+    "#D3D6D8",
+    "#FF493C",
+    "#FFE451",
+    "#79F591"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "¿Qué mantiene de pie a un muro de contención?",
+  "demoTitleZh": "挡土墙为什么不会翻倒？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas 2D section drafting",
+    "Seeded soil and aggregate",
+    "Shear and moment diagrams"
+  ],
+  "bestForEn": [
+    "Clases de ingeniería civil",
+    "Repaso para exámenes de mecánica estructural",
+    "Cortes de cimentaciones y muros de contención"
+  ],
+  "bestForZh": [
+    "土木工程课堂",
+    "结构力学考点讲解",
+    "基础与挡土墙剖面演示"
+  ]
+}

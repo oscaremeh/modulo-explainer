@@ -1,0 +1,566 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.304,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.962,
+      "text": "Siempre gana el que pelea Un halcón",
+      "words": [
+        {
+          "text": "Siempre",
+          "start": 0.1,
+          "end": 0.625
+        },
+        {
+          "text": "gana",
+          "start": 0.637,
+          "end": 0.887
+        },
+        {
+          "text": "el",
+          "start": 0.9,
+          "end": 1.0
+        },
+        {
+          "text": "que",
+          "start": 1.012,
+          "end": 1.137
+        },
+        {
+          "text": "pelea",
+          "start": 1.15,
+          "end": 1.625
+        },
+        {
+          "text": "Un",
+          "start": 2.5,
+          "end": 2.65
+        },
+        {
+          "text": "halcón",
+          "start": 2.663,
+          "end": 2.962
+        }
+      ]
+    },
+    {
+      "start": 2.975,
+      "end": 4.738,
+      "text": "le roba la comida a una paloma",
+      "words": [
+        {
+          "text": "le",
+          "start": 2.975,
+          "end": 3.062
+        },
+        {
+          "text": "roba",
+          "start": 3.075,
+          "end": 3.363
+        },
+        {
+          "text": "la",
+          "start": 3.375,
+          "end": 3.487
+        },
+        {
+          "text": "comida",
+          "start": 3.5,
+          "end": 3.925
+        },
+        {
+          "text": "a",
+          "start": 3.938,
+          "end": 4.025
+        },
+        {
+          "text": "una",
+          "start": 4.037,
+          "end": 4.262
+        },
+        {
+          "text": "paloma",
+          "start": 4.275,
+          "end": 4.738
+        }
+      ]
+    },
+    {
+      "start": 5.05,
+      "end": 7.475,
+      "text": "pero dos halcones chocan y pierden energía",
+      "words": [
+        {
+          "text": "pero",
+          "start": 5.05,
+          "end": 5.25
+        },
+        {
+          "text": "dos",
+          "start": 5.263,
+          "end": 5.487
+        },
+        {
+          "text": "halcones",
+          "start": 5.5,
+          "end": 5.963
+        },
+        {
+          "text": "chocan",
+          "start": 5.975,
+          "end": 6.325
+        },
+        {
+          "text": "y",
+          "start": 6.338,
+          "end": 6.4
+        },
+        {
+          "text": "pierden",
+          "start": 6.412,
+          "end": 6.862
+        },
+        {
+          "text": "energía",
+          "start": 6.875,
+          "end": 7.475
+        }
+      ]
+    },
+    {
+      "start": 8.338,
+      "end": 11.638,
+      "text": "Dos palomas se la reparten Más energía",
+      "words": [
+        {
+          "text": "Dos",
+          "start": 8.338,
+          "end": 8.613
+        },
+        {
+          "text": "palomas",
+          "start": 8.625,
+          "end": 9.062
+        },
+        {
+          "text": "se",
+          "start": 9.075,
+          "end": 9.188
+        },
+        {
+          "text": "la",
+          "start": 9.2,
+          "end": 9.3
+        },
+        {
+          "text": "reparten",
+          "start": 9.312,
+          "end": 9.912
+        },
+        {
+          "text": "Más",
+          "start": 10.775,
+          "end": 11.075
+        },
+        {
+          "text": "energía",
+          "start": 11.088,
+          "end": 11.638
+        }
+      ]
+    },
+    {
+      "start": 11.95,
+      "end": 15.125,
+      "text": "más crías generación tras generación ganan las",
+      "words": [
+        {
+          "text": "más",
+          "start": 11.95,
+          "end": 12.175
+        },
+        {
+          "text": "crías",
+          "start": 12.188,
+          "end": 12.637
+        },
+        {
+          "text": "generación",
+          "start": 12.863,
+          "end": 13.475
+        },
+        {
+          "text": "tras",
+          "start": 13.488,
+          "end": 13.688
+        },
+        {
+          "text": "generación",
+          "start": 13.7,
+          "end": 14.35
+        },
+        {
+          "text": "ganan",
+          "start": 14.637,
+          "end": 14.962
+        },
+        {
+          "text": "las",
+          "start": 14.975,
+          "end": 15.125
+        }
+      ]
+    },
+    {
+      "start": 15.137,
+      "end": 18.8,
+      "text": "palomas Los halcones aún roban pero pelear",
+      "words": [
+        {
+          "text": "palomas",
+          "start": 15.137,
+          "end": 15.762
+        },
+        {
+          "text": "Los",
+          "start": 16.625,
+          "end": 16.85
+        },
+        {
+          "text": "halcones",
+          "start": 16.863,
+          "end": 17.325
+        },
+        {
+          "text": "aún",
+          "start": 17.337,
+          "end": 17.55
+        },
+        {
+          "text": "roban",
+          "start": 17.562,
+          "end": 17.95
+        },
+        {
+          "text": "pero",
+          "start": 18.212,
+          "end": 18.425
+        },
+        {
+          "text": "pelear",
+          "start": 18.438,
+          "end": 18.8
+        }
+      ]
+    },
+    {
+      "start": 18.812,
+      "end": 21.788,
+      "text": "cuesta Al final dos de tres son",
+      "words": [
+        {
+          "text": "cuesta",
+          "start": 18.812,
+          "end": 19.288
+        },
+        {
+          "text": "Al",
+          "start": 20.15,
+          "end": 20.337
+        },
+        {
+          "text": "final",
+          "start": 20.35,
+          "end": 20.738
+        },
+        {
+          "text": "dos",
+          "start": 21.025,
+          "end": 21.225
+        },
+        {
+          "text": "de",
+          "start": 21.238,
+          "end": 21.338
+        },
+        {
+          "text": "tres",
+          "start": 21.35,
+          "end": 21.588
+        },
+        {
+          "text": "son",
+          "start": 21.6,
+          "end": 21.788
+        }
+      ]
+    },
+    {
+      "start": 21.8,
+      "end": 22.438,
+      "text": "palomas",
+      "words": [
+        {
+          "text": "palomas",
+          "start": 21.8,
+          "end": 22.438
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Siempre",
+      "start": 0.1,
+      "end": 0.625
+    },
+    {
+      "text": "gana",
+      "start": 0.637,
+      "end": 0.887
+    },
+    {
+      "text": "el",
+      "start": 0.9,
+      "end": 1.0
+    },
+    {
+      "text": "que",
+      "start": 1.012,
+      "end": 1.137
+    },
+    {
+      "text": "pelea",
+      "start": 1.15,
+      "end": 1.625
+    },
+    {
+      "text": "Un",
+      "start": 2.5,
+      "end": 2.65
+    },
+    {
+      "text": "halcón",
+      "start": 2.663,
+      "end": 2.962
+    },
+    {
+      "text": "le",
+      "start": 2.975,
+      "end": 3.062
+    },
+    {
+      "text": "roba",
+      "start": 3.075,
+      "end": 3.363
+    },
+    {
+      "text": "la",
+      "start": 3.375,
+      "end": 3.487
+    },
+    {
+      "text": "comida",
+      "start": 3.5,
+      "end": 3.925
+    },
+    {
+      "text": "a",
+      "start": 3.938,
+      "end": 4.025
+    },
+    {
+      "text": "una",
+      "start": 4.037,
+      "end": 4.262
+    },
+    {
+      "text": "paloma",
+      "start": 4.275,
+      "end": 4.738
+    },
+    {
+      "text": "pero",
+      "start": 5.05,
+      "end": 5.25
+    },
+    {
+      "text": "dos",
+      "start": 5.263,
+      "end": 5.487
+    },
+    {
+      "text": "halcones",
+      "start": 5.5,
+      "end": 5.963
+    },
+    {
+      "text": "chocan",
+      "start": 5.975,
+      "end": 6.325
+    },
+    {
+      "text": "y",
+      "start": 6.338,
+      "end": 6.4
+    },
+    {
+      "text": "pierden",
+      "start": 6.412,
+      "end": 6.862
+    },
+    {
+      "text": "energía",
+      "start": 6.875,
+      "end": 7.475
+    },
+    {
+      "text": "Dos",
+      "start": 8.338,
+      "end": 8.613
+    },
+    {
+      "text": "palomas",
+      "start": 8.625,
+      "end": 9.062
+    },
+    {
+      "text": "se",
+      "start": 9.075,
+      "end": 9.188
+    },
+    {
+      "text": "la",
+      "start": 9.2,
+      "end": 9.3
+    },
+    {
+      "text": "reparten",
+      "start": 9.312,
+      "end": 9.912
+    },
+    {
+      "text": "Más",
+      "start": 10.775,
+      "end": 11.075
+    },
+    {
+      "text": "energía",
+      "start": 11.088,
+      "end": 11.638
+    },
+    {
+      "text": "más",
+      "start": 11.95,
+      "end": 12.175
+    },
+    {
+      "text": "crías",
+      "start": 12.188,
+      "end": 12.637
+    },
+    {
+      "text": "generación",
+      "start": 12.863,
+      "end": 13.475
+    },
+    {
+      "text": "tras",
+      "start": 13.488,
+      "end": 13.688
+    },
+    {
+      "text": "generación",
+      "start": 13.7,
+      "end": 14.35
+    },
+    {
+      "text": "ganan",
+      "start": 14.637,
+      "end": 14.962
+    },
+    {
+      "text": "las",
+      "start": 14.975,
+      "end": 15.125
+    },
+    {
+      "text": "palomas",
+      "start": 15.137,
+      "end": 15.762
+    },
+    {
+      "text": "Los",
+      "start": 16.625,
+      "end": 16.85
+    },
+    {
+      "text": "halcones",
+      "start": 16.863,
+      "end": 17.325
+    },
+    {
+      "text": "aún",
+      "start": 17.337,
+      "end": 17.55
+    },
+    {
+      "text": "roban",
+      "start": 17.562,
+      "end": 17.95
+    },
+    {
+      "text": "pero",
+      "start": 18.212,
+      "end": 18.425
+    },
+    {
+      "text": "pelear",
+      "start": 18.438,
+      "end": 18.8
+    },
+    {
+      "text": "cuesta",
+      "start": 18.812,
+      "end": 19.288
+    },
+    {
+      "text": "Al",
+      "start": 20.15,
+      "end": 20.337
+    },
+    {
+      "text": "final",
+      "start": 20.35,
+      "end": 20.738
+    },
+    {
+      "text": "dos",
+      "start": 21.025,
+      "end": 21.225
+    },
+    {
+      "text": "de",
+      "start": 21.238,
+      "end": 21.338
+    },
+    {
+      "text": "tres",
+      "start": 21.35,
+      "end": 21.588
+    },
+    {
+      "text": "son",
+      "start": 21.6,
+      "end": 21.788
+    },
+    {
+      "text": "palomas",
+      "start": 21.8,
+      "end": 22.438
+    }
+  ]
+}

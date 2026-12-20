@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,350
+Los capilares llevan oxígeno y azúcar a
+
+2
+00:00:02,362 --> 00:00:05,987
+cada célula Esas sustancias cruzan una membrana
+
+3
+00:00:06,000 --> 00:00:09,750
+llena de proteínas Adentro están las mitocondrias
+
+4
+00:00:09,988 --> 00:00:13,050
+las centrales de energía En su membrana
+
+5
+00:00:13,062 --> 00:00:15,425
+interna se bombean protones hacia un lado
+
+6
+00:00:16,288 --> 00:00:19,138
+Al regresar hacen girar la ATP sintasa
+
+7
+00:00:19,475 --> 00:00:21,163
+un motor que fabrica ATP

@@ -1,0 +1,489 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.192,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.125,
+      "text": "Tres marcos de vidrio con una ventana",
+      "words": [
+        {
+          "text": "Tres",
+          "start": 0.1,
+          "end": 0.387
+        },
+        {
+          "text": "marcos",
+          "start": 0.4,
+          "end": 0.775
+        },
+        {
+          "text": "de",
+          "start": 0.787,
+          "end": 0.862
+        },
+        {
+          "text": "vidrio",
+          "start": 0.875,
+          "end": 1.275
+        },
+        {
+          "text": "con",
+          "start": 1.288,
+          "end": 1.475
+        },
+        {
+          "text": "una",
+          "start": 1.488,
+          "end": 1.637
+        },
+        {
+          "text": "ventana",
+          "start": 1.65,
+          "end": 2.125
+        }
+      ]
+    },
+    {
+      "start": 2.138,
+      "end": 6.0,
+      "text": "redonda Alineados forman un solo camino para",
+      "words": [
+        {
+          "text": "redonda",
+          "start": 2.138,
+          "end": 2.663
+        },
+        {
+          "text": "Alineados",
+          "start": 3.525,
+          "end": 4.237
+        },
+        {
+          "text": "forman",
+          "start": 4.525,
+          "end": 4.9
+        },
+        {
+          "text": "un",
+          "start": 4.912,
+          "end": 5.05
+        },
+        {
+          "text": "solo",
+          "start": 5.062,
+          "end": 5.338
+        },
+        {
+          "text": "camino",
+          "start": 5.35,
+          "end": 5.775
+        },
+        {
+          "text": "para",
+          "start": 5.787,
+          "end": 6.0
+        }
+      ]
+    },
+    {
+      "start": 6.013,
+      "end": 9.275,
+      "text": "la luz Al separarlos aparece lo que",
+      "words": [
+        {
+          "text": "la",
+          "start": 6.013,
+          "end": 6.1
+        },
+        {
+          "text": "luz",
+          "start": 6.112,
+          "end": 6.537
+        },
+        {
+          "text": "Al",
+          "start": 7.4,
+          "end": 7.575
+        },
+        {
+          "text": "separarlos",
+          "start": 7.588,
+          "end": 8.312
+        },
+        {
+          "text": "aparece",
+          "start": 8.55,
+          "end": 9.05
+        },
+        {
+          "text": "lo",
+          "start": 9.062,
+          "end": 9.162
+        },
+        {
+          "text": "que",
+          "start": 9.175,
+          "end": 9.275
+        }
+      ]
+    },
+    {
+      "start": 9.287,
+      "end": 12.1,
+      "text": "guardan Un prisma de vidrio azul que",
+      "words": [
+        {
+          "text": "guardan",
+          "start": 9.287,
+          "end": 9.812
+        },
+        {
+          "text": "Un",
+          "start": 10.675,
+          "end": 10.85
+        },
+        {
+          "text": "prisma",
+          "start": 10.863,
+          "end": 11.213
+        },
+        {
+          "text": "de",
+          "start": 11.225,
+          "end": 11.325
+        },
+        {
+          "text": "vidrio",
+          "start": 11.338,
+          "end": 11.65
+        },
+        {
+          "text": "azul",
+          "start": 11.662,
+          "end": 11.963
+        },
+        {
+          "text": "que",
+          "start": 11.975,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "start": 12.113,
+      "end": 14.05,
+      "text": "gira y brilla en el centro entre",
+      "words": [
+        {
+          "text": "gira",
+          "start": 12.113,
+          "end": 12.45
+        },
+        {
+          "text": "y",
+          "start": 12.463,
+          "end": 12.525
+        },
+        {
+          "text": "brilla",
+          "start": 12.537,
+          "end": 12.838
+        },
+        {
+          "text": "en",
+          "start": 12.85,
+          "end": 12.938
+        },
+        {
+          "text": "el",
+          "start": 12.95,
+          "end": 13.062
+        },
+        {
+          "text": "centro",
+          "start": 13.075,
+          "end": 13.525
+        },
+        {
+          "text": "entre",
+          "start": 13.738,
+          "end": 14.05
+        }
+      ]
+    },
+    {
+      "start": 14.062,
+      "end": 16.912,
+      "text": "los marcos Los marcos se cierran de",
+      "words": [
+        {
+          "text": "los",
+          "start": 14.062,
+          "end": 14.238
+        },
+        {
+          "text": "marcos",
+          "start": 14.25,
+          "end": 14.812
+        },
+        {
+          "text": "Los",
+          "start": 15.675,
+          "end": 15.925
+        },
+        {
+          "text": "marcos",
+          "start": 15.938,
+          "end": 16.288
+        },
+        {
+          "text": "se",
+          "start": 16.3,
+          "end": 16.4
+        },
+        {
+          "text": "cierran",
+          "start": 16.413,
+          "end": 16.812
+        },
+        {
+          "text": "de",
+          "start": 16.825,
+          "end": 16.912
+        }
+      ]
+    },
+    {
+      "start": 16.925,
+      "end": 17.375,
+      "text": "nuevo",
+      "words": [
+        {
+          "text": "nuevo",
+          "start": 16.925,
+          "end": 17.312
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Tres",
+      "start": 0.1,
+      "end": 0.387
+    },
+    {
+      "text": "marcos",
+      "start": 0.4,
+      "end": 0.775
+    },
+    {
+      "text": "de",
+      "start": 0.787,
+      "end": 0.862
+    },
+    {
+      "text": "vidrio",
+      "start": 0.875,
+      "end": 1.275
+    },
+    {
+      "text": "con",
+      "start": 1.288,
+      "end": 1.475
+    },
+    {
+      "text": "una",
+      "start": 1.488,
+      "end": 1.637
+    },
+    {
+      "text": "ventana",
+      "start": 1.65,
+      "end": 2.125
+    },
+    {
+      "text": "redonda",
+      "start": 2.138,
+      "end": 2.663
+    },
+    {
+      "text": "Alineados",
+      "start": 3.525,
+      "end": 4.237
+    },
+    {
+      "text": "forman",
+      "start": 4.525,
+      "end": 4.9
+    },
+    {
+      "text": "un",
+      "start": 4.912,
+      "end": 5.05
+    },
+    {
+      "text": "solo",
+      "start": 5.062,
+      "end": 5.338
+    },
+    {
+      "text": "camino",
+      "start": 5.35,
+      "end": 5.775
+    },
+    {
+      "text": "para",
+      "start": 5.787,
+      "end": 6.0
+    },
+    {
+      "text": "la",
+      "start": 6.013,
+      "end": 6.1
+    },
+    {
+      "text": "luz",
+      "start": 6.112,
+      "end": 6.537
+    },
+    {
+      "text": "Al",
+      "start": 7.4,
+      "end": 7.575
+    },
+    {
+      "text": "separarlos",
+      "start": 7.588,
+      "end": 8.312
+    },
+    {
+      "text": "aparece",
+      "start": 8.55,
+      "end": 9.05
+    },
+    {
+      "text": "lo",
+      "start": 9.062,
+      "end": 9.162
+    },
+    {
+      "text": "que",
+      "start": 9.175,
+      "end": 9.275
+    },
+    {
+      "text": "guardan",
+      "start": 9.287,
+      "end": 9.812
+    },
+    {
+      "text": "Un",
+      "start": 10.675,
+      "end": 10.85
+    },
+    {
+      "text": "prisma",
+      "start": 10.863,
+      "end": 11.213
+    },
+    {
+      "text": "de",
+      "start": 11.225,
+      "end": 11.325
+    },
+    {
+      "text": "vidrio",
+      "start": 11.338,
+      "end": 11.65
+    },
+    {
+      "text": "azul",
+      "start": 11.662,
+      "end": 11.963
+    },
+    {
+      "text": "que",
+      "start": 11.975,
+      "end": 12.1
+    },
+    {
+      "text": "gira",
+      "start": 12.113,
+      "end": 12.45
+    },
+    {
+      "text": "y",
+      "start": 12.463,
+      "end": 12.525
+    },
+    {
+      "text": "brilla",
+      "start": 12.537,
+      "end": 12.838
+    },
+    {
+      "text": "en",
+      "start": 12.85,
+      "end": 12.938
+    },
+    {
+      "text": "el",
+      "start": 12.95,
+      "end": 13.062
+    },
+    {
+      "text": "centro",
+      "start": 13.075,
+      "end": 13.525
+    },
+    {
+      "text": "entre",
+      "start": 13.738,
+      "end": 14.05
+    },
+    {
+      "text": "los",
+      "start": 14.062,
+      "end": 14.238
+    },
+    {
+      "text": "marcos",
+      "start": 14.25,
+      "end": 14.812
+    },
+    {
+      "text": "Los",
+      "start": 15.675,
+      "end": 15.925
+    },
+    {
+      "text": "marcos",
+      "start": 15.938,
+      "end": 16.288
+    },
+    {
+      "text": "se",
+      "start": 16.3,
+      "end": 16.4
+    },
+    {
+      "text": "cierran",
+      "start": 16.413,
+      "end": 16.812
+    },
+    {
+      "text": "de",
+      "start": 16.825,
+      "end": 16.912
+    },
+    {
+      "text": "nuevo",
+      "start": 16.925,
+      "end": 17.312
+    }
+  ]
+}

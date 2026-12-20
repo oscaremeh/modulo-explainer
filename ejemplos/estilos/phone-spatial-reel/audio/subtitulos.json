@@ -1,0 +1,462 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 17.808,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.175,
+      "text": "La cena terminó y llegó la cuenta",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.1,
+          "end": 0.287
+        },
+        {
+          "text": "cena",
+          "start": 0.3,
+          "end": 0.625
+        },
+        {
+          "text": "terminó",
+          "start": 0.637,
+          "end": 1.15
+        },
+        {
+          "text": "y",
+          "start": 1.163,
+          "end": 1.25
+        },
+        {
+          "text": "llegó",
+          "start": 1.262,
+          "end": 1.575
+        },
+        {
+          "text": "la",
+          "start": 1.587,
+          "end": 1.7
+        },
+        {
+          "text": "cuenta",
+          "start": 1.712,
+          "end": 2.175
+        }
+      ]
+    },
+    {
+      "start": 3.038,
+      "end": 6.263,
+      "text": "Nadie quiere sacar la calculadora Con esta",
+      "words": [
+        {
+          "text": "Nadie",
+          "start": 3.038,
+          "end": 3.413
+        },
+        {
+          "text": "quiere",
+          "start": 3.425,
+          "end": 3.688
+        },
+        {
+          "text": "sacar",
+          "start": 3.7,
+          "end": 4.075
+        },
+        {
+          "text": "la",
+          "start": 4.088,
+          "end": 4.175
+        },
+        {
+          "text": "calculadora",
+          "start": 4.188,
+          "end": 4.888
+        },
+        {
+          "text": "Con",
+          "start": 5.75,
+          "end": 5.938
+        },
+        {
+          "text": "esta",
+          "start": 5.95,
+          "end": 6.263
+        }
+      ]
+    },
+    {
+      "start": 6.275,
+      "end": 8.363,
+      "text": "app tomas foto del ticket y cada",
+      "words": [
+        {
+          "text": "app",
+          "start": 6.275,
+          "end": 6.475
+        },
+        {
+          "text": "tomas",
+          "start": 6.775,
+          "end": 7.075
+        },
+        {
+          "text": "foto",
+          "start": 7.088,
+          "end": 7.388
+        },
+        {
+          "text": "del",
+          "start": 7.4,
+          "end": 7.588
+        },
+        {
+          "text": "ticket",
+          "start": 7.6,
+          "end": 7.975
+        },
+        {
+          "text": "y",
+          "start": 7.987,
+          "end": 8.05
+        },
+        {
+          "text": "cada",
+          "start": 8.062,
+          "end": 8.363
+        }
+      ]
+    },
+    {
+      "start": 8.375,
+      "end": 11.112,
+      "text": "quien toca lo que pidió La propina",
+      "words": [
+        {
+          "text": "quien",
+          "start": 8.375,
+          "end": 8.65
+        },
+        {
+          "text": "toca",
+          "start": 8.662,
+          "end": 8.963
+        },
+        {
+          "text": "lo",
+          "start": 8.975,
+          "end": 9.088
+        },
+        {
+          "text": "que",
+          "start": 9.1,
+          "end": 9.213
+        },
+        {
+          "text": "pidió",
+          "start": 9.225,
+          "end": 9.662
+        },
+        {
+          "text": "La",
+          "start": 10.525,
+          "end": 10.688
+        },
+        {
+          "text": "propina",
+          "start": 10.7,
+          "end": 11.112
+        }
+      ]
+    },
+    {
+      "start": 11.125,
+      "end": 13.113,
+      "text": "se reparte sola y cada parte llega",
+      "words": [
+        {
+          "text": "se",
+          "start": 11.125,
+          "end": 11.262
+        },
+        {
+          "text": "reparte",
+          "start": 11.275,
+          "end": 11.725
+        },
+        {
+          "text": "sola",
+          "start": 11.738,
+          "end": 12.062
+        },
+        {
+          "text": "y",
+          "start": 12.075,
+          "end": 12.15
+        },
+        {
+          "text": "cada",
+          "start": 12.162,
+          "end": 12.438
+        },
+        {
+          "text": "parte",
+          "start": 12.45,
+          "end": 12.787
+        },
+        {
+          "text": "llega",
+          "start": 12.8,
+          "end": 13.113
+        }
+      ]
+    },
+    {
+      "start": 13.125,
+      "end": 16.938,
+      "text": "al celular Cuentas claras amistades largas",
+      "words": [
+        {
+          "text": "al",
+          "start": 13.125,
+          "end": 13.213
+        },
+        {
+          "text": "celular",
+          "start": 13.225,
+          "end": 13.787
+        },
+        {
+          "text": "Cuentas",
+          "start": 14.65,
+          "end": 15.05
+        },
+        {
+          "text": "claras",
+          "start": 15.062,
+          "end": 15.525
+        },
+        {
+          "text": "amistades",
+          "start": 15.725,
+          "end": 16.363
+        },
+        {
+          "text": "largas",
+          "start": 16.375,
+          "end": 16.938
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "La",
+      "start": 0.1,
+      "end": 0.287
+    },
+    {
+      "text": "cena",
+      "start": 0.3,
+      "end": 0.625
+    },
+    {
+      "text": "terminó",
+      "start": 0.637,
+      "end": 1.15
+    },
+    {
+      "text": "y",
+      "start": 1.163,
+      "end": 1.25
+    },
+    {
+      "text": "llegó",
+      "start": 1.262,
+      "end": 1.575
+    },
+    {
+      "text": "la",
+      "start": 1.587,
+      "end": 1.7
+    },
+    {
+      "text": "cuenta",
+      "start": 1.712,
+      "end": 2.175
+    },
+    {
+      "text": "Nadie",
+      "start": 3.038,
+      "end": 3.413
+    },
+    {
+      "text": "quiere",
+      "start": 3.425,
+      "end": 3.688
+    },
+    {
+      "text": "sacar",
+      "start": 3.7,
+      "end": 4.075
+    },
+    {
+      "text": "la",
+      "start": 4.088,
+      "end": 4.175
+    },
+    {
+      "text": "calculadora",
+      "start": 4.188,
+      "end": 4.888
+    },
+    {
+      "text": "Con",
+      "start": 5.75,
+      "end": 5.938
+    },
+    {
+      "text": "esta",
+      "start": 5.95,
+      "end": 6.263
+    },
+    {
+      "text": "app",
+      "start": 6.275,
+      "end": 6.475
+    },
+    {
+      "text": "tomas",
+      "start": 6.775,
+      "end": 7.075
+    },
+    {
+      "text": "foto",
+      "start": 7.088,
+      "end": 7.388
+    },
+    {
+      "text": "del",
+      "start": 7.4,
+      "end": 7.588
+    },
+    {
+      "text": "ticket",
+      "start": 7.6,
+      "end": 7.975
+    },
+    {
+      "text": "y",
+      "start": 7.987,
+      "end": 8.05
+    },
+    {
+      "text": "cada",
+      "start": 8.062,
+      "end": 8.363
+    },
+    {
+      "text": "quien",
+      "start": 8.375,
+      "end": 8.65
+    },
+    {
+      "text": "toca",
+      "start": 8.662,
+      "end": 8.963
+    },
+    {
+      "text": "lo",
+      "start": 8.975,
+      "end": 9.088
+    },
+    {
+      "text": "que",
+      "start": 9.1,
+      "end": 9.213
+    },
+    {
+      "text": "pidió",
+      "start": 9.225,
+      "end": 9.662
+    },
+    {
+      "text": "La",
+      "start": 10.525,
+      "end": 10.688
+    },
+    {
+      "text": "propina",
+      "start": 10.7,
+      "end": 11.112
+    },
+    {
+      "text": "se",
+      "start": 11.125,
+      "end": 11.262
+    },
+    {
+      "text": "reparte",
+      "start": 11.275,
+      "end": 11.725
+    },
+    {
+      "text": "sola",
+      "start": 11.738,
+      "end": 12.062
+    },
+    {
+      "text": "y",
+      "start": 12.075,
+      "end": 12.15
+    },
+    {
+      "text": "cada",
+      "start": 12.162,
+      "end": 12.438
+    },
+    {
+      "text": "parte",
+      "start": 12.45,
+      "end": 12.787
+    },
+    {
+      "text": "llega",
+      "start": 12.8,
+      "end": 13.113
+    },
+    {
+      "text": "al",
+      "start": 13.125,
+      "end": 13.213
+    },
+    {
+      "text": "celular",
+      "start": 13.225,
+      "end": 13.787
+    },
+    {
+      "text": "Cuentas",
+      "start": 14.65,
+      "end": 15.05
+    },
+    {
+      "text": "claras",
+      "start": 15.062,
+      "end": 15.525
+    },
+    {
+      "text": "amistades",
+      "start": 15.725,
+      "end": 16.363
+    },
+    {
+      "text": "largas",
+      "start": 16.375,
+      "end": 16.938
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.376,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.312,
+      "text": "Un buldócer mueve su cuchilla con aceite",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "buldócer",
+          "start": 0.275,
+          "end": 0.812
+        },
+        {
+          "text": "mueve",
+          "start": 0.825,
+          "end": 1.075
+        },
+        {
+          "text": "su",
+          "start": 1.087,
+          "end": 1.237
+        },
+        {
+          "text": "cuchilla",
+          "start": 1.25,
+          "end": 1.725
+        },
+        {
+          "text": "con",
+          "start": 1.738,
+          "end": 1.925
+        },
+        {
+          "text": "aceite",
+          "start": 1.938,
+          "end": 2.312
+        }
+      ]
+    },
+    {
+      "start": 2.325,
+      "end": 5.1,
+      "text": "a presión Todo pasa dentro de estos",
+      "words": [
+        {
+          "text": "a",
+          "start": 2.325,
+          "end": 2.363
+        },
+        {
+          "text": "presión",
+          "start": 2.375,
+          "end": 2.862
+        },
+        {
+          "text": "Todo",
+          "start": 3.725,
+          "end": 3.962
+        },
+        {
+          "text": "pasa",
+          "start": 3.975,
+          "end": 4.263
+        },
+        {
+          "text": "dentro",
+          "start": 4.275,
+          "end": 4.65
+        },
+        {
+          "text": "de",
+          "start": 4.662,
+          "end": 4.8
+        },
+        {
+          "text": "estos",
+          "start": 4.812,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "start": 5.112,
+      "end": 8.938,
+      "text": "cilindros Adentro un pistón unido al vástago",
+      "words": [
+        {
+          "text": "cilindros",
+          "start": 5.112,
+          "end": 5.8
+        },
+        {
+          "text": "Adentro",
+          "start": 6.662,
+          "end": 7.212
+        },
+        {
+          "text": "un",
+          "start": 7.525,
+          "end": 7.638
+        },
+        {
+          "text": "pistón",
+          "start": 7.65,
+          "end": 8.05
+        },
+        {
+          "text": "unido",
+          "start": 8.062,
+          "end": 8.363
+        },
+        {
+          "text": "al",
+          "start": 8.375,
+          "end": 8.463
+        },
+        {
+          "text": "vástago",
+          "start": 8.475,
+          "end": 8.938
+        }
+      ]
+    },
+    {
+      "start": 8.95,
+      "end": 11.575,
+      "text": "se desliza por el barril Si el",
+      "words": [
+        {
+          "text": "se",
+          "start": 8.95,
+          "end": 9.1
+        },
+        {
+          "text": "desliza",
+          "start": 9.113,
+          "end": 9.638
+        },
+        {
+          "text": "por",
+          "start": 9.65,
+          "end": 9.825
+        },
+        {
+          "text": "el",
+          "start": 9.838,
+          "end": 9.912
+        },
+        {
+          "text": "barril",
+          "start": 9.925,
+          "end": 10.325
+        },
+        {
+          "text": "Si",
+          "start": 11.188,
+          "end": 11.45
+        },
+        {
+          "text": "el",
+          "start": 11.463,
+          "end": 11.575
+        }
+      ]
+    },
+    {
+      "start": 11.588,
+      "end": 13.9,
+      "text": "aceite entra por este lado el vástago",
+      "words": [
+        {
+          "text": "aceite",
+          "start": 11.588,
+          "end": 11.975
+        },
+        {
+          "text": "entra",
+          "start": 11.988,
+          "end": 12.25
+        },
+        {
+          "text": "por",
+          "start": 12.262,
+          "end": 12.438
+        },
+        {
+          "text": "este",
+          "start": 12.45,
+          "end": 12.675
+        },
+        {
+          "text": "lado",
+          "start": 12.688,
+          "end": 13.025
+        },
+        {
+          "text": "el",
+          "start": 13.25,
+          "end": 13.438
+        },
+        {
+          "text": "vástago",
+          "start": 13.45,
+          "end": 13.9
+        }
+      ]
+    },
+    {
+      "start": 13.912,
+      "end": 16.613,
+      "text": "se recoge Si entra por el otro",
+      "words": [
+        {
+          "text": "se",
+          "start": 13.912,
+          "end": 14.062
+        },
+        {
+          "text": "recoge",
+          "start": 14.075,
+          "end": 14.6
+        },
+        {
+          "text": "Si",
+          "start": 15.463,
+          "end": 15.725
+        },
+        {
+          "text": "entra",
+          "start": 15.738,
+          "end": 16.0
+        },
+        {
+          "text": "por",
+          "start": 16.012,
+          "end": 16.175
+        },
+        {
+          "text": "el",
+          "start": 16.188,
+          "end": 16.288
+        },
+        {
+          "text": "otro",
+          "start": 16.3,
+          "end": 16.613
+        }
+      ]
+    },
+    {
+      "start": 16.913,
+      "end": 19.738,
+      "text": "lo empuja hacia afuera Como el aceite",
+      "words": [
+        {
+          "text": "lo",
+          "start": 16.913,
+          "end": 16.963
+        },
+        {
+          "text": "empuja",
+          "start": 16.975,
+          "end": 17.45
+        },
+        {
+          "text": "hacia",
+          "start": 17.462,
+          "end": 17.688
+        },
+        {
+          "text": "afuera",
+          "start": 17.7,
+          "end": 18.15
+        },
+        {
+          "text": "Como",
+          "start": 19.012,
+          "end": 19.25
+        },
+        {
+          "text": "el",
+          "start": 19.262,
+          "end": 19.337
+        },
+        {
+          "text": "aceite",
+          "start": 19.35,
+          "end": 19.738
+        }
+      ]
+    },
+    {
+      "start": 19.75,
+      "end": 22.075,
+      "text": "casi no se comprime la cuchilla sube",
+      "words": [
+        {
+          "text": "casi",
+          "start": 19.75,
+          "end": 20.075
+        },
+        {
+          "text": "no",
+          "start": 20.087,
+          "end": 20.237
+        },
+        {
+          "text": "se",
+          "start": 20.25,
+          "end": 20.375
+        },
+        {
+          "text": "comprime",
+          "start": 20.387,
+          "end": 20.9
+        },
+        {
+          "text": "la",
+          "start": 21.2,
+          "end": 21.287
+        },
+        {
+          "text": "cuchilla",
+          "start": 21.3,
+          "end": 21.762
+        },
+        {
+          "text": "sube",
+          "start": 21.775,
+          "end": 22.075
+        }
+      ]
+    },
+    {
+      "start": 22.087,
+      "end": 22.537,
+      "text": "firme",
+      "words": [
+        {
+          "text": "firme",
+          "start": 22.087,
+          "end": 22.512
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "buldócer",
+      "start": 0.275,
+      "end": 0.812
+    },
+    {
+      "text": "mueve",
+      "start": 0.825,
+      "end": 1.075
+    },
+    {
+      "text": "su",
+      "start": 1.087,
+      "end": 1.237
+    },
+    {
+      "text": "cuchilla",
+      "start": 1.25,
+      "end": 1.725
+    },
+    {
+      "text": "con",
+      "start": 1.738,
+      "end": 1.925
+    },
+    {
+      "text": "aceite",
+      "start": 1.938,
+      "end": 2.312
+    },
+    {
+      "text": "a",
+      "start": 2.325,
+      "end": 2.363
+    },
+    {
+      "text": "presión",
+      "start": 2.375,
+      "end": 2.862
+    },
+    {
+      "text": "Todo",
+      "start": 3.725,
+      "end": 3.962
+    },
+    {
+      "text": "pasa",
+      "start": 3.975,
+      "end": 4.263
+    },
+    {
+      "text": "dentro",
+      "start": 4.275,
+      "end": 4.65
+    },
+    {
+      "text": "de",
+      "start": 4.662,
+      "end": 4.8
+    },
+    {
+      "text": "estos",
+      "start": 4.812,
+      "end": 5.1
+    },
+    {
+      "text": "cilindros",
+      "start": 5.112,
+      "end": 5.8
+    },
+    {
+      "text": "Adentro",
+      "start": 6.662,
+      "end": 7.212
+    },
+    {
+      "text": "un",
+      "start": 7.525,
+      "end": 7.638
+    },
+    {
+      "text": "pistón",
+      "start": 7.65,
+      "end": 8.05
+    },
+    {
+      "text": "unido",
+      "start": 8.062,
+      "end": 8.363
+    },
+    {
+      "text": "al",
+      "start": 8.375,
+      "end": 8.463
+    },
+    {
+      "text": "vástago",
+      "start": 8.475,
+      "end": 8.938
+    },
+    {
+      "text": "se",
+      "start": 8.95,
+      "end": 9.1
+    },
+    {
+      "text": "desliza",
+      "start": 9.113,
+      "end": 9.638
+    },
+    {
+      "text": "por",
+      "start": 9.65,
+      "end": 9.825
+    },
+    {
+      "text": "el",
+      "start": 9.838,
+      "end": 9.912
+    },
+    {
+      "text": "barril",
+      "start": 9.925,
+      "end": 10.325
+    },
+    {
+      "text": "Si",
+      "start": 11.188,
+      "end": 11.45
+    },
+    {
+      "text": "el",
+      "start": 11.463,
+      "end": 11.575
+    },
+    {
+      "text": "aceite",
+      "start": 11.588,
+      "end": 11.975
+    },
+    {
+      "text": "entra",
+      "start": 11.988,
+      "end": 12.25
+    },
+    {
+      "text": "por",
+      "start": 12.262,
+      "end": 12.438
+    },
+    {
+      "text": "este",
+      "start": 12.45,
+      "end": 12.675
+    },
+    {
+      "text": "lado",
+      "start": 12.688,
+      "end": 13.025
+    },
+    {
+      "text": "el",
+      "start": 13.25,
+      "end": 13.438
+    },
+    {
+      "text": "vástago",
+      "start": 13.45,
+      "end": 13.9
+    },
+    {
+      "text": "se",
+      "start": 13.912,
+      "end": 14.062
+    },
+    {
+      "text": "recoge",
+      "start": 14.075,
+      "end": 14.6
+    },
+    {
+      "text": "Si",
+      "start": 15.463,
+      "end": 15.725
+    },
+    {
+      "text": "entra",
+      "start": 15.738,
+      "end": 16.0
+    },
+    {
+      "text": "por",
+      "start": 16.012,
+      "end": 16.175
+    },
+    {
+      "text": "el",
+      "start": 16.188,
+      "end": 16.288
+    },
+    {
+      "text": "otro",
+      "start": 16.3,
+      "end": 16.613
+    },
+    {
+      "text": "lo",
+      "start": 16.913,
+      "end": 16.963
+    },
+    {
+      "text": "empuja",
+      "start": 16.975,
+      "end": 17.45
+    },
+    {
+      "text": "hacia",
+      "start": 17.462,
+      "end": 17.688
+    },
+    {
+      "text": "afuera",
+      "start": 17.7,
+      "end": 18.15
+    },
+    {
+      "text": "Como",
+      "start": 19.012,
+      "end": 19.25
+    },
+    {
+      "text": "el",
+      "start": 19.262,
+      "end": 19.337
+    },
+    {
+      "text": "aceite",
+      "start": 19.35,
+      "end": 19.738
+    },
+    {
+      "text": "casi",
+      "start": 19.75,
+      "end": 20.075
+    },
+    {
+      "text": "no",
+      "start": 20.087,
+      "end": 20.237
+    },
+    {
+      "text": "se",
+      "start": 20.25,
+      "end": 20.375
+    },
+    {
+      "text": "comprime",
+      "start": 20.387,
+      "end": 20.9
+    },
+    {
+      "text": "la",
+      "start": 21.2,
+      "end": 21.287
+    },
+    {
+      "text": "cuchilla",
+      "start": 21.3,
+      "end": 21.762
+    },
+    {
+      "text": "sube",
+      "start": 21.775,
+      "end": 22.075
+    },
+    {
+      "text": "firme",
+      "start": 22.087,
+      "end": 22.512
+    }
+  ]
+}

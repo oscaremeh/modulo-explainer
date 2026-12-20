@@ -1,0 +1,42 @@
+{
+  "id": "local-vs-cloud-stack",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 37,
+  "titleEn": "Arquitectura de IA: nube contra local",
+  "titleZh": "云端与本地私有算力对比",
+  "taglineEn": "Sigue una sola instrucción desde una puerta de la nube con límite de velocidad hasta una GPU protegida.",
+  "taglineZh": "追踪一个提示词，看它如何从拥堵的云端闸口转入封闭的本地 GPU 回路。",
+  "palette": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#18181B",
+    "#059669",
+    "#DC2626"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Demos de inferencia sin conexión",
+    "Explicaciones de costos de la nube",
+    "Comparativas de arquitectura y privacidad"
+  ],
+  "bestForZh": [
+    "离线推理演示",
+    "云端成本拆解",
+    "隐私架构横评"
+  ],
+  "demoTitleEn": "¿A dónde va tu instrucción?",
+  "demoTitleZh": "你的提示词去了哪里？",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "CNC aluminum enclosure",
+    "Procedural quarter-sawn oak",
+    "Continuous cloud isosurface",
+    "Spline-routed cable traffic"
+  ]
+}

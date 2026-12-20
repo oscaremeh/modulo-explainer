@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,650
+Un chip está lleno de interruptores diminutos
+
+2
+00:00:03,513 --> 00:00:05,150
+Baja el voltaje de control y la
+
+3
+00:00:05,162 --> 00:00:08,300
+corriente se apaga Un aislante separa la
+
+4
+00:00:08,312 --> 00:00:12,262
+compuerta del silicio Con carga positiva atrae
+
+5
+00:00:12,275 --> 00:00:14,325
+electrones que cruzan de la fuente al
+
+6
+00:00:14,338 --> 00:00:17,712
+drenador La corriente se dibuja al revés
+
+7
+00:00:18,575 --> 00:00:20,875
+La pila no cambia pero más voltaje
+
+8
+00:00:20,887 --> 00:00:21,875
+da más corriente

@@ -1,0 +1,539 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.368,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.275,
+      "text": "Le haces una pregunta a una inteligencia",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.1,
+          "end": 0.287
+        },
+        {
+          "text": "haces",
+          "start": 0.3,
+          "end": 0.613
+        },
+        {
+          "text": "una",
+          "start": 0.625,
+          "end": 0.787
+        },
+        {
+          "text": "pregunta",
+          "start": 0.8,
+          "end": 1.3
+        },
+        {
+          "text": "a",
+          "start": 1.312,
+          "end": 1.413
+        },
+        {
+          "text": "una",
+          "start": 1.425,
+          "end": 1.613
+        },
+        {
+          "text": "inteligencia",
+          "start": 1.625,
+          "end": 2.275
+        }
+      ]
+    },
+    {
+      "start": 2.288,
+      "end": 5.275,
+      "text": "artificial y hay dos caminos Por la",
+      "words": [
+        {
+          "text": "artificial",
+          "start": 2.288,
+          "end": 2.95
+        },
+        {
+          "text": "y",
+          "start": 2.962,
+          "end": 3.087
+        },
+        {
+          "text": "hay",
+          "start": 3.1,
+          "end": 3.25
+        },
+        {
+          "text": "dos",
+          "start": 3.263,
+          "end": 3.5
+        },
+        {
+          "text": "caminos",
+          "start": 3.513,
+          "end": 4.15
+        },
+        {
+          "text": "Por",
+          "start": 5.013,
+          "end": 5.188
+        },
+        {
+          "text": "la",
+          "start": 5.2,
+          "end": 5.275
+        }
+      ]
+    },
+    {
+      "start": 5.287,
+      "end": 7.75,
+      "text": "nube viaja por internet hasta un centro",
+      "words": [
+        {
+          "text": "nube",
+          "start": 5.287,
+          "end": 5.625
+        },
+        {
+          "text": "viaja",
+          "start": 5.938,
+          "end": 6.263
+        },
+        {
+          "text": "por",
+          "start": 6.275,
+          "end": 6.425
+        },
+        {
+          "text": "internet",
+          "start": 6.438,
+          "end": 6.95
+        },
+        {
+          "text": "hasta",
+          "start": 6.963,
+          "end": 7.2
+        },
+        {
+          "text": "un",
+          "start": 7.213,
+          "end": 7.363
+        },
+        {
+          "text": "centro",
+          "start": 7.375,
+          "end": 7.75
+        }
+      ]
+    },
+    {
+      "start": 7.763,
+      "end": 11.287,
+      "text": "de datos Ahí la procesan servidores ajenos",
+      "words": [
+        {
+          "text": "de",
+          "start": 7.763,
+          "end": 7.85
+        },
+        {
+          "text": "datos",
+          "start": 7.862,
+          "end": 8.4
+        },
+        {
+          "text": "Ahí",
+          "start": 9.262,
+          "end": 9.525
+        },
+        {
+          "text": "la",
+          "start": 9.537,
+          "end": 9.662
+        },
+        {
+          "text": "procesan",
+          "start": 9.675,
+          "end": 10.163
+        },
+        {
+          "text": "servidores",
+          "start": 10.175,
+          "end": 10.775
+        },
+        {
+          "text": "ajenos",
+          "start": 10.787,
+          "end": 11.287
+        }
+      ]
+    },
+    {
+      "start": 11.537,
+      "end": 14.35,
+      "text": "que leen lo que escribes En local",
+      "words": [
+        {
+          "text": "que",
+          "start": 11.537,
+          "end": 11.662
+        },
+        {
+          "text": "leen",
+          "start": 11.675,
+          "end": 11.988
+        },
+        {
+          "text": "lo",
+          "start": 12.0,
+          "end": 12.113
+        },
+        {
+          "text": "que",
+          "start": 12.125,
+          "end": 12.238
+        },
+        {
+          "text": "escribes",
+          "start": 12.25,
+          "end": 12.925
+        },
+        {
+          "text": "En",
+          "start": 13.787,
+          "end": 13.963
+        },
+        {
+          "text": "local",
+          "start": 13.975,
+          "end": 14.35
+        }
+      ]
+    },
+    {
+      "start": 14.725,
+      "end": 16.625,
+      "text": "un equipo en tu escritorio responde sin",
+      "words": [
+        {
+          "text": "un",
+          "start": 14.725,
+          "end": 14.812
+        },
+        {
+          "text": "equipo",
+          "start": 14.825,
+          "end": 15.162
+        },
+        {
+          "text": "en",
+          "start": 15.175,
+          "end": 15.263
+        },
+        {
+          "text": "tu",
+          "start": 15.275,
+          "end": 15.35
+        },
+        {
+          "text": "escritorio",
+          "start": 15.363,
+          "end": 15.925
+        },
+        {
+          "text": "responde",
+          "start": 15.938,
+          "end": 16.425
+        },
+        {
+          "text": "sin",
+          "start": 16.438,
+          "end": 16.625
+        }
+      ]
+    },
+    {
+      "start": 16.637,
+      "end": 18.488,
+      "text": "internet y nada sale de casa",
+      "words": [
+        {
+          "text": "internet",
+          "start": 16.637,
+          "end": 17.188
+        },
+        {
+          "text": "y",
+          "start": 17.2,
+          "end": 17.262
+        },
+        {
+          "text": "nada",
+          "start": 17.275,
+          "end": 17.575
+        },
+        {
+          "text": "sale",
+          "start": 17.587,
+          "end": 17.925
+        },
+        {
+          "text": "de",
+          "start": 17.938,
+          "end": 18.05
+        },
+        {
+          "text": "casa",
+          "start": 18.062,
+          "end": 18.488
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Le",
+      "start": 0.1,
+      "end": 0.287
+    },
+    {
+      "text": "haces",
+      "start": 0.3,
+      "end": 0.613
+    },
+    {
+      "text": "una",
+      "start": 0.625,
+      "end": 0.787
+    },
+    {
+      "text": "pregunta",
+      "start": 0.8,
+      "end": 1.3
+    },
+    {
+      "text": "a",
+      "start": 1.312,
+      "end": 1.413
+    },
+    {
+      "text": "una",
+      "start": 1.425,
+      "end": 1.613
+    },
+    {
+      "text": "inteligencia",
+      "start": 1.625,
+      "end": 2.275
+    },
+    {
+      "text": "artificial",
+      "start": 2.288,
+      "end": 2.95
+    },
+    {
+      "text": "y",
+      "start": 2.962,
+      "end": 3.087
+    },
+    {
+      "text": "hay",
+      "start": 3.1,
+      "end": 3.25
+    },
+    {
+      "text": "dos",
+      "start": 3.263,
+      "end": 3.5
+    },
+    {
+      "text": "caminos",
+      "start": 3.513,
+      "end": 4.15
+    },
+    {
+      "text": "Por",
+      "start": 5.013,
+      "end": 5.188
+    },
+    {
+      "text": "la",
+      "start": 5.2,
+      "end": 5.275
+    },
+    {
+      "text": "nube",
+      "start": 5.287,
+      "end": 5.625
+    },
+    {
+      "text": "viaja",
+      "start": 5.938,
+      "end": 6.263
+    },
+    {
+      "text": "por",
+      "start": 6.275,
+      "end": 6.425
+    },
+    {
+      "text": "internet",
+      "start": 6.438,
+      "end": 6.95
+    },
+    {
+      "text": "hasta",
+      "start": 6.963,
+      "end": 7.2
+    },
+    {
+      "text": "un",
+      "start": 7.213,
+      "end": 7.363
+    },
+    {
+      "text": "centro",
+      "start": 7.375,
+      "end": 7.75
+    },
+    {
+      "text": "de",
+      "start": 7.763,
+      "end": 7.85
+    },
+    {
+      "text": "datos",
+      "start": 7.862,
+      "end": 8.4
+    },
+    {
+      "text": "Ahí",
+      "start": 9.262,
+      "end": 9.525
+    },
+    {
+      "text": "la",
+      "start": 9.537,
+      "end": 9.662
+    },
+    {
+      "text": "procesan",
+      "start": 9.675,
+      "end": 10.163
+    },
+    {
+      "text": "servidores",
+      "start": 10.175,
+      "end": 10.775
+    },
+    {
+      "text": "ajenos",
+      "start": 10.787,
+      "end": 11.287
+    },
+    {
+      "text": "que",
+      "start": 11.537,
+      "end": 11.662
+    },
+    {
+      "text": "leen",
+      "start": 11.675,
+      "end": 11.988
+    },
+    {
+      "text": "lo",
+      "start": 12.0,
+      "end": 12.113
+    },
+    {
+      "text": "que",
+      "start": 12.125,
+      "end": 12.238
+    },
+    {
+      "text": "escribes",
+      "start": 12.25,
+      "end": 12.925
+    },
+    {
+      "text": "En",
+      "start": 13.787,
+      "end": 13.963
+    },
+    {
+      "text": "local",
+      "start": 13.975,
+      "end": 14.35
+    },
+    {
+      "text": "un",
+      "start": 14.725,
+      "end": 14.812
+    },
+    {
+      "text": "equipo",
+      "start": 14.825,
+      "end": 15.162
+    },
+    {
+      "text": "en",
+      "start": 15.175,
+      "end": 15.263
+    },
+    {
+      "text": "tu",
+      "start": 15.275,
+      "end": 15.35
+    },
+    {
+      "text": "escritorio",
+      "start": 15.363,
+      "end": 15.925
+    },
+    {
+      "text": "responde",
+      "start": 15.938,
+      "end": 16.425
+    },
+    {
+      "text": "sin",
+      "start": 16.438,
+      "end": 16.625
+    },
+    {
+      "text": "internet",
+      "start": 16.637,
+      "end": 17.188
+    },
+    {
+      "text": "y",
+      "start": 17.2,
+      "end": 17.262
+    },
+    {
+      "text": "nada",
+      "start": 17.275,
+      "end": 17.575
+    },
+    {
+      "text": "sale",
+      "start": 17.587,
+      "end": 17.925
+    },
+    {
+      "text": "de",
+      "start": 17.938,
+      "end": 18.05
+    },
+    {
+      "text": "casa",
+      "start": 18.062,
+      "end": 18.488
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.576,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.062,
+      "text": "Acertijo rápido tres cajas y solo una",
+      "words": [
+        {
+          "text": "Acertijo",
+          "start": 0.1,
+          "end": 0.737
+        },
+        {
+          "text": "rápido",
+          "start": 0.75,
+          "end": 1.225
+        },
+        {
+          "text": "tres",
+          "start": 1.5,
+          "end": 1.762
+        },
+        {
+          "text": "cajas",
+          "start": 1.775,
+          "end": 2.237
+        },
+        {
+          "text": "y",
+          "start": 2.487,
+          "end": 2.55
+        },
+        {
+          "text": "solo",
+          "start": 2.562,
+          "end": 2.85
+        },
+        {
+          "text": "una",
+          "start": 2.862,
+          "end": 3.062
+        }
+      ]
+    },
+    {
+      "start": 3.075,
+      "end": 5.9,
+      "text": "guarda una esfera de oro La pista",
+      "words": [
+        {
+          "text": "guarda",
+          "start": 3.075,
+          "end": 3.425
+        },
+        {
+          "text": "una",
+          "start": 3.438,
+          "end": 3.612
+        },
+        {
+          "text": "esfera",
+          "start": 3.625,
+          "end": 3.975
+        },
+        {
+          "text": "de",
+          "start": 3.987,
+          "end": 4.112
+        },
+        {
+          "text": "oro",
+          "start": 4.125,
+          "end": 4.425
+        },
+        {
+          "text": "La",
+          "start": 5.287,
+          "end": 5.462
+        },
+        {
+          "text": "pista",
+          "start": 5.475,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "start": 6.162,
+      "end": 7.588,
+      "text": "el premio está en la caja que",
+      "words": [
+        {
+          "text": "el",
+          "start": 6.162,
+          "end": 6.337
+        },
+        {
+          "text": "premio",
+          "start": 6.35,
+          "end": 6.637
+        },
+        {
+          "text": "está",
+          "start": 6.65,
+          "end": 6.875
+        },
+        {
+          "text": "en",
+          "start": 6.888,
+          "end": 6.963
+        },
+        {
+          "text": "la",
+          "start": 6.975,
+          "end": 7.062
+        },
+        {
+          "text": "caja",
+          "start": 7.075,
+          "end": 7.425
+        },
+        {
+          "text": "que",
+          "start": 7.438,
+          "end": 7.588
+        }
+      ]
+    },
+    {
+      "start": 7.6,
+      "end": 10.863,
+      "text": "queda más alta El metrónomo marca cinco",
+      "words": [
+        {
+          "text": "queda",
+          "start": 7.6,
+          "end": 7.887
+        },
+        {
+          "text": "más",
+          "start": 7.9,
+          "end": 8.15
+        },
+        {
+          "text": "alta",
+          "start": 8.162,
+          "end": 8.537
+        },
+        {
+          "text": "El",
+          "start": 9.4,
+          "end": 9.575
+        },
+        {
+          "text": "metrónomo",
+          "start": 9.588,
+          "end": 10.125
+        },
+        {
+          "text": "marca",
+          "start": 10.137,
+          "end": 10.487
+        },
+        {
+          "text": "cinco",
+          "start": 10.5,
+          "end": 10.863
+        }
+      ]
+    },
+    {
+      "start": 10.875,
+      "end": 14.3,
+      "text": "tiempos Elige tu letra antes del último",
+      "words": [
+        {
+          "text": "tiempos",
+          "start": 10.875,
+          "end": 11.475
+        },
+        {
+          "text": "Elige",
+          "start": 12.338,
+          "end": 12.787
+        },
+        {
+          "text": "tu",
+          "start": 12.8,
+          "end": 12.913
+        },
+        {
+          "text": "letra",
+          "start": 12.925,
+          "end": 13.338
+        },
+        {
+          "text": "antes",
+          "start": 13.35,
+          "end": 13.688
+        },
+        {
+          "text": "del",
+          "start": 13.7,
+          "end": 13.837
+        },
+        {
+          "text": "último",
+          "start": 13.85,
+          "end": 14.3
+        }
+      ]
+    },
+    {
+      "start": 15.162,
+      "end": 16.987,
+      "text": "Es la caja B su columna es",
+      "words": [
+        {
+          "text": "Es",
+          "start": 15.162,
+          "end": 15.362
+        },
+        {
+          "text": "la",
+          "start": 15.375,
+          "end": 15.45
+        },
+        {
+          "text": "caja",
+          "start": 15.463,
+          "end": 15.75
+        },
+        {
+          "text": "B",
+          "start": 15.762,
+          "end": 15.975
+        },
+        {
+          "text": "su",
+          "start": 16.225,
+          "end": 16.363
+        },
+        {
+          "text": "columna",
+          "start": 16.375,
+          "end": 16.825
+        },
+        {
+          "text": "es",
+          "start": 16.837,
+          "end": 16.987
+        }
+      ]
+    },
+    {
+      "start": 17.0,
+      "end": 17.7,
+      "text": "la más alta",
+      "words": [
+        {
+          "text": "la",
+          "start": 17.0,
+          "end": 17.075
+        },
+        {
+          "text": "más",
+          "start": 17.087,
+          "end": 17.325
+        },
+        {
+          "text": "alta",
+          "start": 17.337,
+          "end": 17.7
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Acertijo",
+      "start": 0.1,
+      "end": 0.737
+    },
+    {
+      "text": "rápido",
+      "start": 0.75,
+      "end": 1.225
+    },
+    {
+      "text": "tres",
+      "start": 1.5,
+      "end": 1.762
+    },
+    {
+      "text": "cajas",
+      "start": 1.775,
+      "end": 2.237
+    },
+    {
+      "text": "y",
+      "start": 2.487,
+      "end": 2.55
+    },
+    {
+      "text": "solo",
+      "start": 2.562,
+      "end": 2.85
+    },
+    {
+      "text": "una",
+      "start": 2.862,
+      "end": 3.062
+    },
+    {
+      "text": "guarda",
+      "start": 3.075,
+      "end": 3.425
+    },
+    {
+      "text": "una",
+      "start": 3.438,
+      "end": 3.612
+    },
+    {
+      "text": "esfera",
+      "start": 3.625,
+      "end": 3.975
+    },
+    {
+      "text": "de",
+      "start": 3.987,
+      "end": 4.112
+    },
+    {
+      "text": "oro",
+      "start": 4.125,
+      "end": 4.425
+    },
+    {
+      "text": "La",
+      "start": 5.287,
+      "end": 5.462
+    },
+    {
+      "text": "pista",
+      "start": 5.475,
+      "end": 5.9
+    },
+    {
+      "text": "el",
+      "start": 6.162,
+      "end": 6.337
+    },
+    {
+      "text": "premio",
+      "start": 6.35,
+      "end": 6.637
+    },
+    {
+      "text": "está",
+      "start": 6.65,
+      "end": 6.875
+    },
+    {
+      "text": "en",
+      "start": 6.888,
+      "end": 6.963
+    },
+    {
+      "text": "la",
+      "start": 6.975,
+      "end": 7.062
+    },
+    {
+      "text": "caja",
+      "start": 7.075,
+      "end": 7.425
+    },
+    {
+      "text": "que",
+      "start": 7.438,
+      "end": 7.588
+    },
+    {
+      "text": "queda",
+      "start": 7.6,
+      "end": 7.887
+    },
+    {
+      "text": "más",
+      "start": 7.9,
+      "end": 8.15
+    },
+    {
+      "text": "alta",
+      "start": 8.162,
+      "end": 8.537
+    },
+    {
+      "text": "El",
+      "start": 9.4,
+      "end": 9.575
+    },
+    {
+      "text": "metrónomo",
+      "start": 9.588,
+      "end": 10.125
+    },
+    {
+      "text": "marca",
+      "start": 10.137,
+      "end": 10.487
+    },
+    {
+      "text": "cinco",
+      "start": 10.5,
+      "end": 10.863
+    },
+    {
+      "text": "tiempos",
+      "start": 10.875,
+      "end": 11.475
+    },
+    {
+      "text": "Elige",
+      "start": 12.338,
+      "end": 12.787
+    },
+    {
+      "text": "tu",
+      "start": 12.8,
+      "end": 12.913
+    },
+    {
+      "text": "letra",
+      "start": 12.925,
+      "end": 13.338
+    },
+    {
+      "text": "antes",
+      "start": 13.35,
+      "end": 13.688
+    },
+    {
+      "text": "del",
+      "start": 13.7,
+      "end": 13.837
+    },
+    {
+      "text": "último",
+      "start": 13.85,
+      "end": 14.3
+    },
+    {
+      "text": "Es",
+      "start": 15.162,
+      "end": 15.362
+    },
+    {
+      "text": "la",
+      "start": 15.375,
+      "end": 15.45
+    },
+    {
+      "text": "caja",
+      "start": 15.463,
+      "end": 15.75
+    },
+    {
+      "text": "B",
+      "start": 15.762,
+      "end": 15.975
+    },
+    {
+      "text": "su",
+      "start": 16.225,
+      "end": 16.363
+    },
+    {
+      "text": "columna",
+      "start": 16.375,
+      "end": 16.825
+    },
+    {
+      "text": "es",
+      "start": 16.837,
+      "end": 16.987
+    },
+    {
+      "text": "la",
+      "start": 17.0,
+      "end": 17.075
+    },
+    {
+      "text": "más",
+      "start": 17.087,
+      "end": 17.325
+    },
+    {
+      "text": "alta",
+      "start": 17.337,
+      "end": 17.7
+    }
+  ]
+}

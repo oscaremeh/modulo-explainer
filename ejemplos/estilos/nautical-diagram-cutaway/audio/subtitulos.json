@@ -1,0 +1,616 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.376,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.45,
+      "text": "Qué endereza un barco inclinado Este trimarán",
+      "words": [
+        {
+          "text": "Qué",
+          "start": 0.1,
+          "end": 0.225
+        },
+        {
+          "text": "endereza",
+          "start": 0.237,
+          "end": 0.725
+        },
+        {
+          "text": "un",
+          "start": 0.738,
+          "end": 0.863
+        },
+        {
+          "text": "barco",
+          "start": 0.875,
+          "end": 1.175
+        },
+        {
+          "text": "inclinado",
+          "start": 1.188,
+          "end": 1.812
+        },
+        {
+          "text": "Este",
+          "start": 2.675,
+          "end": 2.987
+        },
+        {
+          "text": "trimarán",
+          "start": 3.0,
+          "end": 3.45
+        }
+      ]
+    },
+    {
+      "start": 3.462,
+      "end": 5.837,
+      "text": "tiene un casco central y dos flotadores",
+      "words": [
+        {
+          "text": "tiene",
+          "start": 3.462,
+          "end": 3.725
+        },
+        {
+          "text": "un",
+          "start": 3.737,
+          "end": 3.875
+        },
+        {
+          "text": "casco",
+          "start": 3.888,
+          "end": 4.237
+        },
+        {
+          "text": "central",
+          "start": 4.25,
+          "end": 4.737
+        },
+        {
+          "text": "y",
+          "start": 4.75,
+          "end": 4.8
+        },
+        {
+          "text": "dos",
+          "start": 4.812,
+          "end": 5.037
+        },
+        {
+          "text": "flotadores",
+          "start": 5.05,
+          "end": 5.837
+        }
+      ]
+    },
+    {
+      "start": 6.7,
+      "end": 8.988,
+      "text": "El casco central lleva motores y casi",
+      "words": [
+        {
+          "text": "El",
+          "start": 6.7,
+          "end": 6.9
+        },
+        {
+          "text": "casco",
+          "start": 6.912,
+          "end": 7.237
+        },
+        {
+          "text": "central",
+          "start": 7.25,
+          "end": 7.7
+        },
+        {
+          "text": "lleva",
+          "start": 7.713,
+          "end": 7.963
+        },
+        {
+          "text": "motores",
+          "start": 7.975,
+          "end": 8.525
+        },
+        {
+          "text": "y",
+          "start": 8.537,
+          "end": 8.612
+        },
+        {
+          "text": "casi",
+          "start": 8.625,
+          "end": 8.988
+        }
+      ]
+    },
+    {
+      "start": 9.0,
+      "end": 12.45,
+      "text": "todo el peso Al inclinarse un flotador",
+      "words": [
+        {
+          "text": "todo",
+          "start": 9.0,
+          "end": 9.262
+        },
+        {
+          "text": "el",
+          "start": 9.275,
+          "end": 9.363
+        },
+        {
+          "text": "peso",
+          "start": 9.375,
+          "end": 9.775
+        },
+        {
+          "text": "Al",
+          "start": 10.637,
+          "end": 10.825
+        },
+        {
+          "text": "inclinarse",
+          "start": 10.838,
+          "end": 11.525
+        },
+        {
+          "text": "un",
+          "start": 11.875,
+          "end": 11.963
+        },
+        {
+          "text": "flotador",
+          "start": 11.975,
+          "end": 12.45
+        }
+      ]
+    },
+    {
+      "start": 12.463,
+      "end": 14.113,
+      "text": "se hunde y el agua lo empuja",
+      "words": [
+        {
+          "text": "se",
+          "start": 12.463,
+          "end": 12.6
+        },
+        {
+          "text": "hunde",
+          "start": 12.613,
+          "end": 12.938
+        },
+        {
+          "text": "y",
+          "start": 12.95,
+          "end": 13.125
+        },
+        {
+          "text": "el",
+          "start": 13.137,
+          "end": 13.275
+        },
+        {
+          "text": "agua",
+          "start": 13.287,
+          "end": 13.512
+        },
+        {
+          "text": "lo",
+          "start": 13.525,
+          "end": 13.613
+        },
+        {
+          "text": "empuja",
+          "start": 13.625,
+          "end": 14.113
+        }
+      ]
+    },
+    {
+      "start": 14.125,
+      "end": 17.525,
+      "text": "hacia arriba La misma fuerza más lejos",
+      "words": [
+        {
+          "text": "hacia",
+          "start": 14.125,
+          "end": 14.387
+        },
+        {
+          "text": "arriba",
+          "start": 14.4,
+          "end": 14.85
+        },
+        {
+          "text": "La",
+          "start": 15.713,
+          "end": 15.875
+        },
+        {
+          "text": "misma",
+          "start": 15.887,
+          "end": 16.238
+        },
+        {
+          "text": "fuerza",
+          "start": 16.25,
+          "end": 16.675
+        },
+        {
+          "text": "más",
+          "start": 16.975,
+          "end": 17.188
+        },
+        {
+          "text": "lejos",
+          "start": 17.2,
+          "end": 17.525
+        }
+      ]
+    },
+    {
+      "start": 17.538,
+      "end": 20.675,
+      "text": "del centro hace más palanca Por eso",
+      "words": [
+        {
+          "text": "del",
+          "start": 17.538,
+          "end": 17.675
+        },
+        {
+          "text": "centro",
+          "start": 17.688,
+          "end": 18.15
+        },
+        {
+          "text": "hace",
+          "start": 18.35,
+          "end": 18.625
+        },
+        {
+          "text": "más",
+          "start": 18.637,
+          "end": 18.9
+        },
+        {
+          "text": "palanca",
+          "start": 18.913,
+          "end": 19.45
+        },
+        {
+          "text": "Por",
+          "start": 20.312,
+          "end": 20.475
+        },
+        {
+          "text": "eso",
+          "start": 20.488,
+          "end": 20.675
+        }
+      ]
+    },
+    {
+      "start": 20.688,
+      "end": 22.512,
+      "text": "un barco ancho se endereza mejor",
+      "words": [
+        {
+          "text": "un",
+          "start": 20.688,
+          "end": 20.8
+        },
+        {
+          "text": "barco",
+          "start": 20.812,
+          "end": 21.175
+        },
+        {
+          "text": "ancho",
+          "start": 21.188,
+          "end": 21.475
+        },
+        {
+          "text": "se",
+          "start": 21.488,
+          "end": 21.6
+        },
+        {
+          "text": "endereza",
+          "start": 21.613,
+          "end": 22.062
+        },
+        {
+          "text": "mejor",
+          "start": 22.075,
+          "end": 22.512
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Qué",
+      "start": 0.1,
+      "end": 0.225
+    },
+    {
+      "text": "endereza",
+      "start": 0.237,
+      "end": 0.725
+    },
+    {
+      "text": "un",
+      "start": 0.738,
+      "end": 0.863
+    },
+    {
+      "text": "barco",
+      "start": 0.875,
+      "end": 1.175
+    },
+    {
+      "text": "inclinado",
+      "start": 1.188,
+      "end": 1.812
+    },
+    {
+      "text": "Este",
+      "start": 2.675,
+      "end": 2.987
+    },
+    {
+      "text": "trimarán",
+      "start": 3.0,
+      "end": 3.45
+    },
+    {
+      "text": "tiene",
+      "start": 3.462,
+      "end": 3.725
+    },
+    {
+      "text": "un",
+      "start": 3.737,
+      "end": 3.875
+    },
+    {
+      "text": "casco",
+      "start": 3.888,
+      "end": 4.237
+    },
+    {
+      "text": "central",
+      "start": 4.25,
+      "end": 4.737
+    },
+    {
+      "text": "y",
+      "start": 4.75,
+      "end": 4.8
+    },
+    {
+      "text": "dos",
+      "start": 4.812,
+      "end": 5.037
+    },
+    {
+      "text": "flotadores",
+      "start": 5.05,
+      "end": 5.837
+    },
+    {
+      "text": "El",
+      "start": 6.7,
+      "end": 6.9
+    },
+    {
+      "text": "casco",
+      "start": 6.912,
+      "end": 7.237
+    },
+    {
+      "text": "central",
+      "start": 7.25,
+      "end": 7.7
+    },
+    {
+      "text": "lleva",
+      "start": 7.713,
+      "end": 7.963
+    },
+    {
+      "text": "motores",
+      "start": 7.975,
+      "end": 8.525
+    },
+    {
+      "text": "y",
+      "start": 8.537,
+      "end": 8.612
+    },
+    {
+      "text": "casi",
+      "start": 8.625,
+      "end": 8.988
+    },
+    {
+      "text": "todo",
+      "start": 9.0,
+      "end": 9.262
+    },
+    {
+      "text": "el",
+      "start": 9.275,
+      "end": 9.363
+    },
+    {
+      "text": "peso",
+      "start": 9.375,
+      "end": 9.775
+    },
+    {
+      "text": "Al",
+      "start": 10.637,
+      "end": 10.825
+    },
+    {
+      "text": "inclinarse",
+      "start": 10.838,
+      "end": 11.525
+    },
+    {
+      "text": "un",
+      "start": 11.875,
+      "end": 11.963
+    },
+    {
+      "text": "flotador",
+      "start": 11.975,
+      "end": 12.45
+    },
+    {
+      "text": "se",
+      "start": 12.463,
+      "end": 12.6
+    },
+    {
+      "text": "hunde",
+      "start": 12.613,
+      "end": 12.938
+    },
+    {
+      "text": "y",
+      "start": 12.95,
+      "end": 13.125
+    },
+    {
+      "text": "el",
+      "start": 13.137,
+      "end": 13.275
+    },
+    {
+      "text": "agua",
+      "start": 13.287,
+      "end": 13.512
+    },
+    {
+      "text": "lo",
+      "start": 13.525,
+      "end": 13.613
+    },
+    {
+      "text": "empuja",
+      "start": 13.625,
+      "end": 14.113
+    },
+    {
+      "text": "hacia",
+      "start": 14.125,
+      "end": 14.387
+    },
+    {
+      "text": "arriba",
+      "start": 14.4,
+      "end": 14.85
+    },
+    {
+      "text": "La",
+      "start": 15.713,
+      "end": 15.875
+    },
+    {
+      "text": "misma",
+      "start": 15.887,
+      "end": 16.238
+    },
+    {
+      "text": "fuerza",
+      "start": 16.25,
+      "end": 16.675
+    },
+    {
+      "text": "más",
+      "start": 16.975,
+      "end": 17.188
+    },
+    {
+      "text": "lejos",
+      "start": 17.2,
+      "end": 17.525
+    },
+    {
+      "text": "del",
+      "start": 17.538,
+      "end": 17.675
+    },
+    {
+      "text": "centro",
+      "start": 17.688,
+      "end": 18.15
+    },
+    {
+      "text": "hace",
+      "start": 18.35,
+      "end": 18.625
+    },
+    {
+      "text": "más",
+      "start": 18.637,
+      "end": 18.9
+    },
+    {
+      "text": "palanca",
+      "start": 18.913,
+      "end": 19.45
+    },
+    {
+      "text": "Por",
+      "start": 20.312,
+      "end": 20.475
+    },
+    {
+      "text": "eso",
+      "start": 20.488,
+      "end": 20.675
+    },
+    {
+      "text": "un",
+      "start": 20.688,
+      "end": 20.8
+    },
+    {
+      "text": "barco",
+      "start": 20.812,
+      "end": 21.175
+    },
+    {
+      "text": "ancho",
+      "start": 21.188,
+      "end": 21.475
+    },
+    {
+      "text": "se",
+      "start": 21.488,
+      "end": 21.6
+    },
+    {
+      "text": "endereza",
+      "start": 21.613,
+      "end": 22.062
+    },
+    {
+      "text": "mejor",
+      "start": 22.075,
+      "end": 22.512
+    }
+  ]
+}

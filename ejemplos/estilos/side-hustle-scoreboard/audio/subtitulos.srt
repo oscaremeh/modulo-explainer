@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:03,013
+Cinco negocios digitales persiguen la misma meta
+
+2
+00:00:03,875 --> 00:00:06,562
+Cada torre es una idea Pero cada
+
+3
+00:00:06,575 --> 00:00:08,675
+venta trae su carga de trabajo y
+
+4
+00:00:08,688 --> 00:00:09,850
+lo que se hace a mano se
+
+5
+00:00:09,863 --> 00:00:13,363
+dobla Una plantilla terminada sirve al siguiente
+
+6
+00:00:13,375 --> 00:00:16,812
+cliente sin rehacerla En este ejemplo lo
+
+7
+00:00:16,825 --> 00:00:17,962
+reutilizable gana

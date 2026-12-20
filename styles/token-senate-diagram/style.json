@@ -1,0 +1,43 @@
+{
+  "id": "token-senate-diagram",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 76,
+  "titleEn": "Diagrama del Senado con fichas",
+  "titleZh": "棋子议政平面图",
+  "taglineEn": "Sigue un solo cuadro por el pleno del Senado y mira cómo un voto empatado libera tres barcos.",
+  "taglineZh": "一枚方棋穿过议事厅，打破平票，三艘粮船就此出港。",
+  "palette": [
+    "#94B2CD",
+    "#DAC169",
+    "#201D19",
+    "#EDE4CF",
+    "#366BA5",
+    "#C14D3E"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "La votación del grano",
+  "demoTitleZh": "一票定粮船去留",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic camera",
+    "Canvas 2D engraving",
+    "Procedural harbor plan",
+    "Position-based vote tally"
+  ],
+  "bestForEn": [
+    "Votaciones parlamentarias",
+    "Cambios de alianzas entre facciones",
+    "Historia comercial y política"
+  ],
+  "bestForZh": [
+    "议会表决",
+    "派系转向",
+    "贸易与政治史"
+  ]
+}

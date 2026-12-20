@@ -1,0 +1,44 @@
+{
+  "id": "flat-atlas-chronicle",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "titleEn": "Atlas plano y fronteras en el tiempo",
+  "titleZh": "平面历史版图演变图",
+  "taglineEn": "Sigue la línea entre dos estados alemanes hasta que desaparece del mapa.",
+  "taglineZh": "跟随两德之间的边界线，直到它从地图上消失。",
+  "palette": [
+    "#1585AB",
+    "#F2F2F2",
+    "#F55464",
+    "#8EA2F9",
+    "#F690F6",
+    "#FFDE14"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Cambios de fronteras",
+    "Historia diplomática",
+    "Geografía política"
+  ],
+  "bestForZh": [
+    "疆界演变",
+    "外交史",
+    "政治地理"
+  ],
+  "demoTitleEn": "La reunificación alemana, 1989–1990",
+  "demoTitleZh": "德国统一，1989–1990",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D",
+    "Trazos vectoriales de mapas",
+    "Projected city anchors",
+    "Animated border and territory masks"
+  ],
+  "order": 83
+}

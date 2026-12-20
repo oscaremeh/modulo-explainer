@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:03,450
+Qué endereza un barco inclinado Este trimarán
+
+2
+00:00:03,462 --> 00:00:05,837
+tiene un casco central y dos flotadores
+
+3
+00:00:06,700 --> 00:00:08,988
+El casco central lleva motores y casi
+
+4
+00:00:09,000 --> 00:00:12,450
+todo el peso Al inclinarse un flotador
+
+5
+00:00:12,463 --> 00:00:14,113
+se hunde y el agua lo empuja
+
+6
+00:00:14,125 --> 00:00:17,525
+hacia arriba La misma fuerza más lejos
+
+7
+00:00:17,538 --> 00:00:20,675
+del centro hace más palanca Por eso
+
+8
+00:00:20,688 --> 00:00:22,512
+un barco ancho se endereza mejor

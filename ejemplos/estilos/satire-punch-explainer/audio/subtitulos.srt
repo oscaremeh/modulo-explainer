@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:03,200
+Tu laptop suena como avión El arreglito
+
+2
+00:00:03,212 --> 00:00:06,613
+genial apagar el ventilador Un clic y
+
+3
+00:00:06,625 --> 00:00:10,062
+te llegan tres problemas Sin aire el
+
+4
+00:00:10,075 --> 00:00:13,525
+calor se acumula Para enfriarse el chip
+
+5
+00:00:13,537 --> 00:00:16,788
+se frena Si sigue caliente se apaga
+
+6
+00:00:16,800 --> 00:00:21,150
+solo Caliente lenta y frita Pero bueno
+
+7
+00:00:21,438 --> 00:00:22,438
+ya no hace ruido

@@ -1,0 +1,42 @@
+{
+  "id": "launch-day-teaser",
+  "station": "01-product-launch",
+  "stationTitleEn": "Productos y apps",
+  "stationTitleZh": "产品揭幕与独立开发",
+  "order": 7,
+  "titleEn": "Video del día de lanzamiento",
+  "titleZh": "产品首发路演短片",
+  "taglineEn": "Contraste del flujo de trabajo antes y después, tarjeta del producto que gira en 3D, opiniones de creadores y cierre con el logro del día de lanzamiento.",
+  "taglineZh": "从繁琐旧流程对比切入三维产品翻转亮相、真实口碑墙与首发勋章定格。",
+  "palette": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#EA580C",
+    "#D4AF37",
+    "#18181B"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Trailers para buscar el #1 el día del lanzamiento",
+    "Videos de problema a solución para SaaS independientes y de código abierto",
+    "Videos principales para páginas de aterrizaje que convierten"
+  ],
+  "bestForZh": [
+    "新品发布冲榜首日主宣传片",
+    "开源项目与独立开发痛点反差预告片",
+    "高转化率官网首屏产品路演视频"
+  ],
+  "demoTitleEn": "Deja de pagar el impuesto de las herramientas — Producto #1 del día",
+  "demoTitleZh": "终结高昂工具税：冲击发布日榜第一",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Hinged split-flap digits",
+    "Brushed terracotta and brass",
+    "Ballistic upvote tokens",
+    "Three.js trophy lift"
+  ]
+}

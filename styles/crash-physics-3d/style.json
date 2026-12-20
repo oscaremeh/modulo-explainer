@@ -1,0 +1,44 @@
+{
+  "id": "crash-physics-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 98,
+  "titleEn": "Trayectoria de vehículos en 3D y física de impactos",
+  "titleZh": "三维车辆动力学与碰撞仿真演练",
+  "taglineEn": "Sigue a un coupé amarillo dentro de un túnel y repite el instante en que un golpe de refilón le voltea el frente.",
+  "taglineZh": "跟随亮黄色跑车冲入隧道，慢放车头擦撞护栏后偏转的瞬间。",
+  "palette": [
+    "#D8E233",
+    "#A8D3EA",
+    "#C4BDB7",
+    "#24272B",
+    "#5A181F",
+    "#FBF3B7",
+    "#A0E9CF"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Dinámica de vehículos",
+    "Repeticiones de choques",
+    "Coreografía de persecuciones"
+  ],
+  "bestForZh": [
+    "车辆动力学",
+    "碰撞回放",
+    "追车镜头设计"
+  ],
+  "demoTitleEn": "Golpe de refilón",
+  "demoTitleZh": "擦撞瞬间",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js lofted car bodies",
+    "Time-parametric collision replay",
+    "World-space trajectory ribbons and contact normal"
+  ]
+}

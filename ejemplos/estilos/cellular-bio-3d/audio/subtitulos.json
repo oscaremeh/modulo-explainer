@@ -1,0 +1,529 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.056,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.35,
+      "text": "Los capilares llevan oxígeno y azúcar a",
+      "words": [
+        {
+          "text": "Los",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "capilares",
+          "start": 0.312,
+          "end": 0.875
+        },
+        {
+          "text": "llevan",
+          "start": 0.887,
+          "end": 1.15
+        },
+        {
+          "text": "oxígeno",
+          "start": 1.163,
+          "end": 1.713
+        },
+        {
+          "text": "y",
+          "start": 1.725,
+          "end": 1.825
+        },
+        {
+          "text": "azúcar",
+          "start": 1.837,
+          "end": 2.288
+        },
+        {
+          "text": "a",
+          "start": 2.3,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "start": 2.362,
+      "end": 5.987,
+      "text": "cada célula Esas sustancias cruzan una membrana",
+      "words": [
+        {
+          "text": "cada",
+          "start": 2.362,
+          "end": 2.637
+        },
+        {
+          "text": "célula",
+          "start": 2.65,
+          "end": 3.175
+        },
+        {
+          "text": "Esas",
+          "start": 4.037,
+          "end": 4.337
+        },
+        {
+          "text": "sustancias",
+          "start": 4.35,
+          "end": 4.938
+        },
+        {
+          "text": "cruzan",
+          "start": 4.95,
+          "end": 5.325
+        },
+        {
+          "text": "una",
+          "start": 5.338,
+          "end": 5.5
+        },
+        {
+          "text": "membrana",
+          "start": 5.513,
+          "end": 5.987
+        }
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 9.75,
+      "text": "llena de proteínas Adentro están las mitocondrias",
+      "words": [
+        {
+          "text": "llena",
+          "start": 6.0,
+          "end": 6.275
+        },
+        {
+          "text": "de",
+          "start": 6.287,
+          "end": 6.412
+        },
+        {
+          "text": "proteínas",
+          "start": 6.425,
+          "end": 7.175
+        },
+        {
+          "text": "Adentro",
+          "start": 8.037,
+          "end": 8.463
+        },
+        {
+          "text": "están",
+          "start": 8.475,
+          "end": 8.75
+        },
+        {
+          "text": "las",
+          "start": 8.762,
+          "end": 8.938
+        },
+        {
+          "text": "mitocondrias",
+          "start": 8.95,
+          "end": 9.75
+        }
+      ]
+    },
+    {
+      "start": 9.988,
+      "end": 13.05,
+      "text": "las centrales de energía En su membrana",
+      "words": [
+        {
+          "text": "las",
+          "start": 9.988,
+          "end": 10.138
+        },
+        {
+          "text": "centrales",
+          "start": 10.15,
+          "end": 10.738
+        },
+        {
+          "text": "de",
+          "start": 10.75,
+          "end": 10.838
+        },
+        {
+          "text": "energía",
+          "start": 10.85,
+          "end": 11.438
+        },
+        {
+          "text": "En",
+          "start": 12.3,
+          "end": 12.463
+        },
+        {
+          "text": "su",
+          "start": 12.475,
+          "end": 12.6
+        },
+        {
+          "text": "membrana",
+          "start": 12.613,
+          "end": 13.05
+        }
+      ]
+    },
+    {
+      "start": 13.062,
+      "end": 15.425,
+      "text": "interna se bombean protones hacia un lado",
+      "words": [
+        {
+          "text": "interna",
+          "start": 13.062,
+          "end": 13.537
+        },
+        {
+          "text": "se",
+          "start": 13.55,
+          "end": 13.688
+        },
+        {
+          "text": "bombean",
+          "start": 13.7,
+          "end": 14.112
+        },
+        {
+          "text": "protones",
+          "start": 14.125,
+          "end": 14.675
+        },
+        {
+          "text": "hacia",
+          "start": 14.688,
+          "end": 14.912
+        },
+        {
+          "text": "un",
+          "start": 14.925,
+          "end": 15.05
+        },
+        {
+          "text": "lado",
+          "start": 15.062,
+          "end": 15.425
+        }
+      ]
+    },
+    {
+      "start": 16.288,
+      "end": 19.138,
+      "text": "Al regresar hacen girar la ATP sintasa",
+      "words": [
+        {
+          "text": "Al",
+          "start": 16.288,
+          "end": 16.475
+        },
+        {
+          "text": "regresar",
+          "start": 16.488,
+          "end": 17.038
+        },
+        {
+          "text": "hacen",
+          "start": 17.3,
+          "end": 17.588
+        },
+        {
+          "text": "girar",
+          "start": 17.6,
+          "end": 17.963
+        },
+        {
+          "text": "la",
+          "start": 17.975,
+          "end": 18.138
+        },
+        {
+          "text": "ATP",
+          "start": 18.15,
+          "end": 18.525
+        },
+        {
+          "text": "sintasa",
+          "start": 18.538,
+          "end": 19.138
+        }
+      ]
+    },
+    {
+      "start": 19.475,
+      "end": 21.163,
+      "text": "un motor que fabrica ATP",
+      "words": [
+        {
+          "text": "un",
+          "start": 19.475,
+          "end": 19.575
+        },
+        {
+          "text": "motor",
+          "start": 19.587,
+          "end": 19.962
+        },
+        {
+          "text": "que",
+          "start": 19.975,
+          "end": 20.1
+        },
+        {
+          "text": "fabrica",
+          "start": 20.113,
+          "end": 20.613
+        },
+        {
+          "text": "ATP",
+          "start": 20.625,
+          "end": 21.163
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Los",
+      "start": 0.1,
+      "end": 0.3
+    },
+    {
+      "text": "capilares",
+      "start": 0.312,
+      "end": 0.875
+    },
+    {
+      "text": "llevan",
+      "start": 0.887,
+      "end": 1.15
+    },
+    {
+      "text": "oxígeno",
+      "start": 1.163,
+      "end": 1.713
+    },
+    {
+      "text": "y",
+      "start": 1.725,
+      "end": 1.825
+    },
+    {
+      "text": "azúcar",
+      "start": 1.837,
+      "end": 2.288
+    },
+    {
+      "text": "a",
+      "start": 2.3,
+      "end": 2.35
+    },
+    {
+      "text": "cada",
+      "start": 2.362,
+      "end": 2.637
+    },
+    {
+      "text": "célula",
+      "start": 2.65,
+      "end": 3.175
+    },
+    {
+      "text": "Esas",
+      "start": 4.037,
+      "end": 4.337
+    },
+    {
+      "text": "sustancias",
+      "start": 4.35,
+      "end": 4.938
+    },
+    {
+      "text": "cruzan",
+      "start": 4.95,
+      "end": 5.325
+    },
+    {
+      "text": "una",
+      "start": 5.338,
+      "end": 5.5
+    },
+    {
+      "text": "membrana",
+      "start": 5.513,
+      "end": 5.987
+    },
+    {
+      "text": "llena",
+      "start": 6.0,
+      "end": 6.275
+    },
+    {
+      "text": "de",
+      "start": 6.287,
+      "end": 6.412
+    },
+    {
+      "text": "proteínas",
+      "start": 6.425,
+      "end": 7.175
+    },
+    {
+      "text": "Adentro",
+      "start": 8.037,
+      "end": 8.463
+    },
+    {
+      "text": "están",
+      "start": 8.475,
+      "end": 8.75
+    },
+    {
+      "text": "las",
+      "start": 8.762,
+      "end": 8.938
+    },
+    {
+      "text": "mitocondrias",
+      "start": 8.95,
+      "end": 9.75
+    },
+    {
+      "text": "las",
+      "start": 9.988,
+      "end": 10.138
+    },
+    {
+      "text": "centrales",
+      "start": 10.15,
+      "end": 10.738
+    },
+    {
+      "text": "de",
+      "start": 10.75,
+      "end": 10.838
+    },
+    {
+      "text": "energía",
+      "start": 10.85,
+      "end": 11.438
+    },
+    {
+      "text": "En",
+      "start": 12.3,
+      "end": 12.463
+    },
+    {
+      "text": "su",
+      "start": 12.475,
+      "end": 12.6
+    },
+    {
+      "text": "membrana",
+      "start": 12.613,
+      "end": 13.05
+    },
+    {
+      "text": "interna",
+      "start": 13.062,
+      "end": 13.537
+    },
+    {
+      "text": "se",
+      "start": 13.55,
+      "end": 13.688
+    },
+    {
+      "text": "bombean",
+      "start": 13.7,
+      "end": 14.112
+    },
+    {
+      "text": "protones",
+      "start": 14.125,
+      "end": 14.675
+    },
+    {
+      "text": "hacia",
+      "start": 14.688,
+      "end": 14.912
+    },
+    {
+      "text": "un",
+      "start": 14.925,
+      "end": 15.05
+    },
+    {
+      "text": "lado",
+      "start": 15.062,
+      "end": 15.425
+    },
+    {
+      "text": "Al",
+      "start": 16.288,
+      "end": 16.475
+    },
+    {
+      "text": "regresar",
+      "start": 16.488,
+      "end": 17.038
+    },
+    {
+      "text": "hacen",
+      "start": 17.3,
+      "end": 17.588
+    },
+    {
+      "text": "girar",
+      "start": 17.6,
+      "end": 17.963
+    },
+    {
+      "text": "la",
+      "start": 17.975,
+      "end": 18.138
+    },
+    {
+      "text": "ATP",
+      "start": 18.15,
+      "end": 18.525
+    },
+    {
+      "text": "sintasa",
+      "start": 18.538,
+      "end": 19.138
+    },
+    {
+      "text": "un",
+      "start": 19.475,
+      "end": 19.575
+    },
+    {
+      "text": "motor",
+      "start": 19.587,
+      "end": 19.962
+    },
+    {
+      "text": "que",
+      "start": 19.975,
+      "end": 20.1
+    },
+    {
+      "text": "fabrica",
+      "start": 20.113,
+      "end": 20.613
+    },
+    {
+      "text": "ATP",
+      "start": 20.625,
+      "end": 21.163
+    }
+  ]
+}

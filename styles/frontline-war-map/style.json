@@ -1,0 +1,46 @@
+{
+  "id": "frontline-war-map",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "titleEn": "Mapa animado de frentes de guerra",
+  "titleZh": "动态战线与兵团推进地图",
+  "taglineEn": "Sigue un frente que cambia día a día, desde un atlas continental hasta las fichas de cada unidad en un mapa en relieve.",
+  "taglineZh": "从大陆地形图切入兵团沙盘，逐日追踪战线变化。",
+  "demoTitleEn": "El frente oriental, 22 de junio – 13 de julio de 1944",
+  "demoTitleZh": "东部战线，1944 年 6 月 22 日至 7 月 13 日",
+  "palette": [
+    "#736E5B",
+    "#B56548",
+    "#E9EDED",
+    "#557093",
+    "#D3675E",
+    "#E8B598",
+    "#742F28",
+    "#F3DF69"
+  ],
+  "bestForEn": [
+    "Mapas de campañas históricas",
+    "Cambios de territorio a lo largo del tiempo",
+    "Secuencias documentales día por día"
+  ],
+  "bestForZh": [
+    "历史战役地图",
+    "区域变化演示",
+    "逐日推进的纪录片段落"
+  ],
+  "tech": [
+    "Canvas 2D",
+    "Vectores de mapas",
+    "Keyframed front contours",
+    "Three.js orthographic projection"
+  ],
+  "duration": 24,
+  "fps": 30,
+  "bgm": "docu_drone",
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "order": 82
+}

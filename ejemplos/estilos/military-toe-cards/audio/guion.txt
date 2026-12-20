@@ -1,0 +1,1 @@
+¿Por qué una brigada médica pediría una tercera ambulancia? En este ejemplo ficticio, tiene tres equipos de cuatro paramédicos, pero solo dos ambulancias. El equipo C tiene un hueco en su tarjeta: sin vehículo, debe esperar a que otro regrese. Con una ambulancia más, cada equipo sale por su cuenta, con el mismo personal.

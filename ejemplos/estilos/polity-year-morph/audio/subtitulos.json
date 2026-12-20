@@ -1,0 +1,472 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.592,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.438,
+      "text": "Año 632 desde Arabia se expande un",
+      "words": [
+        {
+          "text": "Año",
+          "start": 0.1,
+          "end": 0.387
+        },
+        {
+          "text": "632",
+          "start": 0.4,
+          "end": 1.725
+        },
+        {
+          "text": "desde",
+          "start": 2.0,
+          "end": 2.263
+        },
+        {
+          "text": "Arabia",
+          "start": 2.275,
+          "end": 2.625
+        },
+        {
+          "text": "se",
+          "start": 2.638,
+          "end": 2.775
+        },
+        {
+          "text": "expande",
+          "start": 2.788,
+          "end": 3.288
+        },
+        {
+          "text": "un",
+          "start": 3.3,
+          "end": 3.438
+        }
+      ]
+    },
+    {
+      "start": 3.45,
+      "end": 7.025,
+      "text": "nuevo poder Vence en Yarmuk toma Siria",
+      "words": [
+        {
+          "text": "nuevo",
+          "start": 3.45,
+          "end": 3.725
+        },
+        {
+          "text": "poder",
+          "start": 3.737,
+          "end": 4.162
+        },
+        {
+          "text": "Vence",
+          "start": 5.025,
+          "end": 5.425
+        },
+        {
+          "text": "en",
+          "start": 5.438,
+          "end": 5.55
+        },
+        {
+          "text": "Yarmuk",
+          "start": 5.562,
+          "end": 6.062
+        },
+        {
+          "text": "toma",
+          "start": 6.338,
+          "end": 6.575
+        },
+        {
+          "text": "Siria",
+          "start": 6.588,
+          "end": 7.025
+        }
+      ]
+    },
+    {
+      "start": 7.037,
+      "end": 11.425,
+      "text": "y Alejandría Persia cae La capital pasa",
+      "words": [
+        {
+          "text": "y",
+          "start": 7.037,
+          "end": 7.15
+        },
+        {
+          "text": "Alejandría",
+          "start": 7.162,
+          "end": 7.887
+        },
+        {
+          "text": "Persia",
+          "start": 8.75,
+          "end": 9.15
+        },
+        {
+          "text": "cae",
+          "start": 9.162,
+          "end": 9.512
+        },
+        {
+          "text": "La",
+          "start": 10.375,
+          "end": 10.537
+        },
+        {
+          "text": "capital",
+          "start": 10.55,
+          "end": 11.062
+        },
+        {
+          "text": "pasa",
+          "start": 11.075,
+          "end": 11.425
+        }
+      ]
+    },
+    {
+      "start": 11.438,
+      "end": 14.3,
+      "text": "a Damasco Funda Kairuán y llega hasta",
+      "words": [
+        {
+          "text": "a",
+          "start": 11.438,
+          "end": 11.463
+        },
+        {
+          "text": "Damasco",
+          "start": 11.475,
+          "end": 12.025
+        },
+        {
+          "text": "Funda",
+          "start": 12.887,
+          "end": 13.225
+        },
+        {
+          "text": "Kairuán",
+          "start": 13.238,
+          "end": 13.663
+        },
+        {
+          "text": "y",
+          "start": 13.675,
+          "end": 13.738
+        },
+        {
+          "text": "llega",
+          "start": 13.75,
+          "end": 14.075
+        },
+        {
+          "text": "hasta",
+          "start": 14.088,
+          "end": 14.3
+        }
+      ]
+    },
+    {
+      "start": 14.312,
+      "end": 19.25,
+      "text": "Cartago En 711 cruza Gibraltar nace al-Ándalus",
+      "words": [
+        {
+          "text": "Cartago",
+          "start": 14.312,
+          "end": 14.887
+        },
+        {
+          "text": "En",
+          "start": 15.75,
+          "end": 15.938
+        },
+        {
+          "text": "711",
+          "start": 15.95,
+          "end": 16.912
+        },
+        {
+          "text": "cruza",
+          "start": 16.925,
+          "end": 17.238
+        },
+        {
+          "text": "Gibraltar",
+          "start": 17.25,
+          "end": 17.812
+        },
+        {
+          "text": "nace",
+          "start": 18.137,
+          "end": 18.5
+        },
+        {
+          "text": "al-Ándalus",
+          "start": 18.512,
+          "end": 19.25
+        }
+      ]
+    },
+    {
+      "start": 20.113,
+      "end": 22.712,
+      "text": "Por eso decimos aceite almohada y ojalá",
+      "words": [
+        {
+          "text": "Por",
+          "start": 20.113,
+          "end": 20.275
+        },
+        {
+          "text": "eso",
+          "start": 20.288,
+          "end": 20.475
+        },
+        {
+          "text": "decimos",
+          "start": 20.488,
+          "end": 20.938
+        },
+        {
+          "text": "aceite",
+          "start": 20.95,
+          "end": 21.425
+        },
+        {
+          "text": "almohada",
+          "start": 21.637,
+          "end": 22.137
+        },
+        {
+          "text": "y",
+          "start": 22.15,
+          "end": 22.25
+        },
+        {
+          "text": "ojalá",
+          "start": 22.262,
+          "end": 22.712
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Año",
+      "start": 0.1,
+      "end": 0.387
+    },
+    {
+      "text": "632",
+      "start": 0.4,
+      "end": 1.725
+    },
+    {
+      "text": "desde",
+      "start": 2.0,
+      "end": 2.263
+    },
+    {
+      "text": "Arabia",
+      "start": 2.275,
+      "end": 2.625
+    },
+    {
+      "text": "se",
+      "start": 2.638,
+      "end": 2.775
+    },
+    {
+      "text": "expande",
+      "start": 2.788,
+      "end": 3.288
+    },
+    {
+      "text": "un",
+      "start": 3.3,
+      "end": 3.438
+    },
+    {
+      "text": "nuevo",
+      "start": 3.45,
+      "end": 3.725
+    },
+    {
+      "text": "poder",
+      "start": 3.737,
+      "end": 4.162
+    },
+    {
+      "text": "Vence",
+      "start": 5.025,
+      "end": 5.425
+    },
+    {
+      "text": "en",
+      "start": 5.438,
+      "end": 5.55
+    },
+    {
+      "text": "Yarmuk",
+      "start": 5.562,
+      "end": 6.062
+    },
+    {
+      "text": "toma",
+      "start": 6.338,
+      "end": 6.575
+    },
+    {
+      "text": "Siria",
+      "start": 6.588,
+      "end": 7.025
+    },
+    {
+      "text": "y",
+      "start": 7.037,
+      "end": 7.15
+    },
+    {
+      "text": "Alejandría",
+      "start": 7.162,
+      "end": 7.887
+    },
+    {
+      "text": "Persia",
+      "start": 8.75,
+      "end": 9.15
+    },
+    {
+      "text": "cae",
+      "start": 9.162,
+      "end": 9.512
+    },
+    {
+      "text": "La",
+      "start": 10.375,
+      "end": 10.537
+    },
+    {
+      "text": "capital",
+      "start": 10.55,
+      "end": 11.062
+    },
+    {
+      "text": "pasa",
+      "start": 11.075,
+      "end": 11.425
+    },
+    {
+      "text": "a",
+      "start": 11.438,
+      "end": 11.463
+    },
+    {
+      "text": "Damasco",
+      "start": 11.475,
+      "end": 12.025
+    },
+    {
+      "text": "Funda",
+      "start": 12.887,
+      "end": 13.225
+    },
+    {
+      "text": "Kairuán",
+      "start": 13.238,
+      "end": 13.663
+    },
+    {
+      "text": "y",
+      "start": 13.675,
+      "end": 13.738
+    },
+    {
+      "text": "llega",
+      "start": 13.75,
+      "end": 14.075
+    },
+    {
+      "text": "hasta",
+      "start": 14.088,
+      "end": 14.3
+    },
+    {
+      "text": "Cartago",
+      "start": 14.312,
+      "end": 14.887
+    },
+    {
+      "text": "En",
+      "start": 15.75,
+      "end": 15.938
+    },
+    {
+      "text": "711",
+      "start": 15.95,
+      "end": 16.912
+    },
+    {
+      "text": "cruza",
+      "start": 16.925,
+      "end": 17.238
+    },
+    {
+      "text": "Gibraltar",
+      "start": 17.25,
+      "end": 17.812
+    },
+    {
+      "text": "nace",
+      "start": 18.137,
+      "end": 18.5
+    },
+    {
+      "text": "al-Ándalus",
+      "start": 18.512,
+      "end": 19.25
+    },
+    {
+      "text": "Por",
+      "start": 20.113,
+      "end": 20.275
+    },
+    {
+      "text": "eso",
+      "start": 20.288,
+      "end": 20.475
+    },
+    {
+      "text": "decimos",
+      "start": 20.488,
+      "end": 20.938
+    },
+    {
+      "text": "aceite",
+      "start": 20.95,
+      "end": 21.425
+    },
+    {
+      "text": "almohada",
+      "start": 21.637,
+      "end": 22.137
+    },
+    {
+      "text": "y",
+      "start": 22.15,
+      "end": 22.25
+    },
+    {
+      "text": "ojalá",
+      "start": 22.262,
+      "end": 22.712
+    }
+  ]
+}

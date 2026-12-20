@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:03,375
+Escenario hipotético una distribuidora abre su primera
+
+2
+00:00:03,388 --> 00:00:06,275
+bodega en Portland Un tren cruza las
+
+3
+00:00:06,287 --> 00:00:09,650
+Rocallosas hasta Denver Luego baja a Dallas
+
+4
+00:00:09,863 --> 00:00:12,888
+en Texas En Chicago se juntan dos
+
+5
+00:00:12,900 --> 00:00:14,838
+líneas y una grúa mueve la carga
+
+6
+00:00:15,700 --> 00:00:17,950
+Atlanta une ambas ramas en el sureste
+
+7
+00:00:18,812 --> 00:00:21,487
+Con Newark son seis bodegas ocho rutas
+
+8
+00:00:21,500 --> 00:00:22,475
+y una sola red

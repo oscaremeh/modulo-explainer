@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,000
+Este barco no cabe bajo el puente
+
+2
+00:00:02,862 --> 00:00:06,113
+Cómo se levanta algo tan pesado Arriba
+
+3
+00:00:06,412 --> 00:00:08,575
+cada cable pasa sobre una gran polea
+
+4
+00:00:09,438 --> 00:00:11,412
+Del otro lado cuelga un contrapeso que
+
+5
+00:00:11,425 --> 00:00:13,363
+pesa casi lo mismo que el camino
+
+6
+00:00:14,225 --> 00:00:16,762
+Así el motor solo mueve la diferencia
+
+7
+00:00:16,975 --> 00:00:19,725
+como en un elevador Pasa el barco
+
+8
+00:00:19,988 --> 00:00:21,900
+el camino baja y los coches vuelven
+
+9
+00:00:21,913 --> 00:00:22,488
+a cruzar

@@ -1,0 +1,489 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.328,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.125,
+      "text": "Un país puede borrarse del mapa sin",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "país",
+          "start": 0.275,
+          "end": 0.663
+        },
+        {
+          "text": "puede",
+          "start": 0.675,
+          "end": 0.913
+        },
+        {
+          "text": "borrarse",
+          "start": 0.925,
+          "end": 1.363
+        },
+        {
+          "text": "del",
+          "start": 1.375,
+          "end": 1.538
+        },
+        {
+          "text": "mapa",
+          "start": 1.55,
+          "end": 1.875
+        },
+        {
+          "text": "sin",
+          "start": 1.887,
+          "end": 2.125
+        }
+      ]
+    },
+    {
+      "start": 2.138,
+      "end": 6.75,
+      "text": "que su gente desaparezca En 1772 tres",
+      "words": [
+        {
+          "text": "que",
+          "start": 2.138,
+          "end": 2.25
+        },
+        {
+          "text": "su",
+          "start": 2.263,
+          "end": 2.4
+        },
+        {
+          "text": "gente",
+          "start": 2.413,
+          "end": 2.738
+        },
+        {
+          "text": "desaparezca",
+          "start": 2.75,
+          "end": 3.538
+        },
+        {
+          "text": "En",
+          "start": 4.4,
+          "end": 4.575
+        },
+        {
+          "text": "1772",
+          "start": 4.588,
+          "end": 6.2
+        },
+        {
+          "text": "tres",
+          "start": 6.5,
+          "end": 6.75
+        }
+      ]
+    },
+    {
+      "start": 6.763,
+      "end": 9.975,
+      "text": "vecinos se reparten parte de Polonia En",
+      "words": [
+        {
+          "text": "vecinos",
+          "start": 6.763,
+          "end": 7.2
+        },
+        {
+          "text": "se",
+          "start": 7.213,
+          "end": 7.325
+        },
+        {
+          "text": "reparten",
+          "start": 7.338,
+          "end": 7.888
+        },
+        {
+          "text": "parte",
+          "start": 7.9,
+          "end": 8.238
+        },
+        {
+          "text": "de",
+          "start": 8.25,
+          "end": 8.363
+        },
+        {
+          "text": "Polonia",
+          "start": 8.375,
+          "end": 8.938
+        },
+        {
+          "text": "En",
+          "start": 9.8,
+          "end": 9.975
+        }
+      ]
+    },
+    {
+      "start": 9.988,
+      "end": 14.65,
+      "text": "1793 Prusia y Rusia toman más En",
+      "words": [
+        {
+          "text": "1793",
+          "start": 9.988,
+          "end": 11.65
+        },
+        {
+          "text": "Prusia",
+          "start": 11.887,
+          "end": 12.275
+        },
+        {
+          "text": "y",
+          "start": 12.287,
+          "end": 12.375
+        },
+        {
+          "text": "Rusia",
+          "start": 12.387,
+          "end": 12.775
+        },
+        {
+          "text": "toman",
+          "start": 12.787,
+          "end": 13.162
+        },
+        {
+          "text": "más",
+          "start": 13.175,
+          "end": 13.613
+        },
+        {
+          "text": "En",
+          "start": 14.475,
+          "end": 14.65
+        }
+      ]
+    },
+    {
+      "start": 14.662,
+      "end": 19.075,
+      "text": "1795 la borran del mapa Su lengua",
+      "words": [
+        {
+          "text": "1795",
+          "start": 14.662,
+          "end": 16.363
+        },
+        {
+          "text": "la",
+          "start": 16.65,
+          "end": 16.725
+        },
+        {
+          "text": "borran",
+          "start": 16.738,
+          "end": 17.088
+        },
+        {
+          "text": "del",
+          "start": 17.1,
+          "end": 17.25
+        },
+        {
+          "text": "mapa",
+          "start": 17.262,
+          "end": 17.662
+        },
+        {
+          "text": "Su",
+          "start": 18.525,
+          "end": 18.762
+        },
+        {
+          "text": "lengua",
+          "start": 18.775,
+          "end": 19.075
+        }
+      ]
+    },
+    {
+      "start": 19.087,
+      "end": 22.075,
+      "text": "resiste y en 1918 vuelve a ser",
+      "words": [
+        {
+          "text": "resiste",
+          "start": 19.087,
+          "end": 19.612
+        },
+        {
+          "text": "y",
+          "start": 19.913,
+          "end": 20.0
+        },
+        {
+          "text": "en",
+          "start": 20.012,
+          "end": 20.113
+        },
+        {
+          "text": "1918",
+          "start": 20.125,
+          "end": 21.462
+        },
+        {
+          "text": "vuelve",
+          "start": 21.475,
+          "end": 21.75
+        },
+        {
+          "text": "a",
+          "start": 21.762,
+          "end": 21.8
+        },
+        {
+          "text": "ser",
+          "start": 21.812,
+          "end": 22.075
+        }
+      ]
+    },
+    {
+      "start": 22.087,
+      "end": 22.537,
+      "text": "libre",
+      "words": [
+        {
+          "text": "libre",
+          "start": 22.087,
+          "end": 22.462
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "país",
+      "start": 0.275,
+      "end": 0.663
+    },
+    {
+      "text": "puede",
+      "start": 0.675,
+      "end": 0.913
+    },
+    {
+      "text": "borrarse",
+      "start": 0.925,
+      "end": 1.363
+    },
+    {
+      "text": "del",
+      "start": 1.375,
+      "end": 1.538
+    },
+    {
+      "text": "mapa",
+      "start": 1.55,
+      "end": 1.875
+    },
+    {
+      "text": "sin",
+      "start": 1.887,
+      "end": 2.125
+    },
+    {
+      "text": "que",
+      "start": 2.138,
+      "end": 2.25
+    },
+    {
+      "text": "su",
+      "start": 2.263,
+      "end": 2.4
+    },
+    {
+      "text": "gente",
+      "start": 2.413,
+      "end": 2.738
+    },
+    {
+      "text": "desaparezca",
+      "start": 2.75,
+      "end": 3.538
+    },
+    {
+      "text": "En",
+      "start": 4.4,
+      "end": 4.575
+    },
+    {
+      "text": "1772",
+      "start": 4.588,
+      "end": 6.2
+    },
+    {
+      "text": "tres",
+      "start": 6.5,
+      "end": 6.75
+    },
+    {
+      "text": "vecinos",
+      "start": 6.763,
+      "end": 7.2
+    },
+    {
+      "text": "se",
+      "start": 7.213,
+      "end": 7.325
+    },
+    {
+      "text": "reparten",
+      "start": 7.338,
+      "end": 7.888
+    },
+    {
+      "text": "parte",
+      "start": 7.9,
+      "end": 8.238
+    },
+    {
+      "text": "de",
+      "start": 8.25,
+      "end": 8.363
+    },
+    {
+      "text": "Polonia",
+      "start": 8.375,
+      "end": 8.938
+    },
+    {
+      "text": "En",
+      "start": 9.8,
+      "end": 9.975
+    },
+    {
+      "text": "1793",
+      "start": 9.988,
+      "end": 11.65
+    },
+    {
+      "text": "Prusia",
+      "start": 11.887,
+      "end": 12.275
+    },
+    {
+      "text": "y",
+      "start": 12.287,
+      "end": 12.375
+    },
+    {
+      "text": "Rusia",
+      "start": 12.387,
+      "end": 12.775
+    },
+    {
+      "text": "toman",
+      "start": 12.787,
+      "end": 13.162
+    },
+    {
+      "text": "más",
+      "start": 13.175,
+      "end": 13.613
+    },
+    {
+      "text": "En",
+      "start": 14.475,
+      "end": 14.65
+    },
+    {
+      "text": "1795",
+      "start": 14.662,
+      "end": 16.363
+    },
+    {
+      "text": "la",
+      "start": 16.65,
+      "end": 16.725
+    },
+    {
+      "text": "borran",
+      "start": 16.738,
+      "end": 17.088
+    },
+    {
+      "text": "del",
+      "start": 17.1,
+      "end": 17.25
+    },
+    {
+      "text": "mapa",
+      "start": 17.262,
+      "end": 17.662
+    },
+    {
+      "text": "Su",
+      "start": 18.525,
+      "end": 18.762
+    },
+    {
+      "text": "lengua",
+      "start": 18.775,
+      "end": 19.075
+    },
+    {
+      "text": "resiste",
+      "start": 19.087,
+      "end": 19.612
+    },
+    {
+      "text": "y",
+      "start": 19.913,
+      "end": 20.0
+    },
+    {
+      "text": "en",
+      "start": 20.012,
+      "end": 20.113
+    },
+    {
+      "text": "1918",
+      "start": 20.125,
+      "end": 21.462
+    },
+    {
+      "text": "vuelve",
+      "start": 21.475,
+      "end": 21.75
+    },
+    {
+      "text": "a",
+      "start": 21.762,
+      "end": 21.8
+    },
+    {
+      "text": "ser",
+      "start": 21.812,
+      "end": 22.075
+    },
+    {
+      "text": "libre",
+      "start": 22.087,
+      "end": 22.462
+    }
+  ]
+}

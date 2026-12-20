@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:02,100
+Esta ciudad está encerrada entre el mar
+
+2
+00:00:02,112 --> 00:00:04,612
+y las montañas En la punta de
+
+3
+00:00:04,625 --> 00:00:06,875
+su península un gran parque ocupa el
+
+4
+00:00:06,888 --> 00:00:10,050
+espacio Por eso muchas viviendas se acomodan
+
+5
+00:00:10,062 --> 00:00:13,338
+frente al agua hacia arriba Torres delgadas
+
+6
+00:00:13,350 --> 00:00:15,638
+sobre bases bajas con tiendas dejan pasar
+
+7
+00:00:15,650 --> 00:00:18,200
+la luz y la vista Ese modelo
+
+8
+00:00:18,212 --> 00:00:19,962
+de torre sobre base también se ve
+
+9
+00:00:19,975 --> 00:00:22,062
+al otro lado del Pacífico en Hong
+
+10
+00:00:22,075 --> 00:00:22,525
+Kong

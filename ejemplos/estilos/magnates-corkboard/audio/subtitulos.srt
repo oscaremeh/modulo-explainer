@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:03,062
+Caso ficticio primera señal de alerta tres
+
+2
+00:00:03,075 --> 00:00:07,100
+empresas distintas comparten un mismo buzón Segunda
+
+3
+00:00:07,112 --> 00:00:09,762
+señal sus estados financieros no llevan la
+
+4
+00:00:09,775 --> 00:00:13,612
+firma de ningún auditor Tercera a medianoche
+
+5
+00:00:13,887 --> 00:00:16,975
+cincuenta millones por ejemplo salen hacia una
+
+6
+00:00:16,988 --> 00:00:20,463
+sola de ellas Al amanecer la empresa
+
+7
+00:00:20,475 --> 00:00:22,250
+quiebra y la cuenta queda en cero

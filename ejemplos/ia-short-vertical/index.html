@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Háblale bien a la IA · corto vertical</title>
+</head>
+<body>
+<script type="module">
+  import { ExplainerStage } from "/core/runtime/stage.js";
+  import { resolveScene, drawCutTransition } from "/core/runtime/cinema.js";
+  import { TAU, lerp, clamp, Easing, spring } from "/core/runtime/motion.js";
+
+  // ---------------------------------------------------------------------------
+  // 1. Guion y tiempos (audio/subtitulos.json, generado con edge-tts es-MX).
+  //    Cada línea tiene las mismas palabras que el guion, en el mismo orden.
+  // ---------------------------------------------------------------------------
+  const LINEAS_TEXTO = [
+    "Deja de pedirle cosas vagas a la IA.",        // 0
+    "Háblale como a alguien nuevo en tu equipo.",  // 1
+    "Uno: dale contexto.",                         // 2
+    "Quién eres y para qué lo quieres.",           // 3
+    "Dos: muéstrale un ejemplo.",                  // 4
+    "Tres: dile el formato.",                      // 5
+    "Lista, tabla o correo.",                      // 6
+    "Mejor pregunta, mejor respuesta.",            // 7
+  ];
+
+  const datos = await fetch(new URL("./audio/subtitulos.json", import.meta.url)).then((r) => r.json());
+  const palabrasVoz = datos.words || [];
+  let cursor = 0;
+  const LINEAS = LINEAS_TEXTO.map((texto) => {
+    const partes = texto.split(/\s+/).filter(Boolean);
+    const ws = palabrasVoz.slice(cursor, cursor + partes.length);
+    cursor += partes.length;
+    const palabras = partes.map((p, i) => ({ texto: p, start: ws[i] ? ws[i].start : 0, end: ws[i] ? ws[i].end : 0 }));
+    return { texto, palabras, start: palabras[0].start, end: palabras[palabras.length - 1].end };
+  });
+  LINEAS.forEach((l, i) => {
+    const sig = LINEAS[i + 1];
+    l.hasta = sig ? Math.min(sig.start - 0.05, l.end + 0.8) : l.end + 1.3;
+  });
+  const tw = (li, wi = 0) => LINEAS[li].palabras[wi].start;
+  const DURACION = Math.round((datos.duration + 1.4) * 10) / 10;
+
+  const corte = (li) => tw(li) - 0.1;
+  const ESCENAS = [
+    { id: "basta", start: 0, end: corte(1) },
+    { id: "equipo", start: corte(1), end: corte(2) },
+    { id: "contexto", start: corte(2), end: corte(4) },
+    { id: "ejemplo", start: corte(4), end: corte(5) },
+    { id: "formato", start: corte(5), end: corte(7) },
+    { id: "cierre", start: corte(7), end: DURACION },
+  ];
+  const CORTES = ESCENAS.slice(1).map((e) => e.start);
+
+  const EVENTOS = [
+    { t: 0.05, sfx: "stamp", gain: 0.85 },
+    { t: tw(0, 4), sfx: "stamp", gain: 0.8 },
+    { t: tw(0, 7), sfx: "pop", gain: 0.7 },
+    ...CORTES.map((c) => ({ t: c - 0.04, sfx: "shutter", gain: 0.6 })),
+    { t: tw(1, 0), sfx: "stamp", gain: 0.75 },
+    { t: tw(1, 4), sfx: "stamp", gain: 0.8 },
+    { t: tw(1, 6), sfx: "pop", gain: 0.7 },
+    { t: tw(2, 0), sfx: "sub_drop", gain: 0.7 },
+    { t: tw(2, 2), sfx: "stamp", gain: 0.8 },
+    { t: tw(3, 0), sfx: "stamp", gain: 0.75 },
+    { t: tw(3, 3), sfx: "stamp", gain: 0.75 },
+    { t: tw(4, 0), sfx: "sub_drop", gain: 0.7 },
+    { t: tw(4, 1), sfx: "stamp", gain: 0.8 },
+    { t: tw(5, 0), sfx: "sub_drop", gain: 0.7 },
+    { t: tw(5, 1), sfx: "stamp", gain: 0.8 },
+    { t: tw(6, 0), sfx: "click", gain: 0.8 },
+    { t: tw(6, 1), sfx: "click", gain: 0.8 },
+    { t: tw(6, 3), sfx: "click", gain: 0.8 },
+    { t: tw(7, 0), sfx: "stamp", gain: 0.85 },
+    { t: tw(7, 2), sfx: "sub_drop", gain: 0.85 },
+    { t: tw(7, 3), sfx: "chime", gain: 0.6 },
+  ];
+
+  const st = new ExplainerStage({
+    id: "ia-short-vertical",
+    title: "Háblale bien a la IA: contexto, ejemplo y formato",
+    fps: 30,
+    duration: DURACION,
+    bg: "#BEF264",
+    chapters: ESCENAS.map((e) => ({ start: e.start, end: e.end, title: e.id })),
+    captions: LINEAS.map((l) => ({ start: l.start, end: l.hasta, text: l.texto })),
+    events: EVENTOS,
+  });
+  st.meta.bgm = "finance_drive";
+  st.meta.lang = "es";
+  st.meta.guion = LINEAS_TEXTO.join(" ");
+  st.meta.voz = datos.voice;
+
+  // ---------------------------------------------------------------------------
+  // 2. Paleta de golpes y utilidades
+  // ---------------------------------------------------------------------------
+  const g = st.ctx;
+  const C = { lima: "#BEF264", negro: "#09090B", cobalto: "#2563EB", coral: "#FB7185", blanco: "#FFFFFF" };
+  const IMPACTO = 'Inter, "SF Pro Display", -apple-system, "Helvetica Neue", Arial, sans-serif';
+  const MONO = 'ui-monospace, "SF Mono", Menlo, monospace';
+
+  // Golpe con resorte: 0 antes de t0, sube con rebote corto
+  const golpe = (t, t0, rigidez = 520, amort = 22) => (t < t0 ? 0 : spring(t - t0, { stiffness: rigidez, damping: amort }));
+
+  function layout() {
+    const { W, H, isPortrait: P, safe } = st;
+    return P
+      ? { P, W, H, safe, hx: W / 2, hy: H * 0.5, hw: safe.w - 84, size: 118, px: W / 2, py: H * 0.255, num: 300 }
+      : { P, W, H, safe, hx: W * 0.38, hy: H * 0.45, hw: W * 0.5, size: 124, px: W * 0.8, py: H * 0.45, num: 320 };
+  }
+
+  function fondo(color) {
+    g.fillStyle = color;
+    g.fillRect(0, 0, st.W, st.H);
+  }
+
+  // Texto de impacto que cae desde arriba con rebote
+  function impacto(texto, x, y, size, t, t0, { color = C.negro, maxW = 900, alpha = 1, caida = 90, role = "title" } = {}) {
+    const k = golpe(t, t0);
+    if (k <= 0) return;
+    const a = alpha * clamp((t - t0) / 0.05);
+    st.drawText(texto, x, y - (1 - k) * caida, {
+      size: size * (0.9 + 0.1 * k), weight: 900, family: IMPACTO, color, align: "center", baseline: "middle",
+      letterSpacing: -3, maxWidth: maxW, alpha: a, role,
+    });
+  }
+
+  // Bloque girado detrás de una palabra
+  function bloque(x, y, w, h, color, t, t0, giro = -0.04, sombra = C.negro) {
+    const k = golpe(t, t0, 600, 24);
+    if (k <= 0) return;
+    g.save();
+    g.translate(x, y);
+    g.rotate(giro * k);
+    g.scale(k, 1);
+    g.fillStyle = sombra;
+    g.fillRect(-w / 2 + 10, -h / 2 + 12, w, h);
+    g.fillStyle = color;
+    g.fillRect(-w / 2, -h / 2, w, h);
+    g.restore();
+  }
+
+  // Número de paso gigante (01 / 02 / 03)
+  function numero(texto, t, t0, L, color, contorno) {
+    const k = golpe(t, t0, 380, 18);
+    if (k <= 0) return;
+    const s = L.num * (1.25 - 0.25 * k);
+    if (contorno) {
+      g.save();
+      g.globalAlpha = clamp((t - t0) / 0.05);
+      g.font = `900 ${s}px ${IMPACTO}`;
+      g.textAlign = "center"; g.textBaseline = "middle";
+      g.lineWidth = 10; g.strokeStyle = contorno;
+      g.strokeText(texto, L.px + 12, L.py + 14);
+      g.restore();
+    }
+    st.drawText(texto, L.px, L.py, {
+      size: s, weight: 900, family: IMPACTO, color, align: "center", baseline: "middle",
+      letterSpacing: -8, alpha: clamp((t - t0) / 0.05), role: "numero",
+    });
+  }
+
+  // Esquinas de ritmo y contador tipo terminal
+  function marco(t, tinta, etiqueta) {
+    const { safe } = st;
+    const largo = 64, m = 10;
+    g.save();
+    g.strokeStyle = tinta; g.lineWidth = 10; g.lineCap = "square";
+    const pulso = 6 * Math.max(0, Math.sin(t * Math.PI * 2 * 2.2));
+    const esq = [
+      [safe.x + m - pulso, safe.y + m - pulso, 1, 1],
+      [safe.right - m + pulso, safe.y + m - pulso, -1, 1],
+      [safe.x + m - pulso, safe.bottom - m + pulso, 1, -1],
+      [safe.right - m + pulso, safe.bottom - m + pulso, -1, -1],
+    ];
+    for (const [x, y, sx, sy] of esq) {
+      g.beginPath();
+      g.moveTo(x, y + sy * largo); g.lineTo(x, y); g.lineTo(x + sx * largo, y);
+      g.stroke();
+    }
+    g.restore();
+    st.drawText(etiqueta, safe.x + 40, safe.y + 52, {
+      size: 28, weight: 800, family: MONO, color: tinta, align: "left", baseline: "middle", alpha: 0.9, role: "etiqueta",
+    });
+  }
+
+  // Ecualizador de golpes (decorativo, determinista)
+  function ecualizador(t, color, y) {
+    const { safe } = st;
+    const n = 22, ancho = safe.w - 80, paso = ancho / n;
+    g.save();
+    g.fillStyle = color;
+    for (let i = 0; i < n; i++) {
+      const h = 14 + 46 * Math.abs(Math.sin(t * 7.3 + i * 1.7) * Math.cos(t * 3.1 + i * 0.6));
+      g.fillRect(safe.x + 40 + i * paso, y - h, paso * 0.62, h);
+    }
+    g.restore();
+  }
+
+  // Estallido de rayos girando
+  function rayos(t, x, y, r, color, alpha) {
+    g.save();
+    g.translate(x, y);
+    g.rotate(t * 0.35);
+    g.globalAlpha = alpha;
+    g.fillStyle = color;
+    const n = 28;
+    for (let i = 0; i < n; i += 2) {
+      const a0 = (i / n) * TAU, a1 = ((i + 1) / n) * TAU;
+      g.beginPath();
+      g.moveTo(0, 0);
+      g.lineTo(Math.cos(a0) * r, Math.sin(a0) * r);
+      g.lineTo(Math.cos(a1) * r, Math.sin(a1) * r);
+      g.closePath();
+      g.fill();
+    }
+    g.restore();
+  }
+
+  function anchoTexto(texto, size) {
+    g.save();
+    g.font = `900 ${size}px ${IMPACTO}`;
+    const w = g.measureText(texto).width;
+    g.restore();
+    return w;
+  }
+
+  // Dos líneas de impacto; la segunda va sobre un bloque girado
+  function dosLineas(L, t, a, b, ta, tb, { tintaA, tintaB, bloqueColor, giro = -0.035, sombra = C.negro }) {
+    const size = L.size;
+    const y1 = L.hy - size * 0.7, y2 = L.hy + size * 0.72;
+    const wB = Math.min(L.hw, anchoTexto(b, size) * 0.98) + 70;
+    if (bloqueColor) bloque(L.hx, y2, wB, size * 1.18, bloqueColor, t, tb - 0.04, giro, sombra);
+    impacto(a, L.hx, y1, size, t, ta, { color: tintaA, maxW: L.hw });
+    impacto(b, L.hx, y2, size, t, tb, { color: tintaB, maxW: L.hw - 40 });
+  }
+
+  // ---------------------------------------------------------------------------
+  // 3. Escenas (golpes de color a pantalla completa)
+  // ---------------------------------------------------------------------------
+  function basta(t) {
+    const L = layout();
+    const invertido = t >= tw(0, 7);
+    fondo(invertido ? C.blanco : C.lima);
+    marco(t, C.negro, "PROMPT · 00");
+    // la flecha con "A LA IA" como sello
+    dosLineas(L, t, "DEJA DE PEDIR", "COSAS VAGAS.", tw(0, 0) - 0.05, tw(0, 4), {
+      tintaA: C.negro, tintaB: C.blanco, bloqueColor: invertido ? C.cobalto : C.negro, giro: -0.04,
+      sombra: invertido ? C.negro : C.cobalto,
+    });
+    // sello "A LA IA" en la zona de apoyo
+    const k = golpe(t, tw(0, 6), 520, 16);
+    if (k > 0) {
+      g.save();
+      g.translate(L.px, L.P ? L.py + 40 : L.py);
+      g.rotate(0.08 * k);
+      g.scale(1.6 - 0.6 * k, 1.6 - 0.6 * k);
+      g.fillStyle = C.coral;
+      g.beginPath(); g.roundRect(-190, -78, 380, 156, 18); g.fill();
+      g.lineWidth = 8; g.strokeStyle = C.negro; g.stroke();
+      g.restore();
+      st.drawText("A LA IA", L.px, L.P ? L.py + 40 : L.py, {
+        size: 82 * (1.6 - 0.6 * k), weight: 900, family: IMPACTO, color: C.negro, align: "center", baseline: "middle",
+        letterSpacing: -2, alpha: clamp((t - tw(0, 6)) / 0.05), role: "sello",
+      });
+    }
+  }
+
+  function equipo(t) {
+    const L = layout();
+    fondo(C.cobalto);
+    marco(t, C.blanco, "PROMPT · 00");
+    ecualizador(t, "rgba(255,255,255,0.22)", L.P ? L.hy + L.size * 2.6 : st.safe.bottom - 130);
+    dosLineas(L, t, "HÁBLALE COMO A", "ALGUIEN NUEVO.", tw(1, 0) - 0.05, tw(1, 4), {
+      tintaA: C.blanco, tintaB: C.negro, bloqueColor: C.lima, giro: 0.03,
+    });
+    // gafete "HOLA, SOY NUEVO"
+    const t0 = tw(1, 6) - 0.1;
+    const k = golpe(t, t0, 300, 14);
+    if (k > 0) {
+      const w = 360, h = 230;
+      const y = L.py + (1 - k) * -260;
+      g.save();
+      g.translate(L.px, y);
+      g.rotate(-0.06 + 0.04 * Math.sin((t - t0) * 3));
+      g.fillStyle = C.negro;
+      g.fillRect(-w / 2 + 12, -h / 2 + 14, w, h);
+      g.fillStyle = C.blanco;
+      g.fillRect(-w / 2, -h / 2, w, h);
+      g.fillStyle = C.coral;
+      g.fillRect(-w / 2, -h / 2, w, 84);
+      g.restore();
+      const a = clamp((t - t0) / 0.06);
+      g.save();
+      g.translate(L.px, y);
+      g.rotate(-0.06 + 0.04 * Math.sin((t - t0) * 3));
+      st.drawText("HOLA, SOY", 0, -h / 2 + 44, { size: 46, weight: 900, family: IMPACTO, color: C.blanco, align: "center", baseline: "middle", alpha: a, role: "gafete" });
+      st.drawText("NUEVO", 0, 40, { size: 92, weight: 900, family: IMPACTO, color: C.negro, align: "center", baseline: "middle", letterSpacing: -3, alpha: a, role: "gafete2" });
+      g.restore();
+    }
+  }
+
+  function contexto(t) {
+    const L = layout();
+    const segunda = t >= tw(3, 0) - 0.05;
+    fondo(segunda ? C.lima : C.coral);
+    marco(t, C.negro, segunda ? "PASO 01 · CONTEXTO" : "PASO 01");
+    numero("01", t, tw(2, 0) - 0.05, L, segunda ? C.negro : C.blanco, segunda ? null : C.negro);
+    if (!segunda) {
+      dosLineas(L, t, "DALE", "CONTEXTO.", tw(2, 1) - 0.05, tw(2, 2), {
+        tintaA: C.negro, tintaB: C.negro, bloqueColor: C.blanco, giro: -0.035,
+      });
+    } else {
+      dosLineas(L, t, "¿QUIÉN ERES?", "¿PARA QUÉ?", tw(3, 0) - 0.05, tw(3, 3), {
+        tintaA: C.negro, tintaB: C.lima, bloqueColor: C.negro, giro: 0.035, sombra: C.coral,
+      });
+    }
+  }
+
+  function ejemplo(t) {
+    const L = layout();
+    fondo(C.negro);
+    marco(t, C.lima, "PASO 02 · EJEMPLO");
+    rayos(t, L.px, L.py, L.P ? 520 : 560, C.cobalto, 0.35);
+    numero("02", t, tw(4, 0) - 0.05, L, C.lima, null);
+    dosLineas(L, t, "MUÉSTRALE", "UN EJEMPLO.", tw(4, 1) - 0.05, tw(4, 2), {
+      tintaA: C.blanco, tintaB: C.blanco, bloqueColor: C.cobalto, giro: -0.03, sombra: C.lima,
+    });
+    // comillas que caen
+    const k = golpe(t, tw(4, 3), 420, 16);
+    if (k > 0) {
+      const off = Math.min(Math.min(L.hw, anchoTexto("UN EJEMPLO.", L.size)) / 2 + 80, st.safe.w / 2 - 50);
+      g.save();
+      g.globalAlpha = clamp((t - tw(4, 3)) / 0.05);
+      g.fillStyle = C.coral;
+      g.font = `900 ${200 * (1.3 - 0.3 * k)}px ${IMPACTO}`;
+      g.textAlign = "center"; g.textBaseline = "middle";
+      g.fillText("“", L.hx - off, L.hy + L.size * 0.75 - (1 - k) * 80);
+      g.fillText("”", L.hx + off, L.hy + L.size * 0.75 - (1 - k) * 80);
+      g.restore();
+    }
+  }
+
+  function formato(t) {
+    const L = layout();
+    const lista = t >= tw(6, 0) - 0.05;
+    fondo(lista ? C.cobalto : C.blanco);
+    marco(t, lista ? C.blanco : C.negro, "PASO 03 · FORMATO");
+    numero("03", t, tw(5, 0) - 0.05, L, lista ? C.blanco : C.cobalto, lista ? C.negro : null);
+    if (!lista) {
+      dosLineas(L, t, "DILE EL", "FORMATO.", tw(5, 1) - 0.05, tw(5, 3), {
+        tintaA: C.negro, tintaB: C.negro, bloqueColor: C.lima, giro: 0.035,
+      });
+      return;
+    }
+    const items = [
+      { texto: "LISTA", t0: tw(6, 0), color: C.lima, giro: -0.04 },
+      { texto: "TABLA", t0: tw(6, 1), color: C.blanco, giro: 0.035 },
+      { texto: "CORREO", t0: tw(6, 3), color: C.coral, giro: -0.03 },
+    ];
+    const size = L.P ? 104 : 96;
+    const paso = size * 1.42;
+    items.forEach((it, i) => {
+      const y = L.hy + (i - 1) * paso;
+      const w = Math.min(L.hw, anchoTexto(it.texto, size)) + 110;
+      bloque(L.hx, y, w, size * 1.12, it.color, t, it.t0 - 0.04, it.giro);
+      impacto(it.texto, L.hx, y, size, t, it.t0, { color: C.negro, maxW: L.hw, caida: 60 });
+    });
+  }
+
+  function cierre(t) {
+    const L = layout();
+    const k2 = t >= tw(7, 2);
+    fondo(C.negro);
+    rayos(t, L.hx, L.hy, L.P ? 1100 : 1300, k2 ? C.lima : C.cobalto, k2 ? 0.16 : 0.22);
+    marco(t, k2 ? C.coral : C.lima, "LISTO");
+    dosLineas(L, t, "MEJOR PREGUNTA,", "MEJOR RESPUESTA.", tw(7, 0) - 0.05, tw(7, 2), {
+      tintaA: C.blanco, tintaB: C.negro, bloqueColor: C.lima, giro: -0.03, sombra: C.coral,
+    });
+    // borde estroboscópico al final
+    const fin = clamp((t - (tw(7, 3) + 0.4)) / 0.3);
+    if (fin > 0) {
+      g.save();
+      g.strokeStyle = C.coral;
+      g.globalAlpha = fin * (0.6 + 0.4 * Math.max(0, Math.sin(t * 18)));
+      g.lineWidth = 22;
+      g.strokeRect(11, 11, st.W - 22, st.H - 22);
+      g.restore();
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+  // 4. Subtítulos "kinetic pop": palabra por palabra, la actual en lima
+  // ---------------------------------------------------------------------------
+  function subtitulos(t) {
+    const linea = LINEAS.find((l) => t >= l.start - 0.06 && t < l.hasta);
+    if (!linea) return;
+    const { W, H, isPortrait: P, safe } = st;
+    const entra = Easing.easeOutBack(clamp((t - (linea.start - 0.06)) / 0.16));
+    const alfa = Math.min(clamp((t - (linea.start - 0.06)) / 0.1), clamp((linea.hasta - t) / 0.1));
+    let size = P ? 50 : 44;
+    const maxW = safe.w - (P ? 70 : 360);
+    g.save();
+    g.font = `900 ${size}px ${IMPACTO}`;
+    const esp = size * 0.28;
+    let anchos = linea.palabras.map((w) => g.measureText(w.texto).width);
+    let total = anchos.reduce((a, b) => a + b, 0) + esp * (anchos.length - 1);
+    if (total > maxW) {
+      const r = maxW / total; size *= r;
+      anchos = anchos.map((a) => a * r); total = maxW;
+    }
+    const cy = P ? H - 330 : safe.bottom - 44;
+    const dy = 14 * (1 - entra);
+    g.globalAlpha = alfa;
+    g.fillStyle = C.negro;
+    g.fillRect(W / 2 - total / 2 - 30, cy - size / 2 - 16 + dy, total + 60, size + 32);
+    g.restore();
+    let x = W / 2 - total / 2;
+    linea.palabras.forEach((w, i) => {
+      const dicha = t >= w.start;
+      const actual = dicha && (i === linea.palabras.length - 1 || t < linea.palabras[i + 1].start);
+      if (actual) {
+        g.save();
+        g.globalAlpha = alfa;
+        g.fillStyle = C.lima;
+        g.fillRect(x - 8, cy - size / 2 - 6 + dy, anchos[i] + 16, size + 12);
+        g.restore();
+      }
+      st.drawText(w.texto, x, cy + 2 + dy, {
+        size, weight: 900, family: IMPACTO, align: "left", baseline: "middle",
+        color: actual ? C.negro : C.blanco, alpha: alfa * (dicha ? 1 : 0.6), role: "caption",
+      });
+      x += anchos[i] + esp;
+    });
+  }
+
+  const ESCENA_FN = [basta, equipo, contexto, ejemplo, formato, cierre];
+  st.start((t) => {
+    const { index } = resolveScene(t, ESCENAS);
+    g.save();
+    ESCENA_FN[index](t);
+    g.restore();
+    drawCutTransition(st, t, CORTES, "shutter", { window: 0.2, color: C.lima, secondary: C.negro });
+    subtitulos(t);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Un barco necesita capitán y hay tres aspirantes. Nueve tripulantes votan, cada uno con un papel. El azul saca cuatro votos, el rojo tres y el verde dos. Gana el azul. Pero cinco votaron por otro: ganó sin tener la mitad. Eso es la mayoría simple: basta con tener más votos que los demás.

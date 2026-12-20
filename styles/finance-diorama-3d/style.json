@@ -1,0 +1,45 @@
+{
+  "id": "finance-diorama-3d",
+  "order": 78,
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "titleEn": "Diorama estilizado de historia financiera",
+  "titleZh": "财经历史立体微缩场景与股市叙事",
+  "taglineEn": "Sigue un recibo bancario desde un trato a la luz de la luna hasta el ajuste de cuentas en una sala de consejo en Bombay.",
+  "taglineZh": "从孟买交易大厅到深夜签约，再到董事会质询，追踪一张银行回执。",
+  "demoTitleEn": "Bombay, 1992 · El recibo del banco",
+  "demoTitleZh": "孟买，1992 · 一张银行回执",
+  "palette": [
+    "#19191F",
+    "#1C2335",
+    "#614136",
+    "#AB7954",
+    "#F9F2D9",
+    "#45635D",
+    "#C95356"
+  ],
+  "bestForEn": [
+    "Historia de la bolsa de valores",
+    "Investigaciones bancarias",
+    "Biografías financieras"
+  ],
+  "bestForZh": [
+    "股市历史",
+    "银行调查",
+    "财经人物传记"
+  ],
+  "tech": [
+    "Multiplane cel animation",
+    "Three.js perspective projection",
+    "Engraved securities",
+    "Practical lighting"
+  ],
+  "duration": 24,
+  "fps": 30,
+  "bgm": "editorial_pulse",
+  "supports": [
+    "16:9",
+    "9:16"
+  ]
+}

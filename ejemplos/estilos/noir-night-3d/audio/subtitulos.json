@@ -1,0 +1,616 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.352,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.138,
+      "text": "Encuentro ficticio Un lago en la sierra",
+      "words": [
+        {
+          "text": "Encuentro",
+          "start": 0.1,
+          "end": 0.612
+        },
+        {
+          "text": "ficticio",
+          "start": 0.625,
+          "end": 1.225
+        },
+        {
+          "text": "Un",
+          "start": 2.087,
+          "end": 2.262
+        },
+        {
+          "text": "lago",
+          "start": 2.275,
+          "end": 2.512
+        },
+        {
+          "text": "en",
+          "start": 2.525,
+          "end": 2.587
+        },
+        {
+          "text": "la",
+          "start": 2.6,
+          "end": 2.675
+        },
+        {
+          "text": "sierra",
+          "start": 2.688,
+          "end": 3.138
+        }
+      ]
+    },
+    {
+      "start": 3.4,
+      "end": 6.05,
+      "text": "pasadas las dos de la mañana Un",
+      "words": [
+        {
+          "text": "pasadas",
+          "start": 3.4,
+          "end": 3.925
+        },
+        {
+          "text": "las",
+          "start": 3.938,
+          "end": 4.112
+        },
+        {
+          "text": "dos",
+          "start": 4.125,
+          "end": 4.312
+        },
+        {
+          "text": "de",
+          "start": 4.325,
+          "end": 4.4
+        },
+        {
+          "text": "la",
+          "start": 4.412,
+          "end": 4.5
+        },
+        {
+          "text": "mañana",
+          "start": 4.513,
+          "end": 5.038
+        },
+        {
+          "text": "Un",
+          "start": 5.9,
+          "end": 6.05
+        }
+      ]
+    },
+    {
+      "start": 6.062,
+      "end": 8.088,
+      "text": "helicóptero de búsqueda barre el agua con",
+      "words": [
+        {
+          "text": "helicóptero",
+          "start": 6.062,
+          "end": 6.662
+        },
+        {
+          "text": "de",
+          "start": 6.675,
+          "end": 6.763
+        },
+        {
+          "text": "búsqueda",
+          "start": 6.775,
+          "end": 7.225
+        },
+        {
+          "text": "barre",
+          "start": 7.237,
+          "end": 7.513
+        },
+        {
+          "text": "el",
+          "start": 7.525,
+          "end": 7.65
+        },
+        {
+          "text": "agua",
+          "start": 7.662,
+          "end": 7.9
+        },
+        {
+          "text": "con",
+          "start": 7.912,
+          "end": 8.088
+        }
+      ]
+    },
+    {
+      "start": 8.1,
+      "end": 11.525,
+      "text": "su reflector Desde la orilla un testigo",
+      "words": [
+        {
+          "text": "su",
+          "start": 8.1,
+          "end": 8.237
+        },
+        {
+          "text": "reflector",
+          "start": 8.25,
+          "end": 8.9
+        },
+        {
+          "text": "Desde",
+          "start": 9.762,
+          "end": 10.112
+        },
+        {
+          "text": "la",
+          "start": 10.125,
+          "end": 10.225
+        },
+        {
+          "text": "orilla",
+          "start": 10.238,
+          "end": 10.613
+        },
+        {
+          "text": "un",
+          "start": 10.963,
+          "end": 11.062
+        },
+        {
+          "text": "testigo",
+          "start": 11.075,
+          "end": 11.525
+        }
+      ]
+    },
+    {
+      "start": 11.537,
+      "end": 13.287,
+      "text": "ve que la neblina se vuelve ámbar",
+      "words": [
+        {
+          "text": "ve",
+          "start": 11.537,
+          "end": 11.688
+        },
+        {
+          "text": "que",
+          "start": 11.7,
+          "end": 11.837
+        },
+        {
+          "text": "la",
+          "start": 11.85,
+          "end": 11.938
+        },
+        {
+          "text": "neblina",
+          "start": 11.95,
+          "end": 12.375
+        },
+        {
+          "text": "se",
+          "start": 12.387,
+          "end": 12.525
+        },
+        {
+          "text": "vuelve",
+          "start": 12.537,
+          "end": 12.838
+        },
+        {
+          "text": "ámbar",
+          "start": 12.85,
+          "end": 13.287
+        }
+      ]
+    },
+    {
+      "start": 14.15,
+      "end": 17.387,
+      "text": "Arriba en silencio flota una segunda luz",
+      "words": [
+        {
+          "text": "Arriba",
+          "start": 14.15,
+          "end": 14.713
+        },
+        {
+          "text": "en",
+          "start": 14.912,
+          "end": 15.062
+        },
+        {
+          "text": "silencio",
+          "start": 15.075,
+          "end": 15.662
+        },
+        {
+          "text": "flota",
+          "start": 15.925,
+          "end": 16.262
+        },
+        {
+          "text": "una",
+          "start": 16.275,
+          "end": 16.475
+        },
+        {
+          "text": "segunda",
+          "start": 16.488,
+          "end": 16.925
+        },
+        {
+          "text": "luz",
+          "start": 16.938,
+          "end": 17.387
+        }
+      ]
+    },
+    {
+      "start": 18.25,
+      "end": 20.638,
+      "text": "Cuando el helicóptero vuelve su reflector se",
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 18.25,
+          "end": 18.538
+        },
+        {
+          "text": "el",
+          "start": 18.55,
+          "end": 18.637
+        },
+        {
+          "text": "helicóptero",
+          "start": 18.65,
+          "end": 19.212
+        },
+        {
+          "text": "vuelve",
+          "start": 19.225,
+          "end": 19.6
+        },
+        {
+          "text": "su",
+          "start": 19.863,
+          "end": 19.988
+        },
+        {
+          "text": "reflector",
+          "start": 20.0,
+          "end": 20.525
+        },
+        {
+          "text": "se",
+          "start": 20.538,
+          "end": 20.638
+        }
+      ]
+    },
+    {
+      "start": 20.65,
+      "end": 22.475,
+      "text": "apaga y el lago queda oscuro",
+      "words": [
+        {
+          "text": "apaga",
+          "start": 20.65,
+          "end": 21.075
+        },
+        {
+          "text": "y",
+          "start": 21.087,
+          "end": 21.262
+        },
+        {
+          "text": "el",
+          "start": 21.275,
+          "end": 21.375
+        },
+        {
+          "text": "lago",
+          "start": 21.387,
+          "end": 21.675
+        },
+        {
+          "text": "queda",
+          "start": 21.688,
+          "end": 21.975
+        },
+        {
+          "text": "oscuro",
+          "start": 21.988,
+          "end": 22.475
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Encuentro",
+      "start": 0.1,
+      "end": 0.612
+    },
+    {
+      "text": "ficticio",
+      "start": 0.625,
+      "end": 1.225
+    },
+    {
+      "text": "Un",
+      "start": 2.087,
+      "end": 2.262
+    },
+    {
+      "text": "lago",
+      "start": 2.275,
+      "end": 2.512
+    },
+    {
+      "text": "en",
+      "start": 2.525,
+      "end": 2.587
+    },
+    {
+      "text": "la",
+      "start": 2.6,
+      "end": 2.675
+    },
+    {
+      "text": "sierra",
+      "start": 2.688,
+      "end": 3.138
+    },
+    {
+      "text": "pasadas",
+      "start": 3.4,
+      "end": 3.925
+    },
+    {
+      "text": "las",
+      "start": 3.938,
+      "end": 4.112
+    },
+    {
+      "text": "dos",
+      "start": 4.125,
+      "end": 4.312
+    },
+    {
+      "text": "de",
+      "start": 4.325,
+      "end": 4.4
+    },
+    {
+      "text": "la",
+      "start": 4.412,
+      "end": 4.5
+    },
+    {
+      "text": "mañana",
+      "start": 4.513,
+      "end": 5.038
+    },
+    {
+      "text": "Un",
+      "start": 5.9,
+      "end": 6.05
+    },
+    {
+      "text": "helicóptero",
+      "start": 6.062,
+      "end": 6.662
+    },
+    {
+      "text": "de",
+      "start": 6.675,
+      "end": 6.763
+    },
+    {
+      "text": "búsqueda",
+      "start": 6.775,
+      "end": 7.225
+    },
+    {
+      "text": "barre",
+      "start": 7.237,
+      "end": 7.513
+    },
+    {
+      "text": "el",
+      "start": 7.525,
+      "end": 7.65
+    },
+    {
+      "text": "agua",
+      "start": 7.662,
+      "end": 7.9
+    },
+    {
+      "text": "con",
+      "start": 7.912,
+      "end": 8.088
+    },
+    {
+      "text": "su",
+      "start": 8.1,
+      "end": 8.237
+    },
+    {
+      "text": "reflector",
+      "start": 8.25,
+      "end": 8.9
+    },
+    {
+      "text": "Desde",
+      "start": 9.762,
+      "end": 10.112
+    },
+    {
+      "text": "la",
+      "start": 10.125,
+      "end": 10.225
+    },
+    {
+      "text": "orilla",
+      "start": 10.238,
+      "end": 10.613
+    },
+    {
+      "text": "un",
+      "start": 10.963,
+      "end": 11.062
+    },
+    {
+      "text": "testigo",
+      "start": 11.075,
+      "end": 11.525
+    },
+    {
+      "text": "ve",
+      "start": 11.537,
+      "end": 11.688
+    },
+    {
+      "text": "que",
+      "start": 11.7,
+      "end": 11.837
+    },
+    {
+      "text": "la",
+      "start": 11.85,
+      "end": 11.938
+    },
+    {
+      "text": "neblina",
+      "start": 11.95,
+      "end": 12.375
+    },
+    {
+      "text": "se",
+      "start": 12.387,
+      "end": 12.525
+    },
+    {
+      "text": "vuelve",
+      "start": 12.537,
+      "end": 12.838
+    },
+    {
+      "text": "ámbar",
+      "start": 12.85,
+      "end": 13.287
+    },
+    {
+      "text": "Arriba",
+      "start": 14.15,
+      "end": 14.713
+    },
+    {
+      "text": "en",
+      "start": 14.912,
+      "end": 15.062
+    },
+    {
+      "text": "silencio",
+      "start": 15.075,
+      "end": 15.662
+    },
+    {
+      "text": "flota",
+      "start": 15.925,
+      "end": 16.262
+    },
+    {
+      "text": "una",
+      "start": 16.275,
+      "end": 16.475
+    },
+    {
+      "text": "segunda",
+      "start": 16.488,
+      "end": 16.925
+    },
+    {
+      "text": "luz",
+      "start": 16.938,
+      "end": 17.387
+    },
+    {
+      "text": "Cuando",
+      "start": 18.25,
+      "end": 18.538
+    },
+    {
+      "text": "el",
+      "start": 18.55,
+      "end": 18.637
+    },
+    {
+      "text": "helicóptero",
+      "start": 18.65,
+      "end": 19.212
+    },
+    {
+      "text": "vuelve",
+      "start": 19.225,
+      "end": 19.6
+    },
+    {
+      "text": "su",
+      "start": 19.863,
+      "end": 19.988
+    },
+    {
+      "text": "reflector",
+      "start": 20.0,
+      "end": 20.525
+    },
+    {
+      "text": "se",
+      "start": 20.538,
+      "end": 20.638
+    },
+    {
+      "text": "apaga",
+      "start": 20.65,
+      "end": 21.075
+    },
+    {
+      "text": "y",
+      "start": 21.087,
+      "end": 21.262
+    },
+    {
+      "text": "el",
+      "start": 21.275,
+      "end": 21.375
+    },
+    {
+      "text": "lago",
+      "start": 21.387,
+      "end": 21.675
+    },
+    {
+      "text": "queda",
+      "start": 21.688,
+      "end": 21.975
+    },
+    {
+      "text": "oscuro",
+      "start": 21.988,
+      "end": 22.475
+    }
+  ]
+}

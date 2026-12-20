@@ -1,0 +1,596 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.568,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.375,
+      "text": "Qué tuvo que ver Haití con la",
+      "words": [
+        {
+          "text": "Qué",
+          "start": 0.1,
+          "end": 0.238
+        },
+        {
+          "text": "tuvo",
+          "start": 0.25,
+          "end": 0.512
+        },
+        {
+          "text": "que",
+          "start": 0.525,
+          "end": 0.638
+        },
+        {
+          "text": "ver",
+          "start": 0.65,
+          "end": 0.825
+        },
+        {
+          "text": "Haití",
+          "start": 0.838,
+          "end": 1.113
+        },
+        {
+          "text": "con",
+          "start": 1.125,
+          "end": 1.288
+        },
+        {
+          "text": "la",
+          "start": 1.3,
+          "end": 1.375
+        }
+      ]
+    },
+    {
+      "start": 1.387,
+      "end": 4.638,
+      "text": "venta de Luisiana Estados Unidos quería un",
+      "words": [
+        {
+          "text": "venta",
+          "start": 1.387,
+          "end": 1.688
+        },
+        {
+          "text": "de",
+          "start": 1.7,
+          "end": 1.812
+        },
+        {
+          "text": "Luisiana",
+          "start": 1.825,
+          "end": 2.388
+        },
+        {
+          "text": "Estados",
+          "start": 3.263,
+          "end": 3.763
+        },
+        {
+          "text": "Unidos",
+          "start": 3.775,
+          "end": 4.175
+        },
+        {
+          "text": "quería",
+          "start": 4.188,
+          "end": 4.513
+        },
+        {
+          "text": "un",
+          "start": 4.525,
+          "end": 4.638
+        }
+      ]
+    },
+    {
+      "start": 4.65,
+      "end": 7.85,
+      "text": "puerto Nueva Orleans Pero en Haití los",
+      "words": [
+        {
+          "text": "puerto",
+          "start": 4.65,
+          "end": 5.062
+        },
+        {
+          "text": "Nueva",
+          "start": 5.3,
+          "end": 5.55
+        },
+        {
+          "text": "Orleans",
+          "start": 5.562,
+          "end": 6.2
+        },
+        {
+          "text": "Pero",
+          "start": 7.062,
+          "end": 7.263
+        },
+        {
+          "text": "en",
+          "start": 7.275,
+          "end": 7.363
+        },
+        {
+          "text": "Haití",
+          "start": 7.375,
+          "end": 7.65
+        },
+        {
+          "text": "los",
+          "start": 7.662,
+          "end": 7.85
+        }
+      ]
+    },
+    {
+      "start": 7.862,
+      "end": 10.963,
+      "text": "esclavizados rompieron sus cadenas y Francia perdía",
+      "words": [
+        {
+          "text": "esclavizados",
+          "start": 7.862,
+          "end": 8.6
+        },
+        {
+          "text": "rompieron",
+          "start": 8.613,
+          "end": 9.062
+        },
+        {
+          "text": "sus",
+          "start": 9.075,
+          "end": 9.262
+        },
+        {
+          "text": "cadenas",
+          "start": 9.275,
+          "end": 9.8
+        },
+        {
+          "text": "y",
+          "start": 10.037,
+          "end": 10.112
+        },
+        {
+          "text": "Francia",
+          "start": 10.125,
+          "end": 10.537
+        },
+        {
+          "text": "perdía",
+          "start": 10.55,
+          "end": 10.963
+        }
+      ]
+    },
+    {
+      "start": 10.975,
+      "end": 14.113,
+      "text": "su colonia Ante una guerra con Inglaterra",
+      "words": [
+        {
+          "text": "su",
+          "start": 10.975,
+          "end": 11.125
+        },
+        {
+          "text": "colonia",
+          "start": 11.137,
+          "end": 11.675
+        },
+        {
+          "text": "Ante",
+          "start": 12.537,
+          "end": 12.838
+        },
+        {
+          "text": "una",
+          "start": 12.85,
+          "end": 13.037
+        },
+        {
+          "text": "guerra",
+          "start": 13.05,
+          "end": 13.325
+        },
+        {
+          "text": "con",
+          "start": 13.338,
+          "end": 13.488
+        },
+        {
+          "text": "Inglaterra",
+          "start": 13.5,
+          "end": 14.113
+        }
+      ]
+    },
+    {
+      "start": 14.438,
+      "end": 17.362,
+      "text": "Napoleón necesitaba dinero así que ofreció todo",
+      "words": [
+        {
+          "text": "Napoleón",
+          "start": 14.438,
+          "end": 14.85
+        },
+        {
+          "text": "necesitaba",
+          "start": 14.863,
+          "end": 15.475
+        },
+        {
+          "text": "dinero",
+          "start": 15.488,
+          "end": 15.938
+        },
+        {
+          "text": "así",
+          "start": 16.212,
+          "end": 16.512
+        },
+        {
+          "text": "que",
+          "start": 16.525,
+          "end": 16.637
+        },
+        {
+          "text": "ofreció",
+          "start": 16.65,
+          "end": 17.075
+        },
+        {
+          "text": "todo",
+          "start": 17.087,
+          "end": 17.362
+        }
+      ]
+    },
+    {
+      "start": 17.375,
+      "end": 21.15,
+      "text": "el territorio En 1803 lo compraron por",
+      "words": [
+        {
+          "text": "el",
+          "start": 17.375,
+          "end": 17.45
+        },
+        {
+          "text": "territorio",
+          "start": 17.462,
+          "end": 18.125
+        },
+        {
+          "text": "En",
+          "start": 18.988,
+          "end": 19.163
+        },
+        {
+          "text": "1803",
+          "start": 19.175,
+          "end": 20.312
+        },
+        {
+          "text": "lo",
+          "start": 20.325,
+          "end": 20.412
+        },
+        {
+          "text": "compraron",
+          "start": 20.425,
+          "end": 20.938
+        },
+        {
+          "text": "por",
+          "start": 20.95,
+          "end": 21.15
+        }
+      ]
+    },
+    {
+      "start": 21.163,
+      "end": 22.7,
+      "text": "quince millones de dólares",
+      "words": [
+        {
+          "text": "quince",
+          "start": 21.163,
+          "end": 21.5
+        },
+        {
+          "text": "millones",
+          "start": 21.512,
+          "end": 21.975
+        },
+        {
+          "text": "de",
+          "start": 21.988,
+          "end": 22.05
+        },
+        {
+          "text": "dólares",
+          "start": 22.062,
+          "end": 22.7
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Qué",
+      "start": 0.1,
+      "end": 0.238
+    },
+    {
+      "text": "tuvo",
+      "start": 0.25,
+      "end": 0.512
+    },
+    {
+      "text": "que",
+      "start": 0.525,
+      "end": 0.638
+    },
+    {
+      "text": "ver",
+      "start": 0.65,
+      "end": 0.825
+    },
+    {
+      "text": "Haití",
+      "start": 0.838,
+      "end": 1.113
+    },
+    {
+      "text": "con",
+      "start": 1.125,
+      "end": 1.288
+    },
+    {
+      "text": "la",
+      "start": 1.3,
+      "end": 1.375
+    },
+    {
+      "text": "venta",
+      "start": 1.387,
+      "end": 1.688
+    },
+    {
+      "text": "de",
+      "start": 1.7,
+      "end": 1.812
+    },
+    {
+      "text": "Luisiana",
+      "start": 1.825,
+      "end": 2.388
+    },
+    {
+      "text": "Estados",
+      "start": 3.263,
+      "end": 3.763
+    },
+    {
+      "text": "Unidos",
+      "start": 3.775,
+      "end": 4.175
+    },
+    {
+      "text": "quería",
+      "start": 4.188,
+      "end": 4.513
+    },
+    {
+      "text": "un",
+      "start": 4.525,
+      "end": 4.638
+    },
+    {
+      "text": "puerto",
+      "start": 4.65,
+      "end": 5.062
+    },
+    {
+      "text": "Nueva",
+      "start": 5.3,
+      "end": 5.55
+    },
+    {
+      "text": "Orleans",
+      "start": 5.562,
+      "end": 6.2
+    },
+    {
+      "text": "Pero",
+      "start": 7.062,
+      "end": 7.263
+    },
+    {
+      "text": "en",
+      "start": 7.275,
+      "end": 7.363
+    },
+    {
+      "text": "Haití",
+      "start": 7.375,
+      "end": 7.65
+    },
+    {
+      "text": "los",
+      "start": 7.662,
+      "end": 7.85
+    },
+    {
+      "text": "esclavizados",
+      "start": 7.862,
+      "end": 8.6
+    },
+    {
+      "text": "rompieron",
+      "start": 8.613,
+      "end": 9.062
+    },
+    {
+      "text": "sus",
+      "start": 9.075,
+      "end": 9.262
+    },
+    {
+      "text": "cadenas",
+      "start": 9.275,
+      "end": 9.8
+    },
+    {
+      "text": "y",
+      "start": 10.037,
+      "end": 10.112
+    },
+    {
+      "text": "Francia",
+      "start": 10.125,
+      "end": 10.537
+    },
+    {
+      "text": "perdía",
+      "start": 10.55,
+      "end": 10.963
+    },
+    {
+      "text": "su",
+      "start": 10.975,
+      "end": 11.125
+    },
+    {
+      "text": "colonia",
+      "start": 11.137,
+      "end": 11.675
+    },
+    {
+      "text": "Ante",
+      "start": 12.537,
+      "end": 12.838
+    },
+    {
+      "text": "una",
+      "start": 12.85,
+      "end": 13.037
+    },
+    {
+      "text": "guerra",
+      "start": 13.05,
+      "end": 13.325
+    },
+    {
+      "text": "con",
+      "start": 13.338,
+      "end": 13.488
+    },
+    {
+      "text": "Inglaterra",
+      "start": 13.5,
+      "end": 14.113
+    },
+    {
+      "text": "Napoleón",
+      "start": 14.438,
+      "end": 14.85
+    },
+    {
+      "text": "necesitaba",
+      "start": 14.863,
+      "end": 15.475
+    },
+    {
+      "text": "dinero",
+      "start": 15.488,
+      "end": 15.938
+    },
+    {
+      "text": "así",
+      "start": 16.212,
+      "end": 16.512
+    },
+    {
+      "text": "que",
+      "start": 16.525,
+      "end": 16.637
+    },
+    {
+      "text": "ofreció",
+      "start": 16.65,
+      "end": 17.075
+    },
+    {
+      "text": "todo",
+      "start": 17.087,
+      "end": 17.362
+    },
+    {
+      "text": "el",
+      "start": 17.375,
+      "end": 17.45
+    },
+    {
+      "text": "territorio",
+      "start": 17.462,
+      "end": 18.125
+    },
+    {
+      "text": "En",
+      "start": 18.988,
+      "end": 19.163
+    },
+    {
+      "text": "1803",
+      "start": 19.175,
+      "end": 20.312
+    },
+    {
+      "text": "lo",
+      "start": 20.325,
+      "end": 20.412
+    },
+    {
+      "text": "compraron",
+      "start": 20.425,
+      "end": 20.938
+    },
+    {
+      "text": "por",
+      "start": 20.95,
+      "end": 21.15
+    },
+    {
+      "text": "quince",
+      "start": 21.163,
+      "end": 21.5
+    },
+    {
+      "text": "millones",
+      "start": 21.512,
+      "end": 21.975
+    },
+    {
+      "text": "de",
+      "start": 21.988,
+      "end": 22.05
+    },
+    {
+      "text": "dólares",
+      "start": 22.062,
+      "end": 22.7
+    }
+  ]
+}

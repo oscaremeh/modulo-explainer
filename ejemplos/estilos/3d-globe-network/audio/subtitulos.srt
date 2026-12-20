@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,650
+Casi todo internet entre continentes viaja bajo
+
+2
+00:00:02,663 --> 00:00:05,450
+el mar. Entre Nueva York y Londres
+
+3
+00:00:05,737 --> 00:00:09,662
+varios cables cruzan el Atlántico Adentro hilos
+
+4
+00:00:09,675 --> 00:00:12,550
+de vidrio guían pulsos de luz Si
+
+5
+00:00:12,562 --> 00:00:14,650
+la luz se debilita un repetidor la
+
+6
+00:00:14,662 --> 00:00:18,600
+amplifica Los satélites ayudan pero mueven menos
+
+7
+00:00:18,613 --> 00:00:21,713
+datos En la costa todo sigue por
+
+8
+00:00:21,725 --> 00:00:22,637
+redes en tierra

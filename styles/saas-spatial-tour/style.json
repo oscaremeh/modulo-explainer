@@ -1,0 +1,42 @@
+{
+  "id": "saas-spatial-tour",
+  "station": "01-product-launch",
+  "stationTitleEn": "Productos y apps",
+  "stationTitleZh": "产品揭幕与独立开发",
+  "order": 2,
+  "titleEn": "Recorrido espacial de vidrio",
+  "titleZh": "空间毛玻璃界面导览",
+  "taglineEn": "Espacio de trabajo de vidrio esmerilado inclinado en perspectiva, con coreografía de cursor animada, modal Command-K y métricas en vivo.",
+  "taglineZh": "三维透视悬浮工作台，融合光标交互动效、快捷命令面板与实时增长图表。",
+  "palette": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#2563EB",
+    "#93C5FD",
+    "#14161C"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Recorridos de productos SaaS B2B y espacios de trabajo con IA",
+    "Lanzamientos de funciones de herramientas y nubes para desarrolladores",
+    "Videos de flujos interactivos ⌘K y crecimiento de MRR en vivo"
+  ],
+  "bestForZh": [
+    "B2B SaaS 与 AI 协同工作台首发大片",
+    "高质感开发者工具功能导览",
+    "⌘K 快捷流与核心营收增长演示"
+  ],
+  "demoTitleEn": "Película de lanzamiento SaaS espacial en 3D, con acabado premium",
+  "demoTitleZh": "纯代码打造高质感 3D 空间毛玻璃产品导览",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Refractive optical glass",
+    "Anodized aperture frames",
+    "Z-axis exploded assembly",
+    "Three.js daylight shadows"
+  ]
+}

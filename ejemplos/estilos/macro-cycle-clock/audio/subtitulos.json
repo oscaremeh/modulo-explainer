@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.208,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.462,
+      "text": "Imagina la economía como engranes Si el",
+      "words": [
+        {
+          "text": "Imagina",
+          "start": 0.1,
+          "end": 0.662
+        },
+        {
+          "text": "la",
+          "start": 0.675,
+          "end": 0.788
+        },
+        {
+          "text": "economía",
+          "start": 0.8,
+          "end": 1.325
+        },
+        {
+          "text": "como",
+          "start": 1.337,
+          "end": 1.575
+        },
+        {
+          "text": "engranes",
+          "start": 1.587,
+          "end": 2.237
+        },
+        {
+          "text": "Si",
+          "start": 3.1,
+          "end": 3.35
+        },
+        {
+          "text": "el",
+          "start": 3.362,
+          "end": 3.462
+        }
+      ]
+    },
+    {
+      "start": 3.475,
+      "end": 5.95,
+      "text": "banco central baja la tasa los préstamos",
+      "words": [
+        {
+          "text": "banco",
+          "start": 3.475,
+          "end": 3.763
+        },
+        {
+          "text": "central",
+          "start": 3.775,
+          "end": 4.225
+        },
+        {
+          "text": "baja",
+          "start": 4.237,
+          "end": 4.487
+        },
+        {
+          "text": "la",
+          "start": 4.5,
+          "end": 4.612
+        },
+        {
+          "text": "tasa",
+          "start": 4.625,
+          "end": 4.987
+        },
+        {
+          "text": "los",
+          "start": 5.312,
+          "end": 5.463
+        },
+        {
+          "text": "préstamos",
+          "start": 5.475,
+          "end": 5.95
+        }
+      ]
+    },
+    {
+      "start": 5.963,
+      "end": 9.263,
+      "text": "se abaratan Familias y empresas piden más",
+      "words": [
+        {
+          "text": "se",
+          "start": 5.963,
+          "end": 6.038
+        },
+        {
+          "text": "abaratan",
+          "start": 6.05,
+          "end": 6.625
+        },
+        {
+          "text": "Familias",
+          "start": 7.5,
+          "end": 8.113
+        },
+        {
+          "text": "y",
+          "start": 8.125,
+          "end": 8.162
+        },
+        {
+          "text": "empresas",
+          "start": 8.175,
+          "end": 8.688
+        },
+        {
+          "text": "piden",
+          "start": 8.7,
+          "end": 9.037
+        },
+        {
+          "text": "más",
+          "start": 9.05,
+          "end": 9.263
+        }
+      ]
+    },
+    {
+      "start": 9.275,
+      "end": 12.4,
+      "text": "créditos y gastan más Si la demanda",
+      "words": [
+        {
+          "text": "créditos",
+          "start": 9.275,
+          "end": 9.838
+        },
+        {
+          "text": "y",
+          "start": 9.85,
+          "end": 9.912
+        },
+        {
+          "text": "gastan",
+          "start": 9.925,
+          "end": 10.338
+        },
+        {
+          "text": "más",
+          "start": 10.35,
+          "end": 10.775
+        },
+        {
+          "text": "Si",
+          "start": 11.637,
+          "end": 11.887
+        },
+        {
+          "text": "la",
+          "start": 11.9,
+          "end": 12.0
+        },
+        {
+          "text": "demanda",
+          "start": 12.012,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "start": 12.412,
+      "end": 14.988,
+      "text": "supera a la producción suben los precios",
+      "words": [
+        {
+          "text": "supera",
+          "start": 12.412,
+          "end": 12.838
+        },
+        {
+          "text": "a",
+          "start": 12.85,
+          "end": 12.875
+        },
+        {
+          "text": "la",
+          "start": 12.887,
+          "end": 12.987
+        },
+        {
+          "text": "producción",
+          "start": 13.0,
+          "end": 13.625
+        },
+        {
+          "text": "suben",
+          "start": 13.9,
+          "end": 14.238
+        },
+        {
+          "text": "los",
+          "start": 14.25,
+          "end": 14.425
+        },
+        {
+          "text": "precios",
+          "start": 14.438,
+          "end": 14.988
+        }
+      ]
+    },
+    {
+      "start": 15.85,
+      "end": 17.863,
+      "text": "Entonces el banco sube la tasa para",
+      "words": [
+        {
+          "text": "Entonces",
+          "start": 15.85,
+          "end": 16.438
+        },
+        {
+          "text": "el",
+          "start": 16.45,
+          "end": 16.537
+        },
+        {
+          "text": "banco",
+          "start": 16.55,
+          "end": 16.863
+        },
+        {
+          "text": "sube",
+          "start": 16.875,
+          "end": 17.163
+        },
+        {
+          "text": "la",
+          "start": 17.175,
+          "end": 17.288
+        },
+        {
+          "text": "tasa",
+          "start": 17.3,
+          "end": 17.625
+        },
+        {
+          "text": "para",
+          "start": 17.637,
+          "end": 17.863
+        }
+      ]
+    },
+    {
+      "start": 17.875,
+      "end": 21.125,
+      "text": "frenar la inflación El crédito se encarece",
+      "words": [
+        {
+          "text": "frenar",
+          "start": 17.875,
+          "end": 18.262
+        },
+        {
+          "text": "la",
+          "start": 18.275,
+          "end": 18.35
+        },
+        {
+          "text": "inflación",
+          "start": 18.363,
+          "end": 18.963
+        },
+        {
+          "text": "El",
+          "start": 19.825,
+          "end": 20.025
+        },
+        {
+          "text": "crédito",
+          "start": 20.038,
+          "end": 20.475
+        },
+        {
+          "text": "se",
+          "start": 20.488,
+          "end": 20.6
+        },
+        {
+          "text": "encarece",
+          "start": 20.613,
+          "end": 21.125
+        }
+      ]
+    },
+    {
+      "start": 21.137,
+      "end": 22.325,
+      "text": "y el gasto se enfría",
+      "words": [
+        {
+          "text": "y",
+          "start": 21.137,
+          "end": 21.262
+        },
+        {
+          "text": "el",
+          "start": 21.275,
+          "end": 21.375
+        },
+        {
+          "text": "gasto",
+          "start": 21.387,
+          "end": 21.725
+        },
+        {
+          "text": "se",
+          "start": 21.738,
+          "end": 21.85
+        },
+        {
+          "text": "enfría",
+          "start": 21.863,
+          "end": 22.325
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Imagina",
+      "start": 0.1,
+      "end": 0.662
+    },
+    {
+      "text": "la",
+      "start": 0.675,
+      "end": 0.788
+    },
+    {
+      "text": "economía",
+      "start": 0.8,
+      "end": 1.325
+    },
+    {
+      "text": "como",
+      "start": 1.337,
+      "end": 1.575
+    },
+    {
+      "text": "engranes",
+      "start": 1.587,
+      "end": 2.237
+    },
+    {
+      "text": "Si",
+      "start": 3.1,
+      "end": 3.35
+    },
+    {
+      "text": "el",
+      "start": 3.362,
+      "end": 3.462
+    },
+    {
+      "text": "banco",
+      "start": 3.475,
+      "end": 3.763
+    },
+    {
+      "text": "central",
+      "start": 3.775,
+      "end": 4.225
+    },
+    {
+      "text": "baja",
+      "start": 4.237,
+      "end": 4.487
+    },
+    {
+      "text": "la",
+      "start": 4.5,
+      "end": 4.612
+    },
+    {
+      "text": "tasa",
+      "start": 4.625,
+      "end": 4.987
+    },
+    {
+      "text": "los",
+      "start": 5.312,
+      "end": 5.463
+    },
+    {
+      "text": "préstamos",
+      "start": 5.475,
+      "end": 5.95
+    },
+    {
+      "text": "se",
+      "start": 5.963,
+      "end": 6.038
+    },
+    {
+      "text": "abaratan",
+      "start": 6.05,
+      "end": 6.625
+    },
+    {
+      "text": "Familias",
+      "start": 7.5,
+      "end": 8.113
+    },
+    {
+      "text": "y",
+      "start": 8.125,
+      "end": 8.162
+    },
+    {
+      "text": "empresas",
+      "start": 8.175,
+      "end": 8.688
+    },
+    {
+      "text": "piden",
+      "start": 8.7,
+      "end": 9.037
+    },
+    {
+      "text": "más",
+      "start": 9.05,
+      "end": 9.263
+    },
+    {
+      "text": "créditos",
+      "start": 9.275,
+      "end": 9.838
+    },
+    {
+      "text": "y",
+      "start": 9.85,
+      "end": 9.912
+    },
+    {
+      "text": "gastan",
+      "start": 9.925,
+      "end": 10.338
+    },
+    {
+      "text": "más",
+      "start": 10.35,
+      "end": 10.775
+    },
+    {
+      "text": "Si",
+      "start": 11.637,
+      "end": 11.887
+    },
+    {
+      "text": "la",
+      "start": 11.9,
+      "end": 12.0
+    },
+    {
+      "text": "demanda",
+      "start": 12.012,
+      "end": 12.4
+    },
+    {
+      "text": "supera",
+      "start": 12.412,
+      "end": 12.838
+    },
+    {
+      "text": "a",
+      "start": 12.85,
+      "end": 12.875
+    },
+    {
+      "text": "la",
+      "start": 12.887,
+      "end": 12.987
+    },
+    {
+      "text": "producción",
+      "start": 13.0,
+      "end": 13.625
+    },
+    {
+      "text": "suben",
+      "start": 13.9,
+      "end": 14.238
+    },
+    {
+      "text": "los",
+      "start": 14.25,
+      "end": 14.425
+    },
+    {
+      "text": "precios",
+      "start": 14.438,
+      "end": 14.988
+    },
+    {
+      "text": "Entonces",
+      "start": 15.85,
+      "end": 16.438
+    },
+    {
+      "text": "el",
+      "start": 16.45,
+      "end": 16.537
+    },
+    {
+      "text": "banco",
+      "start": 16.55,
+      "end": 16.863
+    },
+    {
+      "text": "sube",
+      "start": 16.875,
+      "end": 17.163
+    },
+    {
+      "text": "la",
+      "start": 17.175,
+      "end": 17.288
+    },
+    {
+      "text": "tasa",
+      "start": 17.3,
+      "end": 17.625
+    },
+    {
+      "text": "para",
+      "start": 17.637,
+      "end": 17.863
+    },
+    {
+      "text": "frenar",
+      "start": 17.875,
+      "end": 18.262
+    },
+    {
+      "text": "la",
+      "start": 18.275,
+      "end": 18.35
+    },
+    {
+      "text": "inflación",
+      "start": 18.363,
+      "end": 18.963
+    },
+    {
+      "text": "El",
+      "start": 19.825,
+      "end": 20.025
+    },
+    {
+      "text": "crédito",
+      "start": 20.038,
+      "end": 20.475
+    },
+    {
+      "text": "se",
+      "start": 20.488,
+      "end": 20.6
+    },
+    {
+      "text": "encarece",
+      "start": 20.613,
+      "end": 21.125
+    },
+    {
+      "text": "y",
+      "start": 21.137,
+      "end": 21.262
+    },
+    {
+      "text": "el",
+      "start": 21.275,
+      "end": 21.375
+    },
+    {
+      "text": "gasto",
+      "start": 21.387,
+      "end": 21.725
+    },
+    {
+      "text": "se",
+      "start": 21.738,
+      "end": 21.85
+    },
+    {
+      "text": "enfría",
+      "start": 21.863,
+      "end": 22.325
+    }
+  ]
+}

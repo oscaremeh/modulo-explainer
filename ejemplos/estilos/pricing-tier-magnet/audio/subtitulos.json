@@ -1,0 +1,576 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.768,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.05,
+      "text": "Cuando una app te muestra tres planes",
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 0.1,
+          "end": 0.387
+        },
+        {
+          "text": "una",
+          "start": 0.4,
+          "end": 0.65
+        },
+        {
+          "text": "app",
+          "start": 0.662,
+          "end": 0.825
+        },
+        {
+          "text": "te",
+          "start": 0.838,
+          "end": 0.925
+        },
+        {
+          "text": "muestra",
+          "start": 0.938,
+          "end": 1.325
+        },
+        {
+          "text": "tres",
+          "start": 1.337,
+          "end": 1.587
+        },
+        {
+          "text": "planes",
+          "start": 1.6,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "start": 2.288,
+      "end": 5.225,
+      "text": "casi nunca eliges en el vacío El",
+      "words": [
+        {
+          "text": "casi",
+          "start": 2.288,
+          "end": 2.587
+        },
+        {
+          "text": "nunca",
+          "start": 2.6,
+          "end": 2.975
+        },
+        {
+          "text": "eliges",
+          "start": 2.987,
+          "end": 3.438
+        },
+        {
+          "text": "en",
+          "start": 3.45,
+          "end": 3.538
+        },
+        {
+          "text": "el",
+          "start": 3.55,
+          "end": 3.65
+        },
+        {
+          "text": "vacío",
+          "start": 3.663,
+          "end": 4.15
+        },
+        {
+          "text": "El",
+          "start": 5.013,
+          "end": 5.225
+        }
+      ]
+    },
+    {
+      "start": 5.237,
+      "end": 6.975,
+      "text": "plan más grande y caro está ahí",
+      "words": [
+        {
+          "text": "plan",
+          "start": 5.237,
+          "end": 5.5
+        },
+        {
+          "text": "más",
+          "start": 5.513,
+          "end": 5.763
+        },
+        {
+          "text": "grande",
+          "start": 5.775,
+          "end": 6.113
+        },
+        {
+          "text": "y",
+          "start": 6.125,
+          "end": 6.213
+        },
+        {
+          "text": "caro",
+          "start": 6.225,
+          "end": 6.487
+        },
+        {
+          "text": "está",
+          "start": 6.5,
+          "end": 6.75
+        },
+        {
+          "text": "ahí",
+          "start": 6.763,
+          "end": 6.975
+        }
+      ]
+    },
+    {
+      "start": 6.987,
+      "end": 9.05,
+      "text": "para comparar a su lado el de",
+      "words": [
+        {
+          "text": "para",
+          "start": 6.987,
+          "end": 7.2
+        },
+        {
+          "text": "comparar",
+          "start": 7.213,
+          "end": 7.713
+        },
+        {
+          "text": "a",
+          "start": 7.95,
+          "end": 8.0
+        },
+        {
+          "text": "su",
+          "start": 8.012,
+          "end": 8.162
+        },
+        {
+          "text": "lado",
+          "start": 8.175,
+          "end": 8.5
+        },
+        {
+          "text": "el",
+          "start": 8.775,
+          "end": 8.938
+        },
+        {
+          "text": "de",
+          "start": 8.95,
+          "end": 9.05
+        }
+      ]
+    },
+    {
+      "start": 9.062,
+      "end": 12.012,
+      "text": "en medio parece razonable Por eso las",
+      "words": [
+        {
+          "text": "en",
+          "start": 9.062,
+          "end": 9.175
+        },
+        {
+          "text": "medio",
+          "start": 9.188,
+          "end": 9.525
+        },
+        {
+          "text": "parece",
+          "start": 9.537,
+          "end": 9.925
+        },
+        {
+          "text": "razonable",
+          "start": 9.938,
+          "end": 10.588
+        },
+        {
+          "text": "Por",
+          "start": 11.463,
+          "end": 11.625
+        },
+        {
+          "text": "eso",
+          "start": 11.637,
+          "end": 11.837
+        },
+        {
+          "text": "las",
+          "start": 11.85,
+          "end": 12.012
+        }
+      ]
+    },
+    {
+      "start": 12.025,
+      "end": 14.25,
+      "text": "elecciones ruedan hacia el plan Pro una",
+      "words": [
+        {
+          "text": "elecciones",
+          "start": 12.025,
+          "end": 12.6
+        },
+        {
+          "text": "ruedan",
+          "start": 12.613,
+          "end": 12.925
+        },
+        {
+          "text": "hacia",
+          "start": 12.938,
+          "end": 13.162
+        },
+        {
+          "text": "el",
+          "start": 13.175,
+          "end": 13.275
+        },
+        {
+          "text": "plan",
+          "start": 13.287,
+          "end": 13.525
+        },
+        {
+          "text": "Pro",
+          "start": 13.537,
+          "end": 13.812
+        },
+        {
+          "text": "una",
+          "start": 14.05,
+          "end": 14.25
+        }
+      ]
+    },
+    {
+      "start": 14.262,
+      "end": 17.062,
+      "text": "tras otra Muchas tablas de precios se",
+      "words": [
+        {
+          "text": "tras",
+          "start": 14.262,
+          "end": 14.5
+        },
+        {
+          "text": "otra",
+          "start": 14.512,
+          "end": 14.875
+        },
+        {
+          "text": "Muchas",
+          "start": 15.738,
+          "end": 16.137
+        },
+        {
+          "text": "tablas",
+          "start": 16.15,
+          "end": 16.475
+        },
+        {
+          "text": "de",
+          "start": 16.488,
+          "end": 16.575
+        },
+        {
+          "text": "precios",
+          "start": 16.587,
+          "end": 16.962
+        },
+        {
+          "text": "se",
+          "start": 16.975,
+          "end": 17.062
+        }
+      ]
+    },
+    {
+      "start": 17.075,
+      "end": 17.9,
+      "text": "diseñan así",
+      "words": [
+        {
+          "text": "diseñan",
+          "start": 17.075,
+          "end": 17.562
+        },
+        {
+          "text": "así",
+          "start": 17.575,
+          "end": 17.9
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuando",
+      "start": 0.1,
+      "end": 0.387
+    },
+    {
+      "text": "una",
+      "start": 0.4,
+      "end": 0.65
+    },
+    {
+      "text": "app",
+      "start": 0.662,
+      "end": 0.825
+    },
+    {
+      "text": "te",
+      "start": 0.838,
+      "end": 0.925
+    },
+    {
+      "text": "muestra",
+      "start": 0.938,
+      "end": 1.325
+    },
+    {
+      "text": "tres",
+      "start": 1.337,
+      "end": 1.587
+    },
+    {
+      "text": "planes",
+      "start": 1.6,
+      "end": 2.05
+    },
+    {
+      "text": "casi",
+      "start": 2.288,
+      "end": 2.587
+    },
+    {
+      "text": "nunca",
+      "start": 2.6,
+      "end": 2.975
+    },
+    {
+      "text": "eliges",
+      "start": 2.987,
+      "end": 3.438
+    },
+    {
+      "text": "en",
+      "start": 3.45,
+      "end": 3.538
+    },
+    {
+      "text": "el",
+      "start": 3.55,
+      "end": 3.65
+    },
+    {
+      "text": "vacío",
+      "start": 3.663,
+      "end": 4.15
+    },
+    {
+      "text": "El",
+      "start": 5.013,
+      "end": 5.225
+    },
+    {
+      "text": "plan",
+      "start": 5.237,
+      "end": 5.5
+    },
+    {
+      "text": "más",
+      "start": 5.513,
+      "end": 5.763
+    },
+    {
+      "text": "grande",
+      "start": 5.775,
+      "end": 6.113
+    },
+    {
+      "text": "y",
+      "start": 6.125,
+      "end": 6.213
+    },
+    {
+      "text": "caro",
+      "start": 6.225,
+      "end": 6.487
+    },
+    {
+      "text": "está",
+      "start": 6.5,
+      "end": 6.75
+    },
+    {
+      "text": "ahí",
+      "start": 6.763,
+      "end": 6.975
+    },
+    {
+      "text": "para",
+      "start": 6.987,
+      "end": 7.2
+    },
+    {
+      "text": "comparar",
+      "start": 7.213,
+      "end": 7.713
+    },
+    {
+      "text": "a",
+      "start": 7.95,
+      "end": 8.0
+    },
+    {
+      "text": "su",
+      "start": 8.012,
+      "end": 8.162
+    },
+    {
+      "text": "lado",
+      "start": 8.175,
+      "end": 8.5
+    },
+    {
+      "text": "el",
+      "start": 8.775,
+      "end": 8.938
+    },
+    {
+      "text": "de",
+      "start": 8.95,
+      "end": 9.05
+    },
+    {
+      "text": "en",
+      "start": 9.062,
+      "end": 9.175
+    },
+    {
+      "text": "medio",
+      "start": 9.188,
+      "end": 9.525
+    },
+    {
+      "text": "parece",
+      "start": 9.537,
+      "end": 9.925
+    },
+    {
+      "text": "razonable",
+      "start": 9.938,
+      "end": 10.588
+    },
+    {
+      "text": "Por",
+      "start": 11.463,
+      "end": 11.625
+    },
+    {
+      "text": "eso",
+      "start": 11.637,
+      "end": 11.837
+    },
+    {
+      "text": "las",
+      "start": 11.85,
+      "end": 12.012
+    },
+    {
+      "text": "elecciones",
+      "start": 12.025,
+      "end": 12.6
+    },
+    {
+      "text": "ruedan",
+      "start": 12.613,
+      "end": 12.925
+    },
+    {
+      "text": "hacia",
+      "start": 12.938,
+      "end": 13.162
+    },
+    {
+      "text": "el",
+      "start": 13.175,
+      "end": 13.275
+    },
+    {
+      "text": "plan",
+      "start": 13.287,
+      "end": 13.525
+    },
+    {
+      "text": "Pro",
+      "start": 13.537,
+      "end": 13.812
+    },
+    {
+      "text": "una",
+      "start": 14.05,
+      "end": 14.25
+    },
+    {
+      "text": "tras",
+      "start": 14.262,
+      "end": 14.5
+    },
+    {
+      "text": "otra",
+      "start": 14.512,
+      "end": 14.875
+    },
+    {
+      "text": "Muchas",
+      "start": 15.738,
+      "end": 16.137
+    },
+    {
+      "text": "tablas",
+      "start": 16.15,
+      "end": 16.475
+    },
+    {
+      "text": "de",
+      "start": 16.488,
+      "end": 16.575
+    },
+    {
+      "text": "precios",
+      "start": 16.587,
+      "end": 16.962
+    },
+    {
+      "text": "se",
+      "start": 16.975,
+      "end": 17.062
+    },
+    {
+      "text": "diseñan",
+      "start": 17.075,
+      "end": 17.562
+    },
+    {
+      "text": "así",
+      "start": 17.575,
+      "end": 17.9
+    }
+  ]
+}

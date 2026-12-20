@@ -1,0 +1,23 @@
+1
+00:00:00,100 --> 00:00:03,188
+Claridad Una lente no le agrega nada
+
+2
+00:00:03,200 --> 00:00:06,075
+a la luz solo la ordena Menos
+
+3
+00:00:06,088 --> 00:00:08,525
+marco al girar de canto el vidrio
+
+4
+00:00:08,537 --> 00:00:12,100
+casi desaparece De cerca dobla la luz
+
+5
+00:00:12,113 --> 00:00:13,787
+y deforma la imagen de la esfera
+
+6
+00:00:13,800 --> 00:00:17,325
+roja Sin adornos queda solo la idea

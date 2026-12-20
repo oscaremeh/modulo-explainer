@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.464,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.725,
+      "text": "Así se infla una burbuja en la",
+      "words": [
+        {
+          "text": "Así",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "se",
+          "start": 0.412,
+          "end": 0.55
+        },
+        {
+          "text": "infla",
+          "start": 0.562,
+          "end": 0.887
+        },
+        {
+          "text": "una",
+          "start": 0.9,
+          "end": 1.062
+        },
+        {
+          "text": "burbuja",
+          "start": 1.075,
+          "end": 1.55
+        },
+        {
+          "text": "en",
+          "start": 1.562,
+          "end": 1.637
+        },
+        {
+          "text": "la",
+          "start": 1.65,
+          "end": 1.725
+        }
+      ]
+    },
+    {
+      "start": 1.738,
+      "end": 5.188,
+      "text": "bolsa de valores Los precios suben todos",
+      "words": [
+        {
+          "text": "bolsa",
+          "start": 1.738,
+          "end": 2.062
+        },
+        {
+          "text": "de",
+          "start": 2.075,
+          "end": 2.175
+        },
+        {
+          "text": "valores",
+          "start": 2.188,
+          "end": 2.775
+        },
+        {
+          "text": "Los",
+          "start": 3.638,
+          "end": 3.863
+        },
+        {
+          "text": "precios",
+          "start": 3.875,
+          "end": 4.2
+        },
+        {
+          "text": "suben",
+          "start": 4.213,
+          "end": 4.562
+        },
+        {
+          "text": "todos",
+          "start": 4.862,
+          "end": 5.188
+        }
+      ]
+    },
+    {
+      "start": 5.2,
+      "end": 7.312,
+      "text": "quieren entrar y muchos compran con dinero",
+      "words": [
+        {
+          "text": "quieren",
+          "start": 5.2,
+          "end": 5.5
+        },
+        {
+          "text": "entrar",
+          "start": 5.513,
+          "end": 5.888
+        },
+        {
+          "text": "y",
+          "start": 5.9,
+          "end": 5.95
+        },
+        {
+          "text": "muchos",
+          "start": 5.963,
+          "end": 6.35
+        },
+        {
+          "text": "compran",
+          "start": 6.362,
+          "end": 6.737
+        },
+        {
+          "text": "con",
+          "start": 6.75,
+          "end": 6.925
+        },
+        {
+          "text": "dinero",
+          "start": 6.938,
+          "end": 7.312
+        }
+      ]
+    },
+    {
+      "start": 7.325,
+      "end": 11.512,
+      "text": "prestado De noche en oficinas cerradas algunos",
+      "words": [
+        {
+          "text": "prestado",
+          "start": 7.325,
+          "end": 7.9
+        },
+        {
+          "text": "De",
+          "start": 8.762,
+          "end": 8.9
+        },
+        {
+          "text": "noche",
+          "start": 8.912,
+          "end": 9.3
+        },
+        {
+          "text": "en",
+          "start": 9.562,
+          "end": 9.7
+        },
+        {
+          "text": "oficinas",
+          "start": 9.713,
+          "end": 10.213
+        },
+        {
+          "text": "cerradas",
+          "start": 10.225,
+          "end": 10.775
+        },
+        {
+          "text": "algunos",
+          "start": 11.037,
+          "end": 11.512
+        }
+      ]
+    },
+    {
+      "start": 11.525,
+      "end": 13.975,
+      "text": "mueven fondos con recibos que nadie revisa",
+      "words": [
+        {
+          "text": "mueven",
+          "start": 11.525,
+          "end": 11.85
+        },
+        {
+          "text": "fondos",
+          "start": 11.863,
+          "end": 12.25
+        },
+        {
+          "text": "con",
+          "start": 12.262,
+          "end": 12.425
+        },
+        {
+          "text": "recibos",
+          "start": 12.438,
+          "end": 12.925
+        },
+        {
+          "text": "que",
+          "start": 12.938,
+          "end": 13.062
+        },
+        {
+          "text": "nadie",
+          "start": 13.075,
+          "end": 13.438
+        },
+        {
+          "text": "revisa",
+          "start": 13.45,
+          "end": 13.975
+        }
+      ]
+    },
+    {
+      "start": 14.838,
+      "end": 16.987,
+      "text": "Cuando alguien pide ver el respaldo el",
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 14.838,
+          "end": 15.15
+        },
+        {
+          "text": "alguien",
+          "start": 15.162,
+          "end": 15.463
+        },
+        {
+          "text": "pide",
+          "start": 15.475,
+          "end": 15.737
+        },
+        {
+          "text": "ver",
+          "start": 15.75,
+          "end": 15.925
+        },
+        {
+          "text": "el",
+          "start": 15.938,
+          "end": 16.025
+        },
+        {
+          "text": "respaldo",
+          "start": 16.038,
+          "end": 16.575
+        },
+        {
+          "text": "el",
+          "start": 16.837,
+          "end": 16.987
+        }
+      ]
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "recibo no vale nada Se descubre el",
+      "words": [
+        {
+          "text": "recibo",
+          "start": 17.0,
+          "end": 17.425
+        },
+        {
+          "text": "no",
+          "start": 17.438,
+          "end": 17.65
+        },
+        {
+          "text": "vale",
+          "start": 17.663,
+          "end": 17.913
+        },
+        {
+          "text": "nada",
+          "start": 17.925,
+          "end": 18.325
+        },
+        {
+          "text": "Se",
+          "start": 19.188,
+          "end": 19.413
+        },
+        {
+          "text": "descubre",
+          "start": 19.425,
+          "end": 19.887
+        },
+        {
+          "text": "el",
+          "start": 19.9,
+          "end": 20.0
+        }
+      ]
+    },
+    {
+      "start": 20.012,
+      "end": 21.6,
+      "text": "hueco y la burbuja revienta",
+      "words": [
+        {
+          "text": "hueco",
+          "start": 20.012,
+          "end": 20.35
+        },
+        {
+          "text": "y",
+          "start": 20.363,
+          "end": 20.413
+        },
+        {
+          "text": "la",
+          "start": 20.425,
+          "end": 20.525
+        },
+        {
+          "text": "burbuja",
+          "start": 20.538,
+          "end": 21.025
+        },
+        {
+          "text": "revienta",
+          "start": 21.038,
+          "end": 21.6
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Así",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "text": "se",
+      "start": 0.412,
+      "end": 0.55
+    },
+    {
+      "text": "infla",
+      "start": 0.562,
+      "end": 0.887
+    },
+    {
+      "text": "una",
+      "start": 0.9,
+      "end": 1.062
+    },
+    {
+      "text": "burbuja",
+      "start": 1.075,
+      "end": 1.55
+    },
+    {
+      "text": "en",
+      "start": 1.562,
+      "end": 1.637
+    },
+    {
+      "text": "la",
+      "start": 1.65,
+      "end": 1.725
+    },
+    {
+      "text": "bolsa",
+      "start": 1.738,
+      "end": 2.062
+    },
+    {
+      "text": "de",
+      "start": 2.075,
+      "end": 2.175
+    },
+    {
+      "text": "valores",
+      "start": 2.188,
+      "end": 2.775
+    },
+    {
+      "text": "Los",
+      "start": 3.638,
+      "end": 3.863
+    },
+    {
+      "text": "precios",
+      "start": 3.875,
+      "end": 4.2
+    },
+    {
+      "text": "suben",
+      "start": 4.213,
+      "end": 4.562
+    },
+    {
+      "text": "todos",
+      "start": 4.862,
+      "end": 5.188
+    },
+    {
+      "text": "quieren",
+      "start": 5.2,
+      "end": 5.5
+    },
+    {
+      "text": "entrar",
+      "start": 5.513,
+      "end": 5.888
+    },
+    {
+      "text": "y",
+      "start": 5.9,
+      "end": 5.95
+    },
+    {
+      "text": "muchos",
+      "start": 5.963,
+      "end": 6.35
+    },
+    {
+      "text": "compran",
+      "start": 6.362,
+      "end": 6.737
+    },
+    {
+      "text": "con",
+      "start": 6.75,
+      "end": 6.925
+    },
+    {
+      "text": "dinero",
+      "start": 6.938,
+      "end": 7.312
+    },
+    {
+      "text": "prestado",
+      "start": 7.325,
+      "end": 7.9
+    },
+    {
+      "text": "De",
+      "start": 8.762,
+      "end": 8.9
+    },
+    {
+      "text": "noche",
+      "start": 8.912,
+      "end": 9.3
+    },
+    {
+      "text": "en",
+      "start": 9.562,
+      "end": 9.7
+    },
+    {
+      "text": "oficinas",
+      "start": 9.713,
+      "end": 10.213
+    },
+    {
+      "text": "cerradas",
+      "start": 10.225,
+      "end": 10.775
+    },
+    {
+      "text": "algunos",
+      "start": 11.037,
+      "end": 11.512
+    },
+    {
+      "text": "mueven",
+      "start": 11.525,
+      "end": 11.85
+    },
+    {
+      "text": "fondos",
+      "start": 11.863,
+      "end": 12.25
+    },
+    {
+      "text": "con",
+      "start": 12.262,
+      "end": 12.425
+    },
+    {
+      "text": "recibos",
+      "start": 12.438,
+      "end": 12.925
+    },
+    {
+      "text": "que",
+      "start": 12.938,
+      "end": 13.062
+    },
+    {
+      "text": "nadie",
+      "start": 13.075,
+      "end": 13.438
+    },
+    {
+      "text": "revisa",
+      "start": 13.45,
+      "end": 13.975
+    },
+    {
+      "text": "Cuando",
+      "start": 14.838,
+      "end": 15.15
+    },
+    {
+      "text": "alguien",
+      "start": 15.162,
+      "end": 15.463
+    },
+    {
+      "text": "pide",
+      "start": 15.475,
+      "end": 15.737
+    },
+    {
+      "text": "ver",
+      "start": 15.75,
+      "end": 15.925
+    },
+    {
+      "text": "el",
+      "start": 15.938,
+      "end": 16.025
+    },
+    {
+      "text": "respaldo",
+      "start": 16.038,
+      "end": 16.575
+    },
+    {
+      "text": "el",
+      "start": 16.837,
+      "end": 16.987
+    },
+    {
+      "text": "recibo",
+      "start": 17.0,
+      "end": 17.425
+    },
+    {
+      "text": "no",
+      "start": 17.438,
+      "end": 17.65
+    },
+    {
+      "text": "vale",
+      "start": 17.663,
+      "end": 17.913
+    },
+    {
+      "text": "nada",
+      "start": 17.925,
+      "end": 18.325
+    },
+    {
+      "text": "Se",
+      "start": 19.188,
+      "end": 19.413
+    },
+    {
+      "text": "descubre",
+      "start": 19.425,
+      "end": 19.887
+    },
+    {
+      "text": "el",
+      "start": 19.9,
+      "end": 20.0
+    },
+    {
+      "text": "hueco",
+      "start": 20.012,
+      "end": 20.35
+    },
+    {
+      "text": "y",
+      "start": 20.363,
+      "end": 20.413
+    },
+    {
+      "text": "la",
+      "start": 20.425,
+      "end": 20.525
+    },
+    {
+      "text": "burbuja",
+      "start": 20.538,
+      "end": 21.025
+    },
+    {
+      "text": "revienta",
+      "start": 21.038,
+      "end": 21.6
+    }
+  ]
+}

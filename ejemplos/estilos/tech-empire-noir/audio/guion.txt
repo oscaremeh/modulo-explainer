@@ -1,0 +1,1 @@
+Este chip nació para los videojuegos y hoy ayuda a las máquinas a ver. En los años noventa, cada curva de un juego de trenes cambiaba miles de píxeles. La solución: calcular muchos a la vez, en paralelo. Reconocer una paloma en una foto exige millones de cuentas. Hoy, pasillos enteros de estos chips entrenan modelos así.

@@ -1,0 +1,643 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.256,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.95,
+      "text": "Para cruzar la ciudad hay dos puentes",
+      "words": [
+        {
+          "text": "Para",
+          "start": 0.1,
+          "end": 0.312
+        },
+        {
+          "text": "cruzar",
+          "start": 0.325,
+          "end": 0.7
+        },
+        {
+          "text": "la",
+          "start": 0.713,
+          "end": 0.8
+        },
+        {
+          "text": "ciudad",
+          "start": 0.812,
+          "end": 1.188
+        },
+        {
+          "text": "hay",
+          "start": 1.2,
+          "end": 1.325
+        },
+        {
+          "text": "dos",
+          "start": 1.337,
+          "end": 1.575
+        },
+        {
+          "text": "puentes",
+          "start": 1.587,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "start": 1.962,
+      "end": 4.637,
+      "text": "sobre el río Una búsqueda avanza a",
+      "words": [
+        {
+          "text": "sobre",
+          "start": 1.962,
+          "end": 2.2
+        },
+        {
+          "text": "el",
+          "start": 2.212,
+          "end": 2.3
+        },
+        {
+          "text": "río",
+          "start": 2.312,
+          "end": 2.663
+        },
+        {
+          "text": "Una",
+          "start": 3.525,
+          "end": 3.725
+        },
+        {
+          "text": "búsqueda",
+          "start": 3.737,
+          "end": 4.188
+        },
+        {
+          "text": "avanza",
+          "start": 4.2,
+          "end": 4.588
+        },
+        {
+          "text": "a",
+          "start": 4.6,
+          "end": 4.637
+        }
+      ]
+    },
+    {
+      "start": 4.65,
+      "end": 7.75,
+      "text": "ciegas revisa primero los cruces más cercanos",
+      "words": [
+        {
+          "text": "ciegas",
+          "start": 4.65,
+          "end": 5.138
+        },
+        {
+          "text": "revisa",
+          "start": 5.4,
+          "end": 5.825
+        },
+        {
+          "text": "primero",
+          "start": 5.838,
+          "end": 6.238
+        },
+        {
+          "text": "los",
+          "start": 6.25,
+          "end": 6.425
+        },
+        {
+          "text": "cruces",
+          "start": 6.438,
+          "end": 6.875
+        },
+        {
+          "text": "más",
+          "start": 6.888,
+          "end": 7.062
+        },
+        {
+          "text": "cercanos",
+          "start": 7.075,
+          "end": 7.75
+        }
+      ]
+    },
+    {
+      "start": 8.613,
+      "end": 10.875,
+      "text": "La otra suma cuánto falta en línea",
+      "words": [
+        {
+          "text": "La",
+          "start": 8.613,
+          "end": 8.812
+        },
+        {
+          "text": "otra",
+          "start": 8.825,
+          "end": 9.062
+        },
+        {
+          "text": "suma",
+          "start": 9.075,
+          "end": 9.375
+        },
+        {
+          "text": "cuánto",
+          "start": 9.387,
+          "end": 9.7
+        },
+        {
+          "text": "falta",
+          "start": 9.713,
+          "end": 10.162
+        },
+        {
+          "text": "en",
+          "start": 10.375,
+          "end": 10.562
+        },
+        {
+          "text": "línea",
+          "start": 10.575,
+          "end": 10.875
+        }
+      ]
+    },
+    {
+      "start": 10.887,
+      "end": 14.287,
+      "text": "recta hasta la meta Así llega antes",
+      "words": [
+        {
+          "text": "recta",
+          "start": 10.887,
+          "end": 11.287
+        },
+        {
+          "text": "hasta",
+          "start": 11.525,
+          "end": 11.825
+        },
+        {
+          "text": "la",
+          "start": 11.838,
+          "end": 11.925
+        },
+        {
+          "text": "meta",
+          "start": 11.938,
+          "end": 12.338
+        },
+        {
+          "text": "Así",
+          "start": 13.2,
+          "end": 13.537
+        },
+        {
+          "text": "llega",
+          "start": 13.55,
+          "end": 13.875
+        },
+        {
+          "text": "antes",
+          "start": 13.887,
+          "end": 14.287
+        }
+      ]
+    },
+    {
+      "start": 14.525,
+      "end": 16.812,
+      "text": "mientras la primera sigue explorando la otra",
+      "words": [
+        {
+          "text": "mientras",
+          "start": 14.525,
+          "end": 14.925
+        },
+        {
+          "text": "la",
+          "start": 14.938,
+          "end": 15.025
+        },
+        {
+          "text": "primera",
+          "start": 15.037,
+          "end": 15.425
+        },
+        {
+          "text": "sigue",
+          "start": 15.438,
+          "end": 15.75
+        },
+        {
+          "text": "explorando",
+          "start": 15.762,
+          "end": 16.35
+        },
+        {
+          "text": "la",
+          "start": 16.363,
+          "end": 16.512
+        },
+        {
+          "text": "otra",
+          "start": 16.525,
+          "end": 16.812
+        }
+      ]
+    },
+    {
+      "start": 16.825,
+      "end": 19.762,
+      "text": "orilla Las dos hallan la misma ruta",
+      "words": [
+        {
+          "text": "orilla",
+          "start": 16.825,
+          "end": 17.275
+        },
+        {
+          "text": "Las",
+          "start": 18.15,
+          "end": 18.4
+        },
+        {
+          "text": "dos",
+          "start": 18.413,
+          "end": 18.625
+        },
+        {
+          "text": "hallan",
+          "start": 18.637,
+          "end": 18.9
+        },
+        {
+          "text": "la",
+          "start": 18.913,
+          "end": 19.0
+        },
+        {
+          "text": "misma",
+          "start": 19.012,
+          "end": 19.363
+        },
+        {
+          "text": "ruta",
+          "start": 19.375,
+          "end": 19.762
+        }
+      ]
+    },
+    {
+      "start": 20.062,
+      "end": 21.812,
+      "text": "pero una revisó casi la mitad de",
+      "words": [
+        {
+          "text": "pero",
+          "start": 20.062,
+          "end": 20.262
+        },
+        {
+          "text": "una",
+          "start": 20.275,
+          "end": 20.5
+        },
+        {
+          "text": "revisó",
+          "start": 20.512,
+          "end": 20.938
+        },
+        {
+          "text": "casi",
+          "start": 20.95,
+          "end": 21.275
+        },
+        {
+          "text": "la",
+          "start": 21.288,
+          "end": 21.375
+        },
+        {
+          "text": "mitad",
+          "start": 21.387,
+          "end": 21.712
+        },
+        {
+          "text": "de",
+          "start": 21.725,
+          "end": 21.812
+        }
+      ]
+    },
+    {
+      "start": 21.825,
+      "end": 22.375,
+      "text": "cruces",
+      "words": [
+        {
+          "text": "cruces",
+          "start": 21.825,
+          "end": 22.375
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Para",
+      "start": 0.1,
+      "end": 0.312
+    },
+    {
+      "text": "cruzar",
+      "start": 0.325,
+      "end": 0.7
+    },
+    {
+      "text": "la",
+      "start": 0.713,
+      "end": 0.8
+    },
+    {
+      "text": "ciudad",
+      "start": 0.812,
+      "end": 1.188
+    },
+    {
+      "text": "hay",
+      "start": 1.2,
+      "end": 1.325
+    },
+    {
+      "text": "dos",
+      "start": 1.337,
+      "end": 1.575
+    },
+    {
+      "text": "puentes",
+      "start": 1.587,
+      "end": 1.95
+    },
+    {
+      "text": "sobre",
+      "start": 1.962,
+      "end": 2.2
+    },
+    {
+      "text": "el",
+      "start": 2.212,
+      "end": 2.3
+    },
+    {
+      "text": "río",
+      "start": 2.312,
+      "end": 2.663
+    },
+    {
+      "text": "Una",
+      "start": 3.525,
+      "end": 3.725
+    },
+    {
+      "text": "búsqueda",
+      "start": 3.737,
+      "end": 4.188
+    },
+    {
+      "text": "avanza",
+      "start": 4.2,
+      "end": 4.588
+    },
+    {
+      "text": "a",
+      "start": 4.6,
+      "end": 4.637
+    },
+    {
+      "text": "ciegas",
+      "start": 4.65,
+      "end": 5.138
+    },
+    {
+      "text": "revisa",
+      "start": 5.4,
+      "end": 5.825
+    },
+    {
+      "text": "primero",
+      "start": 5.838,
+      "end": 6.238
+    },
+    {
+      "text": "los",
+      "start": 6.25,
+      "end": 6.425
+    },
+    {
+      "text": "cruces",
+      "start": 6.438,
+      "end": 6.875
+    },
+    {
+      "text": "más",
+      "start": 6.888,
+      "end": 7.062
+    },
+    {
+      "text": "cercanos",
+      "start": 7.075,
+      "end": 7.75
+    },
+    {
+      "text": "La",
+      "start": 8.613,
+      "end": 8.812
+    },
+    {
+      "text": "otra",
+      "start": 8.825,
+      "end": 9.062
+    },
+    {
+      "text": "suma",
+      "start": 9.075,
+      "end": 9.375
+    },
+    {
+      "text": "cuánto",
+      "start": 9.387,
+      "end": 9.7
+    },
+    {
+      "text": "falta",
+      "start": 9.713,
+      "end": 10.162
+    },
+    {
+      "text": "en",
+      "start": 10.375,
+      "end": 10.562
+    },
+    {
+      "text": "línea",
+      "start": 10.575,
+      "end": 10.875
+    },
+    {
+      "text": "recta",
+      "start": 10.887,
+      "end": 11.287
+    },
+    {
+      "text": "hasta",
+      "start": 11.525,
+      "end": 11.825
+    },
+    {
+      "text": "la",
+      "start": 11.838,
+      "end": 11.925
+    },
+    {
+      "text": "meta",
+      "start": 11.938,
+      "end": 12.338
+    },
+    {
+      "text": "Así",
+      "start": 13.2,
+      "end": 13.537
+    },
+    {
+      "text": "llega",
+      "start": 13.55,
+      "end": 13.875
+    },
+    {
+      "text": "antes",
+      "start": 13.887,
+      "end": 14.287
+    },
+    {
+      "text": "mientras",
+      "start": 14.525,
+      "end": 14.925
+    },
+    {
+      "text": "la",
+      "start": 14.938,
+      "end": 15.025
+    },
+    {
+      "text": "primera",
+      "start": 15.037,
+      "end": 15.425
+    },
+    {
+      "text": "sigue",
+      "start": 15.438,
+      "end": 15.75
+    },
+    {
+      "text": "explorando",
+      "start": 15.762,
+      "end": 16.35
+    },
+    {
+      "text": "la",
+      "start": 16.363,
+      "end": 16.512
+    },
+    {
+      "text": "otra",
+      "start": 16.525,
+      "end": 16.812
+    },
+    {
+      "text": "orilla",
+      "start": 16.825,
+      "end": 17.275
+    },
+    {
+      "text": "Las",
+      "start": 18.15,
+      "end": 18.4
+    },
+    {
+      "text": "dos",
+      "start": 18.413,
+      "end": 18.625
+    },
+    {
+      "text": "hallan",
+      "start": 18.637,
+      "end": 18.9
+    },
+    {
+      "text": "la",
+      "start": 18.913,
+      "end": 19.0
+    },
+    {
+      "text": "misma",
+      "start": 19.012,
+      "end": 19.363
+    },
+    {
+      "text": "ruta",
+      "start": 19.375,
+      "end": 19.762
+    },
+    {
+      "text": "pero",
+      "start": 20.062,
+      "end": 20.262
+    },
+    {
+      "text": "una",
+      "start": 20.275,
+      "end": 20.5
+    },
+    {
+      "text": "revisó",
+      "start": 20.512,
+      "end": 20.938
+    },
+    {
+      "text": "casi",
+      "start": 20.95,
+      "end": 21.275
+    },
+    {
+      "text": "la",
+      "start": 21.288,
+      "end": 21.375
+    },
+    {
+      "text": "mitad",
+      "start": 21.387,
+      "end": 21.712
+    },
+    {
+      "text": "de",
+      "start": 21.725,
+      "end": 21.812
+    },
+    {
+      "text": "cruces",
+      "start": 21.825,
+      "end": 22.375
+    }
+  ]
+}

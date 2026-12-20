@@ -1,0 +1,42 @@
+{
+  "id": "tool-stack-blueprint",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 38,
+  "titleEn": "Capas del stack tecnológico de un creador solo",
+  "titleZh": "一人团队黄金工具栈蓝图",
+  "taglineEn": "Separa en cuatro placas de vidrio una línea de producción de una sola persona y sigue una idea a través de ella.",
+  "taglineZh": "四层等距玻璃板逐层展开，让一个想法穿过一人工作室的整条生产线。",
+  "palette": [
+    "#0B1832",
+    "#7DE7FF",
+    "#C8FF7A",
+    "#EFF7FC",
+    "#AC9FFF"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Recorridos por el flujo de trabajo de un creador",
+    "Explicaciones de procesos de producción",
+    "Reseñas de herramientas para estudios de una persona"
+  ],
+  "bestForZh": [
+    "创作者工作流展示",
+    "制作流程拆解",
+    "一人工作室工具横评"
+  ],
+  "demoTitleEn": "Anatomía de un estudio de una sola persona",
+  "demoTitleZh": "拆开一人工作室",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Axonometric projection",
+    "Exploded glass assembly",
+    "Layer-local vector masks",
+    "Inter-layer light beams"
+  ]
+}

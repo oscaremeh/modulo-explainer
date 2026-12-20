@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.2,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.113,
+      "text": "Por qué una brigada médica pediría una",
+      "words": [
+        {
+          "text": "Por",
+          "start": 0.1,
+          "end": 0.275
+        },
+        {
+          "text": "qué",
+          "start": 0.287,
+          "end": 0.4
+        },
+        {
+          "text": "una",
+          "start": 0.412,
+          "end": 0.575
+        },
+        {
+          "text": "brigada",
+          "start": 0.588,
+          "end": 0.988
+        },
+        {
+          "text": "médica",
+          "start": 1.0,
+          "end": 1.413
+        },
+        {
+          "text": "pediría",
+          "start": 1.425,
+          "end": 1.9
+        },
+        {
+          "text": "una",
+          "start": 1.913,
+          "end": 2.113
+        }
+      ]
+    },
+    {
+      "start": 2.125,
+      "end": 6.038,
+      "text": "tercera ambulancia En este ejemplo ficticio tiene",
+      "words": [
+        {
+          "text": "tercera",
+          "start": 2.125,
+          "end": 2.538
+        },
+        {
+          "text": "ambulancia",
+          "start": 2.55,
+          "end": 3.188
+        },
+        {
+          "text": "En",
+          "start": 4.05,
+          "end": 4.237
+        },
+        {
+          "text": "este",
+          "start": 4.25,
+          "end": 4.487
+        },
+        {
+          "text": "ejemplo",
+          "start": 4.5,
+          "end": 4.9
+        },
+        {
+          "text": "ficticio",
+          "start": 4.912,
+          "end": 5.475
+        },
+        {
+          "text": "tiene",
+          "start": 5.775,
+          "end": 6.038
+        }
+      ]
+    },
+    {
+      "start": 6.05,
+      "end": 8.738,
+      "text": "tres equipos de cuatro paramédicos pero solo",
+      "words": [
+        {
+          "text": "tres",
+          "start": 6.05,
+          "end": 6.325
+        },
+        {
+          "text": "equipos",
+          "start": 6.338,
+          "end": 6.75
+        },
+        {
+          "text": "de",
+          "start": 6.763,
+          "end": 6.85
+        },
+        {
+          "text": "cuatro",
+          "start": 6.862,
+          "end": 7.188
+        },
+        {
+          "text": "paramédicos",
+          "start": 7.2,
+          "end": 7.963
+        },
+        {
+          "text": "pero",
+          "start": 8.225,
+          "end": 8.425
+        },
+        {
+          "text": "solo",
+          "start": 8.438,
+          "end": 8.738
+        }
+      ]
+    },
+    {
+      "start": 8.75,
+      "end": 11.775,
+      "text": "dos ambulancias El equipo C tiene un",
+      "words": [
+        {
+          "text": "dos",
+          "start": 8.75,
+          "end": 8.988
+        },
+        {
+          "text": "ambulancias",
+          "start": 9.0,
+          "end": 9.787
+        },
+        {
+          "text": "El",
+          "start": 10.65,
+          "end": 10.825
+        },
+        {
+          "text": "equipo",
+          "start": 10.838,
+          "end": 11.188
+        },
+        {
+          "text": "C",
+          "start": 11.2,
+          "end": 11.35
+        },
+        {
+          "text": "tiene",
+          "start": 11.363,
+          "end": 11.613
+        },
+        {
+          "text": "un",
+          "start": 11.625,
+          "end": 11.775
+        }
+      ]
+    },
+    {
+      "start": 11.787,
+      "end": 14.288,
+      "text": "hueco en su tarjeta sin vehículo debe",
+      "words": [
+        {
+          "text": "hueco",
+          "start": 11.787,
+          "end": 12.037
+        },
+        {
+          "text": "en",
+          "start": 12.05,
+          "end": 12.113
+        },
+        {
+          "text": "su",
+          "start": 12.125,
+          "end": 12.25
+        },
+        {
+          "text": "tarjeta",
+          "start": 12.262,
+          "end": 12.775
+        },
+        {
+          "text": "sin",
+          "start": 13.05,
+          "end": 13.238
+        },
+        {
+          "text": "vehículo",
+          "start": 13.25,
+          "end": 13.8
+        },
+        {
+          "text": "debe",
+          "start": 14.113,
+          "end": 14.288
+        }
+      ]
+    },
+    {
+      "start": 14.3,
+      "end": 17.037,
+      "text": "esperar a que otro regrese Con una",
+      "words": [
+        {
+          "text": "esperar",
+          "start": 14.3,
+          "end": 14.738
+        },
+        {
+          "text": "a",
+          "start": 14.75,
+          "end": 14.8
+        },
+        {
+          "text": "que",
+          "start": 14.812,
+          "end": 14.975
+        },
+        {
+          "text": "otro",
+          "start": 14.988,
+          "end": 15.263
+        },
+        {
+          "text": "regrese",
+          "start": 15.275,
+          "end": 15.838
+        },
+        {
+          "text": "Con",
+          "start": 16.7,
+          "end": 16.887
+        },
+        {
+          "text": "una",
+          "start": 16.9,
+          "end": 17.037
+        }
+      ]
+    },
+    {
+      "start": 17.05,
+      "end": 19.375,
+      "text": "ambulancia más cada equipo sale por su",
+      "words": [
+        {
+          "text": "ambulancia",
+          "start": 17.05,
+          "end": 17.588
+        },
+        {
+          "text": "más",
+          "start": 17.6,
+          "end": 17.925
+        },
+        {
+          "text": "cada",
+          "start": 18.175,
+          "end": 18.413
+        },
+        {
+          "text": "equipo",
+          "start": 18.425,
+          "end": 18.775
+        },
+        {
+          "text": "sale",
+          "start": 18.788,
+          "end": 19.088
+        },
+        {
+          "text": "por",
+          "start": 19.1,
+          "end": 19.25
+        },
+        {
+          "text": "su",
+          "start": 19.262,
+          "end": 19.375
+        }
+      ]
+    },
+    {
+      "start": 19.387,
+      "end": 21.325,
+      "text": "cuenta con el mismo personal",
+      "words": [
+        {
+          "text": "cuenta",
+          "start": 19.387,
+          "end": 19.812
+        },
+        {
+          "text": "con",
+          "start": 20.025,
+          "end": 20.2
+        },
+        {
+          "text": "el",
+          "start": 20.212,
+          "end": 20.325
+        },
+        {
+          "text": "mismo",
+          "start": 20.337,
+          "end": 20.712
+        },
+        {
+          "text": "personal",
+          "start": 20.725,
+          "end": 21.325
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Por",
+      "start": 0.1,
+      "end": 0.275
+    },
+    {
+      "text": "qué",
+      "start": 0.287,
+      "end": 0.4
+    },
+    {
+      "text": "una",
+      "start": 0.412,
+      "end": 0.575
+    },
+    {
+      "text": "brigada",
+      "start": 0.588,
+      "end": 0.988
+    },
+    {
+      "text": "médica",
+      "start": 1.0,
+      "end": 1.413
+    },
+    {
+      "text": "pediría",
+      "start": 1.425,
+      "end": 1.9
+    },
+    {
+      "text": "una",
+      "start": 1.913,
+      "end": 2.113
+    },
+    {
+      "text": "tercera",
+      "start": 2.125,
+      "end": 2.538
+    },
+    {
+      "text": "ambulancia",
+      "start": 2.55,
+      "end": 3.188
+    },
+    {
+      "text": "En",
+      "start": 4.05,
+      "end": 4.237
+    },
+    {
+      "text": "este",
+      "start": 4.25,
+      "end": 4.487
+    },
+    {
+      "text": "ejemplo",
+      "start": 4.5,
+      "end": 4.9
+    },
+    {
+      "text": "ficticio",
+      "start": 4.912,
+      "end": 5.475
+    },
+    {
+      "text": "tiene",
+      "start": 5.775,
+      "end": 6.038
+    },
+    {
+      "text": "tres",
+      "start": 6.05,
+      "end": 6.325
+    },
+    {
+      "text": "equipos",
+      "start": 6.338,
+      "end": 6.75
+    },
+    {
+      "text": "de",
+      "start": 6.763,
+      "end": 6.85
+    },
+    {
+      "text": "cuatro",
+      "start": 6.862,
+      "end": 7.188
+    },
+    {
+      "text": "paramédicos",
+      "start": 7.2,
+      "end": 7.963
+    },
+    {
+      "text": "pero",
+      "start": 8.225,
+      "end": 8.425
+    },
+    {
+      "text": "solo",
+      "start": 8.438,
+      "end": 8.738
+    },
+    {
+      "text": "dos",
+      "start": 8.75,
+      "end": 8.988
+    },
+    {
+      "text": "ambulancias",
+      "start": 9.0,
+      "end": 9.787
+    },
+    {
+      "text": "El",
+      "start": 10.65,
+      "end": 10.825
+    },
+    {
+      "text": "equipo",
+      "start": 10.838,
+      "end": 11.188
+    },
+    {
+      "text": "C",
+      "start": 11.2,
+      "end": 11.35
+    },
+    {
+      "text": "tiene",
+      "start": 11.363,
+      "end": 11.613
+    },
+    {
+      "text": "un",
+      "start": 11.625,
+      "end": 11.775
+    },
+    {
+      "text": "hueco",
+      "start": 11.787,
+      "end": 12.037
+    },
+    {
+      "text": "en",
+      "start": 12.05,
+      "end": 12.113
+    },
+    {
+      "text": "su",
+      "start": 12.125,
+      "end": 12.25
+    },
+    {
+      "text": "tarjeta",
+      "start": 12.262,
+      "end": 12.775
+    },
+    {
+      "text": "sin",
+      "start": 13.05,
+      "end": 13.238
+    },
+    {
+      "text": "vehículo",
+      "start": 13.25,
+      "end": 13.8
+    },
+    {
+      "text": "debe",
+      "start": 14.113,
+      "end": 14.288
+    },
+    {
+      "text": "esperar",
+      "start": 14.3,
+      "end": 14.738
+    },
+    {
+      "text": "a",
+      "start": 14.75,
+      "end": 14.8
+    },
+    {
+      "text": "que",
+      "start": 14.812,
+      "end": 14.975
+    },
+    {
+      "text": "otro",
+      "start": 14.988,
+      "end": 15.263
+    },
+    {
+      "text": "regrese",
+      "start": 15.275,
+      "end": 15.838
+    },
+    {
+      "text": "Con",
+      "start": 16.7,
+      "end": 16.887
+    },
+    {
+      "text": "una",
+      "start": 16.9,
+      "end": 17.037
+    },
+    {
+      "text": "ambulancia",
+      "start": 17.05,
+      "end": 17.588
+    },
+    {
+      "text": "más",
+      "start": 17.6,
+      "end": 17.925
+    },
+    {
+      "text": "cada",
+      "start": 18.175,
+      "end": 18.413
+    },
+    {
+      "text": "equipo",
+      "start": 18.425,
+      "end": 18.775
+    },
+    {
+      "text": "sale",
+      "start": 18.788,
+      "end": 19.088
+    },
+    {
+      "text": "por",
+      "start": 19.1,
+      "end": 19.25
+    },
+    {
+      "text": "su",
+      "start": 19.262,
+      "end": 19.375
+    },
+    {
+      "text": "cuenta",
+      "start": 19.387,
+      "end": 19.812
+    },
+    {
+      "text": "con",
+      "start": 20.025,
+      "end": 20.2
+    },
+    {
+      "text": "el",
+      "start": 20.212,
+      "end": 20.325
+    },
+    {
+      "text": "mismo",
+      "start": 20.337,
+      "end": 20.712
+    },
+    {
+      "text": "personal",
+      "start": 20.725,
+      "end": 21.325
+    }
+  ]
+}

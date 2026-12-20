@@ -1,0 +1,673 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.6,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.925,
+      "text": "Un auto amarillo toma la curva muy",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "auto",
+          "start": 0.275,
+          "end": 0.5
+        },
+        {
+          "text": "amarillo",
+          "start": 0.512,
+          "end": 0.912
+        },
+        {
+          "text": "toma",
+          "start": 0.925,
+          "end": 1.2
+        },
+        {
+          "text": "la",
+          "start": 1.212,
+          "end": 1.325
+        },
+        {
+          "text": "curva",
+          "start": 1.337,
+          "end": 1.675
+        },
+        {
+          "text": "muy",
+          "start": 1.688,
+          "end": 1.925
+        }
+      ]
+    },
+    {
+      "start": 1.938,
+      "end": 4.2,
+      "text": "rápido con dos patrullas que lo siguen",
+      "words": [
+        {
+          "text": "rápido",
+          "start": 1.938,
+          "end": 2.413
+        },
+        {
+          "text": "con",
+          "start": 2.663,
+          "end": 2.863
+        },
+        {
+          "text": "dos",
+          "start": 2.875,
+          "end": 3.075
+        },
+        {
+          "text": "patrullas",
+          "start": 3.087,
+          "end": 3.612
+        },
+        {
+          "text": "que",
+          "start": 3.625,
+          "end": 3.737
+        },
+        {
+          "text": "lo",
+          "start": 3.75,
+          "end": 3.837
+        },
+        {
+          "text": "siguen",
+          "start": 3.85,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "start": 4.213,
+      "end": 7.3,
+      "text": "de cerca Al entrar al túnel frena",
+      "words": [
+        {
+          "text": "de",
+          "start": 4.213,
+          "end": 4.3
+        },
+        {
+          "text": "cerca",
+          "start": 4.312,
+          "end": 4.787
+        },
+        {
+          "text": "Al",
+          "start": 5.65,
+          "end": 5.838
+        },
+        {
+          "text": "entrar",
+          "start": 5.85,
+          "end": 6.212
+        },
+        {
+          "text": "al",
+          "start": 6.225,
+          "end": 6.35
+        },
+        {
+          "text": "túnel",
+          "start": 6.362,
+          "end": 6.75
+        },
+        {
+          "text": "frena",
+          "start": 7.0,
+          "end": 7.3
+        }
+      ]
+    },
+    {
+      "start": 7.312,
+      "end": 9.062,
+      "text": "tarde y roza el muro de lado",
+      "words": [
+        {
+          "text": "tarde",
+          "start": 7.312,
+          "end": 7.675
+        },
+        {
+          "text": "y",
+          "start": 7.688,
+          "end": 7.812
+        },
+        {
+          "text": "roza",
+          "start": 7.825,
+          "end": 8.162
+        },
+        {
+          "text": "el",
+          "start": 8.175,
+          "end": 8.263
+        },
+        {
+          "text": "muro",
+          "start": 8.275,
+          "end": 8.562
+        },
+        {
+          "text": "de",
+          "start": 8.575,
+          "end": 8.675
+        },
+        {
+          "text": "lado",
+          "start": 8.688,
+          "end": 9.062
+        }
+      ]
+    },
+    {
+      "start": 9.925,
+      "end": 12.163,
+      "text": "El muro solo empuja hacia afuera como",
+      "words": [
+        {
+          "text": "El",
+          "start": 9.925,
+          "end": 10.1
+        },
+        {
+          "text": "muro",
+          "start": 10.113,
+          "end": 10.35
+        },
+        {
+          "text": "solo",
+          "start": 10.363,
+          "end": 10.625
+        },
+        {
+          "text": "empuja",
+          "start": 10.637,
+          "end": 11.075
+        },
+        {
+          "text": "hacia",
+          "start": 11.088,
+          "end": 11.3
+        },
+        {
+          "text": "afuera",
+          "start": 11.312,
+          "end": 11.7
+        },
+        {
+          "text": "como",
+          "start": 11.925,
+          "end": 12.163
+        }
+      ]
+    },
+    {
+      "start": 12.175,
+      "end": 14.163,
+      "text": "marca la flecha y el auto sigue",
+      "words": [
+        {
+          "text": "marca",
+          "start": 12.175,
+          "end": 12.5
+        },
+        {
+          "text": "la",
+          "start": 12.512,
+          "end": 12.625
+        },
+        {
+          "text": "flecha",
+          "start": 12.637,
+          "end": 13.062
+        },
+        {
+          "text": "y",
+          "start": 13.338,
+          "end": 13.45
+        },
+        {
+          "text": "el",
+          "start": 13.463,
+          "end": 13.588
+        },
+        {
+          "text": "auto",
+          "start": 13.6,
+          "end": 13.85
+        },
+        {
+          "text": "sigue",
+          "start": 13.863,
+          "end": 14.163
+        }
+      ]
+    },
+    {
+      "start": 14.175,
+      "end": 17.7,
+      "text": "avanzando pero desviado Por eso las barreras",
+      "words": [
+        {
+          "text": "avanzando",
+          "start": 14.175,
+          "end": 14.8
+        },
+        {
+          "text": "pero",
+          "start": 15.037,
+          "end": 15.237
+        },
+        {
+          "text": "desviado",
+          "start": 15.25,
+          "end": 15.838
+        },
+        {
+          "text": "Por",
+          "start": 16.7,
+          "end": 16.875
+        },
+        {
+          "text": "eso",
+          "start": 16.887,
+          "end": 17.087
+        },
+        {
+          "text": "las",
+          "start": 17.1,
+          "end": 17.25
+        },
+        {
+          "text": "barreras",
+          "start": 17.262,
+          "end": 17.7
+        }
+      ]
+    },
+    {
+      "start": 17.712,
+      "end": 19.562,
+      "text": "de carretera desvían al auto en vez",
+      "words": [
+        {
+          "text": "de",
+          "start": 17.712,
+          "end": 17.8
+        },
+        {
+          "text": "carretera",
+          "start": 17.812,
+          "end": 18.312
+        },
+        {
+          "text": "desvían",
+          "start": 18.325,
+          "end": 18.8
+        },
+        {
+          "text": "al",
+          "start": 18.812,
+          "end": 18.95
+        },
+        {
+          "text": "auto",
+          "start": 18.962,
+          "end": 19.212
+        },
+        {
+          "text": "en",
+          "start": 19.225,
+          "end": 19.35
+        },
+        {
+          "text": "vez",
+          "start": 19.363,
+          "end": 19.562
+        }
+      ]
+    },
+    {
+      "start": 19.575,
+      "end": 20.725,
+      "text": "de frenarlo de golpe",
+      "words": [
+        {
+          "text": "de",
+          "start": 19.575,
+          "end": 19.662
+        },
+        {
+          "text": "frenarlo",
+          "start": 19.675,
+          "end": 20.175
+        },
+        {
+          "text": "de",
+          "start": 20.188,
+          "end": 20.275
+        },
+        {
+          "text": "golpe",
+          "start": 20.288,
+          "end": 20.725
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "auto",
+      "start": 0.275,
+      "end": 0.5
+    },
+    {
+      "text": "amarillo",
+      "start": 0.512,
+      "end": 0.912
+    },
+    {
+      "text": "toma",
+      "start": 0.925,
+      "end": 1.2
+    },
+    {
+      "text": "la",
+      "start": 1.212,
+      "end": 1.325
+    },
+    {
+      "text": "curva",
+      "start": 1.337,
+      "end": 1.675
+    },
+    {
+      "text": "muy",
+      "start": 1.688,
+      "end": 1.925
+    },
+    {
+      "text": "rápido",
+      "start": 1.938,
+      "end": 2.413
+    },
+    {
+      "text": "con",
+      "start": 2.663,
+      "end": 2.863
+    },
+    {
+      "text": "dos",
+      "start": 2.875,
+      "end": 3.075
+    },
+    {
+      "text": "patrullas",
+      "start": 3.087,
+      "end": 3.612
+    },
+    {
+      "text": "que",
+      "start": 3.625,
+      "end": 3.737
+    },
+    {
+      "text": "lo",
+      "start": 3.75,
+      "end": 3.837
+    },
+    {
+      "text": "siguen",
+      "start": 3.85,
+      "end": 4.2
+    },
+    {
+      "text": "de",
+      "start": 4.213,
+      "end": 4.3
+    },
+    {
+      "text": "cerca",
+      "start": 4.312,
+      "end": 4.787
+    },
+    {
+      "text": "Al",
+      "start": 5.65,
+      "end": 5.838
+    },
+    {
+      "text": "entrar",
+      "start": 5.85,
+      "end": 6.212
+    },
+    {
+      "text": "al",
+      "start": 6.225,
+      "end": 6.35
+    },
+    {
+      "text": "túnel",
+      "start": 6.362,
+      "end": 6.75
+    },
+    {
+      "text": "frena",
+      "start": 7.0,
+      "end": 7.3
+    },
+    {
+      "text": "tarde",
+      "start": 7.312,
+      "end": 7.675
+    },
+    {
+      "text": "y",
+      "start": 7.688,
+      "end": 7.812
+    },
+    {
+      "text": "roza",
+      "start": 7.825,
+      "end": 8.162
+    },
+    {
+      "text": "el",
+      "start": 8.175,
+      "end": 8.263
+    },
+    {
+      "text": "muro",
+      "start": 8.275,
+      "end": 8.562
+    },
+    {
+      "text": "de",
+      "start": 8.575,
+      "end": 8.675
+    },
+    {
+      "text": "lado",
+      "start": 8.688,
+      "end": 9.062
+    },
+    {
+      "text": "El",
+      "start": 9.925,
+      "end": 10.1
+    },
+    {
+      "text": "muro",
+      "start": 10.113,
+      "end": 10.35
+    },
+    {
+      "text": "solo",
+      "start": 10.363,
+      "end": 10.625
+    },
+    {
+      "text": "empuja",
+      "start": 10.637,
+      "end": 11.075
+    },
+    {
+      "text": "hacia",
+      "start": 11.088,
+      "end": 11.3
+    },
+    {
+      "text": "afuera",
+      "start": 11.312,
+      "end": 11.7
+    },
+    {
+      "text": "como",
+      "start": 11.925,
+      "end": 12.163
+    },
+    {
+      "text": "marca",
+      "start": 12.175,
+      "end": 12.5
+    },
+    {
+      "text": "la",
+      "start": 12.512,
+      "end": 12.625
+    },
+    {
+      "text": "flecha",
+      "start": 12.637,
+      "end": 13.062
+    },
+    {
+      "text": "y",
+      "start": 13.338,
+      "end": 13.45
+    },
+    {
+      "text": "el",
+      "start": 13.463,
+      "end": 13.588
+    },
+    {
+      "text": "auto",
+      "start": 13.6,
+      "end": 13.85
+    },
+    {
+      "text": "sigue",
+      "start": 13.863,
+      "end": 14.163
+    },
+    {
+      "text": "avanzando",
+      "start": 14.175,
+      "end": 14.8
+    },
+    {
+      "text": "pero",
+      "start": 15.037,
+      "end": 15.237
+    },
+    {
+      "text": "desviado",
+      "start": 15.25,
+      "end": 15.838
+    },
+    {
+      "text": "Por",
+      "start": 16.7,
+      "end": 16.875
+    },
+    {
+      "text": "eso",
+      "start": 16.887,
+      "end": 17.087
+    },
+    {
+      "text": "las",
+      "start": 17.1,
+      "end": 17.25
+    },
+    {
+      "text": "barreras",
+      "start": 17.262,
+      "end": 17.7
+    },
+    {
+      "text": "de",
+      "start": 17.712,
+      "end": 17.8
+    },
+    {
+      "text": "carretera",
+      "start": 17.812,
+      "end": 18.312
+    },
+    {
+      "text": "desvían",
+      "start": 18.325,
+      "end": 18.8
+    },
+    {
+      "text": "al",
+      "start": 18.812,
+      "end": 18.95
+    },
+    {
+      "text": "auto",
+      "start": 18.962,
+      "end": 19.212
+    },
+    {
+      "text": "en",
+      "start": 19.225,
+      "end": 19.35
+    },
+    {
+      "text": "vez",
+      "start": 19.363,
+      "end": 19.562
+    },
+    {
+      "text": "de",
+      "start": 19.575,
+      "end": 19.662
+    },
+    {
+      "text": "frenarlo",
+      "start": 19.675,
+      "end": 20.175
+    },
+    {
+      "text": "de",
+      "start": 20.188,
+      "end": 20.275
+    },
+    {
+      "text": "golpe",
+      "start": 20.288,
+      "end": 20.725
+    }
+  ]
+}

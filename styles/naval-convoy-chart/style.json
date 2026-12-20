@@ -1,0 +1,43 @@
+{
+  "id": "naval-convoy-chart",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 68,
+  "titleEn": "Carta náutica de convoy naval",
+  "titleZh": "海战船队航迹图",
+  "taglineEn": "Sigue un convoy desde una vista aérea inclinada hasta la línea de lápiz en una carta náutica de guerra.",
+  "taglineZh": "镜头掠过海面，沿战时海图上的航线追踪船队的去向。",
+  "palette": [
+    "#121725",
+    "#454F65",
+    "#B6B9C2",
+    "#F4EDDA",
+    "#AB3026",
+    "#EBA755"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Documentales de historia naval",
+    "Marina mercante y rutas de convoyes",
+    "Cronologías de pérdidas en el mar"
+  ],
+  "bestForZh": [
+    "海战史纪录片",
+    "商船与护航航线",
+    "海上损失时间线"
+  ],
+  "demoTitleEn": "El HI-71 en el estrecho de Luzón",
+  "demoTitleZh": "吕宋海峡的 HI-71 船队",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js airframe projection",
+    "Procedural ocean and storm clouds",
+    "Engraved route chart",
+    "Time-sampled wakes"
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.32,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.513,
+      "text": "Tu sitio está terminado y quieres publicarlo",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 0.1,
+          "end": 0.225
+        },
+        {
+          "text": "sitio",
+          "start": 0.237,
+          "end": 0.562
+        },
+        {
+          "text": "está",
+          "start": 0.575,
+          "end": 0.8
+        },
+        {
+          "text": "terminado",
+          "start": 0.812,
+          "end": 1.375
+        },
+        {
+          "text": "y",
+          "start": 1.387,
+          "end": 1.462
+        },
+        {
+          "text": "quieres",
+          "start": 1.475,
+          "end": 1.825
+        },
+        {
+          "text": "publicarlo",
+          "start": 1.837,
+          "end": 2.513
+        }
+      ]
+    },
+    {
+      "start": 3.375,
+      "end": 6.925,
+      "text": "Enciendes la consola Escribes un solo comando",
+      "words": [
+        {
+          "text": "Enciendes",
+          "start": 3.375,
+          "end": 4.0
+        },
+        {
+          "text": "la",
+          "start": 4.013,
+          "end": 4.088
+        },
+        {
+          "text": "consola",
+          "start": 4.1,
+          "end": 4.65
+        },
+        {
+          "text": "Escribes",
+          "start": 5.513,
+          "end": 6.088
+        },
+        {
+          "text": "un",
+          "start": 6.1,
+          "end": 6.225
+        },
+        {
+          "text": "solo",
+          "start": 6.237,
+          "end": 6.487
+        },
+        {
+          "text": "comando",
+          "start": 6.5,
+          "end": 6.925
+        }
+      ]
+    },
+    {
+      "start": 6.938,
+      "end": 8.625,
+      "text": "con la carpeta que vas a subir",
+      "words": [
+        {
+          "text": "con",
+          "start": 6.938,
+          "end": 7.088
+        },
+        {
+          "text": "la",
+          "start": 7.1,
+          "end": 7.175
+        },
+        {
+          "text": "carpeta",
+          "start": 7.188,
+          "end": 7.688
+        },
+        {
+          "text": "que",
+          "start": 7.7,
+          "end": 7.838
+        },
+        {
+          "text": "vas",
+          "start": 7.85,
+          "end": 8.075
+        },
+        {
+          "text": "a",
+          "start": 8.088,
+          "end": 8.138
+        },
+        {
+          "text": "subir",
+          "start": 8.15,
+          "end": 8.625
+        }
+      ]
+    },
+    {
+      "start": 9.488,
+      "end": 13.375,
+      "text": "Presionas Enter La herramienta revisa tus archivos",
+      "words": [
+        {
+          "text": "Presionas",
+          "start": 9.488,
+          "end": 10.038
+        },
+        {
+          "text": "Enter",
+          "start": 10.05,
+          "end": 10.5
+        },
+        {
+          "text": "La",
+          "start": 11.363,
+          "end": 11.562
+        },
+        {
+          "text": "herramienta",
+          "start": 11.575,
+          "end": 12.112
+        },
+        {
+          "text": "revisa",
+          "start": 12.125,
+          "end": 12.537
+        },
+        {
+          "text": "tus",
+          "start": 12.55,
+          "end": 12.75
+        },
+        {
+          "text": "archivos",
+          "start": 12.762,
+          "end": 13.375
+        }
+      ]
+    },
+    {
+      "start": 13.387,
+      "end": 15.8,
+      "text": "y los sube a la nube Listo",
+      "words": [
+        {
+          "text": "y",
+          "start": 13.387,
+          "end": 13.462
+        },
+        {
+          "text": "los",
+          "start": 13.475,
+          "end": 13.637
+        },
+        {
+          "text": "sube",
+          "start": 13.65,
+          "end": 13.912
+        },
+        {
+          "text": "a",
+          "start": 13.925,
+          "end": 13.963
+        },
+        {
+          "text": "la",
+          "start": 13.975,
+          "end": 14.062
+        },
+        {
+          "text": "nube",
+          "start": 14.075,
+          "end": 14.45
+        },
+        {
+          "text": "Listo",
+          "start": 15.312,
+          "end": 15.8
+        }
+      ]
+    },
+    {
+      "start": 16.075,
+      "end": 17.738,
+      "text": "tu sitio ya está en línea para",
+      "words": [
+        {
+          "text": "tu",
+          "start": 16.075,
+          "end": 16.188
+        },
+        {
+          "text": "sitio",
+          "start": 16.2,
+          "end": 16.575
+        },
+        {
+          "text": "ya",
+          "start": 16.587,
+          "end": 16.762
+        },
+        {
+          "text": "está",
+          "start": 16.775,
+          "end": 17.037
+        },
+        {
+          "text": "en",
+          "start": 17.05,
+          "end": 17.15
+        },
+        {
+          "text": "línea",
+          "start": 17.163,
+          "end": 17.525
+        },
+        {
+          "text": "para",
+          "start": 17.538,
+          "end": 17.738
+        }
+      ]
+    },
+    {
+      "start": 17.75,
+      "end": 18.425,
+      "text": "compartir",
+      "words": [
+        {
+          "text": "compartir",
+          "start": 17.75,
+          "end": 18.425
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Tu",
+      "start": 0.1,
+      "end": 0.225
+    },
+    {
+      "text": "sitio",
+      "start": 0.237,
+      "end": 0.562
+    },
+    {
+      "text": "está",
+      "start": 0.575,
+      "end": 0.8
+    },
+    {
+      "text": "terminado",
+      "start": 0.812,
+      "end": 1.375
+    },
+    {
+      "text": "y",
+      "start": 1.387,
+      "end": 1.462
+    },
+    {
+      "text": "quieres",
+      "start": 1.475,
+      "end": 1.825
+    },
+    {
+      "text": "publicarlo",
+      "start": 1.837,
+      "end": 2.513
+    },
+    {
+      "text": "Enciendes",
+      "start": 3.375,
+      "end": 4.0
+    },
+    {
+      "text": "la",
+      "start": 4.013,
+      "end": 4.088
+    },
+    {
+      "text": "consola",
+      "start": 4.1,
+      "end": 4.65
+    },
+    {
+      "text": "Escribes",
+      "start": 5.513,
+      "end": 6.088
+    },
+    {
+      "text": "un",
+      "start": 6.1,
+      "end": 6.225
+    },
+    {
+      "text": "solo",
+      "start": 6.237,
+      "end": 6.487
+    },
+    {
+      "text": "comando",
+      "start": 6.5,
+      "end": 6.925
+    },
+    {
+      "text": "con",
+      "start": 6.938,
+      "end": 7.088
+    },
+    {
+      "text": "la",
+      "start": 7.1,
+      "end": 7.175
+    },
+    {
+      "text": "carpeta",
+      "start": 7.188,
+      "end": 7.688
+    },
+    {
+      "text": "que",
+      "start": 7.7,
+      "end": 7.838
+    },
+    {
+      "text": "vas",
+      "start": 7.85,
+      "end": 8.075
+    },
+    {
+      "text": "a",
+      "start": 8.088,
+      "end": 8.138
+    },
+    {
+      "text": "subir",
+      "start": 8.15,
+      "end": 8.625
+    },
+    {
+      "text": "Presionas",
+      "start": 9.488,
+      "end": 10.038
+    },
+    {
+      "text": "Enter",
+      "start": 10.05,
+      "end": 10.5
+    },
+    {
+      "text": "La",
+      "start": 11.363,
+      "end": 11.562
+    },
+    {
+      "text": "herramienta",
+      "start": 11.575,
+      "end": 12.112
+    },
+    {
+      "text": "revisa",
+      "start": 12.125,
+      "end": 12.537
+    },
+    {
+      "text": "tus",
+      "start": 12.55,
+      "end": 12.75
+    },
+    {
+      "text": "archivos",
+      "start": 12.762,
+      "end": 13.375
+    },
+    {
+      "text": "y",
+      "start": 13.387,
+      "end": 13.462
+    },
+    {
+      "text": "los",
+      "start": 13.475,
+      "end": 13.637
+    },
+    {
+      "text": "sube",
+      "start": 13.65,
+      "end": 13.912
+    },
+    {
+      "text": "a",
+      "start": 13.925,
+      "end": 13.963
+    },
+    {
+      "text": "la",
+      "start": 13.975,
+      "end": 14.062
+    },
+    {
+      "text": "nube",
+      "start": 14.075,
+      "end": 14.45
+    },
+    {
+      "text": "Listo",
+      "start": 15.312,
+      "end": 15.8
+    },
+    {
+      "text": "tu",
+      "start": 16.075,
+      "end": 16.188
+    },
+    {
+      "text": "sitio",
+      "start": 16.2,
+      "end": 16.575
+    },
+    {
+      "text": "ya",
+      "start": 16.587,
+      "end": 16.762
+    },
+    {
+      "text": "está",
+      "start": 16.775,
+      "end": 17.037
+    },
+    {
+      "text": "en",
+      "start": 17.05,
+      "end": 17.15
+    },
+    {
+      "text": "línea",
+      "start": 17.163,
+      "end": 17.525
+    },
+    {
+      "text": "para",
+      "start": 17.538,
+      "end": 17.738
+    },
+    {
+      "text": "compartir",
+      "start": 17.75,
+      "end": 18.425
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.352,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.862,
+      "text": "Imaginamos los templos griegos de mármol blanco",
+      "words": [
+        {
+          "text": "Imaginamos",
+          "start": 0.1,
+          "end": 0.875
+        },
+        {
+          "text": "los",
+          "start": 0.887,
+          "end": 1.05
+        },
+        {
+          "text": "templos",
+          "start": 1.062,
+          "end": 1.45
+        },
+        {
+          "text": "griegos",
+          "start": 1.462,
+          "end": 1.887
+        },
+        {
+          "text": "de",
+          "start": 1.9,
+          "end": 1.975
+        },
+        {
+          "text": "mármol",
+          "start": 1.988,
+          "end": 2.388
+        },
+        {
+          "text": "blanco",
+          "start": 2.4,
+          "end": 2.862
+        }
+      ]
+    },
+    {
+      "start": 3.725,
+      "end": 5.812,
+      "text": "Pero sus relieves iban pintados de azul",
+      "words": [
+        {
+          "text": "Pero",
+          "start": 3.725,
+          "end": 3.925
+        },
+        {
+          "text": "sus",
+          "start": 3.938,
+          "end": 4.162
+        },
+        {
+          "text": "relieves",
+          "start": 4.175,
+          "end": 4.638
+        },
+        {
+          "text": "iban",
+          "start": 4.65,
+          "end": 4.875
+        },
+        {
+          "text": "pintados",
+          "start": 4.888,
+          "end": 5.388
+        },
+        {
+          "text": "de",
+          "start": 5.4,
+          "end": 5.463
+        },
+        {
+          "text": "azul",
+          "start": 5.475,
+          "end": 5.812
+        }
+      ]
+    },
+    {
+      "start": 6.075,
+      "end": 9.25,
+      "text": "rojo y dorado Dentro la madera y",
+      "words": [
+        {
+          "text": "rojo",
+          "start": 6.075,
+          "end": 6.4
+        },
+        {
+          "text": "y",
+          "start": 6.412,
+          "end": 6.462
+        },
+        {
+          "text": "dorado",
+          "start": 6.475,
+          "end": 6.95
+        },
+        {
+          "text": "Dentro",
+          "start": 7.812,
+          "end": 8.3
+        },
+        {
+          "text": "la",
+          "start": 8.613,
+          "end": 8.688
+        },
+        {
+          "text": "madera",
+          "start": 8.7,
+          "end": 9.112
+        },
+        {
+          "text": "y",
+          "start": 9.125,
+          "end": 9.25
+        }
+      ]
+    },
+    {
+      "start": 9.262,
+      "end": 11.338,
+      "text": "el bronce de las puertas sumaban color",
+      "words": [
+        {
+          "text": "el",
+          "start": 9.262,
+          "end": 9.362
+        },
+        {
+          "text": "bronce",
+          "start": 9.375,
+          "end": 9.738
+        },
+        {
+          "text": "de",
+          "start": 9.75,
+          "end": 9.863
+        },
+        {
+          "text": "las",
+          "start": 9.875,
+          "end": 10.05
+        },
+        {
+          "text": "puertas",
+          "start": 10.062,
+          "end": 10.438
+        },
+        {
+          "text": "sumaban",
+          "start": 10.45,
+          "end": 10.887
+        },
+        {
+          "text": "color",
+          "start": 10.9,
+          "end": 11.338
+        }
+      ]
+    },
+    {
+      "start": 12.2,
+      "end": 14.55,
+      "text": "Las cariátides del pórtico tenían ropa y",
+      "words": [
+        {
+          "text": "Las",
+          "start": 12.2,
+          "end": 12.425
+        },
+        {
+          "text": "cariátides",
+          "start": 12.438,
+          "end": 13.037
+        },
+        {
+          "text": "del",
+          "start": 13.05,
+          "end": 13.2
+        },
+        {
+          "text": "pórtico",
+          "start": 13.213,
+          "end": 13.688
+        },
+        {
+          "text": "tenían",
+          "start": 13.7,
+          "end": 14.125
+        },
+        {
+          "text": "ropa",
+          "start": 14.137,
+          "end": 14.462
+        },
+        {
+          "text": "y",
+          "start": 14.475,
+          "end": 14.55
+        }
+      ]
+    },
+    {
+      "start": 14.562,
+      "end": 17.55,
+      "text": "cabello pintados El sol y la lluvia",
+      "words": [
+        {
+          "text": "cabello",
+          "start": 14.562,
+          "end": 14.975
+        },
+        {
+          "text": "pintados",
+          "start": 14.988,
+          "end": 15.675
+        },
+        {
+          "text": "El",
+          "start": 16.538,
+          "end": 16.738
+        },
+        {
+          "text": "sol",
+          "start": 16.75,
+          "end": 17.0
+        },
+        {
+          "text": "y",
+          "start": 17.012,
+          "end": 17.062
+        },
+        {
+          "text": "la",
+          "start": 17.075,
+          "end": 17.188
+        },
+        {
+          "text": "lluvia",
+          "start": 17.2,
+          "end": 17.55
+        }
+      ]
+    },
+    {
+      "start": 17.562,
+      "end": 20.963,
+      "text": "lo borraron Hoy rastros de pigmento nos",
+      "words": [
+        {
+          "text": "lo",
+          "start": 17.562,
+          "end": 17.675
+        },
+        {
+          "text": "borraron",
+          "start": 17.688,
+          "end": 18.225
+        },
+        {
+          "text": "Hoy",
+          "start": 19.087,
+          "end": 19.387
+        },
+        {
+          "text": "rastros",
+          "start": 19.712,
+          "end": 20.15
+        },
+        {
+          "text": "de",
+          "start": 20.163,
+          "end": 20.25
+        },
+        {
+          "text": "pigmento",
+          "start": 20.262,
+          "end": 20.775
+        },
+        {
+          "text": "nos",
+          "start": 20.788,
+          "end": 20.963
+        }
+      ]
+    },
+    {
+      "start": 20.975,
+      "end": 22.475,
+      "text": "devuelven la ciudad pintada",
+      "words": [
+        {
+          "text": "devuelven",
+          "start": 20.975,
+          "end": 21.4
+        },
+        {
+          "text": "la",
+          "start": 21.413,
+          "end": 21.5
+        },
+        {
+          "text": "ciudad",
+          "start": 21.512,
+          "end": 21.9
+        },
+        {
+          "text": "pintada",
+          "start": 21.913,
+          "end": 22.475
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Imaginamos",
+      "start": 0.1,
+      "end": 0.875
+    },
+    {
+      "text": "los",
+      "start": 0.887,
+      "end": 1.05
+    },
+    {
+      "text": "templos",
+      "start": 1.062,
+      "end": 1.45
+    },
+    {
+      "text": "griegos",
+      "start": 1.462,
+      "end": 1.887
+    },
+    {
+      "text": "de",
+      "start": 1.9,
+      "end": 1.975
+    },
+    {
+      "text": "mármol",
+      "start": 1.988,
+      "end": 2.388
+    },
+    {
+      "text": "blanco",
+      "start": 2.4,
+      "end": 2.862
+    },
+    {
+      "text": "Pero",
+      "start": 3.725,
+      "end": 3.925
+    },
+    {
+      "text": "sus",
+      "start": 3.938,
+      "end": 4.162
+    },
+    {
+      "text": "relieves",
+      "start": 4.175,
+      "end": 4.638
+    },
+    {
+      "text": "iban",
+      "start": 4.65,
+      "end": 4.875
+    },
+    {
+      "text": "pintados",
+      "start": 4.888,
+      "end": 5.388
+    },
+    {
+      "text": "de",
+      "start": 5.4,
+      "end": 5.463
+    },
+    {
+      "text": "azul",
+      "start": 5.475,
+      "end": 5.812
+    },
+    {
+      "text": "rojo",
+      "start": 6.075,
+      "end": 6.4
+    },
+    {
+      "text": "y",
+      "start": 6.412,
+      "end": 6.462
+    },
+    {
+      "text": "dorado",
+      "start": 6.475,
+      "end": 6.95
+    },
+    {
+      "text": "Dentro",
+      "start": 7.812,
+      "end": 8.3
+    },
+    {
+      "text": "la",
+      "start": 8.613,
+      "end": 8.688
+    },
+    {
+      "text": "madera",
+      "start": 8.7,
+      "end": 9.112
+    },
+    {
+      "text": "y",
+      "start": 9.125,
+      "end": 9.25
+    },
+    {
+      "text": "el",
+      "start": 9.262,
+      "end": 9.362
+    },
+    {
+      "text": "bronce",
+      "start": 9.375,
+      "end": 9.738
+    },
+    {
+      "text": "de",
+      "start": 9.75,
+      "end": 9.863
+    },
+    {
+      "text": "las",
+      "start": 9.875,
+      "end": 10.05
+    },
+    {
+      "text": "puertas",
+      "start": 10.062,
+      "end": 10.438
+    },
+    {
+      "text": "sumaban",
+      "start": 10.45,
+      "end": 10.887
+    },
+    {
+      "text": "color",
+      "start": 10.9,
+      "end": 11.338
+    },
+    {
+      "text": "Las",
+      "start": 12.2,
+      "end": 12.425
+    },
+    {
+      "text": "cariátides",
+      "start": 12.438,
+      "end": 13.037
+    },
+    {
+      "text": "del",
+      "start": 13.05,
+      "end": 13.2
+    },
+    {
+      "text": "pórtico",
+      "start": 13.213,
+      "end": 13.688
+    },
+    {
+      "text": "tenían",
+      "start": 13.7,
+      "end": 14.125
+    },
+    {
+      "text": "ropa",
+      "start": 14.137,
+      "end": 14.462
+    },
+    {
+      "text": "y",
+      "start": 14.475,
+      "end": 14.55
+    },
+    {
+      "text": "cabello",
+      "start": 14.562,
+      "end": 14.975
+    },
+    {
+      "text": "pintados",
+      "start": 14.988,
+      "end": 15.675
+    },
+    {
+      "text": "El",
+      "start": 16.538,
+      "end": 16.738
+    },
+    {
+      "text": "sol",
+      "start": 16.75,
+      "end": 17.0
+    },
+    {
+      "text": "y",
+      "start": 17.012,
+      "end": 17.062
+    },
+    {
+      "text": "la",
+      "start": 17.075,
+      "end": 17.188
+    },
+    {
+      "text": "lluvia",
+      "start": 17.2,
+      "end": 17.55
+    },
+    {
+      "text": "lo",
+      "start": 17.562,
+      "end": 17.675
+    },
+    {
+      "text": "borraron",
+      "start": 17.688,
+      "end": 18.225
+    },
+    {
+      "text": "Hoy",
+      "start": 19.087,
+      "end": 19.387
+    },
+    {
+      "text": "rastros",
+      "start": 19.712,
+      "end": 20.15
+    },
+    {
+      "text": "de",
+      "start": 20.163,
+      "end": 20.25
+    },
+    {
+      "text": "pigmento",
+      "start": 20.262,
+      "end": 20.775
+    },
+    {
+      "text": "nos",
+      "start": 20.788,
+      "end": 20.963
+    },
+    {
+      "text": "devuelven",
+      "start": 20.975,
+      "end": 21.4
+    },
+    {
+      "text": "la",
+      "start": 21.413,
+      "end": 21.5
+    },
+    {
+      "text": "ciudad",
+      "start": 21.512,
+      "end": 21.9
+    },
+    {
+      "text": "pintada",
+      "start": 21.913,
+      "end": 22.475
+    }
+  ]
+}

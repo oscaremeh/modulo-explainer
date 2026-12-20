@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,262
+Un orquestador recibe una tarea grande y
+
+2
+00:00:02,275 --> 00:00:05,725
+despierta a sus agentes Cada agente trabaja
+
+3
+00:00:05,737 --> 00:00:08,225
+por su lado girando alrededor del centro
+
+4
+00:00:09,088 --> 00:00:11,275
+Luego el orquestador revisa cada aporte y
+
+5
+00:00:11,287 --> 00:00:13,963
+lo acomoda en su sitio Al final
+
+6
+00:00:14,262 --> 00:00:16,075
+todo encaja en un solo resultado y
+
+7
+00:00:16,087 --> 00:00:17,688
+los agentes giran juntos

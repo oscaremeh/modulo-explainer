@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,075
+De dónde sale el ácido del estómago
+
+2
+00:00:02,300 --> 00:00:05,287
+y cómo se frena Unas células liberan
+
+3
+00:00:05,300 --> 00:00:07,400
+histamina que se une a un receptor
+
+4
+00:00:07,412 --> 00:00:10,925
+de las células parietales Esa señal enciende
+
+5
+00:00:10,938 --> 00:00:13,363
+la bomba de protones que suelta ácido
+
+6
+00:00:14,225 --> 00:00:16,300
+Un bloqueador ocupa el mismo receptor y
+
+7
+00:00:16,312 --> 00:00:19,012
+la histamina ya no entra Con menos
+
+8
+00:00:19,025 --> 00:00:21,875
+señales el estómago produce menos ácido

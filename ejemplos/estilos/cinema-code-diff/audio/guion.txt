@@ -1,0 +1,4 @@
+En una tienda en línea, cada búsqueda revisaba la tabla fila por fila.
+La solución empieza por quitar esas revisiones que sobran.
+En su lugar se agrega un índice, como el de un libro.
+Ahora el mismo viaje es mucho más corto y la búsqueda vuela.

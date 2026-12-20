@@ -1,0 +1,44 @@
+{
+  "id": "pharma-moa-whiteboard",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 103,
+  "titleEn": "Pizarrón de mecanismos de acción farmacológicos",
+  "titleZh": "药理作用机制白板",
+  "taglineEn": "Sigue el plumón desde un corte del estómago hasta el receptor donde actúa la famotidina.",
+  "taglineZh": "跟着白板笔，从胃部剖面追到法莫替丁作用的受体。",
+  "palette": [
+    "#FFFFFF",
+    "#131315",
+    "#39B7F6",
+    "#F3B4A7",
+    "#247E55",
+    "#8346B5",
+    "#C82B39"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Mecanismos de los fármacos",
+    "Farmacología de receptores",
+    "Repaso de fisiología"
+  ],
+  "bestForZh": [
+    "药物作用机制",
+    "受体药理学",
+    "生理学复习"
+  ],
+  "demoTitleEn": "¿Cómo funciona la famotidina?",
+  "demoTitleZh": "法莫替丁如何抑制胃酸分泌？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas organ cutaway",
+    "Marker-traced pathways",
+    "Receptor occupancy animation",
+    "Three.js molecular projection"
+  ]
+}

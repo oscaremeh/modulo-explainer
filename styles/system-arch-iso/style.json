@@ -1,0 +1,44 @@
+{
+  "id": "system-arch-iso",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 26,
+  "titleEn": "Diagrama isométrico de nube",
+  "titleZh": "等距云原生架构图解",
+  "taglineEn": "Sigue una solicitud de perfil a través de un grupo de servidores isométrico, una caché y una base de datos en un tablero de diagrama blanco.",
+  "taglineZh": "在白底等距架构图上，跟随一次用户资料请求穿过服务器池、缓存和数据库。",
+  "palette": [
+    "#FFFFFF",
+    "#050505",
+    "#71E1BE",
+    "#80CBFF",
+    "#EED48B",
+    "#DC362E"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Explicaciones visuales de diseño de sistemas",
+    "Infraestructura en la nube y análisis de incidentes de SRE",
+    "Presentaciones de escalabilidad y SLA para SaaS empresarial"
+  ],
+  "bestForZh": [
+    "高并发系统设计与架构师科普视频",
+    "云原生基础设施与 SRE 稳定性复盘",
+    "企业级 SaaS 高可用与 SLA 技术宣讲"
+  ],
+  "demoTitleEn": "Entrevista de diseño de sistemas - Cómo un caché acelera las lecturas",
+  "demoTitleZh": "系统设计面试：缓存如何加快用户资料读取",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas vector shading",
+    "Arc-length request paths",
+    "Cache-aside animation"
+  ],
+  "fps": 30
+}

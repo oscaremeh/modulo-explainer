@@ -1,0 +1,472 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.192,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.188,
+      "text": "Claridad Una lente no le agrega nada",
+      "words": [
+        {
+          "text": "Claridad",
+          "start": 0.1,
+          "end": 0.775
+        },
+        {
+          "text": "Una",
+          "start": 1.65,
+          "end": 1.862
+        },
+        {
+          "text": "lente",
+          "start": 1.875,
+          "end": 2.225
+        },
+        {
+          "text": "no",
+          "start": 2.237,
+          "end": 2.4
+        },
+        {
+          "text": "le",
+          "start": 2.413,
+          "end": 2.5
+        },
+        {
+          "text": "agrega",
+          "start": 2.513,
+          "end": 2.863
+        },
+        {
+          "text": "nada",
+          "start": 2.875,
+          "end": 3.188
+        }
+      ]
+    },
+    {
+      "start": 3.2,
+      "end": 6.075,
+      "text": "a la luz solo la ordena Menos",
+      "words": [
+        {
+          "text": "a",
+          "start": 3.2,
+          "end": 3.225
+        },
+        {
+          "text": "la",
+          "start": 3.237,
+          "end": 3.337
+        },
+        {
+          "text": "luz",
+          "start": 3.35,
+          "end": 3.638
+        },
+        {
+          "text": "solo",
+          "start": 3.888,
+          "end": 4.213
+        },
+        {
+          "text": "la",
+          "start": 4.225,
+          "end": 4.325
+        },
+        {
+          "text": "ordena",
+          "start": 4.338,
+          "end": 4.8
+        },
+        {
+          "text": "Menos",
+          "start": 5.662,
+          "end": 6.075
+        }
+      ]
+    },
+    {
+      "start": 6.088,
+      "end": 8.525,
+      "text": "marco al girar de canto el vidrio",
+      "words": [
+        {
+          "text": "marco",
+          "start": 6.088,
+          "end": 6.488
+        },
+        {
+          "text": "al",
+          "start": 6.713,
+          "end": 6.863
+        },
+        {
+          "text": "girar",
+          "start": 6.875,
+          "end": 7.188
+        },
+        {
+          "text": "de",
+          "start": 7.2,
+          "end": 7.288
+        },
+        {
+          "text": "canto",
+          "start": 7.3,
+          "end": 7.725
+        },
+        {
+          "text": "el",
+          "start": 7.975,
+          "end": 8.15
+        },
+        {
+          "text": "vidrio",
+          "start": 8.162,
+          "end": 8.525
+        }
+      ]
+    },
+    {
+      "start": 8.537,
+      "end": 12.1,
+      "text": "casi desaparece De cerca dobla la luz",
+      "words": [
+        {
+          "text": "casi",
+          "start": 8.537,
+          "end": 8.875
+        },
+        {
+          "text": "desaparece",
+          "start": 8.887,
+          "end": 9.662
+        },
+        {
+          "text": "De",
+          "start": 10.525,
+          "end": 10.675
+        },
+        {
+          "text": "cerca",
+          "start": 10.688,
+          "end": 11.113
+        },
+        {
+          "text": "dobla",
+          "start": 11.425,
+          "end": 11.688
+        },
+        {
+          "text": "la",
+          "start": 11.7,
+          "end": 11.812
+        },
+        {
+          "text": "luz",
+          "start": 11.825,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "start": 12.113,
+      "end": 13.787,
+      "text": "y deforma la imagen de la esfera",
+      "words": [
+        {
+          "text": "y",
+          "start": 12.113,
+          "end": 12.163
+        },
+        {
+          "text": "deforma",
+          "start": 12.175,
+          "end": 12.625
+        },
+        {
+          "text": "la",
+          "start": 12.637,
+          "end": 12.75
+        },
+        {
+          "text": "imagen",
+          "start": 12.762,
+          "end": 13.2
+        },
+        {
+          "text": "de",
+          "start": 13.213,
+          "end": 13.312
+        },
+        {
+          "text": "la",
+          "start": 13.325,
+          "end": 13.4
+        },
+        {
+          "text": "esfera",
+          "start": 13.412,
+          "end": 13.787
+        }
+      ]
+    },
+    {
+      "start": 13.8,
+      "end": 17.325,
+      "text": "roja Sin adornos queda solo la idea",
+      "words": [
+        {
+          "text": "roja",
+          "start": 13.8,
+          "end": 14.225
+        },
+        {
+          "text": "Sin",
+          "start": 15.088,
+          "end": 15.375
+        },
+        {
+          "text": "adornos",
+          "start": 15.387,
+          "end": 15.925
+        },
+        {
+          "text": "queda",
+          "start": 16.188,
+          "end": 16.45
+        },
+        {
+          "text": "solo",
+          "start": 16.462,
+          "end": 16.775
+        },
+        {
+          "text": "la",
+          "start": 16.788,
+          "end": 16.9
+        },
+        {
+          "text": "idea",
+          "start": 16.913,
+          "end": 17.325
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Claridad",
+      "start": 0.1,
+      "end": 0.775
+    },
+    {
+      "text": "Una",
+      "start": 1.65,
+      "end": 1.862
+    },
+    {
+      "text": "lente",
+      "start": 1.875,
+      "end": 2.225
+    },
+    {
+      "text": "no",
+      "start": 2.237,
+      "end": 2.4
+    },
+    {
+      "text": "le",
+      "start": 2.413,
+      "end": 2.5
+    },
+    {
+      "text": "agrega",
+      "start": 2.513,
+      "end": 2.863
+    },
+    {
+      "text": "nada",
+      "start": 2.875,
+      "end": 3.188
+    },
+    {
+      "text": "a",
+      "start": 3.2,
+      "end": 3.225
+    },
+    {
+      "text": "la",
+      "start": 3.237,
+      "end": 3.337
+    },
+    {
+      "text": "luz",
+      "start": 3.35,
+      "end": 3.638
+    },
+    {
+      "text": "solo",
+      "start": 3.888,
+      "end": 4.213
+    },
+    {
+      "text": "la",
+      "start": 4.225,
+      "end": 4.325
+    },
+    {
+      "text": "ordena",
+      "start": 4.338,
+      "end": 4.8
+    },
+    {
+      "text": "Menos",
+      "start": 5.662,
+      "end": 6.075
+    },
+    {
+      "text": "marco",
+      "start": 6.088,
+      "end": 6.488
+    },
+    {
+      "text": "al",
+      "start": 6.713,
+      "end": 6.863
+    },
+    {
+      "text": "girar",
+      "start": 6.875,
+      "end": 7.188
+    },
+    {
+      "text": "de",
+      "start": 7.2,
+      "end": 7.288
+    },
+    {
+      "text": "canto",
+      "start": 7.3,
+      "end": 7.725
+    },
+    {
+      "text": "el",
+      "start": 7.975,
+      "end": 8.15
+    },
+    {
+      "text": "vidrio",
+      "start": 8.162,
+      "end": 8.525
+    },
+    {
+      "text": "casi",
+      "start": 8.537,
+      "end": 8.875
+    },
+    {
+      "text": "desaparece",
+      "start": 8.887,
+      "end": 9.662
+    },
+    {
+      "text": "De",
+      "start": 10.525,
+      "end": 10.675
+    },
+    {
+      "text": "cerca",
+      "start": 10.688,
+      "end": 11.113
+    },
+    {
+      "text": "dobla",
+      "start": 11.425,
+      "end": 11.688
+    },
+    {
+      "text": "la",
+      "start": 11.7,
+      "end": 11.812
+    },
+    {
+      "text": "luz",
+      "start": 11.825,
+      "end": 12.1
+    },
+    {
+      "text": "y",
+      "start": 12.113,
+      "end": 12.163
+    },
+    {
+      "text": "deforma",
+      "start": 12.175,
+      "end": 12.625
+    },
+    {
+      "text": "la",
+      "start": 12.637,
+      "end": 12.75
+    },
+    {
+      "text": "imagen",
+      "start": 12.762,
+      "end": 13.2
+    },
+    {
+      "text": "de",
+      "start": 13.213,
+      "end": 13.312
+    },
+    {
+      "text": "la",
+      "start": 13.325,
+      "end": 13.4
+    },
+    {
+      "text": "esfera",
+      "start": 13.412,
+      "end": 13.787
+    },
+    {
+      "text": "roja",
+      "start": 13.8,
+      "end": 14.225
+    },
+    {
+      "text": "Sin",
+      "start": 15.088,
+      "end": 15.375
+    },
+    {
+      "text": "adornos",
+      "start": 15.387,
+      "end": 15.925
+    },
+    {
+      "text": "queda",
+      "start": 16.188,
+      "end": 16.45
+    },
+    {
+      "text": "solo",
+      "start": 16.462,
+      "end": 16.775
+    },
+    {
+      "text": "la",
+      "start": 16.788,
+      "end": 16.9
+    },
+    {
+      "text": "idea",
+      "start": 16.913,
+      "end": 17.325
+    }
+  ]
+}

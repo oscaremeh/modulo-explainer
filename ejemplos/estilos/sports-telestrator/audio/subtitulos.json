@@ -1,0 +1,643 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.248,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.737,
+      "text": "Por qué el extremo juega pegado a",
+      "words": [
+        {
+          "text": "Por",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "qué",
+          "start": 0.275,
+          "end": 0.413
+        },
+        {
+          "text": "el",
+          "start": 0.425,
+          "end": 0.525
+        },
+        {
+          "text": "extremo",
+          "start": 0.537,
+          "end": 1.0
+        },
+        {
+          "text": "juega",
+          "start": 1.012,
+          "end": 1.325
+        },
+        {
+          "text": "pegado",
+          "start": 1.337,
+          "end": 1.7
+        },
+        {
+          "text": "a",
+          "start": 1.712,
+          "end": 1.737
+        }
+      ]
+    },
+    {
+      "start": 1.75,
+      "end": 4.725,
+      "text": "la raya Bien abierto estira a la",
+      "words": [
+        {
+          "text": "la",
+          "start": 1.75,
+          "end": 1.863
+        },
+        {
+          "text": "raya",
+          "start": 1.875,
+          "end": 2.288
+        },
+        {
+          "text": "Bien",
+          "start": 3.15,
+          "end": 3.4
+        },
+        {
+          "text": "abierto",
+          "start": 3.413,
+          "end": 3.913
+        },
+        {
+          "text": "estira",
+          "start": 4.162,
+          "end": 4.6
+        },
+        {
+          "text": "a",
+          "start": 4.612,
+          "end": 4.638
+        },
+        {
+          "text": "la",
+          "start": 4.65,
+          "end": 4.725
+        }
+      ]
+    },
+    {
+      "start": 4.737,
+      "end": 7.225,
+      "text": "defensa aunque el cinco todavía tapa el",
+      "words": [
+        {
+          "text": "defensa",
+          "start": 4.737,
+          "end": 5.263
+        },
+        {
+          "text": "aunque",
+          "start": 5.513,
+          "end": 5.812
+        },
+        {
+          "text": "el",
+          "start": 5.825,
+          "end": 5.925
+        },
+        {
+          "text": "cinco",
+          "start": 5.938,
+          "end": 6.287
+        },
+        {
+          "text": "todavía",
+          "start": 6.3,
+          "end": 6.8
+        },
+        {
+          "text": "tapa",
+          "start": 6.812,
+          "end": 7.112
+        },
+        {
+          "text": "el",
+          "start": 7.125,
+          "end": 7.225
+        }
+      ]
+    },
+    {
+      "start": 7.237,
+      "end": 9.912,
+      "text": "pase por dentro Si el cinco lo",
+      "words": [
+        {
+          "text": "pase",
+          "start": 7.237,
+          "end": 7.562
+        },
+        {
+          "text": "por",
+          "start": 7.575,
+          "end": 7.763
+        },
+        {
+          "text": "dentro",
+          "start": 7.775,
+          "end": 8.225
+        },
+        {
+          "text": "Si",
+          "start": 9.088,
+          "end": 9.338
+        },
+        {
+          "text": "el",
+          "start": 9.35,
+          "end": 9.45
+        },
+        {
+          "text": "cinco",
+          "start": 9.463,
+          "end": 9.8
+        },
+        {
+          "text": "lo",
+          "start": 9.812,
+          "end": 9.912
+        }
+      ]
+    },
+    {
+      "start": 9.925,
+      "end": 13.363,
+      "text": "persigue deja un hueco Por ahí el",
+      "words": [
+        {
+          "text": "persigue",
+          "start": 9.925,
+          "end": 10.438
+        },
+        {
+          "text": "deja",
+          "start": 10.713,
+          "end": 11.013
+        },
+        {
+          "text": "un",
+          "start": 11.025,
+          "end": 11.175
+        },
+        {
+          "text": "hueco",
+          "start": 11.188,
+          "end": 11.588
+        },
+        {
+          "text": "Por",
+          "start": 12.45,
+          "end": 12.625
+        },
+        {
+          "text": "ahí",
+          "start": 12.637,
+          "end": 12.938
+        },
+        {
+          "text": "el",
+          "start": 13.238,
+          "end": 13.363
+        }
+      ]
+    },
+    {
+      "start": 13.375,
+      "end": 16.025,
+      "text": "diez filtra el pase al nueve El",
+      "words": [
+        {
+          "text": "diez",
+          "start": 13.375,
+          "end": 13.637
+        },
+        {
+          "text": "filtra",
+          "start": 13.65,
+          "end": 14.037
+        },
+        {
+          "text": "el",
+          "start": 14.05,
+          "end": 14.163
+        },
+        {
+          "text": "pase",
+          "start": 14.175,
+          "end": 14.488
+        },
+        {
+          "text": "al",
+          "start": 14.5,
+          "end": 14.588
+        },
+        {
+          "text": "nueve",
+          "start": 14.6,
+          "end": 14.975
+        },
+        {
+          "text": "El",
+          "start": 15.838,
+          "end": 16.025
+        }
+      ]
+    },
+    {
+      "start": 16.038,
+      "end": 17.95,
+      "text": "portero sale y el nueve la cruza",
+      "words": [
+        {
+          "text": "portero",
+          "start": 16.038,
+          "end": 16.45
+        },
+        {
+          "text": "sale",
+          "start": 16.462,
+          "end": 16.825
+        },
+        {
+          "text": "y",
+          "start": 16.837,
+          "end": 17.012
+        },
+        {
+          "text": "el",
+          "start": 17.025,
+          "end": 17.125
+        },
+        {
+          "text": "nueve",
+          "start": 17.137,
+          "end": 17.4
+        },
+        {
+          "text": "la",
+          "start": 17.413,
+          "end": 17.513
+        },
+        {
+          "text": "cruza",
+          "start": 17.525,
+          "end": 17.95
+        }
+      ]
+    },
+    {
+      "start": 18.812,
+      "end": 20.95,
+      "text": "Gol y el extremo nunca tocó el",
+      "words": [
+        {
+          "text": "Gol",
+          "start": 18.812,
+          "end": 19.163
+        },
+        {
+          "text": "y",
+          "start": 19.488,
+          "end": 19.55
+        },
+        {
+          "text": "el",
+          "start": 19.562,
+          "end": 19.675
+        },
+        {
+          "text": "extremo",
+          "start": 19.688,
+          "end": 20.15
+        },
+        {
+          "text": "nunca",
+          "start": 20.163,
+          "end": 20.55
+        },
+        {
+          "text": "tocó",
+          "start": 20.562,
+          "end": 20.863
+        },
+        {
+          "text": "el",
+          "start": 20.875,
+          "end": 20.95
+        }
+      ]
+    },
+    {
+      "start": 20.962,
+      "end": 21.412,
+      "text": "balón",
+      "words": [
+        {
+          "text": "balón",
+          "start": 20.962,
+          "end": 21.387
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Por",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "qué",
+      "start": 0.275,
+      "end": 0.413
+    },
+    {
+      "text": "el",
+      "start": 0.425,
+      "end": 0.525
+    },
+    {
+      "text": "extremo",
+      "start": 0.537,
+      "end": 1.0
+    },
+    {
+      "text": "juega",
+      "start": 1.012,
+      "end": 1.325
+    },
+    {
+      "text": "pegado",
+      "start": 1.337,
+      "end": 1.7
+    },
+    {
+      "text": "a",
+      "start": 1.712,
+      "end": 1.737
+    },
+    {
+      "text": "la",
+      "start": 1.75,
+      "end": 1.863
+    },
+    {
+      "text": "raya",
+      "start": 1.875,
+      "end": 2.288
+    },
+    {
+      "text": "Bien",
+      "start": 3.15,
+      "end": 3.4
+    },
+    {
+      "text": "abierto",
+      "start": 3.413,
+      "end": 3.913
+    },
+    {
+      "text": "estira",
+      "start": 4.162,
+      "end": 4.6
+    },
+    {
+      "text": "a",
+      "start": 4.612,
+      "end": 4.638
+    },
+    {
+      "text": "la",
+      "start": 4.65,
+      "end": 4.725
+    },
+    {
+      "text": "defensa",
+      "start": 4.737,
+      "end": 5.263
+    },
+    {
+      "text": "aunque",
+      "start": 5.513,
+      "end": 5.812
+    },
+    {
+      "text": "el",
+      "start": 5.825,
+      "end": 5.925
+    },
+    {
+      "text": "cinco",
+      "start": 5.938,
+      "end": 6.287
+    },
+    {
+      "text": "todavía",
+      "start": 6.3,
+      "end": 6.8
+    },
+    {
+      "text": "tapa",
+      "start": 6.812,
+      "end": 7.112
+    },
+    {
+      "text": "el",
+      "start": 7.125,
+      "end": 7.225
+    },
+    {
+      "text": "pase",
+      "start": 7.237,
+      "end": 7.562
+    },
+    {
+      "text": "por",
+      "start": 7.575,
+      "end": 7.763
+    },
+    {
+      "text": "dentro",
+      "start": 7.775,
+      "end": 8.225
+    },
+    {
+      "text": "Si",
+      "start": 9.088,
+      "end": 9.338
+    },
+    {
+      "text": "el",
+      "start": 9.35,
+      "end": 9.45
+    },
+    {
+      "text": "cinco",
+      "start": 9.463,
+      "end": 9.8
+    },
+    {
+      "text": "lo",
+      "start": 9.812,
+      "end": 9.912
+    },
+    {
+      "text": "persigue",
+      "start": 9.925,
+      "end": 10.438
+    },
+    {
+      "text": "deja",
+      "start": 10.713,
+      "end": 11.013
+    },
+    {
+      "text": "un",
+      "start": 11.025,
+      "end": 11.175
+    },
+    {
+      "text": "hueco",
+      "start": 11.188,
+      "end": 11.588
+    },
+    {
+      "text": "Por",
+      "start": 12.45,
+      "end": 12.625
+    },
+    {
+      "text": "ahí",
+      "start": 12.637,
+      "end": 12.938
+    },
+    {
+      "text": "el",
+      "start": 13.238,
+      "end": 13.363
+    },
+    {
+      "text": "diez",
+      "start": 13.375,
+      "end": 13.637
+    },
+    {
+      "text": "filtra",
+      "start": 13.65,
+      "end": 14.037
+    },
+    {
+      "text": "el",
+      "start": 14.05,
+      "end": 14.163
+    },
+    {
+      "text": "pase",
+      "start": 14.175,
+      "end": 14.488
+    },
+    {
+      "text": "al",
+      "start": 14.5,
+      "end": 14.588
+    },
+    {
+      "text": "nueve",
+      "start": 14.6,
+      "end": 14.975
+    },
+    {
+      "text": "El",
+      "start": 15.838,
+      "end": 16.025
+    },
+    {
+      "text": "portero",
+      "start": 16.038,
+      "end": 16.45
+    },
+    {
+      "text": "sale",
+      "start": 16.462,
+      "end": 16.825
+    },
+    {
+      "text": "y",
+      "start": 16.837,
+      "end": 17.012
+    },
+    {
+      "text": "el",
+      "start": 17.025,
+      "end": 17.125
+    },
+    {
+      "text": "nueve",
+      "start": 17.137,
+      "end": 17.4
+    },
+    {
+      "text": "la",
+      "start": 17.413,
+      "end": 17.513
+    },
+    {
+      "text": "cruza",
+      "start": 17.525,
+      "end": 17.95
+    },
+    {
+      "text": "Gol",
+      "start": 18.812,
+      "end": 19.163
+    },
+    {
+      "text": "y",
+      "start": 19.488,
+      "end": 19.55
+    },
+    {
+      "text": "el",
+      "start": 19.562,
+      "end": 19.675
+    },
+    {
+      "text": "extremo",
+      "start": 19.688,
+      "end": 20.15
+    },
+    {
+      "text": "nunca",
+      "start": 20.163,
+      "end": 20.55
+    },
+    {
+      "text": "tocó",
+      "start": 20.562,
+      "end": 20.863
+    },
+    {
+      "text": "el",
+      "start": 20.875,
+      "end": 20.95
+    },
+    {
+      "text": "balón",
+      "start": 20.962,
+      "end": 21.387
+    }
+  ]
+}

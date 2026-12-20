@@ -1,0 +1,41 @@
+{
+  "id": "agent-swarm-orch",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 22,
+  "titleEn": "Topología multiagente",
+  "titleZh": "多智能体协同拓扑",
+  "taglineEn": "Un orquestador central reparte tareas entre seis ventanas de sandbox en vivo, con un QA que se corrige solo.",
+  "taglineZh": "中枢节点向六个实时沙盒窗口并发分发任务，呈现自动质检与闭环合流。",
+  "palette": [
+    "#0F1117",
+    "#1B1F2A",
+    "#F59E0B",
+    "#38BDF8",
+    "#F8FAFC"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Lanzamientos de frameworks, SDK y orquestadores multiagente",
+    "Demos de código autónomo, shaders y pipelines de QA",
+    "Explicaciones de arquitectura de IA y flujos en paralelo"
+  ],
+  "bestForZh": [
+    "多智能体框架、Agent SDK 与编排中枢首发",
+    "全自动编程、渲染与视觉质检流水线演示",
+    "AI 并发编排与毫秒级自愈架构深度科普"
+  ],
+  "demoTitleEn": "Crea el video completo de lanzamiento SaaS: enjambre de 6 agentes en vivo",
+  "demoTitleZh": "一条指令唤醒六路智能体：并发编排与毫秒级自愈全流程",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "180 instanced polyhedra",
+    "Geodesic face centroids",
+    "Emissive conductor and physical rim light"
+  ]
+}

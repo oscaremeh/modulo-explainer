@@ -1,0 +1,46 @@
+{
+  "id": "llm-transformer-3d",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 25,
+  "titleEn": "Matriz neuronal y matemática en 3D",
+  "titleZh": "三维矩阵与数学可视化",
+  "taglineEn": "Sigue cuatro tokens a través de una pila de matrices para ver cómo el contexto define la siguiente palabra.",
+  "taglineZh": "跟随四个词元穿过层层矩阵，看上下文如何影响下一个词的预测。",
+  "palette": [
+    "#080808",
+    "#FAF9F5",
+    "#58C4DD",
+    "#83C167",
+    "#FC6255",
+    "#FFFF00",
+    "#FFE36A"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Videos sobre la arquitectura de LLM y modelos base",
+    "Resúmenes visuales de artículos de investigación en IA",
+    "Presentaciones y lanzamientos de deep learning"
+  ],
+  "bestForZh": [
+    "大语言模型与基座模型架构大片",
+    "AI 顶会论文可视化深度解读",
+    "深度学习技术发布会开场短片"
+  ],
+  "demoTitleEn": "Dentro de un LLM: «The river broke its…»",
+  "demoTitleZh": "走进大语言模型：河水冲破了什么？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js WebGL",
+    "Procedural weight matrices",
+    "Causal attention tubes",
+    "Softmax probability towers",
+    "Projected serif typography"
+  ],
+  "fps": 30
+}

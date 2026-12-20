@@ -1,0 +1,42 @@
+{
+  "id": "swiss-kinetic",
+  "station": "08-creative-brand",
+  "stationTitleEn": "Ensayos de cine y oficio visual",
+  "stationTitleZh": "电影感视觉随笔与先锋美学",
+  "order": 128,
+  "titleEn": "Tipografía en cuadrícula suiza",
+  "titleZh": "瑞士国际主义网格排印",
+  "taglineEn": "Líneas de cuadrícula modular a la vista, bloques en Naranja Internacional y bandas grotescas que se deslizan en sentido contrario.",
+  "taglineZh": "外露模块化网格线、国际橙色块与反向滑动的无衬线大字海报。",
+  "palette": [
+    "#F4F1EA",
+    "#0D0D0D",
+    "#FF3B00",
+    "#2563EB",
+    "#78716C"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Manifiestos de sistemas de diseño y tipografía",
+    "Arquitectura, identidad de marca y principios de producto",
+    "Comentario cultural y videos cortos de estudios creativos"
+  ],
+  "bestForZh": [
+    "设计系统与字体排版宣言大片",
+    "建筑美学、品牌视觉与产品设计准则",
+    "先锋文化评论与创意工作室作品集"
+  ],
+  "demoTitleEn": "La cuadrícula no es una jaula. Es claridad.",
+  "demoTitleZh": "瑞士国际主义设计法则：网格不是牢笼，而是绝对秩序",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Modular Column Grid",
+    "Counter-Sliding Type",
+    "Signal-to-Ink Matrix",
+    "Diagonal Rhythm"
+  ]
+}

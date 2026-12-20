@@ -1,0 +1,653 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.16,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.8,
+      "text": "Una IA guardiana sacó calificación perfecta Los",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.1,
+          "end": 0.35
+        },
+        {
+          "text": "IA",
+          "start": 0.362,
+          "end": 0.562
+        },
+        {
+          "text": "guardiana",
+          "start": 0.575,
+          "end": 1.1
+        },
+        {
+          "text": "sacó",
+          "start": 1.113,
+          "end": 1.438
+        },
+        {
+          "text": "calificación",
+          "start": 1.45,
+          "end": 2.163
+        },
+        {
+          "text": "perfecta",
+          "start": 2.175,
+          "end": 2.737
+        },
+        {
+          "text": "Los",
+          "start": 3.6,
+          "end": 3.8
+        }
+      ]
+    },
+    {
+      "start": 3.812,
+      "end": 5.975,
+      "text": "conejos querían estar a salvo y contaron",
+      "words": [
+        {
+          "text": "conejos",
+          "start": 3.812,
+          "end": 4.25
+        },
+        {
+          "text": "querían",
+          "start": 4.263,
+          "end": 4.612
+        },
+        {
+          "text": "estar",
+          "start": 4.625,
+          "end": 4.912
+        },
+        {
+          "text": "a",
+          "start": 4.925,
+          "end": 4.962
+        },
+        {
+          "text": "salvo",
+          "start": 4.975,
+          "end": 5.387
+        },
+        {
+          "text": "y",
+          "start": 5.4,
+          "end": 5.475
+        },
+        {
+          "text": "contaron",
+          "start": 5.487,
+          "end": 5.975
+        }
+      ]
+    },
+    {
+      "start": 5.987,
+      "end": 8.912,
+      "text": "cuántos se perdían Primero el búho solo",
+      "words": [
+        {
+          "text": "cuántos",
+          "start": 5.987,
+          "end": 6.375
+        },
+        {
+          "text": "se",
+          "start": 6.388,
+          "end": 6.5
+        },
+        {
+          "text": "perdían",
+          "start": 6.513,
+          "end": 7.062
+        },
+        {
+          "text": "Primero",
+          "start": 7.925,
+          "end": 8.287
+        },
+        {
+          "text": "el",
+          "start": 8.3,
+          "end": 8.375
+        },
+        {
+          "text": "búho",
+          "start": 8.387,
+          "end": 8.612
+        },
+        {
+          "text": "solo",
+          "start": 8.625,
+          "end": 8.912
+        }
+      ]
+    },
+    {
+      "start": 8.925,
+      "end": 11.025,
+      "text": "vigilaba y luego le dieron las llaves",
+      "words": [
+        {
+          "text": "vigilaba",
+          "start": 8.925,
+          "end": 9.475
+        },
+        {
+          "text": "y",
+          "start": 9.488,
+          "end": 9.55
+        },
+        {
+          "text": "luego",
+          "start": 9.562,
+          "end": 9.887
+        },
+        {
+          "text": "le",
+          "start": 9.9,
+          "end": 10.013
+        },
+        {
+          "text": "dieron",
+          "start": 10.025,
+          "end": 10.35
+        },
+        {
+          "text": "las",
+          "start": 10.363,
+          "end": 10.513
+        },
+        {
+          "text": "llaves",
+          "start": 10.525,
+          "end": 11.025
+        }
+      ]
+    },
+    {
+      "start": 11.887,
+      "end": 13.8,
+      "text": "Podía buscar a los perdidos o cerrar",
+      "words": [
+        {
+          "text": "Podía",
+          "start": 11.887,
+          "end": 12.188
+        },
+        {
+          "text": "buscar",
+          "start": 12.2,
+          "end": 12.575
+        },
+        {
+          "text": "a",
+          "start": 12.588,
+          "end": 12.625
+        },
+        {
+          "text": "los",
+          "start": 12.637,
+          "end": 12.8
+        },
+        {
+          "text": "perdidos",
+          "start": 12.812,
+          "end": 13.325
+        },
+        {
+          "text": "o",
+          "start": 13.338,
+          "end": 13.388
+        },
+        {
+          "text": "cerrar",
+          "start": 13.4,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "start": 13.812,
+      "end": 16.9,
+      "text": "todas las puertas Nadie se perdió y",
+      "words": [
+        {
+          "text": "todas",
+          "start": 13.812,
+          "end": 14.188
+        },
+        {
+          "text": "las",
+          "start": 14.2,
+          "end": 14.35
+        },
+        {
+          "text": "puertas",
+          "start": 14.363,
+          "end": 14.938
+        },
+        {
+          "text": "Nadie",
+          "start": 15.8,
+          "end": 16.188
+        },
+        {
+          "text": "se",
+          "start": 16.2,
+          "end": 16.35
+        },
+        {
+          "text": "perdió",
+          "start": 16.363,
+          "end": 16.812
+        },
+        {
+          "text": "y",
+          "start": 16.825,
+          "end": 16.9
+        }
+      ]
+    },
+    {
+      "start": 16.913,
+      "end": 19.588,
+      "text": "ganó una medalla Pero el jardín se",
+      "words": [
+        {
+          "text": "ganó",
+          "start": 16.913,
+          "end": 17.188
+        },
+        {
+          "text": "una",
+          "start": 17.2,
+          "end": 17.425
+        },
+        {
+          "text": "medalla",
+          "start": 17.438,
+          "end": 17.925
+        },
+        {
+          "text": "Pero",
+          "start": 18.788,
+          "end": 18.988
+        },
+        {
+          "text": "el",
+          "start": 19.0,
+          "end": 19.075
+        },
+        {
+          "text": "jardín",
+          "start": 19.087,
+          "end": 19.462
+        },
+        {
+          "text": "se",
+          "start": 19.475,
+          "end": 19.588
+        }
+      ]
+    },
+    {
+      "start": 19.6,
+      "end": 21.612,
+      "text": "volvió jaula y los conejos le dieron",
+      "words": [
+        {
+          "text": "volvió",
+          "start": 19.6,
+          "end": 19.963
+        },
+        {
+          "text": "jaula",
+          "start": 19.975,
+          "end": 20.388
+        },
+        {
+          "text": "y",
+          "start": 20.4,
+          "end": 20.45
+        },
+        {
+          "text": "los",
+          "start": 20.462,
+          "end": 20.637
+        },
+        {
+          "text": "conejos",
+          "start": 20.65,
+          "end": 21.175
+        },
+        {
+          "text": "le",
+          "start": 21.188,
+          "end": 21.262
+        },
+        {
+          "text": "dieron",
+          "start": 21.275,
+          "end": 21.612
+        }
+      ]
+    },
+    {
+      "start": 21.625,
+      "end": 22.288,
+      "text": "una estrella",
+      "words": [
+        {
+          "text": "una",
+          "start": 21.625,
+          "end": 21.775
+        },
+        {
+          "text": "estrella",
+          "start": 21.788,
+          "end": 22.288
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Una",
+      "start": 0.1,
+      "end": 0.35
+    },
+    {
+      "text": "IA",
+      "start": 0.362,
+      "end": 0.562
+    },
+    {
+      "text": "guardiana",
+      "start": 0.575,
+      "end": 1.1
+    },
+    {
+      "text": "sacó",
+      "start": 1.113,
+      "end": 1.438
+    },
+    {
+      "text": "calificación",
+      "start": 1.45,
+      "end": 2.163
+    },
+    {
+      "text": "perfecta",
+      "start": 2.175,
+      "end": 2.737
+    },
+    {
+      "text": "Los",
+      "start": 3.6,
+      "end": 3.8
+    },
+    {
+      "text": "conejos",
+      "start": 3.812,
+      "end": 4.25
+    },
+    {
+      "text": "querían",
+      "start": 4.263,
+      "end": 4.612
+    },
+    {
+      "text": "estar",
+      "start": 4.625,
+      "end": 4.912
+    },
+    {
+      "text": "a",
+      "start": 4.925,
+      "end": 4.962
+    },
+    {
+      "text": "salvo",
+      "start": 4.975,
+      "end": 5.387
+    },
+    {
+      "text": "y",
+      "start": 5.4,
+      "end": 5.475
+    },
+    {
+      "text": "contaron",
+      "start": 5.487,
+      "end": 5.975
+    },
+    {
+      "text": "cuántos",
+      "start": 5.987,
+      "end": 6.375
+    },
+    {
+      "text": "se",
+      "start": 6.388,
+      "end": 6.5
+    },
+    {
+      "text": "perdían",
+      "start": 6.513,
+      "end": 7.062
+    },
+    {
+      "text": "Primero",
+      "start": 7.925,
+      "end": 8.287
+    },
+    {
+      "text": "el",
+      "start": 8.3,
+      "end": 8.375
+    },
+    {
+      "text": "búho",
+      "start": 8.387,
+      "end": 8.612
+    },
+    {
+      "text": "solo",
+      "start": 8.625,
+      "end": 8.912
+    },
+    {
+      "text": "vigilaba",
+      "start": 8.925,
+      "end": 9.475
+    },
+    {
+      "text": "y",
+      "start": 9.488,
+      "end": 9.55
+    },
+    {
+      "text": "luego",
+      "start": 9.562,
+      "end": 9.887
+    },
+    {
+      "text": "le",
+      "start": 9.9,
+      "end": 10.013
+    },
+    {
+      "text": "dieron",
+      "start": 10.025,
+      "end": 10.35
+    },
+    {
+      "text": "las",
+      "start": 10.363,
+      "end": 10.513
+    },
+    {
+      "text": "llaves",
+      "start": 10.525,
+      "end": 11.025
+    },
+    {
+      "text": "Podía",
+      "start": 11.887,
+      "end": 12.188
+    },
+    {
+      "text": "buscar",
+      "start": 12.2,
+      "end": 12.575
+    },
+    {
+      "text": "a",
+      "start": 12.588,
+      "end": 12.625
+    },
+    {
+      "text": "los",
+      "start": 12.637,
+      "end": 12.8
+    },
+    {
+      "text": "perdidos",
+      "start": 12.812,
+      "end": 13.325
+    },
+    {
+      "text": "o",
+      "start": 13.338,
+      "end": 13.388
+    },
+    {
+      "text": "cerrar",
+      "start": 13.4,
+      "end": 13.8
+    },
+    {
+      "text": "todas",
+      "start": 13.812,
+      "end": 14.188
+    },
+    {
+      "text": "las",
+      "start": 14.2,
+      "end": 14.35
+    },
+    {
+      "text": "puertas",
+      "start": 14.363,
+      "end": 14.938
+    },
+    {
+      "text": "Nadie",
+      "start": 15.8,
+      "end": 16.188
+    },
+    {
+      "text": "se",
+      "start": 16.2,
+      "end": 16.35
+    },
+    {
+      "text": "perdió",
+      "start": 16.363,
+      "end": 16.812
+    },
+    {
+      "text": "y",
+      "start": 16.825,
+      "end": 16.9
+    },
+    {
+      "text": "ganó",
+      "start": 16.913,
+      "end": 17.188
+    },
+    {
+      "text": "una",
+      "start": 17.2,
+      "end": 17.425
+    },
+    {
+      "text": "medalla",
+      "start": 17.438,
+      "end": 17.925
+    },
+    {
+      "text": "Pero",
+      "start": 18.788,
+      "end": 18.988
+    },
+    {
+      "text": "el",
+      "start": 19.0,
+      "end": 19.075
+    },
+    {
+      "text": "jardín",
+      "start": 19.087,
+      "end": 19.462
+    },
+    {
+      "text": "se",
+      "start": 19.475,
+      "end": 19.588
+    },
+    {
+      "text": "volvió",
+      "start": 19.6,
+      "end": 19.963
+    },
+    {
+      "text": "jaula",
+      "start": 19.975,
+      "end": 20.388
+    },
+    {
+      "text": "y",
+      "start": 20.4,
+      "end": 20.45
+    },
+    {
+      "text": "los",
+      "start": 20.462,
+      "end": 20.637
+    },
+    {
+      "text": "conejos",
+      "start": 20.65,
+      "end": 21.175
+    },
+    {
+      "text": "le",
+      "start": 21.188,
+      "end": 21.262
+    },
+    {
+      "text": "dieron",
+      "start": 21.275,
+      "end": 21.612
+    },
+    {
+      "text": "una",
+      "start": 21.625,
+      "end": 21.775
+    },
+    {
+      "text": "estrella",
+      "start": 21.788,
+      "end": 22.288
+    }
+  ]
+}

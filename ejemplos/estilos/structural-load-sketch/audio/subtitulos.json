@@ -1,0 +1,643 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.608,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.4,
+      "text": "En la sierra muchos muros detienen la",
+      "words": [
+        {
+          "text": "En",
+          "start": 0.1,
+          "end": 0.275
+        },
+        {
+          "text": "la",
+          "start": 0.287,
+          "end": 0.362
+        },
+        {
+          "text": "sierra",
+          "start": 0.375,
+          "end": 0.812
+        },
+        {
+          "text": "muchos",
+          "start": 1.175,
+          "end": 1.538
+        },
+        {
+          "text": "muros",
+          "start": 1.55,
+          "end": 1.85
+        },
+        {
+          "text": "detienen",
+          "start": 1.863,
+          "end": 2.288
+        },
+        {
+          "text": "la",
+          "start": 2.3,
+          "end": 2.4
+        }
+      ]
+    },
+    {
+      "start": 2.413,
+      "end": 5.525,
+      "text": "tierra del cerro La tierra empuja y",
+      "words": [
+        {
+          "text": "tierra",
+          "start": 2.413,
+          "end": 2.712
+        },
+        {
+          "text": "del",
+          "start": 2.725,
+          "end": 2.9
+        },
+        {
+          "text": "cerro",
+          "start": 2.913,
+          "end": 3.337
+        },
+        {
+          "text": "La",
+          "start": 4.2,
+          "end": 4.375
+        },
+        {
+          "text": "tierra",
+          "start": 4.388,
+          "end": 4.663
+        },
+        {
+          "text": "empuja",
+          "start": 4.675,
+          "end": 5.175
+        },
+        {
+          "text": "y",
+          "start": 5.438,
+          "end": 5.525
+        }
+      ]
+    },
+    {
+      "start": 5.537,
+      "end": 8.512,
+      "text": "empuja más fuerte entre más abajo Por",
+      "words": [
+        {
+          "text": "empuja",
+          "start": 5.537,
+          "end": 5.938
+        },
+        {
+          "text": "más",
+          "start": 5.95,
+          "end": 6.175
+        },
+        {
+          "text": "fuerte",
+          "start": 6.188,
+          "end": 6.537
+        },
+        {
+          "text": "entre",
+          "start": 6.55,
+          "end": 6.787
+        },
+        {
+          "text": "más",
+          "start": 6.8,
+          "end": 7.05
+        },
+        {
+          "text": "abajo",
+          "start": 7.062,
+          "end": 7.487
+        },
+        {
+          "text": "Por",
+          "start": 8.35,
+          "end": 8.512
+        }
+      ]
+    },
+    {
+      "start": 8.525,
+      "end": 10.15,
+      "text": "eso la base del muro carga los",
+      "words": [
+        {
+          "text": "eso",
+          "start": 8.525,
+          "end": 8.725
+        },
+        {
+          "text": "la",
+          "start": 8.738,
+          "end": 8.825
+        },
+        {
+          "text": "base",
+          "start": 8.838,
+          "end": 9.113
+        },
+        {
+          "text": "del",
+          "start": 9.125,
+          "end": 9.3
+        },
+        {
+          "text": "muro",
+          "start": 9.312,
+          "end": 9.588
+        },
+        {
+          "text": "carga",
+          "start": 9.6,
+          "end": 9.95
+        },
+        {
+          "text": "los",
+          "start": 9.963,
+          "end": 10.15
+        }
+      ]
+    },
+    {
+      "start": 10.162,
+      "end": 13.725,
+      "text": "mayores esfuerzos Si la fricción no alcanza",
+      "words": [
+        {
+          "text": "mayores",
+          "start": 10.162,
+          "end": 10.6
+        },
+        {
+          "text": "esfuerzos",
+          "start": 10.613,
+          "end": 11.338
+        },
+        {
+          "text": "Si",
+          "start": 12.2,
+          "end": 12.45
+        },
+        {
+          "text": "la",
+          "start": 12.463,
+          "end": 12.588
+        },
+        {
+          "text": "fricción",
+          "start": 12.6,
+          "end": 13.037
+        },
+        {
+          "text": "no",
+          "start": 13.05,
+          "end": 13.163
+        },
+        {
+          "text": "alcanza",
+          "start": 13.175,
+          "end": 13.725
+        }
+      ]
+    },
+    {
+      "start": 13.963,
+      "end": 17.013,
+      "text": "el muro se resbala También puede girar",
+      "words": [
+        {
+          "text": "el",
+          "start": 13.963,
+          "end": 14.125
+        },
+        {
+          "text": "muro",
+          "start": 14.137,
+          "end": 14.425
+        },
+        {
+          "text": "se",
+          "start": 14.438,
+          "end": 14.575
+        },
+        {
+          "text": "resbala",
+          "start": 14.588,
+          "end": 15.138
+        },
+        {
+          "text": "También",
+          "start": 16.0,
+          "end": 16.4
+        },
+        {
+          "text": "puede",
+          "start": 16.413,
+          "end": 16.65
+        },
+        {
+          "text": "girar",
+          "start": 16.663,
+          "end": 17.013
+        }
+      ]
+    },
+    {
+      "start": 17.025,
+      "end": 19.8,
+      "text": "sobre su punta y voltearse La tierra",
+      "words": [
+        {
+          "text": "sobre",
+          "start": 17.025,
+          "end": 17.275
+        },
+        {
+          "text": "su",
+          "start": 17.288,
+          "end": 17.425
+        },
+        {
+          "text": "punta",
+          "start": 17.438,
+          "end": 17.725
+        },
+        {
+          "text": "y",
+          "start": 17.738,
+          "end": 17.775
+        },
+        {
+          "text": "voltearse",
+          "start": 17.788,
+          "end": 18.425
+        },
+        {
+          "text": "La",
+          "start": 19.288,
+          "end": 19.475
+        },
+        {
+          "text": "tierra",
+          "start": 19.488,
+          "end": 19.8
+        }
+      ]
+    },
+    {
+      "start": 19.812,
+      "end": 21.325,
+      "text": "sobre el talón lo ancla con su",
+      "words": [
+        {
+          "text": "sobre",
+          "start": 19.812,
+          "end": 20.1
+        },
+        {
+          "text": "el",
+          "start": 20.113,
+          "end": 20.213
+        },
+        {
+          "text": "talón",
+          "start": 20.225,
+          "end": 20.538
+        },
+        {
+          "text": "lo",
+          "start": 20.55,
+          "end": 20.688
+        },
+        {
+          "text": "ancla",
+          "start": 20.7,
+          "end": 21.012
+        },
+        {
+          "text": "con",
+          "start": 21.025,
+          "end": 21.188
+        },
+        {
+          "text": "su",
+          "start": 21.2,
+          "end": 21.325
+        }
+      ]
+    },
+    {
+      "start": 21.337,
+      "end": 21.787,
+      "text": "peso",
+      "words": [
+        {
+          "text": "peso",
+          "start": 21.337,
+          "end": 21.737
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "En",
+      "start": 0.1,
+      "end": 0.275
+    },
+    {
+      "text": "la",
+      "start": 0.287,
+      "end": 0.362
+    },
+    {
+      "text": "sierra",
+      "start": 0.375,
+      "end": 0.812
+    },
+    {
+      "text": "muchos",
+      "start": 1.175,
+      "end": 1.538
+    },
+    {
+      "text": "muros",
+      "start": 1.55,
+      "end": 1.85
+    },
+    {
+      "text": "detienen",
+      "start": 1.863,
+      "end": 2.288
+    },
+    {
+      "text": "la",
+      "start": 2.3,
+      "end": 2.4
+    },
+    {
+      "text": "tierra",
+      "start": 2.413,
+      "end": 2.712
+    },
+    {
+      "text": "del",
+      "start": 2.725,
+      "end": 2.9
+    },
+    {
+      "text": "cerro",
+      "start": 2.913,
+      "end": 3.337
+    },
+    {
+      "text": "La",
+      "start": 4.2,
+      "end": 4.375
+    },
+    {
+      "text": "tierra",
+      "start": 4.388,
+      "end": 4.663
+    },
+    {
+      "text": "empuja",
+      "start": 4.675,
+      "end": 5.175
+    },
+    {
+      "text": "y",
+      "start": 5.438,
+      "end": 5.525
+    },
+    {
+      "text": "empuja",
+      "start": 5.537,
+      "end": 5.938
+    },
+    {
+      "text": "más",
+      "start": 5.95,
+      "end": 6.175
+    },
+    {
+      "text": "fuerte",
+      "start": 6.188,
+      "end": 6.537
+    },
+    {
+      "text": "entre",
+      "start": 6.55,
+      "end": 6.787
+    },
+    {
+      "text": "más",
+      "start": 6.8,
+      "end": 7.05
+    },
+    {
+      "text": "abajo",
+      "start": 7.062,
+      "end": 7.487
+    },
+    {
+      "text": "Por",
+      "start": 8.35,
+      "end": 8.512
+    },
+    {
+      "text": "eso",
+      "start": 8.525,
+      "end": 8.725
+    },
+    {
+      "text": "la",
+      "start": 8.738,
+      "end": 8.825
+    },
+    {
+      "text": "base",
+      "start": 8.838,
+      "end": 9.113
+    },
+    {
+      "text": "del",
+      "start": 9.125,
+      "end": 9.3
+    },
+    {
+      "text": "muro",
+      "start": 9.312,
+      "end": 9.588
+    },
+    {
+      "text": "carga",
+      "start": 9.6,
+      "end": 9.95
+    },
+    {
+      "text": "los",
+      "start": 9.963,
+      "end": 10.15
+    },
+    {
+      "text": "mayores",
+      "start": 10.162,
+      "end": 10.6
+    },
+    {
+      "text": "esfuerzos",
+      "start": 10.613,
+      "end": 11.338
+    },
+    {
+      "text": "Si",
+      "start": 12.2,
+      "end": 12.45
+    },
+    {
+      "text": "la",
+      "start": 12.463,
+      "end": 12.588
+    },
+    {
+      "text": "fricción",
+      "start": 12.6,
+      "end": 13.037
+    },
+    {
+      "text": "no",
+      "start": 13.05,
+      "end": 13.163
+    },
+    {
+      "text": "alcanza",
+      "start": 13.175,
+      "end": 13.725
+    },
+    {
+      "text": "el",
+      "start": 13.963,
+      "end": 14.125
+    },
+    {
+      "text": "muro",
+      "start": 14.137,
+      "end": 14.425
+    },
+    {
+      "text": "se",
+      "start": 14.438,
+      "end": 14.575
+    },
+    {
+      "text": "resbala",
+      "start": 14.588,
+      "end": 15.138
+    },
+    {
+      "text": "También",
+      "start": 16.0,
+      "end": 16.4
+    },
+    {
+      "text": "puede",
+      "start": 16.413,
+      "end": 16.65
+    },
+    {
+      "text": "girar",
+      "start": 16.663,
+      "end": 17.013
+    },
+    {
+      "text": "sobre",
+      "start": 17.025,
+      "end": 17.275
+    },
+    {
+      "text": "su",
+      "start": 17.288,
+      "end": 17.425
+    },
+    {
+      "text": "punta",
+      "start": 17.438,
+      "end": 17.725
+    },
+    {
+      "text": "y",
+      "start": 17.738,
+      "end": 17.775
+    },
+    {
+      "text": "voltearse",
+      "start": 17.788,
+      "end": 18.425
+    },
+    {
+      "text": "La",
+      "start": 19.288,
+      "end": 19.475
+    },
+    {
+      "text": "tierra",
+      "start": 19.488,
+      "end": 19.8
+    },
+    {
+      "text": "sobre",
+      "start": 19.812,
+      "end": 20.1
+    },
+    {
+      "text": "el",
+      "start": 20.113,
+      "end": 20.213
+    },
+    {
+      "text": "talón",
+      "start": 20.225,
+      "end": 20.538
+    },
+    {
+      "text": "lo",
+      "start": 20.55,
+      "end": 20.688
+    },
+    {
+      "text": "ancla",
+      "start": 20.7,
+      "end": 21.012
+    },
+    {
+      "text": "con",
+      "start": 21.025,
+      "end": 21.188
+    },
+    {
+      "text": "su",
+      "start": 21.2,
+      "end": 21.325
+    },
+    {
+      "text": "peso",
+      "start": 21.337,
+      "end": 21.737
+    }
+  ]
+}

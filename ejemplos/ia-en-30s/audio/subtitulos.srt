@@ -1,0 +1,35 @@
+1
+00:00:00,096 --> 00:00:02,535
+Una IA piensa como tú No.
+
+2
+00:00:03,333 --> 00:00:05,833
+Hace algo más raro Lee tu frase
+
+3
+00:00:05,845 --> 00:00:07,928
+palabra por palabra y apuesta cuál sigue
+
+4
+00:00:08,727 --> 00:00:12,141
+El cielo es Azul noventa por ciento
+
+5
+00:00:12,940 --> 00:00:17,743
+Gris siete Pizza casi cero Elige una
+
+6
+00:00:18,032 --> 00:00:20,463
+la pega y vuelve a apostar Una
+
+7
+00:00:20,475 --> 00:00:23,600
+y otra vez Aprendió esas apuestas leyendo
+
+8
+00:00:23,611 --> 00:00:26,516
+millones de textos No piensa como tú
+
+9
+00:00:26,771 --> 00:00:29,109
+predice Y predice muy bien

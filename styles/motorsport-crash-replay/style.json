@@ -1,0 +1,43 @@
+{
+  "id": "motorsport-crash-replay",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 92,
+  "titleEn": "Repetición de choque en automovilismo",
+  "titleZh": "赛车事故三维复盘",
+  "taglineEn": "Sigue el rebufo hacia una chicana peraltada y congela el instante en que dos ruedas se tocan.",
+  "taglineZh": "跟随尾流冲进倾斜的组合弯，定格两车车轮接触的瞬间。",
+  "palette": [
+    "#E71024",
+    "#1353C7",
+    "#FFC328",
+    "#58595D",
+    "#0B1018",
+    "#F7FAFF"
+  ],
+  "bgm": "cyber_grid",
+  "demoTitleEn": "Ápice de la curva 4: repetición del rebufo a 4.8G",
+  "demoTitleZh": "4 号弯弯心：4.8G 尾流追车复盘",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js swept bodywork, banked road mesh and procedural track textures",
+    "Time-sampled Catmull–Rom racing lines and trailing vortex ribbons",
+    "Wheel-relative impact vectors and projected dual-aspect replay cameras",
+    "ExplainerStage telemetry, seeded sparks, skid marks and gravel spray"
+  ],
+  "bestForEn": [
+    "Análisis de incidentes de carrera",
+    "Explicaciones del rebufo",
+    "Repeticiones deportivas en cámara lenta"
+  ],
+  "bestForZh": [
+    "竞速事故分析",
+    "尾流原理演示",
+    "体育慢动作复盘"
+  ]
+}

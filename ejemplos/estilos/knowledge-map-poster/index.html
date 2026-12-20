@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tres ideas que cambiaron la física</title>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, smootherstep } from "/core/runtime/motion.js";
+
+const DURATION = 26;
+// Guion y tiempos: salen de audio/subtitulos.json (edge-tts, es-MX-JorgeNeural).
+// Cada línea tiene las mismas palabras que audio/guion.txt, en el mismo orden.
+const LINEAS_TEXTO = [
+  "Tres ideas cambiaron cómo entendemos el universo.",                 // 0 · portada
+  "Newton: una fuerza cambia el movimiento,",                          // 1 · escalón 1
+  "y la gravedad que tira la manzana también mueve a la Luna.",        // 2
+  "Einstein: masa y energía son equivalentes,",                        // 3 · escalón 2
+  "y la masa curva el espacio-tiempo.",                                // 4
+  "Con la física cuántica, la luz viaja en paquetes: los fotones.",    // 5 · escalón 3
+  "Tres ecuaciones, tres escalones."                                   // 6 · escalera completa
+];
+const datos = await fetch(new URL("./audio/subtitulos.json", import.meta.url)).then((r) => r.json());
+const palabrasVoz = datos.words || datos.cues.flatMap((c) => c.words);
+let cursor = 0;
+const LINEAS = LINEAS_TEXTO.map((texto) => {
+  const n = texto.split(/\s+/).filter(Boolean).length;
+  const ws = palabrasVoz.slice(cursor, cursor + n);
+  cursor += n;
+  return { texto, start: ws[0].start, end: ws[ws.length - 1].end };
+});
+LINEAS.forEach((l, i) => {
+  const sig = LINEAS[i + 1];
+  l.hasta = sig ? Math.min(sig.start - 0.06, l.end + 0.9) : Math.min(l.end + 1.0, DURATION - 0.1);
+});
+
+// Momentos de la voz (segundos, de audio/subtitulos.json).
+const V = {
+  newton: 3.66, fuerza: 4.58, movimiento: 5.38, manzana: 7.55, luna: 8.95,
+  einstein: 10.23, energia: 11.63, equivalentes: 12.36, curva: 13.94,
+  cuantica: 16.14, luz: 17.66, paquetes: 18.43, fotones: 19.45,
+  ecuaciones: 20.98, escalones: 22.49, fin: 23.23
+};
+const SCENES = [
+  { start: 0, end: V.newton, title: "Tres escalones" },
+  { start: V.newton, end: V.einstein, title: "Mecánica clásica" },
+  { start: V.einstein, end: V.cuantica, title: "Relatividad" },
+  { start: V.cuantica, end: V.ecuaciones, title: "Física cuántica" },
+  { start: V.ecuaciones, end: DURATION, title: "La escalera completa" }
+];
+const CAPTIONS = LINEAS.map((l) => ({ start: l.start, end: l.hasta, text: l.texto }));
+
+const stage = new ExplainerStage({
+  id: "knowledge-map-poster", title: "Tres ideas que cambiaron la física", duration: DURATION, fps: 30,
+  bg: "#14122B",
+  chapters: SCENES,
+  captions: CAPTIONS,
+  events: [
+    { t: 0.9, sfx: "pop" }, { t: 1.25, sfx: "pop" }, { t: 1.6, sfx: "pop" },
+    { t: V.newton - 0.25, sfx: "whoosh" }, { t: V.movimiento, sfx: "pop" }, { t: V.manzana, sfx: "data_tick" },
+    { t: V.einstein, sfx: "whoosh" }, { t: V.energia, sfx: "pop" }, { t: V.equivalentes, sfx: "pop" },
+    { t: V.cuantica - 0.1, sfx: "whoosh" }, { t: V.luz + 0.1, sfx: "radar_ping" }, { t: V.fotones, sfx: "pop" },
+    { t: V.ecuaciones - 0.2, sfx: "whoosh" }, { t: V.escalones + 0.3, sfx: "chime" }
+  ]
+});
+stage.meta.narration = LINEAS_TEXTO.join(" ");
+stage.meta.lang = "es";
+stage.meta.guion = LINEAS_TEXTO.join(" ");
+stage.meta.voz = datos.voice;
+
+const c = stage.ctx;
+const NIGHT = "#14122B", CREAM = "#F7F3E3", AMBER = "#F4A259", CORAL = "#F25C54",
+      TEAL = "#5BC0BE", ACCENT = "#8E7DBE";
+const FONT = '"Avenir Next", Futura, "Helvetica Neue", Arial, sans-serif';
+const { sin, cos, PI, exp, sqrt, atan2, hypot } = Math;
+
+// ---------- primitivas planas ----------
+function rect(x, y, w, h, fill) { c.fillStyle = fill; c.fillRect(x, y, w, h); }
+function disc(x, y, r, fill) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fillStyle = fill; c.fill(); }
+function ring(x, y, r, color, w = 2) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.strokeStyle = color; c.lineWidth = w; c.stroke(); }
+function line(x0, y0, x1, y1, color, w = 2) {
+  c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = color; c.lineWidth = w; c.stroke();
+}
+function poly(pts, fill, stroke = null, w = 2) {
+  c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.closePath();
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = w; c.stroke(); }
+}
+function curve(n, f, color, w = 2) {
+  c.beginPath();
+  for (let i = 0; i <= n; i++) { const [x, y] = f(i / n); i ? c.lineTo(x, y) : c.moveTo(x, y); }
+  c.strokeStyle = color; c.lineWidth = w; c.stroke();
+}
+// Flecha recta con punta triangular sólida.
+function arrow(x0, y0, x1, y1, color, w = 5, head = 16) {
+  const a = atan2(y1 - y0, x1 - x0), len = hypot(x1 - x0, y1 - y0);
+  if (len < 2) return;
+  const hb = Math.min(head, len * 0.6);
+  const bx = x1 - cos(a) * hb, by = y1 - sin(a) * hb;
+  line(x0, y0, bx, by, color, w);
+  poly([[x1, y1], [bx + sin(a) * hb * 0.55, by - cos(a) * hb * 0.55], [bx - sin(a) * hb * 0.55, by + cos(a) * hb * 0.55]], color);
+}
+function text(str, x, y, o = {}) {
+  return stage.drawText(str, x, y, { family: FONT, weight: 700, color: CREAM, baseline: "middle", ...o });
+}
+function withAlpha(a, fn) {
+  if (a <= 0.001) return;
+  c.save(); c.globalAlpha *= clamp(a, 0, 1); fn(); c.restore();
+}
+const easeOutBack = (p) => { const k = 1.5; const q = p - 1; return 1 + (k + 1) * q * q * q + k * q * q; };
+
+// ---------- la escalera (coordenadas del mundo, 1920 × 1080 a zoom 1) ----------
+const STEP_W = 560;
+const STEPS = [
+  { x: 120, top: 800, color: AMBER, year: "1687", name: "Mecánica clásica", eq: "F = ma",
+    eqAt: V.movimiento, showAt: V.newton - 0.35, draw: newtonDemo },
+  { x: 680, top: 590, color: CORAL, year: "1905", name: "Relatividad", eq: "E = mc²",
+    eqAt: V.equivalentes, showAt: V.einstein + 0.2, draw: einsteinDemo },
+  { x: 1240, top: 380, color: TEAL, year: "1900", name: "Física cuántica", eq: "E = hf",
+    eqAt: V.fotones - 0.15, showAt: V.cuantica + 0.2, draw: quantumDemo }
+];
+const FLOOR = 1500;
+
+function dotGrid() {
+  c.fillStyle = "rgba(247,243,227,0.12)";
+  for (let y = -260; y <= 1460; y += 30) {
+    for (let x = -320; x <= 2260; x += 30) c.fillRect(x - 1.2, y - 1.2, 2.4, 2.4);
+  }
+}
+
+function blockRise(i, t) {
+  const p = smoothstep(0.25 + 0.35 * i, 1.35 + 0.35 * i, t);
+  return { y: (1 - easeOutBack(p)) * 760, a: smoothstep(0.25 + 0.35 * i, 0.7 + 0.35 * i, t) };
+}
+
+// Qué escalón está a cuadro: en los acercamientos solo se lee el escalón enfocado
+// (los vecinos quedarían cortados por el borde); en la portada y al final, todos.
+const FOCUS = [[-1, V.einstein], [V.einstein, V.cuantica], [V.cuantica, DURATION + 1]];
+function focusAlpha(i, t) {
+  const [a, b] = FOCUS[i];
+  const inFocus = smoothstep(a - 0.35, a + 0.25, t) * (1 - smoothstep(b - 0.35, b + 0.1, t));
+  const title = 1 - smoothstep(V.newton - 0.6, V.newton - 0.1, t);
+  const final = smoothstep(V.escalones - 0.6, V.escalones, t);
+  return Math.max(inFocus, title, final);
+}
+
+function block(i, t) {
+  const s = STEPS[i], rise = blockRise(i, t);
+  c.save();
+  c.translate(s.x, s.top + rise.y);
+  c.globalAlpha *= rise.a;
+  rect(i ? -1 : 0, 0, STEP_W + (i ? 1 : 0), FLOOR - s.top, s.color);
+  c.globalAlpha *= focusAlpha(i, t);
+  // Canto del escalón: una franja más oscura y una regla crema fina.
+  rect(0, 0, STEP_W, 10, "rgba(20,18,43,0.22)");
+  line(-30, -1, STEP_W + 30, -1, CREAM, 2);
+  // Año y nombre sobre la cara del bloque.
+  const yw = text(s.year, 32, 50, { size: 50, weight: 800, color: NIGHT, letterSpacing: 2, role: "label" }).width;
+  line(32 + yw + 22, 50, STEP_W - 32, 50, "rgba(20,18,43,0.55)", 2);
+  text(s.name, 32, 102, { size: 38, weight: 800, color: NIGHT, maxWidth: STEP_W - 64, role: "heading" });
+  // Barra crema con la ecuación.
+  const bp = smootherstep(s.eqAt, s.eqAt + 0.45, t);
+  if (bp > 0) {
+    const bw = 290 * bp;
+    rect(32, 132, bw, 70, CREAM);
+    rect(32, 132, 10, 70, NIGHT);
+    withAlpha(smoothstep(s.eqAt + 0.2, s.eqAt + 0.55, t), () => {
+      text(s.eq, 32 + 155, 168, { size: 46, weight: 800, color: NIGHT, align: "center", maxWidth: 250, role: "equation" });
+    });
+  }
+  c.restore();
+}
+
+// ---------- escalón 1: plano inclinado + manzana y Luna ----------
+// Plano: vértice alto (30,-200), base de (30,-10) a (330,-10).
+const INC = { x0: 30, y0: -200, x1: 330, y1: -10 };
+const incLen = hypot(INC.x1 - INC.x0, INC.y1 - INC.y0);
+const ux = (INC.x1 - INC.x0) / incLen, uy = (INC.y1 - INC.y0) / incLen; // a lo largo, hacia abajo
+const nx = uy, ny = -ux; // normal hacia afuera (arriba-derecha)
+function newtonDemo(t, a) {
+  withAlpha(a, () => {
+    // Plano inclinado.
+    poly([[INC.x0, INC.y0], [INC.x0, -10], [INC.x1, -10]], "rgba(244,162,89,0.28)", CREAM, 2);
+    const th = atan2(INC.y1 - INC.y0, INC.x1 - INC.x0);
+    c.beginPath(); c.arc(INC.x1, -10, 54, PI, PI + th, false); c.strokeStyle = CREAM; c.lineWidth = 2; c.stroke();
+    text("θ", INC.x1 - 76, -24, { size: 22, weight: 700, color: CREAM, align: "center", role: "label" });
+    // Bola: parte del reposo, s = ½·a·τ²; ciclo de 2.4 s.
+    const R = 22, period = 2.4, T0 = V.fuerza - 0.3;
+    const tau = Math.max(0, (t - T0) % period);
+    const run = 1.6, acc = 2 * (incLen - 52) / (run * run);
+    const s = 18 + 0.5 * acc * Math.min(tau, run) ** 2;
+    const fade = 1 - smoothstep(run + 0.25, period - 0.05, tau);
+    const bx = INC.x0 + ux * s + nx * R, by = INC.y0 + uy * s + ny * R;
+    withAlpha(t < T0 ? 1 : fade, () => {
+      disc(bx, by, R, CREAM);
+      const rot = s / R;
+      line(bx - cos(rot) * R * 0.8, by - sin(rot) * R * 0.8, bx + cos(rot) * R * 0.8, by + sin(rot) * R * 0.8, NIGHT, 4);
+      // F (fuerza neta, a lo largo del plano) y a (misma dirección).
+      // Las flechas se apagan cuando la bola llega al pie del plano (ahí deja de acelerar).
+      withAlpha(smoothstep(V.fuerza, V.fuerza + 0.4, t) * (1 - smoothstep(incLen - 150, incLen - 70, s)), () => {
+        arrow(bx, by, bx + ux * 92, by + uy * 92, AMBER, 6, 18);
+        text("F", bx + ux * 92 + nx * 26, by + uy * 92 + ny * 26, { size: 26, weight: 800, color: AMBER, align: "center", role: "label" });
+        const ox = bx + nx * 42, oy = by + ny * 42;
+        arrow(ox, oy, ox + ux * 66, oy + uy * 66, ACCENT, 5, 15);
+        text("a", ox + ux * 66 + 16, oy + uy * 66 - 8, { size: 26, weight: 800, color: ACCENT, align: "center", role: "label" });
+      });
+    });
+  });
+  // Manzana → Luna: la misma gravedad.
+  withAlpha(a * smoothstep(V.manzana - 0.6, V.manzana - 0.1, t), () => {
+    const ex = 452, ey = -150, er = 26, orb = 74;
+    c.save(); c.setLineDash([3, 7]); ring(ex, ey, orb, "rgba(247,243,227,0.55)", 2); c.restore();
+    disc(ex, ey, er, TEAL);
+    // Luna en órbita (sentido antihorario), con su flecha hacia el centro de la Tierra.
+    const ma = -PI / 2 + 0.7 + (t - V.manzana) * 0.5;
+    const mx = ex + orb * cos(ma), my = ey + orb * sin(ma);
+    withAlpha(smoothstep(V.luna - 0.9, V.luna - 0.3, t), () => {
+      disc(mx, my, 11, CREAM);
+      arrow(mx, my, mx + (ex - mx) * 0.42, my + (ey - my) * 0.42, CORAL, 3, 10);
+    });
+    // Manzana que cae en línea recta hacia el centro (caída libre, ciclo de 1.6 s).
+    const fp = ((t - V.manzana + 0.4) % 1.6 + 1.6) % 1.6;
+    const fall = Math.min(1, fp / 0.9);
+    const ay = ey - er - 58 + 50 * fall * fall;
+    withAlpha(1 - smoothstep(1.1, 1.5, fp), () => {
+      disc(ex, ay, 9, CORAL);
+      line(ex, ay - 9, ex + 3, ay - 16, CREAM, 2);
+      arrow(ex + 20, ay - 8, ex + 20, ay + 18, CORAL, 3, 10);
+    });
+    withAlpha(smoothstep(V.luna - 0.3, V.luna + 0.3, t), () => {
+      text("misma gravedad", ex, -292, { size: 22, weight: 700, color: CREAM, align: "center", role: "label" });
+    });
+  });
+}
+
+// ---------- escalón 2: masa → energía + espacio-tiempo curvo ----------
+function einsteinDemo(t, a) {
+  withAlpha(a, () => {
+    // Masa que se vuelve energía.
+    const mx = 112, my = -165;
+    const b0 = V.energia - 0.15, period = 2.6;
+    const bp = t < b0 ? -1 : ((t - b0) % period) / period;
+    if (bp >= 0) {
+      const g = smoothstep(0, 0.55, bp), f = 1 - smoothstep(0.55, 1, bp);
+      for (let k = 0; k < 12; k++) {
+        const ang = k * TAU / 12 + 0.13;
+        const r0 = 38 + 18 * g, r1 = 38 + 50 * g;
+        withAlpha(f, () => line(mx + cos(ang) * r0, my + sin(ang) * r0, mx + cos(ang) * r1, my + sin(ang) * r1, k % 2 ? AMBER : CREAM, 5));
+      }
+      withAlpha(f * 0.9, () => ring(mx, my, 34 + 56 * g, CREAM, 2));
+    }
+    const pulse = bp >= 0 ? 1 - 0.12 * sin(PI * smoothstep(0, 0.3, bp)) : 1;
+    const sz = 56 * pulse;
+    rect(mx - sz / 2, my - sz / 2, sz, sz, CORAL);
+    text("m", mx, my + 1, { size: 34, weight: 800, color: NIGHT, align: "center", role: "label" });
+    withAlpha(smoothstep(V.energia - 0.2, V.energia + 0.3, t), () => {
+      text("masa → energía", mx, -36, { size: 22, weight: 700, color: CREAM, align: "center", role: "label" });
+    });
+
+    // Malla del espacio-tiempo que se curva bajo una masa.
+    const gx = 382, gy = -150;
+    const k = smootherstep(V.curva - 0.2, V.curva + 0.8, t);
+    const P = (u, v) => {
+      const dip = 78 * k * exp(-(u * u + v * v) / 0.16);
+      return [gx + u * 118 + v * 30, gy + v * 50 + dip];
+    };
+    const gridCol = "rgba(247,243,227,0.75)";
+    for (let i = 0; i <= 8; i++) { const v = -1 + i / 4; curve(40, (q) => P(-1 + 2 * q, v), gridCol, 1.6); }
+    for (let i = 0; i <= 8; i++) { const u = -1 + i / 4; curve(40, (q) => P(u, -1 + 2 * q), gridCol, 1.6); }
+    // Cuerpo masivo en el fondo del pozo y una bolita que orbita alrededor.
+    const [cx0, cy0] = P(0, 0);
+    disc(cx0, cy0 - 20, 22, CORAL);
+    withAlpha(k, () => {
+      const oa = (t - V.curva) * 2.4;
+      const ou = 0.42 * cos(oa), ov = 0.42 * sin(oa);
+      const [ox, oy] = P(ou, ov);
+      disc(ox, oy - 7, 7, CREAM);
+    });
+    withAlpha(smoothstep(V.curva + 0.3, V.curva + 0.8, t), () => {
+      text("espacio-tiempo curvo", gx, -296, { size: 22, weight: 700, color: CREAM, align: "center", role: "label" });
+    });
+  });
+}
+
+// ---------- escalón 3: niveles de energía y un fotón ----------
+// E_n ∝ −1/n²: los niveles se juntan hacia arriba.
+const levelY = (n) => -40 - 240 * (1 - 1 / (n * n));
+function quantumDemo(t, a) {
+  withAlpha(a, () => {
+    const lx0 = 92, lx1 = 280;
+    for (let n = 1; n <= 5; n++) line(lx0, levelY(n), lx1, levelY(n), n <= 2 ? CREAM : "rgba(247,243,227,0.55)", n <= 2 ? 4 : 2);
+    c.save(); c.setLineDash([5, 6]); line(lx0, -282, lx1, -282, "rgba(247,243,227,0.35)", 2); c.restore();
+    text("n = 1", 76, levelY(1), { size: 22, weight: 700, align: "right", role: "label" });
+    text("n = 2", 76, levelY(2), { size: 22, weight: 700, align: "right", role: "label" });
+    text("Energía", 30, -306, { size: 20, weight: 700, color: "rgba(247,243,227,0.8)", role: "label" });
+    arrow(16, -20, 16, -290, "rgba(247,243,227,0.6)", 2, 10);
+
+    // Ciclo: el electrón está en n = 2, baja a n = 1 y suelta un fotón.
+    const ex = 186, d0 = V.luz - 0.1, period = 2.7;
+    const ph = t < d0 ? -1 : ((t - d0) % period);
+    let ey = levelY(2), alpha = 1;
+    if (ph >= 0) {
+      const drop = smootherstep(0, 0.35, ph);
+      ey = lerp(levelY(2), levelY(1), drop);
+      alpha = 1 - smoothstep(1.9, 2.15, ph) + smoothstep(2.3, 2.6, ph);
+      if (ph > 2.15) ey = levelY(2);
+      if (drop > 0 && drop < 1) withAlpha(0.6, () => line(ex, levelY(2), ex, ey, ACCENT, 3));
+      if (ph > 0.35 && ph < 2.15) {
+        withAlpha(1 - smoothstep(0.6, 1.4, ph), () => arrow(ex + 30, levelY(2) + 6, ex + 30, levelY(1) - 12, ACCENT, 3, 12));
+      }
+      // Paquete de onda: envolvente gaussiana que viaja a la derecha.
+      const pp = smoothstep(0.3, 2.1, ph);
+      if (ph > 0.3 && ph < 2.2) {
+        const cx = lerp(300, 470, pp), cy = -130;
+        withAlpha(1 - smoothstep(1.7, 2.15, ph), () => {
+          curve(90, (q) => {
+            const x = -70 + 140 * q;
+            return [cx + x, cy + 24 * exp(-(x * x) / 900) * sin(x / 6.2 - ph * 9)];
+          }, AMBER, 4);
+          text("fotón", cx, cy - 46, { size: 22, weight: 700, color: AMBER, align: "center", role: "label" });
+        });
+      }
+    }
+    withAlpha(alpha, () => { disc(ex, ey - 13, 12, CREAM); });
+    withAlpha(smoothstep(V.paquetes - 0.2, V.paquetes + 0.4, t), () => {
+      text("luz en paquetes", 400, -296, { size: 22, weight: 700, color: CREAM, align: "center", role: "label" });
+    });
+  });
+}
+
+// ---------- cámara ----------
+const FULL = [960, 540, 0.9];
+const AT = (i, z) => [STEPS[i].x + 280, STEPS[i].top - 55, z];
+const KEYS = [
+  [0, 960, 560, 0.86], [3.1, ...FULL],
+  [V.newton + 0.6, ...AT(0, 1.55)], [V.einstein - 0.3, ...AT(0, 1.6)],
+  [V.einstein + 0.75, ...AT(1, 1.55)], [V.cuantica - 0.35, ...AT(1, 1.6)],
+  [V.cuantica + 0.7, ...AT(2, 1.55)], [V.ecuaciones - 0.2, ...AT(2, 1.6)],
+  [V.escalones - 0.3, ...FULL], [DURATION, ...FULL]
+];
+const CLIMBS = new Set([2, 4, 6]);
+function camera(t) {
+  let k = KEYS.findIndex((key) => key[0] >= t);
+  if (k <= 0) k = k === 0 ? 1 : KEYS.length - 1;
+  const A = KEYS[k - 1], B = KEYS[k];
+  const f = smootherstep(A[0], B[0], t);
+  let z = lerp(A[3], B[3], f);
+  if (CLIMBS.has(k)) z -= 0.22 * sin(PI * f); // pequeño alejamiento al subir de escalón
+  return { x: lerp(A[1], B[1], f) - 960, y: lerp(A[2], B[2], f) - 540, zoom: z };
+}
+
+stage.start((t, st) => {
+  c.lineCap = "round"; c.lineJoin = "round";
+  rect(0, 0, st.W, st.H, NIGHT);
+  st.useCamera(camera(t), () => {
+    dotGrid();
+    for (let i = 0; i < 3; i++) block(i, t);
+    STEPS.forEach((s, i) => {
+      const a = smoothstep(s.showAt, s.showAt + 0.6, t) * focusAlpha(i, t);
+      if (a <= 0) return;
+      c.save(); c.translate(s.x, s.top); s.draw(t, a); c.restore();
+    });
+    // Título pequeño de la escalera completa (arriba a la izquierda).
+    withAlpha(smoothstep(V.escalones - 0.4, V.escalones + 0.3, t), () => {
+      text("LA FÍSICA EN", 140, 150, { size: 64, weight: 800, letterSpacing: 3, role: "title" });
+      text("TRES ESCALONES", 140, 228, { size: 64, weight: 800, letterSpacing: 3, role: "title" });
+      line(142, 284, 560, 284, CREAM, 2);
+      text("1687 · 1905 · 1900", 142, 318, { size: 26, weight: 700, color: "rgba(247,243,227,0.8)", role: "label" });
+    });
+  });
+  // Portada: título grande mientras suben los bloques.
+  const cover = smoothstep(0.1, 0.6, t) * (1 - smoothstep(V.newton - 0.6, V.newton - 0.05, t));
+  withAlpha(cover, () => {
+    const lift = 18 * (1 - smoothstep(0.1, 0.9, t));
+    text("LA FÍSICA EN", st.W / 2, 196 + lift, { size: 116, weight: 800, align: "center", letterSpacing: 4, role: "title" });
+    text("TRES ESCALONES", st.W / 2, 322 + lift, { size: 116, weight: 800, align: "center", letterSpacing: 4, role: "title" });
+    line(st.W / 2 - 160, 384 + lift, st.W / 2 + 160, 384 + lift, CREAM, 2);
+  });
+});
+</script>
+</body>
+</html>

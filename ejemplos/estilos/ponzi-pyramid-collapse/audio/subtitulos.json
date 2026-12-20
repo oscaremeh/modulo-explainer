@@ -1,0 +1,626 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.496,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.525,
+      "text": "La flor de la abundancia promete multiplicar",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.1,
+          "end": 0.287
+        },
+        {
+          "text": "flor",
+          "start": 0.3,
+          "end": 0.55
+        },
+        {
+          "text": "de",
+          "start": 0.562,
+          "end": 0.675
+        },
+        {
+          "text": "la",
+          "start": 0.688,
+          "end": 0.775
+        },
+        {
+          "text": "abundancia",
+          "start": 0.787,
+          "end": 1.387
+        },
+        {
+          "text": "promete",
+          "start": 1.4,
+          "end": 1.825
+        },
+        {
+          "text": "multiplicar",
+          "start": 1.837,
+          "end": 2.525
+        }
+      ]
+    },
+    {
+      "start": 2.538,
+      "end": 5.225,
+      "text": "tu regalo Beto entra y da por",
+      "words": [
+        {
+          "text": "tu",
+          "start": 2.538,
+          "end": 2.65
+        },
+        {
+          "text": "regalo",
+          "start": 2.663,
+          "end": 3.15
+        },
+        {
+          "text": "Beto",
+          "start": 4.013,
+          "end": 4.325
+        },
+        {
+          "text": "entra",
+          "start": 4.338,
+          "end": 4.562
+        },
+        {
+          "text": "y",
+          "start": 4.575,
+          "end": 4.625
+        },
+        {
+          "text": "da",
+          "start": 4.638,
+          "end": 4.862
+        },
+        {
+          "text": "por",
+          "start": 5.075,
+          "end": 5.225
+        }
+      ]
+    },
+    {
+      "start": 5.237,
+      "end": 8.825,
+      "text": "ejemplo mil pesos Ese dinero sube hasta",
+      "words": [
+        {
+          "text": "ejemplo",
+          "start": 5.237,
+          "end": 5.7
+        },
+        {
+          "text": "mil",
+          "start": 5.95,
+          "end": 6.163
+        },
+        {
+          "text": "pesos",
+          "start": 6.175,
+          "end": 6.725
+        },
+        {
+          "text": "Ese",
+          "start": 7.588,
+          "end": 7.85
+        },
+        {
+          "text": "dinero",
+          "start": 7.862,
+          "end": 8.213
+        },
+        {
+          "text": "sube",
+          "start": 8.225,
+          "end": 8.525
+        },
+        {
+          "text": "hasta",
+          "start": 8.537,
+          "end": 8.825
+        }
+      ]
+    },
+    {
+      "start": 8.838,
+      "end": 12.25,
+      "text": "Alma que entró primero Su ganancia no",
+      "words": [
+        {
+          "text": "Alma",
+          "start": 8.838,
+          "end": 9.188
+        },
+        {
+          "text": "que",
+          "start": 9.475,
+          "end": 9.588
+        },
+        {
+          "text": "entró",
+          "start": 9.6,
+          "end": 9.925
+        },
+        {
+          "text": "primero",
+          "start": 9.938,
+          "end": 10.463
+        },
+        {
+          "text": "Su",
+          "start": 11.325,
+          "end": 11.562
+        },
+        {
+          "text": "ganancia",
+          "start": 11.575,
+          "end": 12.062
+        },
+        {
+          "text": "no",
+          "start": 12.075,
+          "end": 12.25
+        }
+      ]
+    },
+    {
+      "start": 12.262,
+      "end": 14.713,
+      "text": "salió de ningún negocio salió de Beto",
+      "words": [
+        {
+          "text": "salió",
+          "start": 12.262,
+          "end": 12.6
+        },
+        {
+          "text": "de",
+          "start": 12.613,
+          "end": 12.713
+        },
+        {
+          "text": "ningún",
+          "start": 12.725,
+          "end": 13.062
+        },
+        {
+          "text": "negocio",
+          "start": 13.075,
+          "end": 13.587
+        },
+        {
+          "text": "salió",
+          "start": 13.85,
+          "end": 14.213
+        },
+        {
+          "text": "de",
+          "start": 14.225,
+          "end": 14.325
+        },
+        {
+          "text": "Beto",
+          "start": 14.338,
+          "end": 14.713
+        }
+      ]
+    },
+    {
+      "start": 15.575,
+      "end": 17.862,
+      "text": "Cada ronda necesita más gente y un",
+      "words": [
+        {
+          "text": "Cada",
+          "start": 15.575,
+          "end": 15.825
+        },
+        {
+          "text": "ronda",
+          "start": 15.838,
+          "end": 16.137
+        },
+        {
+          "text": "necesita",
+          "start": 16.15,
+          "end": 16.688
+        },
+        {
+          "text": "más",
+          "start": 16.7,
+          "end": 16.912
+        },
+        {
+          "text": "gente",
+          "start": 16.925,
+          "end": 17.325
+        },
+        {
+          "text": "y",
+          "start": 17.6,
+          "end": 17.7
+        },
+        {
+          "text": "un",
+          "start": 17.712,
+          "end": 17.862
+        }
+      ]
+    },
+    {
+      "start": 17.875,
+      "end": 20.688,
+      "text": "día ya no llega nadie La pirámide",
+      "words": [
+        {
+          "text": "día",
+          "start": 17.875,
+          "end": 18.113
+        },
+        {
+          "text": "ya",
+          "start": 18.125,
+          "end": 18.288
+        },
+        {
+          "text": "no",
+          "start": 18.3,
+          "end": 18.438
+        },
+        {
+          "text": "llega",
+          "start": 18.45,
+          "end": 18.725
+        },
+        {
+          "text": "nadie",
+          "start": 18.738,
+          "end": 19.137
+        },
+        {
+          "text": "La",
+          "start": 20.0,
+          "end": 20.175
+        },
+        {
+          "text": "pirámide",
+          "start": 20.188,
+          "end": 20.688
+        }
+      ]
+    },
+    {
+      "start": 20.7,
+      "end": 22.625,
+      "text": "se cae y Beto pierde su dinero",
+      "words": [
+        {
+          "text": "se",
+          "start": 20.7,
+          "end": 20.863
+        },
+        {
+          "text": "cae",
+          "start": 20.875,
+          "end": 21.175
+        },
+        {
+          "text": "y",
+          "start": 21.188,
+          "end": 21.3
+        },
+        {
+          "text": "Beto",
+          "start": 21.312,
+          "end": 21.613
+        },
+        {
+          "text": "pierde",
+          "start": 21.625,
+          "end": 22.0
+        },
+        {
+          "text": "su",
+          "start": 22.012,
+          "end": 22.15
+        },
+        {
+          "text": "dinero",
+          "start": 22.163,
+          "end": 22.625
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "La",
+      "start": 0.1,
+      "end": 0.287
+    },
+    {
+      "text": "flor",
+      "start": 0.3,
+      "end": 0.55
+    },
+    {
+      "text": "de",
+      "start": 0.562,
+      "end": 0.675
+    },
+    {
+      "text": "la",
+      "start": 0.688,
+      "end": 0.775
+    },
+    {
+      "text": "abundancia",
+      "start": 0.787,
+      "end": 1.387
+    },
+    {
+      "text": "promete",
+      "start": 1.4,
+      "end": 1.825
+    },
+    {
+      "text": "multiplicar",
+      "start": 1.837,
+      "end": 2.525
+    },
+    {
+      "text": "tu",
+      "start": 2.538,
+      "end": 2.65
+    },
+    {
+      "text": "regalo",
+      "start": 2.663,
+      "end": 3.15
+    },
+    {
+      "text": "Beto",
+      "start": 4.013,
+      "end": 4.325
+    },
+    {
+      "text": "entra",
+      "start": 4.338,
+      "end": 4.562
+    },
+    {
+      "text": "y",
+      "start": 4.575,
+      "end": 4.625
+    },
+    {
+      "text": "da",
+      "start": 4.638,
+      "end": 4.862
+    },
+    {
+      "text": "por",
+      "start": 5.075,
+      "end": 5.225
+    },
+    {
+      "text": "ejemplo",
+      "start": 5.237,
+      "end": 5.7
+    },
+    {
+      "text": "mil",
+      "start": 5.95,
+      "end": 6.163
+    },
+    {
+      "text": "pesos",
+      "start": 6.175,
+      "end": 6.725
+    },
+    {
+      "text": "Ese",
+      "start": 7.588,
+      "end": 7.85
+    },
+    {
+      "text": "dinero",
+      "start": 7.862,
+      "end": 8.213
+    },
+    {
+      "text": "sube",
+      "start": 8.225,
+      "end": 8.525
+    },
+    {
+      "text": "hasta",
+      "start": 8.537,
+      "end": 8.825
+    },
+    {
+      "text": "Alma",
+      "start": 8.838,
+      "end": 9.188
+    },
+    {
+      "text": "que",
+      "start": 9.475,
+      "end": 9.588
+    },
+    {
+      "text": "entró",
+      "start": 9.6,
+      "end": 9.925
+    },
+    {
+      "text": "primero",
+      "start": 9.938,
+      "end": 10.463
+    },
+    {
+      "text": "Su",
+      "start": 11.325,
+      "end": 11.562
+    },
+    {
+      "text": "ganancia",
+      "start": 11.575,
+      "end": 12.062
+    },
+    {
+      "text": "no",
+      "start": 12.075,
+      "end": 12.25
+    },
+    {
+      "text": "salió",
+      "start": 12.262,
+      "end": 12.6
+    },
+    {
+      "text": "de",
+      "start": 12.613,
+      "end": 12.713
+    },
+    {
+      "text": "ningún",
+      "start": 12.725,
+      "end": 13.062
+    },
+    {
+      "text": "negocio",
+      "start": 13.075,
+      "end": 13.587
+    },
+    {
+      "text": "salió",
+      "start": 13.85,
+      "end": 14.213
+    },
+    {
+      "text": "de",
+      "start": 14.225,
+      "end": 14.325
+    },
+    {
+      "text": "Beto",
+      "start": 14.338,
+      "end": 14.713
+    },
+    {
+      "text": "Cada",
+      "start": 15.575,
+      "end": 15.825
+    },
+    {
+      "text": "ronda",
+      "start": 15.838,
+      "end": 16.137
+    },
+    {
+      "text": "necesita",
+      "start": 16.15,
+      "end": 16.688
+    },
+    {
+      "text": "más",
+      "start": 16.7,
+      "end": 16.912
+    },
+    {
+      "text": "gente",
+      "start": 16.925,
+      "end": 17.325
+    },
+    {
+      "text": "y",
+      "start": 17.6,
+      "end": 17.7
+    },
+    {
+      "text": "un",
+      "start": 17.712,
+      "end": 17.862
+    },
+    {
+      "text": "día",
+      "start": 17.875,
+      "end": 18.113
+    },
+    {
+      "text": "ya",
+      "start": 18.125,
+      "end": 18.288
+    },
+    {
+      "text": "no",
+      "start": 18.3,
+      "end": 18.438
+    },
+    {
+      "text": "llega",
+      "start": 18.45,
+      "end": 18.725
+    },
+    {
+      "text": "nadie",
+      "start": 18.738,
+      "end": 19.137
+    },
+    {
+      "text": "La",
+      "start": 20.0,
+      "end": 20.175
+    },
+    {
+      "text": "pirámide",
+      "start": 20.188,
+      "end": 20.688
+    },
+    {
+      "text": "se",
+      "start": 20.7,
+      "end": 20.863
+    },
+    {
+      "text": "cae",
+      "start": 20.875,
+      "end": 21.175
+    },
+    {
+      "text": "y",
+      "start": 21.188,
+      "end": 21.3
+    },
+    {
+      "text": "Beto",
+      "start": 21.312,
+      "end": 21.613
+    },
+    {
+      "text": "pierde",
+      "start": 21.625,
+      "end": 22.0
+    },
+    {
+      "text": "su",
+      "start": 22.012,
+      "end": 22.15
+    },
+    {
+      "text": "dinero",
+      "start": 22.163,
+      "end": 22.625
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,100
+Tienes cientos de notas y no recuerdas
+
+2
+00:00:02,112 --> 00:00:05,538
+dónde quedó aquella idea Presionas dos teclas
+
+3
+00:00:05,550 --> 00:00:08,500
+y escribes lo poco que recuerdas El
+
+4
+00:00:08,512 --> 00:00:10,275
+buscador entiende de qué hablas y te
+
+5
+00:00:10,287 --> 00:00:12,412
+muestra la nota sus archivos y sus
+
+6
+00:00:12,425 --> 00:00:16,200
+enlaces Sueltas las teclas y sigues escribiendo
+
+7
+00:00:16,438 --> 00:00:17,562
+sin tocar el ratón

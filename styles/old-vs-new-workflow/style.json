@@ -1,0 +1,42 @@
+{
+  "id": "old-vs-new-workflow",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 33,
+  "titleEn": "Comparación dividida: a mano contra IA",
+  "titleZh": "传统与 AI 效率分屏对比",
+  "taglineEn": "Pasa una misma edición por una línea de tiempo enredada y por un solo comando.",
+  "taglineZh": "让同一条剪辑任务跑过手工时间线与单指令产线。",
+  "palette": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#DC2626",
+    "#2563EB",
+    "#18181B"
+  ],
+  "bgm": "kinetic_drums",
+  "bestForEn": [
+    "Comparaciones de flujos de edición",
+    "Estudios de tiempo para creadores",
+    "Demos de línea de comandos"
+  ],
+  "bestForZh": [
+    "剪辑流程对比",
+    "创作者工时复盘",
+    "命令行演示"
+  ],
+  "demoTitleEn": "El mismo corte · Dos relojes de edición",
+  "demoTitleZh": "同一条片 · 两只剪辑时钟",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js physical world (sunlit-concrete)",
+    "Ten radiused bends in a cutaway pipe",
+    "Elevated twin brass rails",
+    "Arc-length bearing travel and catching cups"
+  ]
+}

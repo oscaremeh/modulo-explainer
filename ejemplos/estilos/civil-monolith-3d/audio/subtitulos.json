@@ -1,0 +1,653 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.352,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Este barco no cabe bajo el puente",
+      "words": [
+        {
+          "text": "Este",
+          "start": 0.1,
+          "end": 0.387
+        },
+        {
+          "text": "barco",
+          "start": 0.4,
+          "end": 0.713
+        },
+        {
+          "text": "no",
+          "start": 0.725,
+          "end": 0.925
+        },
+        {
+          "text": "cabe",
+          "start": 0.938,
+          "end": 1.2
+        },
+        {
+          "text": "bajo",
+          "start": 1.212,
+          "end": 1.45
+        },
+        {
+          "text": "el",
+          "start": 1.462,
+          "end": 1.55
+        },
+        {
+          "text": "puente",
+          "start": 1.562,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "start": 2.862,
+      "end": 6.113,
+      "text": "Cómo se levanta algo tan pesado Arriba",
+      "words": [
+        {
+          "text": "Cómo",
+          "start": 2.862,
+          "end": 3.087
+        },
+        {
+          "text": "se",
+          "start": 3.1,
+          "end": 3.238
+        },
+        {
+          "text": "levanta",
+          "start": 3.25,
+          "end": 3.737
+        },
+        {
+          "text": "algo",
+          "start": 3.75,
+          "end": 3.987
+        },
+        {
+          "text": "tan",
+          "start": 4.0,
+          "end": 4.2
+        },
+        {
+          "text": "pesado",
+          "start": 4.213,
+          "end": 4.725
+        },
+        {
+          "text": "Arriba",
+          "start": 5.588,
+          "end": 6.113
+        }
+      ]
+    },
+    {
+      "start": 6.412,
+      "end": 8.575,
+      "text": "cada cable pasa sobre una gran polea",
+      "words": [
+        {
+          "text": "cada",
+          "start": 6.412,
+          "end": 6.65
+        },
+        {
+          "text": "cable",
+          "start": 6.662,
+          "end": 6.987
+        },
+        {
+          "text": "pasa",
+          "start": 7.0,
+          "end": 7.3
+        },
+        {
+          "text": "sobre",
+          "start": 7.312,
+          "end": 7.625
+        },
+        {
+          "text": "una",
+          "start": 7.638,
+          "end": 7.838
+        },
+        {
+          "text": "gran",
+          "start": 7.85,
+          "end": 8.112
+        },
+        {
+          "text": "polea",
+          "start": 8.125,
+          "end": 8.575
+        }
+      ]
+    },
+    {
+      "start": 9.438,
+      "end": 11.412,
+      "text": "Del otro lado cuelga un contrapeso que",
+      "words": [
+        {
+          "text": "Del",
+          "start": 9.438,
+          "end": 9.675
+        },
+        {
+          "text": "otro",
+          "start": 9.688,
+          "end": 9.912
+        },
+        {
+          "text": "lado",
+          "start": 9.925,
+          "end": 10.188
+        },
+        {
+          "text": "cuelga",
+          "start": 10.2,
+          "end": 10.512
+        },
+        {
+          "text": "un",
+          "start": 10.525,
+          "end": 10.625
+        },
+        {
+          "text": "contrapeso",
+          "start": 10.637,
+          "end": 11.262
+        },
+        {
+          "text": "que",
+          "start": 11.275,
+          "end": 11.412
+        }
+      ]
+    },
+    {
+      "start": 11.425,
+      "end": 13.363,
+      "text": "pesa casi lo mismo que el camino",
+      "words": [
+        {
+          "text": "pesa",
+          "start": 11.425,
+          "end": 11.738
+        },
+        {
+          "text": "casi",
+          "start": 11.75,
+          "end": 12.075
+        },
+        {
+          "text": "lo",
+          "start": 12.088,
+          "end": 12.2
+        },
+        {
+          "text": "mismo",
+          "start": 12.213,
+          "end": 12.6
+        },
+        {
+          "text": "que",
+          "start": 12.613,
+          "end": 12.738
+        },
+        {
+          "text": "el",
+          "start": 12.75,
+          "end": 12.85
+        },
+        {
+          "text": "camino",
+          "start": 12.863,
+          "end": 13.363
+        }
+      ]
+    },
+    {
+      "start": 14.225,
+      "end": 16.762,
+      "text": "Así el motor solo mueve la diferencia",
+      "words": [
+        {
+          "text": "Así",
+          "start": 14.225,
+          "end": 14.65
+        },
+        {
+          "text": "el",
+          "start": 14.95,
+          "end": 15.062
+        },
+        {
+          "text": "motor",
+          "start": 15.075,
+          "end": 15.438
+        },
+        {
+          "text": "solo",
+          "start": 15.45,
+          "end": 15.737
+        },
+        {
+          "text": "mueve",
+          "start": 15.75,
+          "end": 16.038
+        },
+        {
+          "text": "la",
+          "start": 16.05,
+          "end": 16.125
+        },
+        {
+          "text": "diferencia",
+          "start": 16.137,
+          "end": 16.762
+        }
+      ]
+    },
+    {
+      "start": 16.975,
+      "end": 19.725,
+      "text": "como en un elevador Pasa el barco",
+      "words": [
+        {
+          "text": "como",
+          "start": 16.975,
+          "end": 17.225
+        },
+        {
+          "text": "en",
+          "start": 17.238,
+          "end": 17.35
+        },
+        {
+          "text": "un",
+          "start": 17.363,
+          "end": 17.488
+        },
+        {
+          "text": "elevador",
+          "start": 17.5,
+          "end": 18.075
+        },
+        {
+          "text": "Pasa",
+          "start": 18.938,
+          "end": 19.225
+        },
+        {
+          "text": "el",
+          "start": 19.238,
+          "end": 19.312
+        },
+        {
+          "text": "barco",
+          "start": 19.325,
+          "end": 19.725
+        }
+      ]
+    },
+    {
+      "start": 19.988,
+      "end": 21.9,
+      "text": "el camino baja y los coches vuelven",
+      "words": [
+        {
+          "text": "el",
+          "start": 19.988,
+          "end": 20.137
+        },
+        {
+          "text": "camino",
+          "start": 20.15,
+          "end": 20.525
+        },
+        {
+          "text": "baja",
+          "start": 20.538,
+          "end": 20.85
+        },
+        {
+          "text": "y",
+          "start": 20.863,
+          "end": 20.925
+        },
+        {
+          "text": "los",
+          "start": 20.938,
+          "end": 21.137
+        },
+        {
+          "text": "coches",
+          "start": 21.15,
+          "end": 21.55
+        },
+        {
+          "text": "vuelven",
+          "start": 21.562,
+          "end": 21.9
+        }
+      ]
+    },
+    {
+      "start": 21.913,
+      "end": 22.488,
+      "text": "a cruzar",
+      "words": [
+        {
+          "text": "a",
+          "start": 21.913,
+          "end": 21.963
+        },
+        {
+          "text": "cruzar",
+          "start": 21.975,
+          "end": 22.488
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Este",
+      "start": 0.1,
+      "end": 0.387
+    },
+    {
+      "text": "barco",
+      "start": 0.4,
+      "end": 0.713
+    },
+    {
+      "text": "no",
+      "start": 0.725,
+      "end": 0.925
+    },
+    {
+      "text": "cabe",
+      "start": 0.938,
+      "end": 1.2
+    },
+    {
+      "text": "bajo",
+      "start": 1.212,
+      "end": 1.45
+    },
+    {
+      "text": "el",
+      "start": 1.462,
+      "end": 1.55
+    },
+    {
+      "text": "puente",
+      "start": 1.562,
+      "end": 2.0
+    },
+    {
+      "text": "Cómo",
+      "start": 2.862,
+      "end": 3.087
+    },
+    {
+      "text": "se",
+      "start": 3.1,
+      "end": 3.238
+    },
+    {
+      "text": "levanta",
+      "start": 3.25,
+      "end": 3.737
+    },
+    {
+      "text": "algo",
+      "start": 3.75,
+      "end": 3.987
+    },
+    {
+      "text": "tan",
+      "start": 4.0,
+      "end": 4.2
+    },
+    {
+      "text": "pesado",
+      "start": 4.213,
+      "end": 4.725
+    },
+    {
+      "text": "Arriba",
+      "start": 5.588,
+      "end": 6.113
+    },
+    {
+      "text": "cada",
+      "start": 6.412,
+      "end": 6.65
+    },
+    {
+      "text": "cable",
+      "start": 6.662,
+      "end": 6.987
+    },
+    {
+      "text": "pasa",
+      "start": 7.0,
+      "end": 7.3
+    },
+    {
+      "text": "sobre",
+      "start": 7.312,
+      "end": 7.625
+    },
+    {
+      "text": "una",
+      "start": 7.638,
+      "end": 7.838
+    },
+    {
+      "text": "gran",
+      "start": 7.85,
+      "end": 8.112
+    },
+    {
+      "text": "polea",
+      "start": 8.125,
+      "end": 8.575
+    },
+    {
+      "text": "Del",
+      "start": 9.438,
+      "end": 9.675
+    },
+    {
+      "text": "otro",
+      "start": 9.688,
+      "end": 9.912
+    },
+    {
+      "text": "lado",
+      "start": 9.925,
+      "end": 10.188
+    },
+    {
+      "text": "cuelga",
+      "start": 10.2,
+      "end": 10.512
+    },
+    {
+      "text": "un",
+      "start": 10.525,
+      "end": 10.625
+    },
+    {
+      "text": "contrapeso",
+      "start": 10.637,
+      "end": 11.262
+    },
+    {
+      "text": "que",
+      "start": 11.275,
+      "end": 11.412
+    },
+    {
+      "text": "pesa",
+      "start": 11.425,
+      "end": 11.738
+    },
+    {
+      "text": "casi",
+      "start": 11.75,
+      "end": 12.075
+    },
+    {
+      "text": "lo",
+      "start": 12.088,
+      "end": 12.2
+    },
+    {
+      "text": "mismo",
+      "start": 12.213,
+      "end": 12.6
+    },
+    {
+      "text": "que",
+      "start": 12.613,
+      "end": 12.738
+    },
+    {
+      "text": "el",
+      "start": 12.75,
+      "end": 12.85
+    },
+    {
+      "text": "camino",
+      "start": 12.863,
+      "end": 13.363
+    },
+    {
+      "text": "Así",
+      "start": 14.225,
+      "end": 14.65
+    },
+    {
+      "text": "el",
+      "start": 14.95,
+      "end": 15.062
+    },
+    {
+      "text": "motor",
+      "start": 15.075,
+      "end": 15.438
+    },
+    {
+      "text": "solo",
+      "start": 15.45,
+      "end": 15.737
+    },
+    {
+      "text": "mueve",
+      "start": 15.75,
+      "end": 16.038
+    },
+    {
+      "text": "la",
+      "start": 16.05,
+      "end": 16.125
+    },
+    {
+      "text": "diferencia",
+      "start": 16.137,
+      "end": 16.762
+    },
+    {
+      "text": "como",
+      "start": 16.975,
+      "end": 17.225
+    },
+    {
+      "text": "en",
+      "start": 17.238,
+      "end": 17.35
+    },
+    {
+      "text": "un",
+      "start": 17.363,
+      "end": 17.488
+    },
+    {
+      "text": "elevador",
+      "start": 17.5,
+      "end": 18.075
+    },
+    {
+      "text": "Pasa",
+      "start": 18.938,
+      "end": 19.225
+    },
+    {
+      "text": "el",
+      "start": 19.238,
+      "end": 19.312
+    },
+    {
+      "text": "barco",
+      "start": 19.325,
+      "end": 19.725
+    },
+    {
+      "text": "el",
+      "start": 19.988,
+      "end": 20.137
+    },
+    {
+      "text": "camino",
+      "start": 20.15,
+      "end": 20.525
+    },
+    {
+      "text": "baja",
+      "start": 20.538,
+      "end": 20.85
+    },
+    {
+      "text": "y",
+      "start": 20.863,
+      "end": 20.925
+    },
+    {
+      "text": "los",
+      "start": 20.938,
+      "end": 21.137
+    },
+    {
+      "text": "coches",
+      "start": 21.15,
+      "end": 21.55
+    },
+    {
+      "text": "vuelven",
+      "start": 21.562,
+      "end": 21.9
+    },
+    {
+      "text": "a",
+      "start": 21.913,
+      "end": 21.963
+    },
+    {
+      "text": "cruzar",
+      "start": 21.975,
+      "end": 22.488
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "duration": 29.928,
+  "cues": [
+    {
+      "start": 0.096,
+      "end": 2.535,
+      "text": "Una IA piensa como tú No.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.096,
+          "end": 0.328
+        },
+        {
+          "text": "IA",
+          "start": 0.339,
+          "end": 0.536
+        },
+        {
+          "text": "piensa",
+          "start": 0.548,
+          "end": 0.906
+        },
+        {
+          "text": "como",
+          "start": 0.918,
+          "end": 1.15
+        },
+        {
+          "text": "tú",
+          "start": 1.161,
+          "end": 1.381
+        },
+        {
+          "text": "No.",
+          "start": 2.176,
+          "end": 2.535
+        }
+      ]
+    },
+    {
+      "start": 3.333,
+      "end": 5.833,
+      "text": "Hace algo más raro Lee tu frase",
+      "words": [
+        {
+          "text": "Hace",
+          "start": 3.333,
+          "end": 3.657
+        },
+        {
+          "text": "algo",
+          "start": 3.669,
+          "end": 3.901
+        },
+        {
+          "text": "más",
+          "start": 3.912,
+          "end": 4.132
+        },
+        {
+          "text": "raro",
+          "start": 4.144,
+          "end": 4.456
+        },
+        {
+          "text": "Lee",
+          "start": 5.255,
+          "end": 5.405
+        },
+        {
+          "text": "tu",
+          "start": 5.417,
+          "end": 5.532
+        },
+        {
+          "text": "frase",
+          "start": 5.544,
+          "end": 5.833
+        }
+      ]
+    },
+    {
+      "start": 5.845,
+      "end": 7.928,
+      "text": "palabra por palabra y apuesta cuál sigue",
+      "words": [
+        {
+          "text": "palabra",
+          "start": 5.845,
+          "end": 6.227
+        },
+        {
+          "text": "por",
+          "start": 6.238,
+          "end": 6.412
+        },
+        {
+          "text": "palabra",
+          "start": 6.424,
+          "end": 6.817
+        },
+        {
+          "text": "y",
+          "start": 6.829,
+          "end": 6.933
+        },
+        {
+          "text": "apuesta",
+          "start": 6.944,
+          "end": 7.326
+        },
+        {
+          "text": "cuál",
+          "start": 7.338,
+          "end": 7.558
+        },
+        {
+          "text": "sigue",
+          "start": 7.569,
+          "end": 7.928
+        }
+      ]
+    },
+    {
+      "start": 8.727,
+      "end": 12.141,
+      "text": "El cielo es Azul noventa por ciento",
+      "words": [
+        {
+          "text": "El",
+          "start": 8.727,
+          "end": 8.924
+        },
+        {
+          "text": "cielo",
+          "start": 8.935,
+          "end": 9.306
+        },
+        {
+          "text": "es",
+          "start": 9.317,
+          "end": 9.664
+        },
+        {
+          "text": "Azul",
+          "start": 10.475,
+          "end": 10.891
+        },
+        {
+          "text": "noventa",
+          "start": 11.181,
+          "end": 11.562
+        },
+        {
+          "text": "por",
+          "start": 11.574,
+          "end": 11.736
+        },
+        {
+          "text": "ciento",
+          "start": 11.748,
+          "end": 12.141
+        }
+      ]
+    },
+    {
+      "start": 12.94,
+      "end": 17.743,
+      "text": "Gris siete Pizza casi cero Elige una",
+      "words": [
+        {
+          "text": "Gris",
+          "start": 12.94,
+          "end": 13.368
+        },
+        {
+          "text": "siete",
+          "start": 13.646,
+          "end": 14.074
+        },
+        {
+          "text": "Pizza",
+          "start": 14.873,
+          "end": 15.312
+        },
+        {
+          "text": "casi",
+          "start": 15.613,
+          "end": 15.891
+        },
+        {
+          "text": "cero",
+          "start": 15.903,
+          "end": 16.262
+        },
+        {
+          "text": "Elige",
+          "start": 17.06,
+          "end": 17.465
+        },
+        {
+          "text": "una",
+          "start": 17.477,
+          "end": 17.743
+        }
+      ]
+    },
+    {
+      "start": 18.032,
+      "end": 20.463,
+      "text": "la pega y vuelve a apostar Una",
+      "words": [
+        {
+          "text": "la",
+          "start": 18.032,
+          "end": 18.125
+        },
+        {
+          "text": "pega",
+          "start": 18.137,
+          "end": 18.414
+        },
+        {
+          "text": "y",
+          "start": 18.426,
+          "end": 18.495
+        },
+        {
+          "text": "vuelve",
+          "start": 18.507,
+          "end": 18.808
+        },
+        {
+          "text": "a",
+          "start": 18.819,
+          "end": 18.854
+        },
+        {
+          "text": "apostar",
+          "start": 18.866,
+          "end": 19.398
+        },
+        {
+          "text": "Una",
+          "start": 20.197,
+          "end": 20.463
+        }
+      ]
+    },
+    {
+      "start": 20.475,
+      "end": 23.6,
+      "text": "y otra vez Aprendió esas apuestas leyendo",
+      "words": [
+        {
+          "text": "y",
+          "start": 20.475,
+          "end": 20.59
+        },
+        {
+          "text": "otra",
+          "start": 20.602,
+          "end": 20.81
+        },
+        {
+          "text": "vez",
+          "start": 20.822,
+          "end": 21.204
+        },
+        {
+          "text": "Aprendió",
+          "start": 22.002,
+          "end": 22.488
+        },
+        {
+          "text": "esas",
+          "start": 22.5,
+          "end": 22.766
+        },
+        {
+          "text": "apuestas",
+          "start": 22.778,
+          "end": 23.241
+        },
+        {
+          "text": "leyendo",
+          "start": 23.252,
+          "end": 23.6
+        }
+      ]
+    },
+    {
+      "start": 23.611,
+      "end": 26.516,
+      "text": "millones de textos No piensa como tú",
+      "words": [
+        {
+          "text": "millones",
+          "start": 23.611,
+          "end": 24.028
+        },
+        {
+          "text": "de",
+          "start": 24.039,
+          "end": 24.132
+        },
+        {
+          "text": "textos",
+          "start": 24.143,
+          "end": 24.699
+        },
+        {
+          "text": "No",
+          "start": 25.498,
+          "end": 25.683
+        },
+        {
+          "text": "piensa",
+          "start": 25.694,
+          "end": 26.03
+        },
+        {
+          "text": "como",
+          "start": 26.042,
+          "end": 26.273
+        },
+        {
+          "text": "tú",
+          "start": 26.285,
+          "end": 26.516
+        }
+      ]
+    },
+    {
+      "start": 26.771,
+      "end": 29.109,
+      "text": "predice Y predice muy bien",
+      "words": [
+        {
+          "text": "predice",
+          "start": 26.771,
+          "end": 27.245
+        },
+        {
+          "text": "Y",
+          "start": 28.044,
+          "end": 28.16
+        },
+        {
+          "text": "predice",
+          "start": 28.171,
+          "end": 28.588
+        },
+        {
+          "text": "muy",
+          "start": 28.6,
+          "end": 28.796
+        },
+        {
+          "text": "bien",
+          "start": 28.808,
+          "end": 29.109
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Una",
+      "start": 0.096,
+      "end": 0.328
+    },
+    {
+      "text": "IA",
+      "start": 0.339,
+      "end": 0.536
+    },
+    {
+      "text": "piensa",
+      "start": 0.548,
+      "end": 0.906
+    },
+    {
+      "text": "como",
+      "start": 0.918,
+      "end": 1.15
+    },
+    {
+      "text": "tú",
+      "start": 1.161,
+      "end": 1.381
+    },
+    {
+      "text": "No.",
+      "start": 2.176,
+      "end": 2.535
+    },
+    {
+      "text": "Hace",
+      "start": 3.333,
+      "end": 3.657
+    },
+    {
+      "text": "algo",
+      "start": 3.669,
+      "end": 3.901
+    },
+    {
+      "text": "más",
+      "start": 3.912,
+      "end": 4.132
+    },
+    {
+      "text": "raro",
+      "start": 4.144,
+      "end": 4.456
+    },
+    {
+      "text": "Lee",
+      "start": 5.255,
+      "end": 5.405
+    },
+    {
+      "text": "tu",
+      "start": 5.417,
+      "end": 5.532
+    },
+    {
+      "text": "frase",
+      "start": 5.544,
+      "end": 5.833
+    },
+    {
+      "text": "palabra",
+      "start": 5.845,
+      "end": 6.227
+    },
+    {
+      "text": "por",
+      "start": 6.238,
+      "end": 6.412
+    },
+    {
+      "text": "palabra",
+      "start": 6.424,
+      "end": 6.817
+    },
+    {
+      "text": "y",
+      "start": 6.829,
+      "end": 6.933
+    },
+    {
+      "text": "apuesta",
+      "start": 6.944,
+      "end": 7.326
+    },
+    {
+      "text": "cuál",
+      "start": 7.338,
+      "end": 7.558
+    },
+    {
+      "text": "sigue",
+      "start": 7.569,
+      "end": 7.928
+    },
+    {
+      "text": "El",
+      "start": 8.727,
+      "end": 8.924
+    },
+    {
+      "text": "cielo",
+      "start": 8.935,
+      "end": 9.306
+    },
+    {
+      "text": "es",
+      "start": 9.317,
+      "end": 9.664
+    },
+    {
+      "text": "Azul",
+      "start": 10.475,
+      "end": 10.891
+    },
+    {
+      "text": "noventa",
+      "start": 11.181,
+      "end": 11.562
+    },
+    {
+      "text": "por",
+      "start": 11.574,
+      "end": 11.736
+    },
+    {
+      "text": "ciento",
+      "start": 11.748,
+      "end": 12.141
+    },
+    {
+      "text": "Gris",
+      "start": 12.94,
+      "end": 13.368
+    },
+    {
+      "text": "siete",
+      "start": 13.646,
+      "end": 14.074
+    },
+    {
+      "text": "Pizza",
+      "start": 14.873,
+      "end": 15.312
+    },
+    {
+      "text": "casi",
+      "start": 15.613,
+      "end": 15.891
+    },
+    {
+      "text": "cero",
+      "start": 15.903,
+      "end": 16.262
+    },
+    {
+      "text": "Elige",
+      "start": 17.06,
+      "end": 17.465
+    },
+    {
+      "text": "una",
+      "start": 17.477,
+      "end": 17.743
+    },
+    {
+      "text": "la",
+      "start": 18.032,
+      "end": 18.125
+    },
+    {
+      "text": "pega",
+      "start": 18.137,
+      "end": 18.414
+    },
+    {
+      "text": "y",
+      "start": 18.426,
+      "end": 18.495
+    },
+    {
+      "text": "vuelve",
+      "start": 18.507,
+      "end": 18.808
+    },
+    {
+      "text": "a",
+      "start": 18.819,
+      "end": 18.854
+    },
+    {
+      "text": "apostar",
+      "start": 18.866,
+      "end": 19.398
+    },
+    {
+      "text": "Una",
+      "start": 20.197,
+      "end": 20.463
+    },
+    {
+      "text": "y",
+      "start": 20.475,
+      "end": 20.59
+    },
+    {
+      "text": "otra",
+      "start": 20.602,
+      "end": 20.81
+    },
+    {
+      "text": "vez",
+      "start": 20.822,
+      "end": 21.204
+    },
+    {
+      "text": "Aprendió",
+      "start": 22.002,
+      "end": 22.488
+    },
+    {
+      "text": "esas",
+      "start": 22.5,
+      "end": 22.766
+    },
+    {
+      "text": "apuestas",
+      "start": 22.778,
+      "end": 23.241
+    },
+    {
+      "text": "leyendo",
+      "start": 23.252,
+      "end": 23.6
+    },
+    {
+      "text": "millones",
+      "start": 23.611,
+      "end": 24.028
+    },
+    {
+      "text": "de",
+      "start": 24.039,
+      "end": 24.132
+    },
+    {
+      "text": "textos",
+      "start": 24.143,
+      "end": 24.699
+    },
+    {
+      "text": "No",
+      "start": 25.498,
+      "end": 25.683
+    },
+    {
+      "text": "piensa",
+      "start": 25.694,
+      "end": 26.03
+    },
+    {
+      "text": "como",
+      "start": 26.042,
+      "end": 26.273
+    },
+    {
+      "text": "tú",
+      "start": 26.285,
+      "end": 26.516
+    },
+    {
+      "text": "predice",
+      "start": 26.771,
+      "end": 27.245
+    },
+    {
+      "text": "Y",
+      "start": 28.044,
+      "end": 28.16
+    },
+    {
+      "text": "predice",
+      "start": 28.171,
+      "end": 28.588
+    },
+    {
+      "text": "muy",
+      "start": 28.6,
+      "end": 28.796
+    },
+    {
+      "text": "bien",
+      "start": 28.808,
+      "end": 29.109
+    }
+  ]
+}

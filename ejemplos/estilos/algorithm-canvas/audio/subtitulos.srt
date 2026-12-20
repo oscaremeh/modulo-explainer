@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,950
+Para cruzar la ciudad hay dos puentes
+
+2
+00:00:01,962 --> 00:00:04,637
+sobre el río Una búsqueda avanza a
+
+3
+00:00:04,650 --> 00:00:07,750
+ciegas revisa primero los cruces más cercanos
+
+4
+00:00:08,613 --> 00:00:10,875
+La otra suma cuánto falta en línea
+
+5
+00:00:10,887 --> 00:00:14,287
+recta hasta la meta Así llega antes
+
+6
+00:00:14,525 --> 00:00:16,812
+mientras la primera sigue explorando la otra
+
+7
+00:00:16,825 --> 00:00:19,762
+orilla Las dos hallan la misma ruta
+
+8
+00:00:20,062 --> 00:00:21,812
+pero una revisó casi la mitad de
+
+9
+00:00:21,825 --> 00:00:22,375
+cruces

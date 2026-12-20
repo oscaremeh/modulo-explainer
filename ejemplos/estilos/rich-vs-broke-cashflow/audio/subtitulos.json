@@ -1,0 +1,596 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.376,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.388,
+      "text": "Dos personas ganan el mismo sueldo Cada",
+      "words": [
+        {
+          "text": "Dos",
+          "start": 0.1,
+          "end": 0.363
+        },
+        {
+          "text": "personas",
+          "start": 0.375,
+          "end": 0.9
+        },
+        {
+          "text": "ganan",
+          "start": 0.912,
+          "end": 1.25
+        },
+        {
+          "text": "el",
+          "start": 1.262,
+          "end": 1.4
+        },
+        {
+          "text": "mismo",
+          "start": 1.413,
+          "end": 1.775
+        },
+        {
+          "text": "sueldo",
+          "start": 1.788,
+          "end": 2.275
+        },
+        {
+          "text": "Cada",
+          "start": 3.138,
+          "end": 3.388
+        }
+      ]
+    },
+    {
+      "start": 3.4,
+      "end": 6.325,
+      "text": "quincena el dinero puede tomar dos caminos",
+      "words": [
+        {
+          "text": "quincena",
+          "start": 3.4,
+          "end": 3.975
+        },
+        {
+          "text": "el",
+          "start": 4.237,
+          "end": 4.388
+        },
+        {
+          "text": "dinero",
+          "start": 4.4,
+          "end": 4.788
+        },
+        {
+          "text": "puede",
+          "start": 4.8,
+          "end": 5.075
+        },
+        {
+          "text": "tomar",
+          "start": 5.088,
+          "end": 5.45
+        },
+        {
+          "text": "dos",
+          "start": 5.463,
+          "end": 5.675
+        },
+        {
+          "text": "caminos",
+          "start": 5.688,
+          "end": 6.325
+        }
+      ]
+    },
+    {
+      "start": 7.188,
+      "end": 9.088,
+      "text": "Una paga un auto a crédito y",
+      "words": [
+        {
+          "text": "Una",
+          "start": 7.188,
+          "end": 7.412
+        },
+        {
+          "text": "paga",
+          "start": 7.425,
+          "end": 7.737
+        },
+        {
+          "text": "un",
+          "start": 7.75,
+          "end": 7.9
+        },
+        {
+          "text": "auto",
+          "start": 7.912,
+          "end": 8.15
+        },
+        {
+          "text": "a",
+          "start": 8.162,
+          "end": 8.2
+        },
+        {
+          "text": "crédito",
+          "start": 8.213,
+          "end": 8.725
+        },
+        {
+          "text": "y",
+          "start": 8.975,
+          "end": 9.088
+        }
+      ]
+    },
+    {
+      "start": 9.1,
+      "end": 11.612,
+      "text": "cada mes el dinero se va La",
+      "words": [
+        {
+          "text": "cada",
+          "start": 9.1,
+          "end": 9.362
+        },
+        {
+          "text": "mes",
+          "start": 9.375,
+          "end": 9.625
+        },
+        {
+          "text": "el",
+          "start": 9.637,
+          "end": 9.737
+        },
+        {
+          "text": "dinero",
+          "start": 9.75,
+          "end": 10.113
+        },
+        {
+          "text": "se",
+          "start": 10.125,
+          "end": 10.262
+        },
+        {
+          "text": "va",
+          "start": 10.275,
+          "end": 10.55
+        },
+        {
+          "text": "La",
+          "start": 11.412,
+          "end": 11.612
+        }
+      ]
+    },
+    {
+      "start": 11.625,
+      "end": 13.912,
+      "text": "otra compra acciones y la empresa puede",
+      "words": [
+        {
+          "text": "otra",
+          "start": 11.625,
+          "end": 11.875
+        },
+        {
+          "text": "compra",
+          "start": 11.887,
+          "end": 12.2
+        },
+        {
+          "text": "acciones",
+          "start": 12.213,
+          "end": 12.763
+        },
+        {
+          "text": "y",
+          "start": 13.012,
+          "end": 13.087
+        },
+        {
+          "text": "la",
+          "start": 13.1,
+          "end": 13.2
+        },
+        {
+          "text": "empresa",
+          "start": 13.213,
+          "end": 13.638
+        },
+        {
+          "text": "puede",
+          "start": 13.65,
+          "end": 13.912
+        }
+      ]
+    },
+    {
+      "start": 13.925,
+      "end": 17.062,
+      "text": "darle parte de sus ganancias Si llegan",
+      "words": [
+        {
+          "text": "darle",
+          "start": 13.925,
+          "end": 14.25
+        },
+        {
+          "text": "parte",
+          "start": 14.262,
+          "end": 14.6
+        },
+        {
+          "text": "de",
+          "start": 14.613,
+          "end": 14.713
+        },
+        {
+          "text": "sus",
+          "start": 14.725,
+          "end": 14.925
+        },
+        {
+          "text": "ganancias",
+          "start": 14.938,
+          "end": 15.613
+        },
+        {
+          "text": "Si",
+          "start": 16.475,
+          "end": 16.725
+        },
+        {
+          "text": "llegan",
+          "start": 16.738,
+          "end": 17.062
+        }
+      ]
+    },
+    {
+      "start": 17.075,
+      "end": 21.275,
+      "text": "dividendos los reinvierte Activo o pasivo hacia",
+      "words": [
+        {
+          "text": "dividendos",
+          "start": 17.075,
+          "end": 17.75
+        },
+        {
+          "text": "los",
+          "start": 18.012,
+          "end": 18.175
+        },
+        {
+          "text": "reinvierte",
+          "start": 18.188,
+          "end": 18.825
+        },
+        {
+          "text": "Activo",
+          "start": 19.688,
+          "end": 20.175
+        },
+        {
+          "text": "o",
+          "start": 20.188,
+          "end": 20.262
+        },
+        {
+          "text": "pasivo",
+          "start": 20.275,
+          "end": 20.775
+        },
+        {
+          "text": "hacia",
+          "start": 21.0,
+          "end": 21.275
+        }
+      ]
+    },
+    {
+      "start": 21.288,
+      "end": 22.512,
+      "text": "dónde fluye tu dinero",
+      "words": [
+        {
+          "text": "dónde",
+          "start": 21.288,
+          "end": 21.562
+        },
+        {
+          "text": "fluye",
+          "start": 21.575,
+          "end": 21.912
+        },
+        {
+          "text": "tu",
+          "start": 21.925,
+          "end": 22.038
+        },
+        {
+          "text": "dinero",
+          "start": 22.05,
+          "end": 22.512
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Dos",
+      "start": 0.1,
+      "end": 0.363
+    },
+    {
+      "text": "personas",
+      "start": 0.375,
+      "end": 0.9
+    },
+    {
+      "text": "ganan",
+      "start": 0.912,
+      "end": 1.25
+    },
+    {
+      "text": "el",
+      "start": 1.262,
+      "end": 1.4
+    },
+    {
+      "text": "mismo",
+      "start": 1.413,
+      "end": 1.775
+    },
+    {
+      "text": "sueldo",
+      "start": 1.788,
+      "end": 2.275
+    },
+    {
+      "text": "Cada",
+      "start": 3.138,
+      "end": 3.388
+    },
+    {
+      "text": "quincena",
+      "start": 3.4,
+      "end": 3.975
+    },
+    {
+      "text": "el",
+      "start": 4.237,
+      "end": 4.388
+    },
+    {
+      "text": "dinero",
+      "start": 4.4,
+      "end": 4.788
+    },
+    {
+      "text": "puede",
+      "start": 4.8,
+      "end": 5.075
+    },
+    {
+      "text": "tomar",
+      "start": 5.088,
+      "end": 5.45
+    },
+    {
+      "text": "dos",
+      "start": 5.463,
+      "end": 5.675
+    },
+    {
+      "text": "caminos",
+      "start": 5.688,
+      "end": 6.325
+    },
+    {
+      "text": "Una",
+      "start": 7.188,
+      "end": 7.412
+    },
+    {
+      "text": "paga",
+      "start": 7.425,
+      "end": 7.737
+    },
+    {
+      "text": "un",
+      "start": 7.75,
+      "end": 7.9
+    },
+    {
+      "text": "auto",
+      "start": 7.912,
+      "end": 8.15
+    },
+    {
+      "text": "a",
+      "start": 8.162,
+      "end": 8.2
+    },
+    {
+      "text": "crédito",
+      "start": 8.213,
+      "end": 8.725
+    },
+    {
+      "text": "y",
+      "start": 8.975,
+      "end": 9.088
+    },
+    {
+      "text": "cada",
+      "start": 9.1,
+      "end": 9.362
+    },
+    {
+      "text": "mes",
+      "start": 9.375,
+      "end": 9.625
+    },
+    {
+      "text": "el",
+      "start": 9.637,
+      "end": 9.737
+    },
+    {
+      "text": "dinero",
+      "start": 9.75,
+      "end": 10.113
+    },
+    {
+      "text": "se",
+      "start": 10.125,
+      "end": 10.262
+    },
+    {
+      "text": "va",
+      "start": 10.275,
+      "end": 10.55
+    },
+    {
+      "text": "La",
+      "start": 11.412,
+      "end": 11.612
+    },
+    {
+      "text": "otra",
+      "start": 11.625,
+      "end": 11.875
+    },
+    {
+      "text": "compra",
+      "start": 11.887,
+      "end": 12.2
+    },
+    {
+      "text": "acciones",
+      "start": 12.213,
+      "end": 12.763
+    },
+    {
+      "text": "y",
+      "start": 13.012,
+      "end": 13.087
+    },
+    {
+      "text": "la",
+      "start": 13.1,
+      "end": 13.2
+    },
+    {
+      "text": "empresa",
+      "start": 13.213,
+      "end": 13.638
+    },
+    {
+      "text": "puede",
+      "start": 13.65,
+      "end": 13.912
+    },
+    {
+      "text": "darle",
+      "start": 13.925,
+      "end": 14.25
+    },
+    {
+      "text": "parte",
+      "start": 14.262,
+      "end": 14.6
+    },
+    {
+      "text": "de",
+      "start": 14.613,
+      "end": 14.713
+    },
+    {
+      "text": "sus",
+      "start": 14.725,
+      "end": 14.925
+    },
+    {
+      "text": "ganancias",
+      "start": 14.938,
+      "end": 15.613
+    },
+    {
+      "text": "Si",
+      "start": 16.475,
+      "end": 16.725
+    },
+    {
+      "text": "llegan",
+      "start": 16.738,
+      "end": 17.062
+    },
+    {
+      "text": "dividendos",
+      "start": 17.075,
+      "end": 17.75
+    },
+    {
+      "text": "los",
+      "start": 18.012,
+      "end": 18.175
+    },
+    {
+      "text": "reinvierte",
+      "start": 18.188,
+      "end": 18.825
+    },
+    {
+      "text": "Activo",
+      "start": 19.688,
+      "end": 20.175
+    },
+    {
+      "text": "o",
+      "start": 20.188,
+      "end": 20.262
+    },
+    {
+      "text": "pasivo",
+      "start": 20.275,
+      "end": 20.775
+    },
+    {
+      "text": "hacia",
+      "start": 21.0,
+      "end": 21.275
+    },
+    {
+      "text": "dónde",
+      "start": 21.288,
+      "end": 21.562
+    },
+    {
+      "text": "fluye",
+      "start": 21.575,
+      "end": 21.912
+    },
+    {
+      "text": "tu",
+      "start": 21.925,
+      "end": 22.038
+    },
+    {
+      "text": "dinero",
+      "start": 22.05,
+      "end": 22.512
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.92,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.25,
+      "text": "Una ciudad amurallada junto al mar podía",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.1,
+          "end": 0.312
+        },
+        {
+          "text": "ciudad",
+          "start": 0.325,
+          "end": 0.688
+        },
+        {
+          "text": "amurallada",
+          "start": 0.7,
+          "end": 1.237
+        },
+        {
+          "text": "junto",
+          "start": 1.25,
+          "end": 1.525
+        },
+        {
+          "text": "al",
+          "start": 1.538,
+          "end": 1.625
+        },
+        {
+          "text": "mar",
+          "start": 1.637,
+          "end": 1.875
+        },
+        {
+          "text": "podía",
+          "start": 1.887,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "start": 2.263,
+      "end": 6.188,
+      "text": "aguantar años de sitio Adentro los defensores",
+      "words": [
+        {
+          "text": "aguantar",
+          "start": 2.263,
+          "end": 2.75
+        },
+        {
+          "text": "años",
+          "start": 2.763,
+          "end": 3.025
+        },
+        {
+          "text": "de",
+          "start": 3.038,
+          "end": 3.113
+        },
+        {
+          "text": "sitio",
+          "start": 3.125,
+          "end": 3.587
+        },
+        {
+          "text": "Adentro",
+          "start": 4.45,
+          "end": 5.0
+        },
+        {
+          "text": "los",
+          "start": 5.312,
+          "end": 5.438
+        },
+        {
+          "text": "defensores",
+          "start": 5.45,
+          "end": 6.188
+        }
+      ]
+    },
+    {
+      "start": 6.438,
+      "end": 10.475,
+      "text": "afuera el enemigo Siete baluartes cubrían cada",
+      "words": [
+        {
+          "text": "afuera",
+          "start": 6.438,
+          "end": 6.912
+        },
+        {
+          "text": "el",
+          "start": 7.15,
+          "end": 7.325
+        },
+        {
+          "text": "enemigo",
+          "start": 7.338,
+          "end": 7.913
+        },
+        {
+          "text": "Siete",
+          "start": 8.775,
+          "end": 9.175
+        },
+        {
+          "text": "baluartes",
+          "start": 9.188,
+          "end": 9.725
+        },
+        {
+          "text": "cubrían",
+          "start": 9.738,
+          "end": 10.175
+        },
+        {
+          "text": "cada",
+          "start": 10.188,
+          "end": 10.475
+        }
+      ]
+    },
+    {
+      "start": 10.488,
+      "end": 13.425,
+      "text": "tramo del muro Era de piedra con",
+      "words": [
+        {
+          "text": "tramo",
+          "start": 10.488,
+          "end": 10.812
+        },
+        {
+          "text": "del",
+          "start": 10.825,
+          "end": 10.975
+        },
+        {
+          "text": "muro",
+          "start": 10.988,
+          "end": 11.35
+        },
+        {
+          "text": "Era",
+          "start": 12.213,
+          "end": 12.425
+        },
+        {
+          "text": "de",
+          "start": 12.438,
+          "end": 12.562
+        },
+        {
+          "text": "piedra",
+          "start": 12.575,
+          "end": 13.0
+        },
+        {
+          "text": "con",
+          "start": 13.213,
+          "end": 13.425
+        }
+      ]
+    },
+    {
+      "start": 13.438,
+      "end": 16.812,
+      "text": "tierra detrás para frenar los cañonazos Un",
+      "words": [
+        {
+          "text": "tierra",
+          "start": 13.438,
+          "end": 13.713
+        },
+        {
+          "text": "detrás",
+          "start": 13.725,
+          "end": 14.162
+        },
+        {
+          "text": "para",
+          "start": 14.175,
+          "end": 14.4
+        },
+        {
+          "text": "frenar",
+          "start": 14.412,
+          "end": 14.8
+        },
+        {
+          "text": "los",
+          "start": 14.812,
+          "end": 14.963
+        },
+        {
+          "text": "cañonazos",
+          "start": 14.975,
+          "end": 15.775
+        },
+        {
+          "text": "Un",
+          "start": 16.637,
+          "end": 16.812
+        }
+      ]
+    },
+    {
+      "start": 16.825,
+      "end": 19.338,
+      "text": "sitio en el Mediterráneo duró veintiún años",
+      "words": [
+        {
+          "text": "sitio",
+          "start": 16.825,
+          "end": 17.175
+        },
+        {
+          "text": "en",
+          "start": 17.188,
+          "end": 17.262
+        },
+        {
+          "text": "el",
+          "start": 17.275,
+          "end": 17.375
+        },
+        {
+          "text": "Mediterráneo",
+          "start": 17.387,
+          "end": 18.113
+        },
+        {
+          "text": "duró",
+          "start": 18.125,
+          "end": 18.387
+        },
+        {
+          "text": "veintiún",
+          "start": 18.4,
+          "end": 18.85
+        },
+        {
+          "text": "años",
+          "start": 18.863,
+          "end": 19.338
+        }
+      ]
+    },
+    {
+      "start": 20.2,
+      "end": 22.038,
+      "text": "Al final la ciudad cayó",
+      "words": [
+        {
+          "text": "Al",
+          "start": 20.2,
+          "end": 20.387
+        },
+        {
+          "text": "final",
+          "start": 20.4,
+          "end": 20.8
+        },
+        {
+          "text": "la",
+          "start": 21.113,
+          "end": 21.2
+        },
+        {
+          "text": "ciudad",
+          "start": 21.212,
+          "end": 21.587
+        },
+        {
+          "text": "cayó",
+          "start": 21.6,
+          "end": 22.038
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Una",
+      "start": 0.1,
+      "end": 0.312
+    },
+    {
+      "text": "ciudad",
+      "start": 0.325,
+      "end": 0.688
+    },
+    {
+      "text": "amurallada",
+      "start": 0.7,
+      "end": 1.237
+    },
+    {
+      "text": "junto",
+      "start": 1.25,
+      "end": 1.525
+    },
+    {
+      "text": "al",
+      "start": 1.538,
+      "end": 1.625
+    },
+    {
+      "text": "mar",
+      "start": 1.637,
+      "end": 1.875
+    },
+    {
+      "text": "podía",
+      "start": 1.887,
+      "end": 2.25
+    },
+    {
+      "text": "aguantar",
+      "start": 2.263,
+      "end": 2.75
+    },
+    {
+      "text": "años",
+      "start": 2.763,
+      "end": 3.025
+    },
+    {
+      "text": "de",
+      "start": 3.038,
+      "end": 3.113
+    },
+    {
+      "text": "sitio",
+      "start": 3.125,
+      "end": 3.587
+    },
+    {
+      "text": "Adentro",
+      "start": 4.45,
+      "end": 5.0
+    },
+    {
+      "text": "los",
+      "start": 5.312,
+      "end": 5.438
+    },
+    {
+      "text": "defensores",
+      "start": 5.45,
+      "end": 6.188
+    },
+    {
+      "text": "afuera",
+      "start": 6.438,
+      "end": 6.912
+    },
+    {
+      "text": "el",
+      "start": 7.15,
+      "end": 7.325
+    },
+    {
+      "text": "enemigo",
+      "start": 7.338,
+      "end": 7.913
+    },
+    {
+      "text": "Siete",
+      "start": 8.775,
+      "end": 9.175
+    },
+    {
+      "text": "baluartes",
+      "start": 9.188,
+      "end": 9.725
+    },
+    {
+      "text": "cubrían",
+      "start": 9.738,
+      "end": 10.175
+    },
+    {
+      "text": "cada",
+      "start": 10.188,
+      "end": 10.475
+    },
+    {
+      "text": "tramo",
+      "start": 10.488,
+      "end": 10.812
+    },
+    {
+      "text": "del",
+      "start": 10.825,
+      "end": 10.975
+    },
+    {
+      "text": "muro",
+      "start": 10.988,
+      "end": 11.35
+    },
+    {
+      "text": "Era",
+      "start": 12.213,
+      "end": 12.425
+    },
+    {
+      "text": "de",
+      "start": 12.438,
+      "end": 12.562
+    },
+    {
+      "text": "piedra",
+      "start": 12.575,
+      "end": 13.0
+    },
+    {
+      "text": "con",
+      "start": 13.213,
+      "end": 13.425
+    },
+    {
+      "text": "tierra",
+      "start": 13.438,
+      "end": 13.713
+    },
+    {
+      "text": "detrás",
+      "start": 13.725,
+      "end": 14.162
+    },
+    {
+      "text": "para",
+      "start": 14.175,
+      "end": 14.4
+    },
+    {
+      "text": "frenar",
+      "start": 14.412,
+      "end": 14.8
+    },
+    {
+      "text": "los",
+      "start": 14.812,
+      "end": 14.963
+    },
+    {
+      "text": "cañonazos",
+      "start": 14.975,
+      "end": 15.775
+    },
+    {
+      "text": "Un",
+      "start": 16.637,
+      "end": 16.812
+    },
+    {
+      "text": "sitio",
+      "start": 16.825,
+      "end": 17.175
+    },
+    {
+      "text": "en",
+      "start": 17.188,
+      "end": 17.262
+    },
+    {
+      "text": "el",
+      "start": 17.275,
+      "end": 17.375
+    },
+    {
+      "text": "Mediterráneo",
+      "start": 17.387,
+      "end": 18.113
+    },
+    {
+      "text": "duró",
+      "start": 18.125,
+      "end": 18.387
+    },
+    {
+      "text": "veintiún",
+      "start": 18.4,
+      "end": 18.85
+    },
+    {
+      "text": "años",
+      "start": 18.863,
+      "end": 19.338
+    },
+    {
+      "text": "Al",
+      "start": 20.2,
+      "end": 20.387
+    },
+    {
+      "text": "final",
+      "start": 20.4,
+      "end": 20.8
+    },
+    {
+      "text": "la",
+      "start": 21.113,
+      "end": 21.2
+    },
+    {
+      "text": "ciudad",
+      "start": 21.212,
+      "end": 21.587
+    },
+    {
+      "text": "cayó",
+      "start": 21.6,
+      "end": 22.038
+    }
+  ]
+}

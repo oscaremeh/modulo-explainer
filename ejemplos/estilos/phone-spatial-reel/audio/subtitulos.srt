@@ -1,0 +1,23 @@
+1
+00:00:00,100 --> 00:00:02,175
+La cena terminó y llegó la cuenta
+
+2
+00:00:03,038 --> 00:00:06,263
+Nadie quiere sacar la calculadora Con esta
+
+3
+00:00:06,275 --> 00:00:08,363
+app tomas foto del ticket y cada
+
+4
+00:00:08,375 --> 00:00:11,112
+quien toca lo que pidió La propina
+
+5
+00:00:11,125 --> 00:00:13,113
+se reparte sola y cada parte llega
+
+6
+00:00:13,125 --> 00:00:16,938
+al celular Cuentas claras amistades largas

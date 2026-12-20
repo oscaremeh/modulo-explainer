@@ -1,0 +1,663 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.4,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.312,
+      "text": "Qué hay entre las galaxias Empecemos por",
+      "words": [
+        {
+          "text": "Qué",
+          "start": 0.1,
+          "end": 0.275
+        },
+        {
+          "text": "hay",
+          "start": 0.287,
+          "end": 0.462
+        },
+        {
+          "text": "entre",
+          "start": 0.475,
+          "end": 0.725
+        },
+        {
+          "text": "las",
+          "start": 0.738,
+          "end": 0.888
+        },
+        {
+          "text": "galaxias",
+          "start": 0.9,
+          "end": 1.6
+        },
+        {
+          "text": "Empecemos",
+          "start": 2.462,
+          "end": 3.125
+        },
+        {
+          "text": "por",
+          "start": 3.138,
+          "end": 3.312
+        }
+      ]
+    },
+    {
+      "start": 3.325,
+      "end": 6.212,
+      "text": "una sola Una galaxia espiral como la",
+      "words": [
+        {
+          "text": "una",
+          "start": 3.325,
+          "end": 3.488
+        },
+        {
+          "text": "sola",
+          "start": 3.5,
+          "end": 3.913
+        },
+        {
+          "text": "Una",
+          "start": 4.775,
+          "end": 4.988
+        },
+        {
+          "text": "galaxia",
+          "start": 5.0,
+          "end": 5.438
+        },
+        {
+          "text": "espiral",
+          "start": 5.45,
+          "end": 5.862
+        },
+        {
+          "text": "como",
+          "start": 5.875,
+          "end": 6.1
+        },
+        {
+          "text": "la",
+          "start": 6.112,
+          "end": 6.212
+        }
+      ]
+    },
+    {
+      "start": 6.225,
+      "end": 8.438,
+      "text": "nuestra junta miles de millones de estrellas",
+      "words": [
+        {
+          "text": "nuestra",
+          "start": 6.225,
+          "end": 6.55
+        },
+        {
+          "text": "junta",
+          "start": 6.562,
+          "end": 6.875
+        },
+        {
+          "text": "miles",
+          "start": 6.888,
+          "end": 7.237
+        },
+        {
+          "text": "de",
+          "start": 7.25,
+          "end": 7.325
+        },
+        {
+          "text": "millones",
+          "start": 7.338,
+          "end": 7.775
+        },
+        {
+          "text": "de",
+          "start": 7.787,
+          "end": 7.875
+        },
+        {
+          "text": "estrellas",
+          "start": 7.888,
+          "end": 8.438
+        }
+      ]
+    },
+    {
+      "start": 8.45,
+      "end": 10.85,
+      "text": "en brazos de gas y polvo A",
+      "words": [
+        {
+          "text": "en",
+          "start": 8.45,
+          "end": 8.587
+        },
+        {
+          "text": "brazos",
+          "start": 8.6,
+          "end": 8.987
+        },
+        {
+          "text": "de",
+          "start": 9.0,
+          "end": 9.075
+        },
+        {
+          "text": "gas",
+          "start": 9.088,
+          "end": 9.363
+        },
+        {
+          "text": "y",
+          "start": 9.375,
+          "end": 9.425
+        },
+        {
+          "text": "polvo",
+          "start": 9.438,
+          "end": 9.875
+        },
+        {
+          "text": "A",
+          "start": 10.738,
+          "end": 10.85
+        }
+      ]
+    },
+    {
+      "start": 10.863,
+      "end": 13.6,
+      "text": "su vez las galaxias forman cúmulos unidos",
+      "words": [
+        {
+          "text": "su",
+          "start": 10.863,
+          "end": 11.025
+        },
+        {
+          "text": "vez",
+          "start": 11.037,
+          "end": 11.362
+        },
+        {
+          "text": "las",
+          "start": 11.637,
+          "end": 11.812
+        },
+        {
+          "text": "galaxias",
+          "start": 11.825,
+          "end": 12.312
+        },
+        {
+          "text": "forman",
+          "start": 12.325,
+          "end": 12.725
+        },
+        {
+          "text": "cúmulos",
+          "start": 12.738,
+          "end": 13.188
+        },
+        {
+          "text": "unidos",
+          "start": 13.2,
+          "end": 13.6
+        }
+      ]
+    },
+    {
+      "start": 13.613,
+      "end": 16.337,
+      "text": "por filamentos con vacíos enormes en medio",
+      "words": [
+        {
+          "text": "por",
+          "start": 13.613,
+          "end": 13.763
+        },
+        {
+          "text": "filamentos",
+          "start": 13.775,
+          "end": 14.475
+        },
+        {
+          "text": "con",
+          "start": 14.688,
+          "end": 14.85
+        },
+        {
+          "text": "vacíos",
+          "start": 14.863,
+          "end": 15.325
+        },
+        {
+          "text": "enormes",
+          "start": 15.338,
+          "end": 15.812
+        },
+        {
+          "text": "en",
+          "start": 15.825,
+          "end": 15.925
+        },
+        {
+          "text": "medio",
+          "start": 15.938,
+          "end": 16.337
+        }
+      ]
+    },
+    {
+      "start": 17.2,
+      "end": 19.8,
+      "text": "Esa red llena el universo observable unos",
+      "words": [
+        {
+          "text": "Esa",
+          "start": 17.2,
+          "end": 17.5
+        },
+        {
+          "text": "red",
+          "start": 17.512,
+          "end": 17.738
+        },
+        {
+          "text": "llena",
+          "start": 17.75,
+          "end": 18.038
+        },
+        {
+          "text": "el",
+          "start": 18.05,
+          "end": 18.137
+        },
+        {
+          "text": "universo",
+          "start": 18.15,
+          "end": 18.612
+        },
+        {
+          "text": "observable",
+          "start": 18.625,
+          "end": 19.225
+        },
+        {
+          "text": "unos",
+          "start": 19.55,
+          "end": 19.8
+        }
+      ]
+    },
+    {
+      "start": 19.812,
+      "end": 21.638,
+      "text": "noventa y tres mil millones de años",
+      "words": [
+        {
+          "text": "noventa",
+          "start": 19.812,
+          "end": 20.137
+        },
+        {
+          "text": "y",
+          "start": 20.15,
+          "end": 20.212
+        },
+        {
+          "text": "tres",
+          "start": 20.225,
+          "end": 20.488
+        },
+        {
+          "text": "mil",
+          "start": 20.5,
+          "end": 20.663
+        },
+        {
+          "text": "millones",
+          "start": 20.675,
+          "end": 21.15
+        },
+        {
+          "text": "de",
+          "start": 21.163,
+          "end": 21.275
+        },
+        {
+          "text": "años",
+          "start": 21.288,
+          "end": 21.638
+        }
+      ]
+    },
+    {
+      "start": 21.65,
+      "end": 22.537,
+      "text": "luz de diámetro",
+      "words": [
+        {
+          "text": "luz",
+          "start": 21.65,
+          "end": 21.862
+        },
+        {
+          "text": "de",
+          "start": 21.875,
+          "end": 21.95
+        },
+        {
+          "text": "diámetro",
+          "start": 21.962,
+          "end": 22.537
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Qué",
+      "start": 0.1,
+      "end": 0.275
+    },
+    {
+      "text": "hay",
+      "start": 0.287,
+      "end": 0.462
+    },
+    {
+      "text": "entre",
+      "start": 0.475,
+      "end": 0.725
+    },
+    {
+      "text": "las",
+      "start": 0.738,
+      "end": 0.888
+    },
+    {
+      "text": "galaxias",
+      "start": 0.9,
+      "end": 1.6
+    },
+    {
+      "text": "Empecemos",
+      "start": 2.462,
+      "end": 3.125
+    },
+    {
+      "text": "por",
+      "start": 3.138,
+      "end": 3.312
+    },
+    {
+      "text": "una",
+      "start": 3.325,
+      "end": 3.488
+    },
+    {
+      "text": "sola",
+      "start": 3.5,
+      "end": 3.913
+    },
+    {
+      "text": "Una",
+      "start": 4.775,
+      "end": 4.988
+    },
+    {
+      "text": "galaxia",
+      "start": 5.0,
+      "end": 5.438
+    },
+    {
+      "text": "espiral",
+      "start": 5.45,
+      "end": 5.862
+    },
+    {
+      "text": "como",
+      "start": 5.875,
+      "end": 6.1
+    },
+    {
+      "text": "la",
+      "start": 6.112,
+      "end": 6.212
+    },
+    {
+      "text": "nuestra",
+      "start": 6.225,
+      "end": 6.55
+    },
+    {
+      "text": "junta",
+      "start": 6.562,
+      "end": 6.875
+    },
+    {
+      "text": "miles",
+      "start": 6.888,
+      "end": 7.237
+    },
+    {
+      "text": "de",
+      "start": 7.25,
+      "end": 7.325
+    },
+    {
+      "text": "millones",
+      "start": 7.338,
+      "end": 7.775
+    },
+    {
+      "text": "de",
+      "start": 7.787,
+      "end": 7.875
+    },
+    {
+      "text": "estrellas",
+      "start": 7.888,
+      "end": 8.438
+    },
+    {
+      "text": "en",
+      "start": 8.45,
+      "end": 8.587
+    },
+    {
+      "text": "brazos",
+      "start": 8.6,
+      "end": 8.987
+    },
+    {
+      "text": "de",
+      "start": 9.0,
+      "end": 9.075
+    },
+    {
+      "text": "gas",
+      "start": 9.088,
+      "end": 9.363
+    },
+    {
+      "text": "y",
+      "start": 9.375,
+      "end": 9.425
+    },
+    {
+      "text": "polvo",
+      "start": 9.438,
+      "end": 9.875
+    },
+    {
+      "text": "A",
+      "start": 10.738,
+      "end": 10.85
+    },
+    {
+      "text": "su",
+      "start": 10.863,
+      "end": 11.025
+    },
+    {
+      "text": "vez",
+      "start": 11.037,
+      "end": 11.362
+    },
+    {
+      "text": "las",
+      "start": 11.637,
+      "end": 11.812
+    },
+    {
+      "text": "galaxias",
+      "start": 11.825,
+      "end": 12.312
+    },
+    {
+      "text": "forman",
+      "start": 12.325,
+      "end": 12.725
+    },
+    {
+      "text": "cúmulos",
+      "start": 12.738,
+      "end": 13.188
+    },
+    {
+      "text": "unidos",
+      "start": 13.2,
+      "end": 13.6
+    },
+    {
+      "text": "por",
+      "start": 13.613,
+      "end": 13.763
+    },
+    {
+      "text": "filamentos",
+      "start": 13.775,
+      "end": 14.475
+    },
+    {
+      "text": "con",
+      "start": 14.688,
+      "end": 14.85
+    },
+    {
+      "text": "vacíos",
+      "start": 14.863,
+      "end": 15.325
+    },
+    {
+      "text": "enormes",
+      "start": 15.338,
+      "end": 15.812
+    },
+    {
+      "text": "en",
+      "start": 15.825,
+      "end": 15.925
+    },
+    {
+      "text": "medio",
+      "start": 15.938,
+      "end": 16.337
+    },
+    {
+      "text": "Esa",
+      "start": 17.2,
+      "end": 17.5
+    },
+    {
+      "text": "red",
+      "start": 17.512,
+      "end": 17.738
+    },
+    {
+      "text": "llena",
+      "start": 17.75,
+      "end": 18.038
+    },
+    {
+      "text": "el",
+      "start": 18.05,
+      "end": 18.137
+    },
+    {
+      "text": "universo",
+      "start": 18.15,
+      "end": 18.612
+    },
+    {
+      "text": "observable",
+      "start": 18.625,
+      "end": 19.225
+    },
+    {
+      "text": "unos",
+      "start": 19.55,
+      "end": 19.8
+    },
+    {
+      "text": "noventa",
+      "start": 19.812,
+      "end": 20.137
+    },
+    {
+      "text": "y",
+      "start": 20.15,
+      "end": 20.212
+    },
+    {
+      "text": "tres",
+      "start": 20.225,
+      "end": 20.488
+    },
+    {
+      "text": "mil",
+      "start": 20.5,
+      "end": 20.663
+    },
+    {
+      "text": "millones",
+      "start": 20.675,
+      "end": 21.15
+    },
+    {
+      "text": "de",
+      "start": 21.163,
+      "end": 21.275
+    },
+    {
+      "text": "años",
+      "start": 21.288,
+      "end": 21.638
+    },
+    {
+      "text": "luz",
+      "start": 21.65,
+      "end": 21.862
+    },
+    {
+      "text": "de",
+      "start": 21.875,
+      "end": 21.95
+    },
+    {
+      "text": "diámetro",
+      "start": 21.962,
+      "end": 22.537
+    }
+  ]
+}

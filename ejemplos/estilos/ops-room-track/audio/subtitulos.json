@@ -1,0 +1,626 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.728,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.15,
+      "text": "En la Segunda Guerra las flotas se",
+      "words": [
+        {
+          "text": "En",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "la",
+          "start": 0.312,
+          "end": 0.388
+        },
+        {
+          "text": "Segunda",
+          "start": 0.4,
+          "end": 0.8
+        },
+        {
+          "text": "Guerra",
+          "start": 0.812,
+          "end": 1.163
+        },
+        {
+          "text": "las",
+          "start": 1.5,
+          "end": 1.65
+        },
+        {
+          "text": "flotas",
+          "start": 1.663,
+          "end": 2.038
+        },
+        {
+          "text": "se",
+          "start": 2.05,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "start": 2.163,
+      "end": 5.425,
+      "text": "seguían sobre una carta náutica El radar",
+      "words": [
+        {
+          "text": "seguían",
+          "start": 2.163,
+          "end": 2.575
+        },
+        {
+          "text": "sobre",
+          "start": 2.587,
+          "end": 2.887
+        },
+        {
+          "text": "una",
+          "start": 2.9,
+          "end": 3.1
+        },
+        {
+          "text": "carta",
+          "start": 3.112,
+          "end": 3.45
+        },
+        {
+          "text": "náutica",
+          "start": 3.462,
+          "end": 4.05
+        },
+        {
+          "text": "El",
+          "start": 4.912,
+          "end": 5.112
+        },
+        {
+          "text": "radar",
+          "start": 5.125,
+          "end": 5.425
+        }
+      ]
+    },
+    {
+      "start": 5.438,
+      "end": 8.537,
+      "text": "barría el mar y marcaba contactos Cada",
+      "words": [
+        {
+          "text": "barría",
+          "start": 5.438,
+          "end": 5.8
+        },
+        {
+          "text": "el",
+          "start": 5.812,
+          "end": 5.912
+        },
+        {
+          "text": "mar",
+          "start": 5.925,
+          "end": 6.125
+        },
+        {
+          "text": "y",
+          "start": 6.138,
+          "end": 6.175
+        },
+        {
+          "text": "marcaba",
+          "start": 6.188,
+          "end": 6.662
+        },
+        {
+          "text": "contactos",
+          "start": 6.675,
+          "end": 7.412
+        },
+        {
+          "text": "Cada",
+          "start": 8.275,
+          "end": 8.537
+        }
+      ]
+    },
+    {
+      "start": 8.55,
+      "end": 10.275,
+      "text": "punto es una posición a una hora",
+      "words": [
+        {
+          "text": "punto",
+          "start": 8.55,
+          "end": 8.888
+        },
+        {
+          "text": "es",
+          "start": 8.9,
+          "end": 9.025
+        },
+        {
+          "text": "una",
+          "start": 9.037,
+          "end": 9.2
+        },
+        {
+          "text": "posición",
+          "start": 9.213,
+          "end": 9.738
+        },
+        {
+          "text": "a",
+          "start": 9.75,
+          "end": 9.787
+        },
+        {
+          "text": "una",
+          "start": 9.8,
+          "end": 10.062
+        },
+        {
+          "text": "hora",
+          "start": 10.075,
+          "end": 10.275
+        }
+      ]
+    },
+    {
+      "start": 10.287,
+      "end": 13.062,
+      "text": "exacta Al unir los puntos se ven",
+      "words": [
+        {
+          "text": "exacta",
+          "start": 10.287,
+          "end": 10.812
+        },
+        {
+          "text": "Al",
+          "start": 11.675,
+          "end": 11.875
+        },
+        {
+          "text": "unir",
+          "start": 11.887,
+          "end": 12.162
+        },
+        {
+          "text": "los",
+          "start": 12.175,
+          "end": 12.363
+        },
+        {
+          "text": "puntos",
+          "start": 12.375,
+          "end": 12.725
+        },
+        {
+          "text": "se",
+          "start": 12.738,
+          "end": 12.838
+        },
+        {
+          "text": "ven",
+          "start": 12.85,
+          "end": 13.062
+        }
+      ]
+    },
+    {
+      "start": 13.075,
+      "end": 16.188,
+      "text": "rumbo y velocidad La línea punteada es",
+      "words": [
+        {
+          "text": "rumbo",
+          "start": 13.075,
+          "end": 13.4
+        },
+        {
+          "text": "y",
+          "start": 13.412,
+          "end": 13.463
+        },
+        {
+          "text": "velocidad",
+          "start": 13.475,
+          "end": 14.188
+        },
+        {
+          "text": "La",
+          "start": 15.05,
+          "end": 15.225
+        },
+        {
+          "text": "línea",
+          "start": 15.238,
+          "end": 15.55
+        },
+        {
+          "text": "punteada",
+          "start": 15.562,
+          "end": 16.038
+        },
+        {
+          "text": "es",
+          "start": 16.05,
+          "end": 16.188
+        }
+      ]
+    },
+    {
+      "start": 16.2,
+      "end": 18.587,
+      "text": "la estima dónde estarán si nada cambia",
+      "words": [
+        {
+          "text": "la",
+          "start": 16.2,
+          "end": 16.262
+        },
+        {
+          "text": "estima",
+          "start": 16.275,
+          "end": 16.7
+        },
+        {
+          "text": "dónde",
+          "start": 16.988,
+          "end": 17.213
+        },
+        {
+          "text": "estarán",
+          "start": 17.225,
+          "end": 17.65
+        },
+        {
+          "text": "si",
+          "start": 17.663,
+          "end": 17.812
+        },
+        {
+          "text": "nada",
+          "start": 17.825,
+          "end": 18.113
+        },
+        {
+          "text": "cambia",
+          "start": 18.125,
+          "end": 18.587
+        }
+      ]
+    },
+    {
+      "start": 19.45,
+      "end": 21.862,
+      "text": "Con esa carta se decidía cada movimiento",
+      "words": [
+        {
+          "text": "Con",
+          "start": 19.45,
+          "end": 19.637
+        },
+        {
+          "text": "esa",
+          "start": 19.65,
+          "end": 19.85
+        },
+        {
+          "text": "carta",
+          "start": 19.863,
+          "end": 20.225
+        },
+        {
+          "text": "se",
+          "start": 20.238,
+          "end": 20.387
+        },
+        {
+          "text": "decidía",
+          "start": 20.4,
+          "end": 20.912
+        },
+        {
+          "text": "cada",
+          "start": 20.925,
+          "end": 21.2
+        },
+        {
+          "text": "movimiento",
+          "start": 21.212,
+          "end": 21.862
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "En",
+      "start": 0.1,
+      "end": 0.3
+    },
+    {
+      "text": "la",
+      "start": 0.312,
+      "end": 0.388
+    },
+    {
+      "text": "Segunda",
+      "start": 0.4,
+      "end": 0.8
+    },
+    {
+      "text": "Guerra",
+      "start": 0.812,
+      "end": 1.163
+    },
+    {
+      "text": "las",
+      "start": 1.5,
+      "end": 1.65
+    },
+    {
+      "text": "flotas",
+      "start": 1.663,
+      "end": 2.038
+    },
+    {
+      "text": "se",
+      "start": 2.05,
+      "end": 2.15
+    },
+    {
+      "text": "seguían",
+      "start": 2.163,
+      "end": 2.575
+    },
+    {
+      "text": "sobre",
+      "start": 2.587,
+      "end": 2.887
+    },
+    {
+      "text": "una",
+      "start": 2.9,
+      "end": 3.1
+    },
+    {
+      "text": "carta",
+      "start": 3.112,
+      "end": 3.45
+    },
+    {
+      "text": "náutica",
+      "start": 3.462,
+      "end": 4.05
+    },
+    {
+      "text": "El",
+      "start": 4.912,
+      "end": 5.112
+    },
+    {
+      "text": "radar",
+      "start": 5.125,
+      "end": 5.425
+    },
+    {
+      "text": "barría",
+      "start": 5.438,
+      "end": 5.8
+    },
+    {
+      "text": "el",
+      "start": 5.812,
+      "end": 5.912
+    },
+    {
+      "text": "mar",
+      "start": 5.925,
+      "end": 6.125
+    },
+    {
+      "text": "y",
+      "start": 6.138,
+      "end": 6.175
+    },
+    {
+      "text": "marcaba",
+      "start": 6.188,
+      "end": 6.662
+    },
+    {
+      "text": "contactos",
+      "start": 6.675,
+      "end": 7.412
+    },
+    {
+      "text": "Cada",
+      "start": 8.275,
+      "end": 8.537
+    },
+    {
+      "text": "punto",
+      "start": 8.55,
+      "end": 8.888
+    },
+    {
+      "text": "es",
+      "start": 8.9,
+      "end": 9.025
+    },
+    {
+      "text": "una",
+      "start": 9.037,
+      "end": 9.2
+    },
+    {
+      "text": "posición",
+      "start": 9.213,
+      "end": 9.738
+    },
+    {
+      "text": "a",
+      "start": 9.75,
+      "end": 9.787
+    },
+    {
+      "text": "una",
+      "start": 9.8,
+      "end": 10.062
+    },
+    {
+      "text": "hora",
+      "start": 10.075,
+      "end": 10.275
+    },
+    {
+      "text": "exacta",
+      "start": 10.287,
+      "end": 10.812
+    },
+    {
+      "text": "Al",
+      "start": 11.675,
+      "end": 11.875
+    },
+    {
+      "text": "unir",
+      "start": 11.887,
+      "end": 12.162
+    },
+    {
+      "text": "los",
+      "start": 12.175,
+      "end": 12.363
+    },
+    {
+      "text": "puntos",
+      "start": 12.375,
+      "end": 12.725
+    },
+    {
+      "text": "se",
+      "start": 12.738,
+      "end": 12.838
+    },
+    {
+      "text": "ven",
+      "start": 12.85,
+      "end": 13.062
+    },
+    {
+      "text": "rumbo",
+      "start": 13.075,
+      "end": 13.4
+    },
+    {
+      "text": "y",
+      "start": 13.412,
+      "end": 13.463
+    },
+    {
+      "text": "velocidad",
+      "start": 13.475,
+      "end": 14.188
+    },
+    {
+      "text": "La",
+      "start": 15.05,
+      "end": 15.225
+    },
+    {
+      "text": "línea",
+      "start": 15.238,
+      "end": 15.55
+    },
+    {
+      "text": "punteada",
+      "start": 15.562,
+      "end": 16.038
+    },
+    {
+      "text": "es",
+      "start": 16.05,
+      "end": 16.188
+    },
+    {
+      "text": "la",
+      "start": 16.2,
+      "end": 16.262
+    },
+    {
+      "text": "estima",
+      "start": 16.275,
+      "end": 16.7
+    },
+    {
+      "text": "dónde",
+      "start": 16.988,
+      "end": 17.213
+    },
+    {
+      "text": "estarán",
+      "start": 17.225,
+      "end": 17.65
+    },
+    {
+      "text": "si",
+      "start": 17.663,
+      "end": 17.812
+    },
+    {
+      "text": "nada",
+      "start": 17.825,
+      "end": 18.113
+    },
+    {
+      "text": "cambia",
+      "start": 18.125,
+      "end": 18.587
+    },
+    {
+      "text": "Con",
+      "start": 19.45,
+      "end": 19.637
+    },
+    {
+      "text": "esa",
+      "start": 19.65,
+      "end": 19.85
+    },
+    {
+      "text": "carta",
+      "start": 19.863,
+      "end": 20.225
+    },
+    {
+      "text": "se",
+      "start": 20.238,
+      "end": 20.387
+    },
+    {
+      "text": "decidía",
+      "start": 20.4,
+      "end": 20.912
+    },
+    {
+      "text": "cada",
+      "start": 20.925,
+      "end": 21.2
+    },
+    {
+      "text": "movimiento",
+      "start": 21.212,
+      "end": 21.862
+    }
+  ]
+}

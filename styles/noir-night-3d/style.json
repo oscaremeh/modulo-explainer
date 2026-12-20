@@ -1,0 +1,46 @@
+{
+  "id": "noir-night-3d",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "titleEn": "Escena 3D de misterio nocturno estilo noir",
+  "titleZh": "电影级暗夜三维悬疑场景",
+  "taglineEn": "Un helicóptero de búsqueda se inclina sobre un lago de montaña. Una segunda luz se queda quieta sobre el agua.",
+  "taglineZh": "搜救直升机侧倾飞过山湖，另一道光却悬停在水面上方。",
+  "palette": [
+    "#021627",
+    "#1F3A53",
+    "#3C5E7D",
+    "#82A1B9",
+    "#062024",
+    "#46120C",
+    "#CC8C48",
+    "#E5CF99"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Búsquedas nocturnas",
+    "Reconstrucciones de testigos",
+    "Encuentros sin explicación"
+  ],
+  "bestForZh": [
+    "夜间搜救",
+    "目击现场还原",
+    "神秘遭遇"
+  ],
+  "demoTitleEn": "La segunda luz",
+  "demoTitleZh": "第二道光",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Procedural terrain and aircraft",
+    "Depth-aware volumetric searchlight",
+    "Rippling lake reflections"
+  ],
+  "order": 53
+}

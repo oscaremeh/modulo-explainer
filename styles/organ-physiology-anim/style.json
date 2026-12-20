@@ -1,0 +1,48 @@
+{
+  "id": "organ-physiology-anim",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 111,
+  "titleEn": "Anatomía clínica clara y flujo sanguíneo",
+  "titleZh": "清晰解剖结构与生理过程演示",
+  "taglineEn": "Sigue a un glóbulo rojo por un vaso, examina sangre separada en capas y mira cómo se cierra una válvula en una vena de la pierna.",
+  "taglineZh": "从血管横切面里的红细胞到分层的血液样本，再沿小腿静脉观察瓣膜如何闭合。",
+  "palette": [
+    "#FFFFFF",
+    "#0D0306",
+    "#AA060D",
+    "#D9B078",
+    "#101010",
+    "#213EB2",
+    "#FEAA9C",
+    "#783B91",
+    "#4D767A"
+  ],
+  "bgm": "minimal_pad",
+  "demoTitleEn": "La sangre y su regreso al corazón",
+  "demoTitleZh": "血液的组成与静脉回流",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js biconcave cell meshes",
+    "Procedural vessel cross-sections",
+    "Layered glass and fluid surfaces",
+    "Anatomical spline lofts",
+    "Projected pointer callouts"
+  ],
+  "bestForEn": [
+    "Composición de la sangre",
+    "Puntos de referencia anatómicos",
+    "Flujo venoso"
+  ],
+  "bestForZh": [
+    "血液组成教学",
+    "解剖定位",
+    "静脉回流演示"
+  ]
+}

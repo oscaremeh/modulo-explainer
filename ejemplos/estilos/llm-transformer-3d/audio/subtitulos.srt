@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,888
+Cómo decide un modelo de lenguaje la
+
+2
+00:00:01,900 --> 00:00:05,350
+palabra que sigue Primero cada palabra se
+
+3
+00:00:05,362 --> 00:00:08,300
+convierte en una lista de números Con
+
+4
+00:00:08,312 --> 00:00:10,250
+la atención su se fija en gato
+
+5
+00:00:10,262 --> 00:00:12,850
+para saber de quién se habla Capa
+
+6
+00:00:12,863 --> 00:00:15,600
+tras capa el modelo ajusta esos números
+
+7
+00:00:16,462 --> 00:00:19,137
+Al final softmax le da una probabilidad
+
+8
+00:00:19,150 --> 00:00:21,925
+a cada opción La más probable es
+
+9
+00:00:21,938 --> 00:00:22,388
+leche

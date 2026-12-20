@@ -1,0 +1,576 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.4,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.438,
+      "text": "Una frontera también se puede borrar Primero",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.1,
+          "end": 0.325
+        },
+        {
+          "text": "frontera",
+          "start": 0.338,
+          "end": 0.8
+        },
+        {
+          "text": "también",
+          "start": 0.812,
+          "end": 1.212
+        },
+        {
+          "text": "se",
+          "start": 1.225,
+          "end": 1.363
+        },
+        {
+          "text": "puede",
+          "start": 1.375,
+          "end": 1.625
+        },
+        {
+          "text": "borrar",
+          "start": 1.637,
+          "end": 2.1
+        },
+        {
+          "text": "Primero",
+          "start": 2.962,
+          "end": 3.438
+        }
+      ]
+    },
+    {
+      "start": 3.75,
+      "end": 6.65,
+      "text": "la calle presiona en Leipzig miles marchan",
+      "words": [
+        {
+          "text": "la",
+          "start": 3.75,
+          "end": 3.837
+        },
+        {
+          "text": "calle",
+          "start": 3.85,
+          "end": 4.138
+        },
+        {
+          "text": "presiona",
+          "start": 4.15,
+          "end": 4.638
+        },
+        {
+          "text": "en",
+          "start": 4.862,
+          "end": 5.037
+        },
+        {
+          "text": "Leipzig",
+          "start": 5.05,
+          "end": 5.587
+        },
+        {
+          "text": "miles",
+          "start": 5.862,
+          "end": 6.212
+        },
+        {
+          "text": "marchan",
+          "start": 6.225,
+          "end": 6.65
+        }
+      ]
+    },
+    {
+      "start": 6.662,
+      "end": 9.412,
+      "text": "con velas Luego se abre el paso",
+      "words": [
+        {
+          "text": "con",
+          "start": 6.662,
+          "end": 6.85
+        },
+        {
+          "text": "velas",
+          "start": 6.862,
+          "end": 7.362
+        },
+        {
+          "text": "Luego",
+          "start": 8.225,
+          "end": 8.55
+        },
+        {
+          "text": "se",
+          "start": 8.562,
+          "end": 8.725
+        },
+        {
+          "text": "abre",
+          "start": 8.738,
+          "end": 8.95
+        },
+        {
+          "text": "el",
+          "start": 8.963,
+          "end": 9.062
+        },
+        {
+          "text": "paso",
+          "start": 9.075,
+          "end": 9.412
+        }
+      ]
+    },
+    {
+      "start": 9.425,
+      "end": 12.138,
+      "text": "y cae el Muro de Berlín Después",
+      "words": [
+        {
+          "text": "y",
+          "start": 9.425,
+          "end": 9.5
+        },
+        {
+          "text": "cae",
+          "start": 9.512,
+          "end": 9.787
+        },
+        {
+          "text": "el",
+          "start": 9.8,
+          "end": 9.913
+        },
+        {
+          "text": "Muro",
+          "start": 9.925,
+          "end": 10.213
+        },
+        {
+          "text": "de",
+          "start": 10.225,
+          "end": 10.312
+        },
+        {
+          "text": "Berlín",
+          "start": 10.325,
+          "end": 10.8
+        },
+        {
+          "text": "Después",
+          "start": 11.675,
+          "end": 12.138
+        }
+      ]
+    },
+    {
+      "start": 12.15,
+      "end": 14.35,
+      "text": "llega una sola moneda el marco del",
+      "words": [
+        {
+          "text": "llega",
+          "start": 12.15,
+          "end": 12.412
+        },
+        {
+          "text": "una",
+          "start": 12.425,
+          "end": 12.625
+        },
+        {
+          "text": "sola",
+          "start": 12.637,
+          "end": 12.925
+        },
+        {
+          "text": "moneda",
+          "start": 12.938,
+          "end": 13.4
+        },
+        {
+          "text": "el",
+          "start": 13.662,
+          "end": 13.825
+        },
+        {
+          "text": "marco",
+          "start": 13.838,
+          "end": 14.188
+        },
+        {
+          "text": "del",
+          "start": 14.2,
+          "end": 14.35
+        }
+      ]
+    },
+    {
+      "start": 14.363,
+      "end": 17.962,
+      "text": "oeste Los vecinos firman dos Alemanias y",
+      "words": [
+        {
+          "text": "oeste",
+          "start": 14.363,
+          "end": 14.812
+        },
+        {
+          "text": "Los",
+          "start": 15.675,
+          "end": 15.888
+        },
+        {
+          "text": "vecinos",
+          "start": 15.9,
+          "end": 16.325
+        },
+        {
+          "text": "firman",
+          "start": 16.337,
+          "end": 16.762
+        },
+        {
+          "text": "dos",
+          "start": 17.05,
+          "end": 17.25
+        },
+        {
+          "text": "Alemanias",
+          "start": 17.262,
+          "end": 17.875
+        },
+        {
+          "text": "y",
+          "start": 17.887,
+          "end": 17.962
+        }
+      ]
+    },
+    {
+      "start": 17.975,
+      "end": 21.387,
+      "text": "cuatro potencias aceptan Y un día la",
+      "words": [
+        {
+          "text": "cuatro",
+          "start": 17.975,
+          "end": 18.312
+        },
+        {
+          "text": "potencias",
+          "start": 18.325,
+          "end": 18.887
+        },
+        {
+          "text": "aceptan",
+          "start": 18.9,
+          "end": 19.462
+        },
+        {
+          "text": "Y",
+          "start": 20.325,
+          "end": 20.475
+        },
+        {
+          "text": "un",
+          "start": 20.488,
+          "end": 20.637
+        },
+        {
+          "text": "día",
+          "start": 20.65,
+          "end": 20.962
+        },
+        {
+          "text": "la",
+          "start": 21.3,
+          "end": 21.387
+        }
+      ]
+    },
+    {
+      "start": 21.4,
+      "end": 22.525,
+      "text": "línea desaparece",
+      "words": [
+        {
+          "text": "línea",
+          "start": 21.4,
+          "end": 21.75
+        },
+        {
+          "text": "desaparece",
+          "start": 21.762,
+          "end": 22.525
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Una",
+      "start": 0.1,
+      "end": 0.325
+    },
+    {
+      "text": "frontera",
+      "start": 0.338,
+      "end": 0.8
+    },
+    {
+      "text": "también",
+      "start": 0.812,
+      "end": 1.212
+    },
+    {
+      "text": "se",
+      "start": 1.225,
+      "end": 1.363
+    },
+    {
+      "text": "puede",
+      "start": 1.375,
+      "end": 1.625
+    },
+    {
+      "text": "borrar",
+      "start": 1.637,
+      "end": 2.1
+    },
+    {
+      "text": "Primero",
+      "start": 2.962,
+      "end": 3.438
+    },
+    {
+      "text": "la",
+      "start": 3.75,
+      "end": 3.837
+    },
+    {
+      "text": "calle",
+      "start": 3.85,
+      "end": 4.138
+    },
+    {
+      "text": "presiona",
+      "start": 4.15,
+      "end": 4.638
+    },
+    {
+      "text": "en",
+      "start": 4.862,
+      "end": 5.037
+    },
+    {
+      "text": "Leipzig",
+      "start": 5.05,
+      "end": 5.587
+    },
+    {
+      "text": "miles",
+      "start": 5.862,
+      "end": 6.212
+    },
+    {
+      "text": "marchan",
+      "start": 6.225,
+      "end": 6.65
+    },
+    {
+      "text": "con",
+      "start": 6.662,
+      "end": 6.85
+    },
+    {
+      "text": "velas",
+      "start": 6.862,
+      "end": 7.362
+    },
+    {
+      "text": "Luego",
+      "start": 8.225,
+      "end": 8.55
+    },
+    {
+      "text": "se",
+      "start": 8.562,
+      "end": 8.725
+    },
+    {
+      "text": "abre",
+      "start": 8.738,
+      "end": 8.95
+    },
+    {
+      "text": "el",
+      "start": 8.963,
+      "end": 9.062
+    },
+    {
+      "text": "paso",
+      "start": 9.075,
+      "end": 9.412
+    },
+    {
+      "text": "y",
+      "start": 9.425,
+      "end": 9.5
+    },
+    {
+      "text": "cae",
+      "start": 9.512,
+      "end": 9.787
+    },
+    {
+      "text": "el",
+      "start": 9.8,
+      "end": 9.913
+    },
+    {
+      "text": "Muro",
+      "start": 9.925,
+      "end": 10.213
+    },
+    {
+      "text": "de",
+      "start": 10.225,
+      "end": 10.312
+    },
+    {
+      "text": "Berlín",
+      "start": 10.325,
+      "end": 10.8
+    },
+    {
+      "text": "Después",
+      "start": 11.675,
+      "end": 12.138
+    },
+    {
+      "text": "llega",
+      "start": 12.15,
+      "end": 12.412
+    },
+    {
+      "text": "una",
+      "start": 12.425,
+      "end": 12.625
+    },
+    {
+      "text": "sola",
+      "start": 12.637,
+      "end": 12.925
+    },
+    {
+      "text": "moneda",
+      "start": 12.938,
+      "end": 13.4
+    },
+    {
+      "text": "el",
+      "start": 13.662,
+      "end": 13.825
+    },
+    {
+      "text": "marco",
+      "start": 13.838,
+      "end": 14.188
+    },
+    {
+      "text": "del",
+      "start": 14.2,
+      "end": 14.35
+    },
+    {
+      "text": "oeste",
+      "start": 14.363,
+      "end": 14.812
+    },
+    {
+      "text": "Los",
+      "start": 15.675,
+      "end": 15.888
+    },
+    {
+      "text": "vecinos",
+      "start": 15.9,
+      "end": 16.325
+    },
+    {
+      "text": "firman",
+      "start": 16.337,
+      "end": 16.762
+    },
+    {
+      "text": "dos",
+      "start": 17.05,
+      "end": 17.25
+    },
+    {
+      "text": "Alemanias",
+      "start": 17.262,
+      "end": 17.875
+    },
+    {
+      "text": "y",
+      "start": 17.887,
+      "end": 17.962
+    },
+    {
+      "text": "cuatro",
+      "start": 17.975,
+      "end": 18.312
+    },
+    {
+      "text": "potencias",
+      "start": 18.325,
+      "end": 18.887
+    },
+    {
+      "text": "aceptan",
+      "start": 18.9,
+      "end": 19.462
+    },
+    {
+      "text": "Y",
+      "start": 20.325,
+      "end": 20.475
+    },
+    {
+      "text": "un",
+      "start": 20.488,
+      "end": 20.637
+    },
+    {
+      "text": "día",
+      "start": 20.65,
+      "end": 20.962
+    },
+    {
+      "text": "la",
+      "start": 21.3,
+      "end": 21.387
+    },
+    {
+      "text": "línea",
+      "start": 21.4,
+      "end": 21.75
+    },
+    {
+      "text": "desaparece",
+      "start": 21.762,
+      "end": 22.525
+    }
+  ]
+}

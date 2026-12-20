@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:03,138
+Encuentro ficticio Un lago en la sierra
+
+2
+00:00:03,400 --> 00:00:06,050
+pasadas las dos de la mañana Un
+
+3
+00:00:06,062 --> 00:00:08,088
+helicóptero de búsqueda barre el agua con
+
+4
+00:00:08,100 --> 00:00:11,525
+su reflector Desde la orilla un testigo
+
+5
+00:00:11,537 --> 00:00:13,287
+ve que la neblina se vuelve ámbar
+
+6
+00:00:14,150 --> 00:00:17,387
+Arriba en silencio flota una segunda luz
+
+7
+00:00:18,250 --> 00:00:20,638
+Cuando el helicóptero vuelve su reflector se
+
+8
+00:00:20,650 --> 00:00:22,475
+apaga y el lago queda oscuro

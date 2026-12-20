@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,125
+Tres marcos de vidrio con una ventana
+
+2
+00:00:02,138 --> 00:00:06,000
+redonda Alineados forman un solo camino para
+
+3
+00:00:06,013 --> 00:00:09,275
+la luz Al separarlos aparece lo que
+
+4
+00:00:09,287 --> 00:00:12,100
+guardan Un prisma de vidrio azul que
+
+5
+00:00:12,113 --> 00:00:14,050
+gira y brilla en el centro entre
+
+6
+00:00:14,062 --> 00:00:16,912
+los marcos Los marcos se cierran de
+
+7
+00:00:16,925 --> 00:00:17,375
+nuevo

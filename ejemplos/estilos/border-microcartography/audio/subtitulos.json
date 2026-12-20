@@ -1,0 +1,643 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.32,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.6,
+      "text": "Tres países atrapados dentro de otro y",
+      "words": [
+        {
+          "text": "Tres",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "países",
+          "start": 0.412,
+          "end": 0.887
+        },
+        {
+          "text": "atrapados",
+          "start": 0.9,
+          "end": 1.45
+        },
+        {
+          "text": "dentro",
+          "start": 1.462,
+          "end": 1.737
+        },
+        {
+          "text": "de",
+          "start": 1.75,
+          "end": 1.863
+        },
+        {
+          "text": "otro",
+          "start": 1.875,
+          "end": 2.225
+        },
+        {
+          "text": "y",
+          "start": 2.487,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "start": 2.612,
+      "end": 5.475,
+      "text": "cada uno con un récord Lesoto está",
+      "words": [
+        {
+          "text": "cada",
+          "start": 2.612,
+          "end": 2.912
+        },
+        {
+          "text": "uno",
+          "start": 2.925,
+          "end": 3.212
+        },
+        {
+          "text": "con",
+          "start": 3.225,
+          "end": 3.413
+        },
+        {
+          "text": "un",
+          "start": 3.425,
+          "end": 3.55
+        },
+        {
+          "text": "récord",
+          "start": 3.562,
+          "end": 3.95
+        },
+        {
+          "text": "Lesoto",
+          "start": 4.812,
+          "end": 5.263
+        },
+        {
+          "text": "está",
+          "start": 5.275,
+          "end": 5.475
+        }
+      ]
+    },
+    {
+      "start": 5.487,
+      "end": 6.975,
+      "text": "entero a más de mil metros de",
+      "words": [
+        {
+          "text": "entero",
+          "start": 5.487,
+          "end": 5.862
+        },
+        {
+          "text": "a",
+          "start": 5.875,
+          "end": 5.9
+        },
+        {
+          "text": "más",
+          "start": 5.912,
+          "end": 6.175
+        },
+        {
+          "text": "de",
+          "start": 6.188,
+          "end": 6.275
+        },
+        {
+          "text": "mil",
+          "start": 6.287,
+          "end": 6.512
+        },
+        {
+          "text": "metros",
+          "start": 6.525,
+          "end": 6.9
+        },
+        {
+          "text": "de",
+          "start": 6.912,
+          "end": 6.975
+        }
+      ]
+    },
+    {
+      "start": 6.987,
+      "end": 10.338,
+      "text": "altura San Marino se considera la república",
+      "words": [
+        {
+          "text": "altura",
+          "start": 6.987,
+          "end": 7.462
+        },
+        {
+          "text": "San",
+          "start": 8.325,
+          "end": 8.587
+        },
+        {
+          "text": "Marino",
+          "start": 8.6,
+          "end": 8.963
+        },
+        {
+          "text": "se",
+          "start": 8.975,
+          "end": 9.112
+        },
+        {
+          "text": "considera",
+          "start": 9.125,
+          "end": 9.662
+        },
+        {
+          "text": "la",
+          "start": 9.675,
+          "end": 9.788
+        },
+        {
+          "text": "república",
+          "start": 9.8,
+          "end": 10.338
+        }
+      ]
+    },
+    {
+      "start": 10.35,
+      "end": 13.088,
+      "text": "más antigua que sigue en pie El",
+      "words": [
+        {
+          "text": "más",
+          "start": 10.35,
+          "end": 10.612
+        },
+        {
+          "text": "antigua",
+          "start": 10.625,
+          "end": 11.1
+        },
+        {
+          "text": "que",
+          "start": 11.113,
+          "end": 11.25
+        },
+        {
+          "text": "sigue",
+          "start": 11.262,
+          "end": 11.587
+        },
+        {
+          "text": "en",
+          "start": 11.6,
+          "end": 11.725
+        },
+        {
+          "text": "pie",
+          "start": 11.738,
+          "end": 12.025
+        },
+        {
+          "text": "El",
+          "start": 12.9,
+          "end": 13.088
+        }
+      ]
+    },
+    {
+      "start": 13.1,
+      "end": 15.825,
+      "text": "Vaticano en plena Roma es el país",
+      "words": [
+        {
+          "text": "Vaticano",
+          "start": 13.1,
+          "end": 13.713
+        },
+        {
+          "text": "en",
+          "start": 13.938,
+          "end": 14.125
+        },
+        {
+          "text": "plena",
+          "start": 14.137,
+          "end": 14.425
+        },
+        {
+          "text": "Roma",
+          "start": 14.438,
+          "end": 14.825
+        },
+        {
+          "text": "es",
+          "start": 15.113,
+          "end": 15.288
+        },
+        {
+          "text": "el",
+          "start": 15.3,
+          "end": 15.425
+        },
+        {
+          "text": "país",
+          "start": 15.438,
+          "end": 15.825
+        }
+      ]
+    },
+    {
+      "start": 15.838,
+      "end": 18.712,
+      "text": "más pequeño del mundo Y Lesoto es",
+      "words": [
+        {
+          "text": "más",
+          "start": 15.838,
+          "end": 16.062
+        },
+        {
+          "text": "pequeño",
+          "start": 16.075,
+          "end": 16.512
+        },
+        {
+          "text": "del",
+          "start": 16.525,
+          "end": 16.675
+        },
+        {
+          "text": "mundo",
+          "start": 16.688,
+          "end": 17.113
+        },
+        {
+          "text": "Y",
+          "start": 17.975,
+          "end": 18.1
+        },
+        {
+          "text": "Lesoto",
+          "start": 18.113,
+          "end": 18.562
+        },
+        {
+          "text": "es",
+          "start": 18.575,
+          "end": 18.712
+        }
+      ]
+    },
+    {
+      "start": 18.725,
+      "end": 20.962,
+      "text": "casi quinientas veces más grande que San",
+      "words": [
+        {
+          "text": "casi",
+          "start": 18.725,
+          "end": 19.025
+        },
+        {
+          "text": "quinientas",
+          "start": 19.038,
+          "end": 19.613
+        },
+        {
+          "text": "veces",
+          "start": 19.625,
+          "end": 20.012
+        },
+        {
+          "text": "más",
+          "start": 20.025,
+          "end": 20.262
+        },
+        {
+          "text": "grande",
+          "start": 20.275,
+          "end": 20.625
+        },
+        {
+          "text": "que",
+          "start": 20.637,
+          "end": 20.762
+        },
+        {
+          "text": "San",
+          "start": 20.775,
+          "end": 20.962
+        }
+      ]
+    },
+    {
+      "start": 20.975,
+      "end": 21.45,
+      "text": "Marino",
+      "words": [
+        {
+          "text": "Marino",
+          "start": 20.975,
+          "end": 21.45
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Tres",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "text": "países",
+      "start": 0.412,
+      "end": 0.887
+    },
+    {
+      "text": "atrapados",
+      "start": 0.9,
+      "end": 1.45
+    },
+    {
+      "text": "dentro",
+      "start": 1.462,
+      "end": 1.737
+    },
+    {
+      "text": "de",
+      "start": 1.75,
+      "end": 1.863
+    },
+    {
+      "text": "otro",
+      "start": 1.875,
+      "end": 2.225
+    },
+    {
+      "text": "y",
+      "start": 2.487,
+      "end": 2.6
+    },
+    {
+      "text": "cada",
+      "start": 2.612,
+      "end": 2.912
+    },
+    {
+      "text": "uno",
+      "start": 2.925,
+      "end": 3.212
+    },
+    {
+      "text": "con",
+      "start": 3.225,
+      "end": 3.413
+    },
+    {
+      "text": "un",
+      "start": 3.425,
+      "end": 3.55
+    },
+    {
+      "text": "récord",
+      "start": 3.562,
+      "end": 3.95
+    },
+    {
+      "text": "Lesoto",
+      "start": 4.812,
+      "end": 5.263
+    },
+    {
+      "text": "está",
+      "start": 5.275,
+      "end": 5.475
+    },
+    {
+      "text": "entero",
+      "start": 5.487,
+      "end": 5.862
+    },
+    {
+      "text": "a",
+      "start": 5.875,
+      "end": 5.9
+    },
+    {
+      "text": "más",
+      "start": 5.912,
+      "end": 6.175
+    },
+    {
+      "text": "de",
+      "start": 6.188,
+      "end": 6.275
+    },
+    {
+      "text": "mil",
+      "start": 6.287,
+      "end": 6.512
+    },
+    {
+      "text": "metros",
+      "start": 6.525,
+      "end": 6.9
+    },
+    {
+      "text": "de",
+      "start": 6.912,
+      "end": 6.975
+    },
+    {
+      "text": "altura",
+      "start": 6.987,
+      "end": 7.462
+    },
+    {
+      "text": "San",
+      "start": 8.325,
+      "end": 8.587
+    },
+    {
+      "text": "Marino",
+      "start": 8.6,
+      "end": 8.963
+    },
+    {
+      "text": "se",
+      "start": 8.975,
+      "end": 9.112
+    },
+    {
+      "text": "considera",
+      "start": 9.125,
+      "end": 9.662
+    },
+    {
+      "text": "la",
+      "start": 9.675,
+      "end": 9.788
+    },
+    {
+      "text": "república",
+      "start": 9.8,
+      "end": 10.338
+    },
+    {
+      "text": "más",
+      "start": 10.35,
+      "end": 10.612
+    },
+    {
+      "text": "antigua",
+      "start": 10.625,
+      "end": 11.1
+    },
+    {
+      "text": "que",
+      "start": 11.113,
+      "end": 11.25
+    },
+    {
+      "text": "sigue",
+      "start": 11.262,
+      "end": 11.587
+    },
+    {
+      "text": "en",
+      "start": 11.6,
+      "end": 11.725
+    },
+    {
+      "text": "pie",
+      "start": 11.738,
+      "end": 12.025
+    },
+    {
+      "text": "El",
+      "start": 12.9,
+      "end": 13.088
+    },
+    {
+      "text": "Vaticano",
+      "start": 13.1,
+      "end": 13.713
+    },
+    {
+      "text": "en",
+      "start": 13.938,
+      "end": 14.125
+    },
+    {
+      "text": "plena",
+      "start": 14.137,
+      "end": 14.425
+    },
+    {
+      "text": "Roma",
+      "start": 14.438,
+      "end": 14.825
+    },
+    {
+      "text": "es",
+      "start": 15.113,
+      "end": 15.288
+    },
+    {
+      "text": "el",
+      "start": 15.3,
+      "end": 15.425
+    },
+    {
+      "text": "país",
+      "start": 15.438,
+      "end": 15.825
+    },
+    {
+      "text": "más",
+      "start": 15.838,
+      "end": 16.062
+    },
+    {
+      "text": "pequeño",
+      "start": 16.075,
+      "end": 16.512
+    },
+    {
+      "text": "del",
+      "start": 16.525,
+      "end": 16.675
+    },
+    {
+      "text": "mundo",
+      "start": 16.688,
+      "end": 17.113
+    },
+    {
+      "text": "Y",
+      "start": 17.975,
+      "end": 18.1
+    },
+    {
+      "text": "Lesoto",
+      "start": 18.113,
+      "end": 18.562
+    },
+    {
+      "text": "es",
+      "start": 18.575,
+      "end": 18.712
+    },
+    {
+      "text": "casi",
+      "start": 18.725,
+      "end": 19.025
+    },
+    {
+      "text": "quinientas",
+      "start": 19.038,
+      "end": 19.613
+    },
+    {
+      "text": "veces",
+      "start": 19.625,
+      "end": 20.012
+    },
+    {
+      "text": "más",
+      "start": 20.025,
+      "end": 20.262
+    },
+    {
+      "text": "grande",
+      "start": 20.275,
+      "end": 20.625
+    },
+    {
+      "text": "que",
+      "start": 20.637,
+      "end": 20.762
+    },
+    {
+      "text": "San",
+      "start": 20.775,
+      "end": 20.962
+    },
+    {
+      "text": "Marino",
+      "start": 20.975,
+      "end": 21.45
+    }
+  ]
+}

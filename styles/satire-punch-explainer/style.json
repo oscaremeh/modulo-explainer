@@ -1,0 +1,44 @@
+{
+  "id": "satire-punch-explainer",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 14,
+  "titleEn": "Explicación satírica con remate",
+  "titleZh": "高能吐槽硬核科普",
+  "taglineEn": "Un monito de palitos muy creído hace un cambio pequeñito. Los remates escritos a mano y una fila de dominós que caen hacen el resto.",
+  "taglineZh": "火柴人自作聪明动了一个开关，手写大字和倒下的骨牌接连揭晓后果。",
+  "palette": [
+    "#020202",
+    "#5DDDE5",
+    "#F8F8F4",
+    "#FF3D41",
+    "#4DE983",
+    "#62A6FF",
+    "#FF863D",
+    "#FFD454"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "Por qué cada arreglo 'sencillo' rompe tres cosas",
+  "demoTitleZh": "为什么每次「简单修一下」都会弄坏三样东西？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D stroke lettering and articulated stick figures",
+    "Three.js orthographic projection with edge-pivot domino contacts",
+    "Analytical gauge springs and 12-frame musical accents"
+  ],
+  "bestForEn": [
+    "Explicaciones satíricas de ciencia y tecnología",
+    "Hábitos de estudio y trucos de productividad dudosos",
+    "Cuentas regresivas cortas de causa y efecto"
+  ],
+  "bestForZh": [
+    "吐槽式科技与硬核科普",
+    "学习习惯与效率误区",
+    "连锁反应与倒数盘点短片"
+  ]
+}

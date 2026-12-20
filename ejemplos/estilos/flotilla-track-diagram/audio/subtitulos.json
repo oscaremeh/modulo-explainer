@@ -1,0 +1,529 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.088,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 5.763,
+      "text": "Mar de Filipinas 1944 Dos submarinos estadounidenses",
+      "words": [
+        {
+          "text": "Mar",
+          "start": 0.1,
+          "end": 0.387
+        },
+        {
+          "text": "de",
+          "start": 0.4,
+          "end": 0.5
+        },
+        {
+          "text": "Filipinas",
+          "start": 0.512,
+          "end": 1.2
+        },
+        {
+          "text": "1944",
+          "start": 1.438,
+          "end": 3.125
+        },
+        {
+          "text": "Dos",
+          "start": 3.987,
+          "end": 4.2
+        },
+        {
+          "text": "submarinos",
+          "start": 4.213,
+          "end": 4.825
+        },
+        {
+          "text": "estadounidenses",
+          "start": 4.838,
+          "end": 5.763
+        }
+      ]
+    },
+    {
+      "start": 5.775,
+      "end": 8.7,
+      "text": "acechan Uno alcanza al Taiho con un",
+      "words": [
+        {
+          "text": "acechan",
+          "start": 5.775,
+          "end": 6.338
+        },
+        {
+          "text": "Uno",
+          "start": 7.2,
+          "end": 7.413
+        },
+        {
+          "text": "alcanza",
+          "start": 7.425,
+          "end": 7.912
+        },
+        {
+          "text": "al",
+          "start": 7.925,
+          "end": 8.037
+        },
+        {
+          "text": "Taiho",
+          "start": 8.05,
+          "end": 8.363
+        },
+        {
+          "text": "con",
+          "start": 8.375,
+          "end": 8.562
+        },
+        {
+          "text": "un",
+          "start": 8.575,
+          "end": 8.7
+        }
+      ]
+    },
+    {
+      "start": 8.713,
+      "end": 12.138,
+      "text": "torpedo Horas después el otro incendia al",
+      "words": [
+        {
+          "text": "torpedo",
+          "start": 8.713,
+          "end": 9.25
+        },
+        {
+          "text": "Horas",
+          "start": 10.113,
+          "end": 10.4
+        },
+        {
+          "text": "después",
+          "start": 10.412,
+          "end": 10.912
+        },
+        {
+          "text": "el",
+          "start": 11.188,
+          "end": 11.35
+        },
+        {
+          "text": "otro",
+          "start": 11.363,
+          "end": 11.55
+        },
+        {
+          "text": "incendia",
+          "start": 11.562,
+          "end": 12.037
+        },
+        {
+          "text": "al",
+          "start": 12.05,
+          "end": 12.138
+        }
+      ]
+    },
+    {
+      "start": 12.15,
+      "end": 15.175,
+      "text": "Shokaku que se hunde primero En el",
+      "words": [
+        {
+          "text": "Shokaku",
+          "start": 12.15,
+          "end": 12.7
+        },
+        {
+          "text": "que",
+          "start": 12.938,
+          "end": 13.05
+        },
+        {
+          "text": "se",
+          "start": 13.062,
+          "end": 13.213
+        },
+        {
+          "text": "hunde",
+          "start": 13.225,
+          "end": 13.487
+        },
+        {
+          "text": "primero",
+          "start": 13.5,
+          "end": 14.012
+        },
+        {
+          "text": "En",
+          "start": 14.875,
+          "end": 15.037
+        },
+        {
+          "text": "el",
+          "start": 15.05,
+          "end": 15.175
+        }
+      ]
+    },
+    {
+      "start": 15.188,
+      "end": 17.7,
+      "text": "Taiho vapores de gasolina se riegan por",
+      "words": [
+        {
+          "text": "Taiho",
+          "start": 15.188,
+          "end": 15.55
+        },
+        {
+          "text": "vapores",
+          "start": 15.875,
+          "end": 16.3
+        },
+        {
+          "text": "de",
+          "start": 16.312,
+          "end": 16.387
+        },
+        {
+          "text": "gasolina",
+          "start": 16.4,
+          "end": 16.95
+        },
+        {
+          "text": "se",
+          "start": 16.962,
+          "end": 17.112
+        },
+        {
+          "text": "riegan",
+          "start": 17.125,
+          "end": 17.525
+        },
+        {
+          "text": "por",
+          "start": 17.538,
+          "end": 17.7
+        }
+      ]
+    },
+    {
+      "start": 17.712,
+      "end": 20.85,
+      "text": "el barco y estallan El primero alcanzado",
+      "words": [
+        {
+          "text": "el",
+          "start": 17.712,
+          "end": 17.825
+        },
+        {
+          "text": "barco",
+          "start": 17.837,
+          "end": 18.162
+        },
+        {
+          "text": "y",
+          "start": 18.175,
+          "end": 18.262
+        },
+        {
+          "text": "estallan",
+          "start": 18.275,
+          "end": 18.825
+        },
+        {
+          "text": "El",
+          "start": 19.688,
+          "end": 19.887
+        },
+        {
+          "text": "primero",
+          "start": 19.9,
+          "end": 20.25
+        },
+        {
+          "text": "alcanzado",
+          "start": 20.262,
+          "end": 20.85
+        }
+      ]
+    },
+    {
+      "start": 20.863,
+      "end": 22.225,
+      "text": "fue el último en hundirse",
+      "words": [
+        {
+          "text": "fue",
+          "start": 20.863,
+          "end": 21.075
+        },
+        {
+          "text": "el",
+          "start": 21.087,
+          "end": 21.188
+        },
+        {
+          "text": "último",
+          "start": 21.2,
+          "end": 21.562
+        },
+        {
+          "text": "en",
+          "start": 21.575,
+          "end": 21.65
+        },
+        {
+          "text": "hundirse",
+          "start": 21.663,
+          "end": 22.225
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Mar",
+      "start": 0.1,
+      "end": 0.387
+    },
+    {
+      "text": "de",
+      "start": 0.4,
+      "end": 0.5
+    },
+    {
+      "text": "Filipinas",
+      "start": 0.512,
+      "end": 1.2
+    },
+    {
+      "text": "1944",
+      "start": 1.438,
+      "end": 3.125
+    },
+    {
+      "text": "Dos",
+      "start": 3.987,
+      "end": 4.2
+    },
+    {
+      "text": "submarinos",
+      "start": 4.213,
+      "end": 4.825
+    },
+    {
+      "text": "estadounidenses",
+      "start": 4.838,
+      "end": 5.763
+    },
+    {
+      "text": "acechan",
+      "start": 5.775,
+      "end": 6.338
+    },
+    {
+      "text": "Uno",
+      "start": 7.2,
+      "end": 7.413
+    },
+    {
+      "text": "alcanza",
+      "start": 7.425,
+      "end": 7.912
+    },
+    {
+      "text": "al",
+      "start": 7.925,
+      "end": 8.037
+    },
+    {
+      "text": "Taiho",
+      "start": 8.05,
+      "end": 8.363
+    },
+    {
+      "text": "con",
+      "start": 8.375,
+      "end": 8.562
+    },
+    {
+      "text": "un",
+      "start": 8.575,
+      "end": 8.7
+    },
+    {
+      "text": "torpedo",
+      "start": 8.713,
+      "end": 9.25
+    },
+    {
+      "text": "Horas",
+      "start": 10.113,
+      "end": 10.4
+    },
+    {
+      "text": "después",
+      "start": 10.412,
+      "end": 10.912
+    },
+    {
+      "text": "el",
+      "start": 11.188,
+      "end": 11.35
+    },
+    {
+      "text": "otro",
+      "start": 11.363,
+      "end": 11.55
+    },
+    {
+      "text": "incendia",
+      "start": 11.562,
+      "end": 12.037
+    },
+    {
+      "text": "al",
+      "start": 12.05,
+      "end": 12.138
+    },
+    {
+      "text": "Shokaku",
+      "start": 12.15,
+      "end": 12.7
+    },
+    {
+      "text": "que",
+      "start": 12.938,
+      "end": 13.05
+    },
+    {
+      "text": "se",
+      "start": 13.062,
+      "end": 13.213
+    },
+    {
+      "text": "hunde",
+      "start": 13.225,
+      "end": 13.487
+    },
+    {
+      "text": "primero",
+      "start": 13.5,
+      "end": 14.012
+    },
+    {
+      "text": "En",
+      "start": 14.875,
+      "end": 15.037
+    },
+    {
+      "text": "el",
+      "start": 15.05,
+      "end": 15.175
+    },
+    {
+      "text": "Taiho",
+      "start": 15.188,
+      "end": 15.55
+    },
+    {
+      "text": "vapores",
+      "start": 15.875,
+      "end": 16.3
+    },
+    {
+      "text": "de",
+      "start": 16.312,
+      "end": 16.387
+    },
+    {
+      "text": "gasolina",
+      "start": 16.4,
+      "end": 16.95
+    },
+    {
+      "text": "se",
+      "start": 16.962,
+      "end": 17.112
+    },
+    {
+      "text": "riegan",
+      "start": 17.125,
+      "end": 17.525
+    },
+    {
+      "text": "por",
+      "start": 17.538,
+      "end": 17.7
+    },
+    {
+      "text": "el",
+      "start": 17.712,
+      "end": 17.825
+    },
+    {
+      "text": "barco",
+      "start": 17.837,
+      "end": 18.162
+    },
+    {
+      "text": "y",
+      "start": 18.175,
+      "end": 18.262
+    },
+    {
+      "text": "estallan",
+      "start": 18.275,
+      "end": 18.825
+    },
+    {
+      "text": "El",
+      "start": 19.688,
+      "end": 19.887
+    },
+    {
+      "text": "primero",
+      "start": 19.9,
+      "end": 20.25
+    },
+    {
+      "text": "alcanzado",
+      "start": 20.262,
+      "end": 20.85
+    },
+    {
+      "text": "fue",
+      "start": 20.863,
+      "end": 21.075
+    },
+    {
+      "text": "el",
+      "start": 21.087,
+      "end": 21.188
+    },
+    {
+      "text": "último",
+      "start": 21.2,
+      "end": 21.562
+    },
+    {
+      "text": "en",
+      "start": 21.575,
+      "end": 21.65
+    },
+    {
+      "text": "hundirse",
+      "start": 21.663,
+      "end": 22.225
+    }
+  ]
+}

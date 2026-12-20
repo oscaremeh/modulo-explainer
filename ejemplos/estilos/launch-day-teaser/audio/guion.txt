@@ -1,0 +1,4 @@
+En la feria de ciencias, el público vota por su proyecto favorito.
+Cada ficha que cae es un voto, y el contador avanza.
+De noventa y nueve a cien, giran las tres ruedas juntas.
+Al cerrar la feria, el primer lugar es para el más votado.

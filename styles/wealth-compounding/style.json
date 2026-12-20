@@ -1,0 +1,44 @@
+{
+  "id": "wealth-compounding",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 56,
+  "titleEn": "Finanzas editoriales e interés compuesto",
+  "titleZh": "极简商业与复利图解",
+  "taglineEn": "Un billete roto se abre a una bóveda de latón en funcionamiento. Sigue un depósito desde un sueldo dividido hasta cuatro décadas de crecimiento.",
+  "taglineZh": "透过撕开的钞票看黄铜金库运转，跟随一笔本金，见证四十年的复利增长。",
+  "palette": [
+    "#395E3D",
+    "#051B14",
+    "#FFFDF7",
+    "#F6C15A",
+    "#86BBA0"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Explicaciones de finanzas personales y cómo construir patrimonio",
+    "Reinversión de dividendos, FIRE y distribución de activos",
+    "Historias de fintech, banca privada y family offices"
+  ],
+  "bestForZh": [
+    "个人财富管理与复利思维深度科普",
+    "资产配置、现金流管道与财务自由拆解",
+    "财富管理机构、ETF 与长线投资方法论"
+  ],
+  "demoTitleEn": "Cómo construir riqueza de verdad",
+  "demoTitleZh": "财富究竟是怎样积累起来的",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Torn paper masks and engraved banknote detail",
+    "Hand-drawn condensed vector lettering",
+    "Proportional Sankey ribbons",
+    "Three.js brass flywheel and milled coin stacks",
+    "Annual interest crossover plot"
+  ],
+  "fps": 30
+}

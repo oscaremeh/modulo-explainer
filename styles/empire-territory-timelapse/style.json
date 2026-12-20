@@ -1,0 +1,45 @@
+{
+  "id": "empire-territory-timelapse",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 61,
+  "titleEn": "Mapa en timelapse de conquista de mercado",
+  "titleZh": "商业版图扩张延时地图",
+  "taglineEn": "Sigue a una paquetería ficticia desde un almacén en Portland hasta seis centros ferroviarios y el 74% del volumen de paquetes de EE. UU.",
+  "taglineZh": "在模拟的美国包裹市场中，一家物流公司从波特兰起步，建成六座铁路枢纽，拿下 74% 的包裹量。",
+  "palette": [
+    "#070707",
+    "#FF8A00",
+    "#FFFFFF",
+    "#FFEA19",
+    "#C99865",
+    "#176575"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Historias de concentración de mercado",
+    "Cronologías de expansión regional",
+    "Crecimiento de redes de distribución"
+  ],
+  "bestForZh": [
+    "市场集中度拆解",
+    "区域扩张时间线",
+    "配送网络成长史"
+  ],
+  "demoTitleEn": "Cómo un almacén podría ganar el 74% de los paquetes de EE. UU.",
+  "demoTitleZh": "从一个货站起步，如何拿下全美 74% 的包裹量？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Procedural shaded relief",
+    "Three.js orthographic camera",
+    "3D intermodal freight yard",
+    "Time-based service territories",
+    "Projected freight paths"
+  ],
+  "fps": 30
+}

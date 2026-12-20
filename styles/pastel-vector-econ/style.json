@@ -1,0 +1,46 @@
+{
+  "id": "pastel-vector-econ",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 79,
+  "titleEn": "Economía en vectores pastel",
+  "titleZh": "低饱和矢量经济图解",
+  "taglineEn": "Sigue una bolsa de totopos desde el techo de una tienda hasta la puerta de una casa y aísla el sobreprecio en línea.",
+  "taglineZh": "从超市屋顶追到收货门口，拆解一袋玉米片的线上差价。",
+  "palette": [
+    "#191F18",
+    "#F0F7EF",
+    "#13359D",
+    "#F9F4E8",
+    "#D56242",
+    "#64AEA5",
+    "#192D49",
+    "#64C66A"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Precios en tiendas",
+    "Logística de última milla",
+    "Comparaciones geográficas"
+  ],
+  "bestForZh": [
+    "零售定价",
+    "末端配送",
+    "地理对照"
+  ],
+  "demoTitleEn": "Una bolsa, dos precios",
+  "demoTitleZh": "同一袋玉米片，两种价格",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Seeded aerial cartography",
+    "Foil product cutouts",
+    "Tracked route",
+    "Wheel-to-coin match cut"
+  ]
+}

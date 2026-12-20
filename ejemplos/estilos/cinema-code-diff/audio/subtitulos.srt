@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,250
+En una tienda en línea cada búsqueda
+
+2
+00:00:02,263 --> 00:00:05,188
+revisaba la tabla fila por fila La
+
+3
+00:00:05,200 --> 00:00:07,650
+solución empieza por quitar esas revisiones que
+
+4
+00:00:07,662 --> 00:00:10,275
+sobran En su lugar se agrega un
+
+5
+00:00:10,287 --> 00:00:13,200
+índice como el de un libro Ahora
+
+6
+00:00:13,213 --> 00:00:15,062
+el mismo viaje es mucho más corto
+
+7
+00:00:15,075 --> 00:00:16,087
+y la búsqueda vuela

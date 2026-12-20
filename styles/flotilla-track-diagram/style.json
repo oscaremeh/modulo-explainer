@@ -1,0 +1,42 @@
+{
+  "id": "flotilla-track-diagram",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 77,
+  "titleEn": "Diagrama de rutas de una flota",
+  "titleZh": "舰队航迹作战图解",
+  "taglineEn": "Sigue dos rutas blancas sobre un mar de medianoche y mira cómo se invierte el orden de los sucesos.",
+  "taglineZh": "沿着深蓝海面上的两组白色虚线，回看先中弹的航母如何撑到了最后。",
+  "palette": [
+    "#041524",
+    "#FFD21B",
+    "#33CFFA",
+    "#FAFBEE",
+    "#F76410",
+    "#56BC2C"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "Dos portaaviones hundidos en un día",
+  "demoTitleZh": "同一天沉没的两艘航母",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas 2D procedural sea, flags and relief silhouettes",
+    "Time-coded track animation and loss counter"
+  ],
+  "bestForEn": [
+    "Historia naval",
+    "Líneas de tiempo de sucesos paralelos",
+    "Movimientos de flotas"
+  ],
+  "bestForZh": [
+    "海战史解说",
+    "并行事件时间线",
+    "舰队航迹推演"
+  ]
+}

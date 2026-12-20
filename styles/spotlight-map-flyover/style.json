@@ -1,0 +1,47 @@
+{
+  "id": "spotlight-map-flyover",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 60,
+  "titleEn": "Mapa topográfico oscuro con reflector",
+  "titleZh": "聚光灯暗黑地缘故事地图",
+  "taglineEn": "Un reflector sigue un contenedor dorado desde un barco en Honolulu hasta una barcaza rumbo a Hilo.",
+  "taglineZh": "从远洋货轮到岛际驳船，一束光追踪集装箱在夏威夷的旅程。",
+  "palette": [
+    "#061827",
+    "#137384",
+    "#55DDD3",
+    "#FFC134",
+    "#FA4939",
+    "#FFFDF6",
+    "#050506"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Logística en islas",
+    "Traslados entre puertos",
+    "Rutas de comercio marítimo"
+  ],
+  "bestForZh": [
+    "海岛物流",
+    "港口转运",
+    "海上贸易航线"
+  ],
+  "demoTitleEn": "El problema logístico de Hawái",
+  "demoTitleZh": "夏威夷的物流难题",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js ACES filmic lighting and PCF soft shadows",
+    "Procedural volcanic ridges, surf and a ship-relative wake",
+    "Instanced container stacks and animated gantry crane",
+    "Spotlit island relief and arc-length shipping lanes"
+  ],
+  "featured": true,
+  "featuredRank": 8
+}

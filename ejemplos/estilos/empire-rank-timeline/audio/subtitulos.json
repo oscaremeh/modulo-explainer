@@ -1,0 +1,586 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.488,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.275,
+      "text": "Qué imperio abarcó más tierra Los omeyas",
+      "words": [
+        {
+          "text": "Qué",
+          "start": 0.1,
+          "end": 0.225
+        },
+        {
+          "text": "imperio",
+          "start": 0.237,
+          "end": 0.675
+        },
+        {
+          "text": "abarcó",
+          "start": 0.688,
+          "end": 1.05
+        },
+        {
+          "text": "más",
+          "start": 1.062,
+          "end": 1.312
+        },
+        {
+          "text": "tierra",
+          "start": 1.325,
+          "end": 1.737
+        },
+        {
+          "text": "Los",
+          "start": 2.612,
+          "end": 2.837
+        },
+        {
+          "text": "omeyas",
+          "start": 2.85,
+          "end": 3.275
+        }
+      ]
+    },
+    {
+      "start": 3.288,
+      "end": 5.213,
+      "text": "iban de la península ibérica al valle",
+      "words": [
+        {
+          "text": "iban",
+          "start": 3.288,
+          "end": 3.525
+        },
+        {
+          "text": "de",
+          "start": 3.538,
+          "end": 3.625
+        },
+        {
+          "text": "la",
+          "start": 3.638,
+          "end": 3.738
+        },
+        {
+          "text": "península",
+          "start": 3.75,
+          "end": 4.3
+        },
+        {
+          "text": "ibérica",
+          "start": 4.312,
+          "end": 4.787
+        },
+        {
+          "text": "al",
+          "start": 4.8,
+          "end": 4.938
+        },
+        {
+          "text": "valle",
+          "start": 4.95,
+          "end": 5.213
+        }
+      ]
+    },
+    {
+      "start": 5.225,
+      "end": 8.325,
+      "text": "del Indo Los mongoles dominaron de China",
+      "words": [
+        {
+          "text": "del",
+          "start": 5.225,
+          "end": 5.412
+        },
+        {
+          "text": "Indo",
+          "start": 5.425,
+          "end": 5.775
+        },
+        {
+          "text": "Los",
+          "start": 6.638,
+          "end": 6.862
+        },
+        {
+          "text": "mongoles",
+          "start": 6.875,
+          "end": 7.338
+        },
+        {
+          "text": "dominaron",
+          "start": 7.35,
+          "end": 7.837
+        },
+        {
+          "text": "de",
+          "start": 7.85,
+          "end": 7.962
+        },
+        {
+          "text": "China",
+          "start": 7.975,
+          "end": 8.325
+        }
+      ]
+    },
+    {
+      "start": 8.338,
+      "end": 11.013,
+      "text": "a Europa del Este La dinastía Qing",
+      "words": [
+        {
+          "text": "a",
+          "start": 8.338,
+          "end": 8.412
+        },
+        {
+          "text": "Europa",
+          "start": 8.425,
+          "end": 8.85
+        },
+        {
+          "text": "del",
+          "start": 8.863,
+          "end": 9.038
+        },
+        {
+          "text": "Este",
+          "start": 9.05,
+          "end": 9.4
+        },
+        {
+          "text": "La",
+          "start": 10.262,
+          "end": 10.4
+        },
+        {
+          "text": "dinastía",
+          "start": 10.412,
+          "end": 10.912
+        },
+        {
+          "text": "Qing",
+          "start": 10.925,
+          "end": 11.013
+        }
+      ]
+    },
+    {
+      "start": 11.025,
+      "end": 14.525,
+      "text": "dominó China Mongolia y el Tíbet Rusia",
+      "words": [
+        {
+          "text": "dominó",
+          "start": 11.025,
+          "end": 11.412
+        },
+        {
+          "text": "China",
+          "start": 11.425,
+          "end": 11.775
+        },
+        {
+          "text": "Mongolia",
+          "start": 12.062,
+          "end": 12.588
+        },
+        {
+          "text": "y",
+          "start": 12.6,
+          "end": 12.737
+        },
+        {
+          "text": "el",
+          "start": 12.75,
+          "end": 12.875
+        },
+        {
+          "text": "Tíbet",
+          "start": 12.887,
+          "end": 13.25
+        },
+        {
+          "text": "Rusia",
+          "start": 14.125,
+          "end": 14.525
+        }
+      ]
+    },
+    {
+      "start": 14.537,
+      "end": 17.512,
+      "text": "se extendió del Báltico al Pacífico Y",
+      "words": [
+        {
+          "text": "se",
+          "start": 14.537,
+          "end": 14.662
+        },
+        {
+          "text": "extendió",
+          "start": 14.675,
+          "end": 15.15
+        },
+        {
+          "text": "del",
+          "start": 15.162,
+          "end": 15.325
+        },
+        {
+          "text": "Báltico",
+          "start": 15.338,
+          "end": 15.75
+        },
+        {
+          "text": "al",
+          "start": 15.762,
+          "end": 15.85
+        },
+        {
+          "text": "Pacífico",
+          "start": 15.863,
+          "end": 16.5
+        },
+        {
+          "text": "Y",
+          "start": 17.363,
+          "end": 17.512
+        }
+      ]
+    },
+    {
+      "start": 17.525,
+      "end": 20.125,
+      "text": "el británico el mayor llegó a todos",
+      "words": [
+        {
+          "text": "el",
+          "start": 17.525,
+          "end": 17.625
+        },
+        {
+          "text": "británico",
+          "start": 17.637,
+          "end": 18.275
+        },
+        {
+          "text": "el",
+          "start": 18.525,
+          "end": 18.675
+        },
+        {
+          "text": "mayor",
+          "start": 18.688,
+          "end": 19.062
+        },
+        {
+          "text": "llegó",
+          "start": 19.363,
+          "end": 19.65
+        },
+        {
+          "text": "a",
+          "start": 19.663,
+          "end": 19.713
+        },
+        {
+          "text": "todos",
+          "start": 19.725,
+          "end": 20.125
+        }
+      ]
+    },
+    {
+      "start": 20.137,
+      "end": 21.625,
+      "text": "los continentes habitados",
+      "words": [
+        {
+          "text": "los",
+          "start": 20.137,
+          "end": 20.262
+        },
+        {
+          "text": "continentes",
+          "start": 20.275,
+          "end": 20.938
+        },
+        {
+          "text": "habitados",
+          "start": 20.95,
+          "end": 21.625
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Qué",
+      "start": 0.1,
+      "end": 0.225
+    },
+    {
+      "text": "imperio",
+      "start": 0.237,
+      "end": 0.675
+    },
+    {
+      "text": "abarcó",
+      "start": 0.688,
+      "end": 1.05
+    },
+    {
+      "text": "más",
+      "start": 1.062,
+      "end": 1.312
+    },
+    {
+      "text": "tierra",
+      "start": 1.325,
+      "end": 1.737
+    },
+    {
+      "text": "Los",
+      "start": 2.612,
+      "end": 2.837
+    },
+    {
+      "text": "omeyas",
+      "start": 2.85,
+      "end": 3.275
+    },
+    {
+      "text": "iban",
+      "start": 3.288,
+      "end": 3.525
+    },
+    {
+      "text": "de",
+      "start": 3.538,
+      "end": 3.625
+    },
+    {
+      "text": "la",
+      "start": 3.638,
+      "end": 3.738
+    },
+    {
+      "text": "península",
+      "start": 3.75,
+      "end": 4.3
+    },
+    {
+      "text": "ibérica",
+      "start": 4.312,
+      "end": 4.787
+    },
+    {
+      "text": "al",
+      "start": 4.8,
+      "end": 4.938
+    },
+    {
+      "text": "valle",
+      "start": 4.95,
+      "end": 5.213
+    },
+    {
+      "text": "del",
+      "start": 5.225,
+      "end": 5.412
+    },
+    {
+      "text": "Indo",
+      "start": 5.425,
+      "end": 5.775
+    },
+    {
+      "text": "Los",
+      "start": 6.638,
+      "end": 6.862
+    },
+    {
+      "text": "mongoles",
+      "start": 6.875,
+      "end": 7.338
+    },
+    {
+      "text": "dominaron",
+      "start": 7.35,
+      "end": 7.837
+    },
+    {
+      "text": "de",
+      "start": 7.85,
+      "end": 7.962
+    },
+    {
+      "text": "China",
+      "start": 7.975,
+      "end": 8.325
+    },
+    {
+      "text": "a",
+      "start": 8.338,
+      "end": 8.412
+    },
+    {
+      "text": "Europa",
+      "start": 8.425,
+      "end": 8.85
+    },
+    {
+      "text": "del",
+      "start": 8.863,
+      "end": 9.038
+    },
+    {
+      "text": "Este",
+      "start": 9.05,
+      "end": 9.4
+    },
+    {
+      "text": "La",
+      "start": 10.262,
+      "end": 10.4
+    },
+    {
+      "text": "dinastía",
+      "start": 10.412,
+      "end": 10.912
+    },
+    {
+      "text": "Qing",
+      "start": 10.925,
+      "end": 11.013
+    },
+    {
+      "text": "dominó",
+      "start": 11.025,
+      "end": 11.412
+    },
+    {
+      "text": "China",
+      "start": 11.425,
+      "end": 11.775
+    },
+    {
+      "text": "Mongolia",
+      "start": 12.062,
+      "end": 12.588
+    },
+    {
+      "text": "y",
+      "start": 12.6,
+      "end": 12.737
+    },
+    {
+      "text": "el",
+      "start": 12.75,
+      "end": 12.875
+    },
+    {
+      "text": "Tíbet",
+      "start": 12.887,
+      "end": 13.25
+    },
+    {
+      "text": "Rusia",
+      "start": 14.125,
+      "end": 14.525
+    },
+    {
+      "text": "se",
+      "start": 14.537,
+      "end": 14.662
+    },
+    {
+      "text": "extendió",
+      "start": 14.675,
+      "end": 15.15
+    },
+    {
+      "text": "del",
+      "start": 15.162,
+      "end": 15.325
+    },
+    {
+      "text": "Báltico",
+      "start": 15.338,
+      "end": 15.75
+    },
+    {
+      "text": "al",
+      "start": 15.762,
+      "end": 15.85
+    },
+    {
+      "text": "Pacífico",
+      "start": 15.863,
+      "end": 16.5
+    },
+    {
+      "text": "Y",
+      "start": 17.363,
+      "end": 17.512
+    },
+    {
+      "text": "el",
+      "start": 17.525,
+      "end": 17.625
+    },
+    {
+      "text": "británico",
+      "start": 17.637,
+      "end": 18.275
+    },
+    {
+      "text": "el",
+      "start": 18.525,
+      "end": 18.675
+    },
+    {
+      "text": "mayor",
+      "start": 18.688,
+      "end": 19.062
+    },
+    {
+      "text": "llegó",
+      "start": 19.363,
+      "end": 19.65
+    },
+    {
+      "text": "a",
+      "start": 19.663,
+      "end": 19.713
+    },
+    {
+      "text": "todos",
+      "start": 19.725,
+      "end": 20.125
+    },
+    {
+      "text": "los",
+      "start": 20.137,
+      "end": 20.262
+    },
+    {
+      "text": "continentes",
+      "start": 20.275,
+      "end": 20.938
+    },
+    {
+      "text": "habitados",
+      "start": 20.95,
+      "end": 21.625
+    }
+  ]
+}

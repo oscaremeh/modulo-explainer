@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Physics in Three Steps · Subject Staircase</title>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "../../runtime/stage.js";
+import { TAU, lerp, clamp, smoothstep, smootherstep } from "../../runtime/motion.js";
+
+const stage = new ExplainerStage({
+  id: "knowledge-map-poster", title: "Physics in Three Steps", duration: 24, fps: 30,
+  bg: "#14122B",
+  chapters: [
+    { start: 0, title: "The staircase" }, { start: 2.6, title: "Classical mechanics" },
+    { start: 7.9, title: "Relativity" }, { start: 13.5, title: "Quantum physics" },
+    { start: 19.7, title: "All three steps" }
+  ],
+  events: [
+    { t: 2.6, sfx: "paper_flip" }, { t: 5.2, sfx: "marker" },
+    { t: 7.9, sfx: "whoosh" }, { t: 10.6, sfx: "marker" },
+    { t: 13.5, sfx: "paper_flip" }, { t: 16.4, sfx: "marker" },
+    { t: 19.7, sfx: "whoosh" }, { t: 22, sfx: "chime" }
+  ]
+});
+const c = stage.ctx;
+const night = "#14122B", cream = "#F7F3E3", violet = "#8E7DBE";
+const FONT = '"SF Pro Display", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+const { sin, cos, PI, hypot, atan2, floor } = Math;
+
+// Every step uses the same 560 × 430 face. The stage places and scales it.
+const BW = 560, BH = 430;
+const steps = [
+  { year: "1687", name: "Classical mechanics", eq: "F = ma", says: "force = mass × acceleration",
+    face: "#F4A259", shade: "#C77D3A", bar: 5.2, demo: incline },
+  { year: "1905", name: "Relativity", eq: "E = mc²", says: "energy = mass × light speed²",
+    face: "#F25C54", shade: "#BF3F3A", bar: 10.6, demo: lightClock },
+  { year: "1900", name: "Quantum physics", eq: "E = hf", says: "photon energy = h × frequency",
+    face: "#5BC0BE", shade: "#3C918F", bar: 16.4, demo: levels }
+];
+
+// Stage layouts. Wide: a staircase standing on one floor line.
+// Tall: three faces zig-zag up the page under a two-line title.
+function layout(st) {
+  if (!st.isPortrait) return {
+    blocks: [[110, 525], [680, 305], [1250, 85]], floor: 985,
+    title: { x: 110, size: 108, width: 550, lines: [["PHYSICS", 215], ["IN THREE", 325], ["STEPS", 435]], rule: 462 },
+    sub: [110, 503]
+  };
+  return {
+    blocks: [[82, 1260], [438, 815], [82, 370]], floor: null,
+    title: { x: 82, size: 90, width: 916, lines: [["PHYSICS IN", 232], ["THREE STEPS", 322]], rule: 346 },
+    sub: null,
+    numerals: [[826, 1475], [255, 1030], [826, 585]]
+  };
+}
+
+// ---------- drawing helpers ----------
+function rect(x, y, w, h, fill) { c.fillStyle = fill; c.fillRect(x, y, w, h); }
+function line(pts, color, w, dash = null) {
+  c.save();
+  c.beginPath();
+  pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y));
+  c.strokeStyle = color; c.lineWidth = w;
+  if (dash) c.setLineDash(dash);
+  c.stroke();
+  c.restore();
+}
+function disc(x, y, r, fill, stroke = null, w = 2) {
+  c.beginPath(); c.arc(x, y, r, 0, TAU);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = w; c.stroke(); }
+}
+function arrow(x1, y1, x2, y2, color, w, head = 14, outline = null) {
+  const a = atan2(y2 - y1, x2 - x1), len = hypot(x2 - x1, y2 - y1);
+  c.save();
+  c.translate(x1, y1); c.rotate(a);
+  const p = new Path2D();
+  p.moveTo(0, -w / 2); p.lineTo(len - head, -w / 2); p.lineTo(len - head, -head * .55);
+  p.lineTo(len, 0); p.lineTo(len - head, head * .55); p.lineTo(len - head, w / 2); p.lineTo(0, w / 2);
+  p.closePath();
+  if (outline) { c.lineWidth = 3; c.strokeStyle = outline; c.lineJoin = "miter"; c.stroke(p); }
+  c.fillStyle = color; c.fill(p);
+  c.restore();
+}
+
+// Fade any label that the camera pushes past the safe frame, so no word is
+// ever shown half cut. Corners are projected through the live transform.
+function edgeFade(x0, y0, x1, y1) {
+  const m = c.getTransform(), s = stage.safe;
+  const pts = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]].map(([x, y]) => [x * m.a + y * m.c + m.e, x * m.b + y * m.d + m.f]);
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const room = Math.min(Math.min(...xs) - s.left, s.right - Math.max(...xs), Math.min(...ys) - s.top, s.bottom - Math.max(...ys));
+  return smoothstep(-64, -16, room);
+}
+function fontAt(size, weight) { return `normal ${weight} ${size}px ${FONT}`; }
+function fitSize(lines, size, weight, maxWidth) {
+  c.save(); c.font = fontAt(size, weight);
+  const w = Math.max(...lines.map(s => c.measureText(s).width));
+  c.restore();
+  return w > maxWidth ? size * maxWidth / w : size;
+}
+let slotFloor = Infinity; // local y below which a rising block is still hidden
+function txt(s, x, y, o = {}) {
+  const weight = o.weight ?? 800;
+  let size = o.size ?? 24;
+  c.save(); c.font = fontAt(size, weight);
+  let w = c.measureText(s).width;
+  c.restore();
+  if (o.maxWidth && w > o.maxWidth) { size *= o.maxWidth / w; w = o.maxWidth; }
+  const align = o.align || "left";
+  const x0 = align === "center" ? x - w / 2 : align === "right" ? x - w : x;
+  const mid = o.baseline === "middle";
+  if (y - (mid ? .45 : .78) * size > slotFloor) return;
+  const fade = edgeFade(x0, y - (mid ? .45 : .78) * size, x0 + w, y + (mid ? .45 : .24) * size);
+  if (fade < .01) return;
+  stage.drawText(s, x, y, { family: FONT, weight, size, align, baseline: o.baseline || "alphabetic",
+    color: o.color || night, alpha: (o.alpha ?? 1) * fade, role: o.role || "body",
+    letterSpacing: o.spacing || 0 });
+}
+
+// ---------- step 1: a ball rolling down an incline ----------
+function incline(t) {
+  const A = [50, 175], C = [480, 335];
+  const th = atan2(C[1] - A[1], C[0] - A[0]);
+  const ux = cos(th), uy = sin(th), nx = sin(th), ny = -cos(th); // down-slope and outward normal
+  const L = hypot(C[0] - A[0], C[1] - A[1]);
+  c.beginPath(); c.moveTo(...A); c.lineTo(A[0], C[1]); c.lineTo(...C); c.closePath();
+  c.fillStyle = night; c.fill();
+  // Angle mark at the foot of the slope.
+  c.beginPath(); c.arc(C[0], C[1], 64, PI, PI + th);
+  c.strokeStyle = cream; c.lineWidth = 2.5; c.stroke();
+  txt("θ", C[0] - 92 * cos(th / 2), C[1] - 92 * sin(th / 2) + 7, { size: 20, color: cream, align: "center", role: "label" });
+
+  // Constant force, constant acceleration: distance grows as time squared.
+  const run = 2.2, period = 2.7, r = 18, s0 = 30, s1 = L - 46;
+  const tau = t % period, f = Math.min(tau, run) / run;
+  const s = s0 + (s1 - s0) * f * f;
+  for (let k = 0; k <= 4; k++) {
+    const sk = s0 + (s1 - s0) * (k / 4) ** 2;
+    const lit = tau >= run * k / 4 - 1e-6;
+    disc(A[0] + ux * sk - nx * 9, A[1] + uy * sk - ny * 9, lit ? 4.5 : 3, lit ? cream : "rgba(247,243,227,.28)");
+  }
+  const show = smoothstep(0, .16, tau) * (1 - smoothstep(period - .32, period, tau));
+  c.save();
+  c.globalAlpha *= show;
+  const bx = A[0] + ux * s + nx * r, by = A[1] + uy * s + ny * r;
+  // F and a point the same way, down the slope.
+  arrow(bx + ux * (r + 4), by + uy * (r + 4), bx + ux * (r + 82), by + uy * (r + 82), night, 7, 18);
+  txt("F", bx + ux * (r + 100), by + uy * (r + 100) + 8, { size: 24, weight: 900, align: "center", role: "label" });
+  const ox = bx + nx * 38, oy = by + ny * 38;
+  arrow(ox - ux * 6, oy - uy * 6, ox + ux * 66, oy + uy * 66, cream, 6, 16, night);
+  txt("a", ox + ux * 84, oy + uy * 84 + 7, { size: 24, weight: 900, align: "center", role: "label" });
+  disc(bx, by, r, cream, night, 3);
+  const spin = (s - s0) / r; // rolling without slipping
+  line([[bx - r * cos(spin), by - r * sin(spin)], [bx + r * cos(spin), by + r * sin(spin)]], night, 3);
+  disc(bx, by, 3.2, night);
+  c.restore();
+}
+
+// ---------- step 2: light clocks and a mass-energy burst ----------
+// Mirrors 90 units apart. At rest a round trip takes T0 = 0.8 s, so c = 225 u/s.
+// The moving copy runs at v = 0.6c; its photon still moves at c along a slanted
+// path, so its vertical speed is 0.8c and each tick lasts γ·T0 = 1.0 s.
+const Lc = 90, T0 = .8, gamma = 1.25, T1 = T0 * gamma, light = 2 * Lc / T0, v = .6 * light;
+function tri(u) { const p = u % 1; return p < .5 ? 2 * p : 2 - 2 * p; }
+function clockFrame(cx, bottom, t, period) {
+  const since = t % period;
+  const flash = 1 - smoothstep(0, .22, since);
+  if (flash > 0) rect(cx - 34, bottom - 3, 68, 14, `rgba(247,243,227,${.85 * flash})`);
+  line([[cx - 27, bottom - Lc], [cx - 27, bottom]], "rgba(20,18,43,.35)", 2);
+  line([[cx + 27, bottom - Lc], [cx + 27, bottom]], "rgba(20,18,43,.35)", 2);
+  rect(cx - 30, bottom - Lc - 8, 60, 8, night);
+  rect(cx - 30, bottom, 60, 8, night);
+}
+function photon(x, y) {
+  disc(x, y, 11, "rgba(247,243,227,.35)");
+  disc(x, y, 6.5, cream, night, 2);
+}
+function lightClock(t) {
+  const bottom = 290, rest = 72, lane0 = 152, laneP = 2 * T1, lane = v * laneP;
+  // At rest: straight up and down.
+  clockFrame(rest, bottom, t, T0);
+  line([[rest, bottom - Lc + 4], [rest, bottom - 4]], "rgba(247,243,227,.55)", 2, [5, 6]);
+  photon(rest, bottom - 4 - (Lc - 8) * tri(t / T0));
+  // Moving: the same photon draws a tilted zig-zag.
+  const ph = t % laneP, x = lane0 + v * ph;
+  const vis = smoothstep(0, .18, ph) * (1 - smoothstep(laneP - .22, laneP, ph));
+  c.save();
+  c.globalAlpha *= vis;
+  const path = [];
+  for (let k = 0; k * T1 / 2 < ph; k++) path.push([lane0 + v * k * T1 / 2, bottom - 4 - (Lc - 8) * (k % 2)]);
+  path.push([x, bottom - 4 - (Lc - 8) * tri(ph / T1)]);
+  line(path, cream, 3);
+  clockFrame(x, bottom, ph, T1);
+  arrow(x + 36, bottom - Lc / 2, x + 66, bottom - Lc / 2, night, 4, 11);
+  photon(...path[path.length - 1]);
+  c.restore();
+  txt("at rest", rest, bottom + 40, { size: 17, weight: 800, align: "center", role: "label" });
+  txt("moving at 0.6c", lane0 + lane / 2, bottom + 40, { size: 17, weight: 800, align: "center", role: "label" });
+
+  // A little mass turns into a burst of energy.
+  const bx = 500, by = 236, q = t % 2;
+  if (q < .95) {
+    const k = 1 + .08 * sin(q * 14);
+    rect(bx - 15 * k, by - 15 * k, 30 * k, 30 * k, cream);
+    c.strokeStyle = night; c.lineWidth = 2.5; c.strokeRect(bx - 15 * k, by - 15 * k, 30 * k, 30 * k);
+    txt("m", bx, by + 1, { size: 19, weight: 900, align: "center", baseline: "middle", role: "label" });
+  } else {
+    const e = smoothstep(.95, 1.8, q);
+    c.save();
+    c.globalAlpha *= 1 - e;
+    disc(bx, by, 6 + 34 * e, null, night, 3);
+    for (let i = 0; i < 10; i++) {
+      const a = i * TAU / 10 + .3, r0 = 8 + 30 * e;
+      line([[bx + r0 * cos(a), by + r0 * sin(a)], [bx + (r0 + 13) * cos(a), by + (r0 + 13) * sin(a)]], i % 2 ? night : cream, 4);
+    }
+    disc(bx, by, 9 * (1 - e) + 2, cream);
+    c.restore();
+  }
+  txt("m → E", bx, bottom + 40, { size: 17, weight: 800, align: "center", role: "label" });
+}
+
+// ---------- step 3: an atom emits one photon ----------
+// Hydrogen-like levels sit at -1/n². A 3→1 drop releases 6.4× the energy of a
+// 3→2 drop, so its photon's wavelength is 6.4× shorter.
+const yInf = 140, yOne = 330;
+const lev = n => yInf + (yOne - yInf) / (n * n);
+function levels(t) {
+  const x0 = 100, x1 = 272, ex = 172;
+  for (const n of [1, 2, 3]) {
+    line([[x0, lev(n)], [x1, lev(n)]], night, n === 1 ? 5 : 4);
+    txt(`n = ${n}`, x0 - 12, lev(n) + 6, { size: 16, weight: 800, align: "right", role: "label" });
+  }
+  const cycle = 3, k = floor(t / cycle), q = t % cycle;
+  const to = k % 2 ? 1 : 2;
+  const drop = smootherstep(.45, .7, q), back = smootherstep(2.35, 2.9, q);
+  const ey = lerp(lerp(lev(3), lev(to), drop), lev(3), back);
+  // The energy gap, shown while the photon flies.
+  const gap = smoothstep(.45, .7, q) * (1 - smoothstep(1.9, 2.3, q));
+  if (gap > 0) {
+    c.save(); c.globalAlpha *= gap;
+    arrow(222, lev(3) + 4, 222, lev(to) - 4, night, 4, 12);
+    txt("ΔE", 236, (lev(3) + lev(to)) / 2 + 7, { size: 18, weight: 900, role: "label" });
+    c.restore();
+  }
+  if (back > 0 && back < 1) line([[ex - 20, lev(to)], [ex - 20, lev(3)]], "rgba(20,18,43,.45)", 2, [4, 5]);
+  disc(ex, ey - 13, 11, cream, night, 3);
+
+  // The wave packet leaves at the moment of the drop.
+  const fly = q - .58;
+  if (fly > 0 && fly < 1.7) {
+    const lam = to === 1 ? 16 : 16 * 6.4, half = 96;
+    const cx = 296 + half + 120 * fly, cy = 232;
+    c.save();
+    c.beginPath(); c.rect(290, 120, 252, 240); c.clip();
+    c.globalAlpha *= smoothstep(0, .15, fly) * (1 - smoothstep(1.3, 1.7, fly));
+    const pts = [];
+    for (let i = 0; i <= 160; i++) {
+      const u = i / 160 * 2 - 1, x = cx + u * half;
+      pts.push([x, cy + 26 * cos(PI * u / 2) ** 1.5 * sin(TAU * (x - 120 * fly) / lam)]);
+    }
+    line(pts, night, 4);
+    arrow(cx + half + 4, cy, cx + half + 30, cy, night, 4, 11);
+    c.restore();
+  }
+  // Which drop: the larger gap gives the higher frequency.
+  if (gap > 0) txt(to === 1 ? "big drop: high f" : "small drop: low f", 412, 300, { size: 17, weight: 800, align: "center", alpha: gap, role: "label" });
+}
+
+// ---------- one step block ----------
+function rise(i, t) { return smootherstep(.35 + .38 * i, 1.35 + .38 * i, t); }
+function block(i, t, [x, y], floorY) {
+  const S = steps[i], r = rise(i, t);
+  if (r <= 0) return;
+  // Each block slides up out of its own slot: no fades, just flat solid shapes.
+  const slot = (floorY !== null ? floorY - y : BH + 12) + 4;
+  c.save();
+  c.translate(x, y);
+  c.beginPath(); c.rect(-4, -4, BW + 18, slot); c.clip();
+  c.translate(0, (1 - r) * slot);
+  slotFloor = slot - (1 - r) * slot;
+  // Flat thickness, then the riser down to the floor, then the bright face.
+  rect(10, 10, BW, BH, "rgba(0,0,0,.28)");
+  if (floorY !== null) rect(0, BH, BW, floorY - y - BH, S.shade);
+  rect(0, 0, BW, BH, S.face);
+  if (floorY !== null) rect(0, BH - 2, BW, 3, cream);
+
+  txt(S.year, 30, 56, { size: 30, weight: 900, role: "year", spacing: 1 });
+  txt(`STEP ${i + 1}`, BW - 30, 54, { size: 19, weight: 900, align: "right", alpha: .78, role: "label", spacing: 2 });
+  rect(30, 70, BW - 60, 2, night);
+  txt(S.name, 30, 118, { size: 40, weight: 900, maxWidth: BW - 60, role: "heading" });
+  S.demo(t);
+
+  // Equation bar slides in from the left.
+  const p = smootherstep(S.bar, S.bar + .55, t);
+  if (p > 0) {
+    rect(30, 352, (BW - 60) * p, 60, cream);
+    rect(30, 352, 10, 60, night);
+    const ta = smoothstep(S.bar + .2, S.bar + .55, t);
+    c.save();
+    c.beginPath(); c.rect(30, 352, (BW - 60) * p, 60); c.clip();
+    if (ta > 0) {
+      txt(S.eq, 58, 383, { size: 40, weight: 900, baseline: "middle", alpha: ta, role: "equation" });
+      txt(S.says, BW - 48, 384, { size: 17, weight: 800, align: "right", baseline: "middle", alpha: .8 * ta * smoothstep(.85, 1, p), maxWidth: 270, role: "caption" });
+    }
+    c.restore();
+  }
+  slotFloor = Infinity;
+  c.restore();
+}
+
+// ---------- background ----------
+const dotTile = document.createElement("canvas");
+dotTile.width = dotTile.height = 28;
+const dt = dotTile.getContext("2d");
+dt.fillStyle = "rgba(247,243,227,.11)";
+dt.beginPath(); dt.arc(14, 14, 1.5, 0, TAU); dt.fill();
+const dots = c.createPattern(dotTile, "repeat");
+
+function scenery(st, L, t) {
+  c.fillStyle = dots;
+  c.fillRect(-1200, -1200, st.W + 2400, st.H + 2400);
+  const show = smoothstep(1.9, 2.6, t);
+  c.save();
+  c.globalAlpha *= show;
+  if (L.floor !== null) {
+    line([[96, L.floor + 1], [1824, L.floor + 1]], cream, 2);
+    // Thin stair outline just above the tread edges.
+    const [b0, b1, b2] = L.blocks;
+    const o = 12;
+    line([[b1[0] - o, b0[1] - o], [b1[0] - o, b1[1] - o], [b2[0] - o, b1[1] - o], [b2[0] - o, b2[1] - o], [b2[0] + 120, b2[1] - o]],
+      "rgba(247,243,227,.55)", 2);
+  } else {
+    L.numerals.forEach(([x, y], i) => {
+      stage.drawText(String(i + 1), x, y, { family: FONT, weight: 900, size: 300, align: "center", baseline: "middle",
+        color: violet, decorative: true });
+      line([[x - 90, y + 140], [x + 90, y + 140]], "rgba(247,243,227,.6)", 2);
+      txt(steps[i].year, x, y + 178, { size: 26, weight: 900, align: "center", color: cream, role: "year", spacing: 2 });
+    });
+  }
+  c.restore();
+}
+function title(st, L, t) {
+  const T = L.title;
+  const size = fitSize(T.lines.map(l => l[0]), T.size, 900, T.width);
+  T.lines.forEach(([s, y], i) => {
+    const a = smootherstep(.05 + .18 * i, .75 + .18 * i, t);
+    if (a <= 0) return;
+    txt(s, T.x, y + (1 - a) * 40, { size, weight: 900, color: cream, alpha: a, role: "title", spacing: 2 });
+  });
+  const ra = smootherstep(.7, 1.5, t);
+  if (ra > 0) rect(T.x, T.rule, (T.width) * ra, 3, cream);
+  if (L.sub) {
+    const sa = smoothstep(1.2, 1.9, t);
+    if (sa > 0) txt("Mechanics · Relativity · Quantum", L.sub[0], L.sub[1], { size: 26, weight: 800, color: cream, alpha: .82 * sa, role: "subtitle", spacing: 1 });
+  }
+}
+
+// ---------- camera ----------
+function camera(st, t, L) {
+  const s = st.safe;
+  const z0 = Math.min(s.w / (BW + 80), s.h / (BH + 70));
+  const full = [st.W / 2, st.H / 2, 1];
+  const at = i => [L.blocks[i][0] + BW / 2, L.blocks[i][1] + BH / 2 + 6, z0];
+  const keys = [
+    [0, ...full], [2.6, full[0], full[1], 1.025],
+    [4.4, ...at(0).slice(0, 2), z0 * .95], [7.9, ...at(0)],
+    [9.5, ...at(1).slice(0, 2), z0 * .95], [13.5, ...at(1)],
+    [15.1, ...at(2).slice(0, 2), z0 * .95], [19.7, ...at(2)],
+    [22, ...full], [24, ...full]
+  ];
+  let k = keys.findIndex(q => q[0] > t);
+  if (k < 1) k = keys.length - 1;
+  const a = keys[k - 1], b = keys[k];
+  const f = smootherstep(a[0], b[0], t);
+  const travel = hypot(b[1] - a[1], b[2] - a[2]);
+  const pull = travel > 40 ? .16 * sin(PI * f) * Math.min(1, travel / 600) : 0;
+  const z = lerp(a[3], b[3], f) * (1 - pull);
+  return { x: lerp(a[1], b[1], f) - st.W / 2, y: lerp(a[2], b[2], f) - st.H / 2, zoom: z };
+}
+
+stage.start((t, st) => {
+  c.lineJoin = "round"; c.lineCap = "round";
+  const L = layout(st);
+  c.fillStyle = night;
+  c.fillRect(0, 0, st.W, st.H);
+  st.useCamera(camera(st, t, L), () => {
+    scenery(st, L, t);
+    title(st, L, t);
+    c.save();
+    if (L.floor !== null) { c.beginPath(); c.rect(-1200, -1200, st.W + 2400, L.floor + 1200); c.clip(); }
+    for (let i = 2; i >= 0; i--) block(i, t, L.blocks[i], L.floor);
+    c.restore();
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "id": "stick-qa-history",
+  "station": "07-courses-books",
+  "stationTitleEn": "Mentalidad, psicología y libros",
+  "stationTitleZh": "认知心理、自律觉醒与拆书",
+  "order": 122,
+  "titleEn": "Historia en preguntas y respuestas con monitos de palitos",
+  "titleZh": "火柴人一问一答史",
+  "taglineEn": "Los estadounidenses venían por un puerto. Francia les ofreció un territorio entero.",
+  "taglineZh": "美国人想买个港口，法国却把整片路易斯安那领地摆上了谈判桌。",
+  "palette": [
+    "#507B9D",
+    "#0B2B51",
+    "#FFFCF1",
+    "#D63245",
+    "#F9C34D",
+    "#17171D"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Documentales cortos de historia",
+    "Explicaciones con mapas",
+    "Comedia política de humor seco"
+  ],
+  "bestForZh": [
+    "历史冷知识问答",
+    "地图故事",
+    "政治冷幽默"
+  ],
+  "demoTitleEn": "¿Por qué Francia vendió Luisiana?",
+  "demoTitleZh": "法国为什么卖掉路易斯安那？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D jointed cutouts",
+    "Three.js cloth projection",
+    "Tricolor silhouette maps",
+    "Deterministic pose timing"
+  ]
+}

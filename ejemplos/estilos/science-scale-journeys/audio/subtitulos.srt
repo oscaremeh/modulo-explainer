@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,038
+Un avión de investigación vuela muy por
+
+2
+00:00:02,050 --> 00:00:05,012
+encima de las nubes En pleno vuelo
+
+3
+00:00:05,275 --> 00:00:07,087
+sus sensores miden la luz que llega
+
+4
+00:00:07,100 --> 00:00:10,337
+del Sol Ahora alejémonos a lo ancho
+
+5
+00:00:10,350 --> 00:00:12,375
+del Sol caben más de cien Tierras
+
+6
+00:00:13,238 --> 00:00:14,775
+Y el Sol es solo una estrella
+
+7
+00:00:14,787 --> 00:00:16,975
+entre miles de millones de nuestra galaxia
+
+8
+00:00:17,837 --> 00:00:20,175
+Aun así lo que podemos observar no
+
+9
+00:00:20,188 --> 00:00:21,275
+es todo el universo

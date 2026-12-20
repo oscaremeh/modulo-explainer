@@ -1,0 +1,12 @@
+{
+  "name": "modulo-explainer",
+  "version": "1.0.0",
+  "description": "Haz videos explicativos con más de 100 estilos en 3D y animación, solo con código y sin pagar APIs de imagen o video. Elige entre 132 plantillas en 8 categorías, con lanzamientos de productos en 3D, demos de terminal y videos cortos.",
+  "author": {
+    "name": "Oscar Medina"
+  },
+  "homepage": "https://github.com/oscaremeh/modulo-explainer",
+  "repository": "https://github.com/oscaremeh/modulo-explainer",
+  "license": "MIT",
+  "skills": "./skills/"
+}

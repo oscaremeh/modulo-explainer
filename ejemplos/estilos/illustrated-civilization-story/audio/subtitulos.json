@@ -1,0 +1,596 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.384,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.525,
+      "text": "Hace unos cuatro mil quinientos años en",
+      "words": [
+        {
+          "text": "Hace",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "unos",
+          "start": 0.412,
+          "end": 0.688
+        },
+        {
+          "text": "cuatro",
+          "start": 0.7,
+          "end": 0.987
+        },
+        {
+          "text": "mil",
+          "start": 1.0,
+          "end": 1.2
+        },
+        {
+          "text": "quinientos",
+          "start": 1.212,
+          "end": 1.762
+        },
+        {
+          "text": "años",
+          "start": 1.775,
+          "end": 2.175
+        },
+        {
+          "text": "en",
+          "start": 2.388,
+          "end": 2.525
+        }
+      ]
+    },
+    {
+      "start": 2.538,
+      "end": 4.663,
+      "text": "el valle del Indo se usaban sellos",
+      "words": [
+        {
+          "text": "el",
+          "start": 2.538,
+          "end": 2.663
+        },
+        {
+          "text": "valle",
+          "start": 2.675,
+          "end": 2.925
+        },
+        {
+          "text": "del",
+          "start": 2.938,
+          "end": 3.1
+        },
+        {
+          "text": "Indo",
+          "start": 3.112,
+          "end": 3.412
+        },
+        {
+          "text": "se",
+          "start": 3.675,
+          "end": 3.812
+        },
+        {
+          "text": "usaban",
+          "start": 3.825,
+          "end": 4.263
+        },
+        {
+          "text": "sellos",
+          "start": 4.275,
+          "end": 4.663
+        }
+      ]
+    },
+    {
+      "start": 4.675,
+      "end": 8.188,
+      "text": "de piedra Comerciantes y artesanos marcaban con",
+      "words": [
+        {
+          "text": "de",
+          "start": 4.675,
+          "end": 4.763
+        },
+        {
+          "text": "piedra",
+          "start": 4.775,
+          "end": 5.225
+        },
+        {
+          "text": "Comerciantes",
+          "start": 6.088,
+          "end": 6.812
+        },
+        {
+          "text": "y",
+          "start": 6.825,
+          "end": 6.862
+        },
+        {
+          "text": "artesanos",
+          "start": 6.875,
+          "end": 7.487
+        },
+        {
+          "text": "marcaban",
+          "start": 7.5,
+          "end": 7.975
+        },
+        {
+          "text": "con",
+          "start": 7.987,
+          "end": 8.188
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 11.162,
+      "text": "ellos sus jarras La figura se tallaba",
+      "words": [
+        {
+          "text": "ellos",
+          "start": 8.2,
+          "end": 8.45
+        },
+        {
+          "text": "sus",
+          "start": 8.463,
+          "end": 8.638
+        },
+        {
+          "text": "jarras",
+          "start": 8.65,
+          "end": 9.188
+        },
+        {
+          "text": "La",
+          "start": 10.05,
+          "end": 10.213
+        },
+        {
+          "text": "figura",
+          "start": 10.225,
+          "end": 10.575
+        },
+        {
+          "text": "se",
+          "start": 10.588,
+          "end": 10.738
+        },
+        {
+          "text": "tallaba",
+          "start": 10.75,
+          "end": 11.162
+        }
+      ]
+    },
+    {
+      "start": 11.175,
+      "end": 12.95,
+      "text": "al revés en el barro quedaba al",
+      "words": [
+        {
+          "text": "al",
+          "start": 11.175,
+          "end": 11.263
+        },
+        {
+          "text": "revés",
+          "start": 11.275,
+          "end": 11.675
+        },
+        {
+          "text": "en",
+          "start": 11.85,
+          "end": 11.987
+        },
+        {
+          "text": "el",
+          "start": 12.0,
+          "end": 12.125
+        },
+        {
+          "text": "barro",
+          "start": 12.137,
+          "end": 12.425
+        },
+        {
+          "text": "quedaba",
+          "start": 12.438,
+          "end": 12.85
+        },
+        {
+          "text": "al",
+          "start": 12.863,
+          "end": 12.95
+        }
+      ]
+    },
+    {
+      "start": 12.963,
+      "end": 16.15,
+      "text": "derecho El animal es fácil de reconocer",
+      "words": [
+        {
+          "text": "derecho",
+          "start": 12.963,
+          "end": 13.45
+        },
+        {
+          "text": "El",
+          "start": 14.312,
+          "end": 14.512
+        },
+        {
+          "text": "animal",
+          "start": 14.525,
+          "end": 14.912
+        },
+        {
+          "text": "es",
+          "start": 14.925,
+          "end": 15.038
+        },
+        {
+          "text": "fácil",
+          "start": 15.05,
+          "end": 15.438
+        },
+        {
+          "text": "de",
+          "start": 15.45,
+          "end": 15.537
+        },
+        {
+          "text": "reconocer",
+          "start": 15.55,
+          "end": 16.15
+        }
+      ]
+    },
+    {
+      "start": 16.462,
+      "end": 18.825,
+      "text": "es un toro Pero los signos de",
+      "words": [
+        {
+          "text": "es",
+          "start": 16.462,
+          "end": 16.612
+        },
+        {
+          "text": "un",
+          "start": 16.625,
+          "end": 16.762
+        },
+        {
+          "text": "toro",
+          "start": 16.775,
+          "end": 17.137
+        },
+        {
+          "text": "Pero",
+          "start": 18.0,
+          "end": 18.2
+        },
+        {
+          "text": "los",
+          "start": 18.212,
+          "end": 18.362
+        },
+        {
+          "text": "signos",
+          "start": 18.375,
+          "end": 18.738
+        },
+        {
+          "text": "de",
+          "start": 18.75,
+          "end": 18.825
+        }
+      ]
+    },
+    {
+      "start": 18.837,
+      "end": 20.512,
+      "text": "arriba siguen sin descifrarse",
+      "words": [
+        {
+          "text": "arriba",
+          "start": 18.837,
+          "end": 19.162
+        },
+        {
+          "text": "siguen",
+          "start": 19.175,
+          "end": 19.562
+        },
+        {
+          "text": "sin",
+          "start": 19.575,
+          "end": 19.762
+        },
+        {
+          "text": "descifrarse",
+          "start": 19.775,
+          "end": 20.512
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Hace",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "text": "unos",
+      "start": 0.412,
+      "end": 0.688
+    },
+    {
+      "text": "cuatro",
+      "start": 0.7,
+      "end": 0.987
+    },
+    {
+      "text": "mil",
+      "start": 1.0,
+      "end": 1.2
+    },
+    {
+      "text": "quinientos",
+      "start": 1.212,
+      "end": 1.762
+    },
+    {
+      "text": "años",
+      "start": 1.775,
+      "end": 2.175
+    },
+    {
+      "text": "en",
+      "start": 2.388,
+      "end": 2.525
+    },
+    {
+      "text": "el",
+      "start": 2.538,
+      "end": 2.663
+    },
+    {
+      "text": "valle",
+      "start": 2.675,
+      "end": 2.925
+    },
+    {
+      "text": "del",
+      "start": 2.938,
+      "end": 3.1
+    },
+    {
+      "text": "Indo",
+      "start": 3.112,
+      "end": 3.412
+    },
+    {
+      "text": "se",
+      "start": 3.675,
+      "end": 3.812
+    },
+    {
+      "text": "usaban",
+      "start": 3.825,
+      "end": 4.263
+    },
+    {
+      "text": "sellos",
+      "start": 4.275,
+      "end": 4.663
+    },
+    {
+      "text": "de",
+      "start": 4.675,
+      "end": 4.763
+    },
+    {
+      "text": "piedra",
+      "start": 4.775,
+      "end": 5.225
+    },
+    {
+      "text": "Comerciantes",
+      "start": 6.088,
+      "end": 6.812
+    },
+    {
+      "text": "y",
+      "start": 6.825,
+      "end": 6.862
+    },
+    {
+      "text": "artesanos",
+      "start": 6.875,
+      "end": 7.487
+    },
+    {
+      "text": "marcaban",
+      "start": 7.5,
+      "end": 7.975
+    },
+    {
+      "text": "con",
+      "start": 7.987,
+      "end": 8.188
+    },
+    {
+      "text": "ellos",
+      "start": 8.2,
+      "end": 8.45
+    },
+    {
+      "text": "sus",
+      "start": 8.463,
+      "end": 8.638
+    },
+    {
+      "text": "jarras",
+      "start": 8.65,
+      "end": 9.188
+    },
+    {
+      "text": "La",
+      "start": 10.05,
+      "end": 10.213
+    },
+    {
+      "text": "figura",
+      "start": 10.225,
+      "end": 10.575
+    },
+    {
+      "text": "se",
+      "start": 10.588,
+      "end": 10.738
+    },
+    {
+      "text": "tallaba",
+      "start": 10.75,
+      "end": 11.162
+    },
+    {
+      "text": "al",
+      "start": 11.175,
+      "end": 11.263
+    },
+    {
+      "text": "revés",
+      "start": 11.275,
+      "end": 11.675
+    },
+    {
+      "text": "en",
+      "start": 11.85,
+      "end": 11.987
+    },
+    {
+      "text": "el",
+      "start": 12.0,
+      "end": 12.125
+    },
+    {
+      "text": "barro",
+      "start": 12.137,
+      "end": 12.425
+    },
+    {
+      "text": "quedaba",
+      "start": 12.438,
+      "end": 12.85
+    },
+    {
+      "text": "al",
+      "start": 12.863,
+      "end": 12.95
+    },
+    {
+      "text": "derecho",
+      "start": 12.963,
+      "end": 13.45
+    },
+    {
+      "text": "El",
+      "start": 14.312,
+      "end": 14.512
+    },
+    {
+      "text": "animal",
+      "start": 14.525,
+      "end": 14.912
+    },
+    {
+      "text": "es",
+      "start": 14.925,
+      "end": 15.038
+    },
+    {
+      "text": "fácil",
+      "start": 15.05,
+      "end": 15.438
+    },
+    {
+      "text": "de",
+      "start": 15.45,
+      "end": 15.537
+    },
+    {
+      "text": "reconocer",
+      "start": 15.55,
+      "end": 16.15
+    },
+    {
+      "text": "es",
+      "start": 16.462,
+      "end": 16.612
+    },
+    {
+      "text": "un",
+      "start": 16.625,
+      "end": 16.762
+    },
+    {
+      "text": "toro",
+      "start": 16.775,
+      "end": 17.137
+    },
+    {
+      "text": "Pero",
+      "start": 18.0,
+      "end": 18.2
+    },
+    {
+      "text": "los",
+      "start": 18.212,
+      "end": 18.362
+    },
+    {
+      "text": "signos",
+      "start": 18.375,
+      "end": 18.738
+    },
+    {
+      "text": "de",
+      "start": 18.75,
+      "end": 18.825
+    },
+    {
+      "text": "arriba",
+      "start": 18.837,
+      "end": 19.162
+    },
+    {
+      "text": "siguen",
+      "start": 19.175,
+      "end": 19.562
+    },
+    {
+      "text": "sin",
+      "start": 19.575,
+      "end": 19.762
+    },
+    {
+      "text": "descifrarse",
+      "start": 19.775,
+      "end": 20.512
+    }
+  ]
+}

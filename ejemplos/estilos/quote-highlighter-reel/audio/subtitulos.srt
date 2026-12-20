@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,263
+Abres un libro en una página cualquiera
+
+2
+00:00:03,125 --> 00:00:05,225
+De pronto una frase te detiene y
+
+3
+00:00:05,237 --> 00:00:08,275
+la subrayas Con otro color sigues la
+
+4
+00:00:08,287 --> 00:00:11,137
+idea hasta el final Años después la
+
+5
+00:00:11,150 --> 00:00:13,825
+encuentras y recuerdas quién eras al leerla
+
+6
+00:00:14,688 --> 00:00:17,438
+Subrayar es conversar y compartir la frase
+
+7
+00:00:17,450 --> 00:00:18,387
+la mantiene viva

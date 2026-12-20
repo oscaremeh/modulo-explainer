@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,812
+Todo edificio resuelve un problema cómo cubrir
+
+2
+00:00:02,825 --> 00:00:05,888
+un hueco En la columnata vigas de
+
+3
+00:00:05,900 --> 00:00:07,888
+piedra van de una columna a otra
+
+4
+00:00:08,750 --> 00:00:10,688
+En el arco piedras en cuña se
+
+5
+00:00:10,700 --> 00:00:12,263
+empujan y bajan el peso a los
+
+6
+00:00:12,275 --> 00:00:15,600
+pilares En el techo una viga amarra
+
+7
+00:00:15,613 --> 00:00:17,363
+la armadura para que no se abra
+
+8
+00:00:18,225 --> 00:00:20,488
+Con esas tres ideas se levantaron plazas
+
+9
+00:00:20,500 --> 00:00:21,950
+y templos durante siglos

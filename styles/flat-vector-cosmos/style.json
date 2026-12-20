@@ -1,0 +1,46 @@
+{
+  "id": "flat-vector-cosmos",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 87,
+  "titleEn": "Cosmos científico vectorial plano",
+  "titleZh": "高饱和扁平矢量科普",
+  "taglineEn": "Una expedición junto al mar sigue un rayo de luz blanca a través de un cristal hasta un cielo lleno de color.",
+  "taglineZh": "一场海上探险，追着一束白光穿过晶体，看它如何分成满天彩虹。",
+  "palette": [
+    "#78EBF9",
+    "#56FFE8",
+    "#153E32",
+    "#3D1662",
+    "#FF5770",
+    "#ED278F",
+    "#FFD349",
+    "#F2FFFA"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Experimentos de luz y color",
+    "Historias de ciencia con personajes",
+    "Exploración espacial y planetaria"
+  ],
+  "bestForZh": [
+    "光与色彩实验",
+    "角色驱动的科学故事",
+    "太空与行星探险"
+  ],
+  "demoTitleEn": "Un arcoíris en un cristal",
+  "demoTitleZh": "晶体里的彩虹",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D vector animation",
+    "Three.js vector math",
+    "Articulated character rigs",
+    "Procedural marbling"
+  ],
+  "fps": 30
+}

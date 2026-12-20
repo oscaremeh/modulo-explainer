@@ -1,0 +1,519 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.176,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.25,
+      "text": "Todo empieza con una chispa una buena",
+      "words": [
+        {
+          "text": "Todo",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "empieza",
+          "start": 0.312,
+          "end": 0.7
+        },
+        {
+          "text": "con",
+          "start": 0.713,
+          "end": 0.9
+        },
+        {
+          "text": "una",
+          "start": 0.912,
+          "end": 1.087
+        },
+        {
+          "text": "chispa",
+          "start": 1.1,
+          "end": 1.525
+        },
+        {
+          "text": "una",
+          "start": 1.85,
+          "end": 1.988
+        },
+        {
+          "text": "buena",
+          "start": 2.0,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "start": 2.263,
+      "end": 5.488,
+      "text": "idea para un episodio Lo grabas lo",
+      "words": [
+        {
+          "text": "idea",
+          "start": 2.263,
+          "end": 2.588
+        },
+        {
+          "text": "para",
+          "start": 2.6,
+          "end": 2.837
+        },
+        {
+          "text": "un",
+          "start": 2.85,
+          "end": 2.988
+        },
+        {
+          "text": "episodio",
+          "start": 3.0,
+          "end": 3.612
+        },
+        {
+          "text": "Lo",
+          "start": 4.475,
+          "end": 4.65
+        },
+        {
+          "text": "grabas",
+          "start": 4.662,
+          "end": 5.125
+        },
+        {
+          "text": "lo",
+          "start": 5.4,
+          "end": 5.488
+        }
+      ]
+    },
+    {
+      "start": 5.5,
+      "end": 7.562,
+      "text": "recortas en clips y lo compartes en",
+      "words": [
+        {
+          "text": "recortas",
+          "start": 5.5,
+          "end": 6.025
+        },
+        {
+          "text": "en",
+          "start": 6.037,
+          "end": 6.162
+        },
+        {
+          "text": "clips",
+          "start": 6.175,
+          "end": 6.587
+        },
+        {
+          "text": "y",
+          "start": 6.6,
+          "end": 6.662
+        },
+        {
+          "text": "lo",
+          "start": 6.675,
+          "end": 6.787
+        },
+        {
+          "text": "compartes",
+          "start": 6.8,
+          "end": 7.412
+        },
+        {
+          "text": "en",
+          "start": 7.425,
+          "end": 7.562
+        }
+      ]
+    },
+    {
+      "start": 7.575,
+      "end": 10.963,
+      "text": "varios canales Tu público comenta y pregunta",
+      "words": [
+        {
+          "text": "varios",
+          "start": 7.575,
+          "end": 7.938
+        },
+        {
+          "text": "canales",
+          "start": 7.95,
+          "end": 8.575
+        },
+        {
+          "text": "Tu",
+          "start": 9.438,
+          "end": 9.562
+        },
+        {
+          "text": "público",
+          "start": 9.575,
+          "end": 10.0
+        },
+        {
+          "text": "comenta",
+          "start": 10.012,
+          "end": 10.362
+        },
+        {
+          "text": "y",
+          "start": 10.375,
+          "end": 10.412
+        },
+        {
+          "text": "pregunta",
+          "start": 10.425,
+          "end": 10.963
+        }
+      ]
+    },
+    {
+      "start": 11.25,
+      "end": 14.612,
+      "text": "y esas respuestas regresan al centro Así",
+      "words": [
+        {
+          "text": "y",
+          "start": 11.25,
+          "end": 11.375
+        },
+        {
+          "text": "esas",
+          "start": 11.387,
+          "end": 11.675
+        },
+        {
+          "text": "respuestas",
+          "start": 11.688,
+          "end": 12.25
+        },
+        {
+          "text": "regresan",
+          "start": 12.262,
+          "end": 12.75
+        },
+        {
+          "text": "al",
+          "start": 12.762,
+          "end": 12.862
+        },
+        {
+          "text": "centro",
+          "start": 12.875,
+          "end": 13.338
+        },
+        {
+          "text": "Así",
+          "start": 14.2,
+          "end": 14.612
+        }
+      ]
+    },
+    {
+      "start": 14.938,
+      "end": 16.837,
+      "text": "el ciclo gana impulso y cada vuelta",
+      "words": [
+        {
+          "text": "el",
+          "start": 14.938,
+          "end": 15.062
+        },
+        {
+          "text": "ciclo",
+          "start": 15.075,
+          "end": 15.425
+        },
+        {
+          "text": "gana",
+          "start": 15.438,
+          "end": 15.65
+        },
+        {
+          "text": "impulso",
+          "start": 15.662,
+          "end": 16.163
+        },
+        {
+          "text": "y",
+          "start": 16.175,
+          "end": 16.25
+        },
+        {
+          "text": "cada",
+          "start": 16.262,
+          "end": 16.512
+        },
+        {
+          "text": "vuelta",
+          "start": 16.525,
+          "end": 16.837
+        }
+      ]
+    },
+    {
+      "start": 16.85,
+      "end": 18.3,
+      "text": "empieza con más ideas",
+      "words": [
+        {
+          "text": "empieza",
+          "start": 16.85,
+          "end": 17.288
+        },
+        {
+          "text": "con",
+          "start": 17.3,
+          "end": 17.488
+        },
+        {
+          "text": "más",
+          "start": 17.5,
+          "end": 17.75
+        },
+        {
+          "text": "ideas",
+          "start": 17.762,
+          "end": 18.3
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Todo",
+      "start": 0.1,
+      "end": 0.3
+    },
+    {
+      "text": "empieza",
+      "start": 0.312,
+      "end": 0.7
+    },
+    {
+      "text": "con",
+      "start": 0.713,
+      "end": 0.9
+    },
+    {
+      "text": "una",
+      "start": 0.912,
+      "end": 1.087
+    },
+    {
+      "text": "chispa",
+      "start": 1.1,
+      "end": 1.525
+    },
+    {
+      "text": "una",
+      "start": 1.85,
+      "end": 1.988
+    },
+    {
+      "text": "buena",
+      "start": 2.0,
+      "end": 2.25
+    },
+    {
+      "text": "idea",
+      "start": 2.263,
+      "end": 2.588
+    },
+    {
+      "text": "para",
+      "start": 2.6,
+      "end": 2.837
+    },
+    {
+      "text": "un",
+      "start": 2.85,
+      "end": 2.988
+    },
+    {
+      "text": "episodio",
+      "start": 3.0,
+      "end": 3.612
+    },
+    {
+      "text": "Lo",
+      "start": 4.475,
+      "end": 4.65
+    },
+    {
+      "text": "grabas",
+      "start": 4.662,
+      "end": 5.125
+    },
+    {
+      "text": "lo",
+      "start": 5.4,
+      "end": 5.488
+    },
+    {
+      "text": "recortas",
+      "start": 5.5,
+      "end": 6.025
+    },
+    {
+      "text": "en",
+      "start": 6.037,
+      "end": 6.162
+    },
+    {
+      "text": "clips",
+      "start": 6.175,
+      "end": 6.587
+    },
+    {
+      "text": "y",
+      "start": 6.6,
+      "end": 6.662
+    },
+    {
+      "text": "lo",
+      "start": 6.675,
+      "end": 6.787
+    },
+    {
+      "text": "compartes",
+      "start": 6.8,
+      "end": 7.412
+    },
+    {
+      "text": "en",
+      "start": 7.425,
+      "end": 7.562
+    },
+    {
+      "text": "varios",
+      "start": 7.575,
+      "end": 7.938
+    },
+    {
+      "text": "canales",
+      "start": 7.95,
+      "end": 8.575
+    },
+    {
+      "text": "Tu",
+      "start": 9.438,
+      "end": 9.562
+    },
+    {
+      "text": "público",
+      "start": 9.575,
+      "end": 10.0
+    },
+    {
+      "text": "comenta",
+      "start": 10.012,
+      "end": 10.362
+    },
+    {
+      "text": "y",
+      "start": 10.375,
+      "end": 10.412
+    },
+    {
+      "text": "pregunta",
+      "start": 10.425,
+      "end": 10.963
+    },
+    {
+      "text": "y",
+      "start": 11.25,
+      "end": 11.375
+    },
+    {
+      "text": "esas",
+      "start": 11.387,
+      "end": 11.675
+    },
+    {
+      "text": "respuestas",
+      "start": 11.688,
+      "end": 12.25
+    },
+    {
+      "text": "regresan",
+      "start": 12.262,
+      "end": 12.75
+    },
+    {
+      "text": "al",
+      "start": 12.762,
+      "end": 12.862
+    },
+    {
+      "text": "centro",
+      "start": 12.875,
+      "end": 13.338
+    },
+    {
+      "text": "Así",
+      "start": 14.2,
+      "end": 14.612
+    },
+    {
+      "text": "el",
+      "start": 14.938,
+      "end": 15.062
+    },
+    {
+      "text": "ciclo",
+      "start": 15.075,
+      "end": 15.425
+    },
+    {
+      "text": "gana",
+      "start": 15.438,
+      "end": 15.65
+    },
+    {
+      "text": "impulso",
+      "start": 15.662,
+      "end": 16.163
+    },
+    {
+      "text": "y",
+      "start": 16.175,
+      "end": 16.25
+    },
+    {
+      "text": "cada",
+      "start": 16.262,
+      "end": 16.512
+    },
+    {
+      "text": "vuelta",
+      "start": 16.525,
+      "end": 16.837
+    },
+    {
+      "text": "empieza",
+      "start": 16.85,
+      "end": 17.288
+    },
+    {
+      "text": "con",
+      "start": 17.3,
+      "end": 17.488
+    },
+    {
+      "text": "más",
+      "start": 17.5,
+      "end": 17.75
+    },
+    {
+      "text": "ideas",
+      "start": 17.762,
+      "end": 18.3
+    }
+  ]
+}

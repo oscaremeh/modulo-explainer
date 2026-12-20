@@ -1,0 +1,45 @@
+{
+  "id": "empire-rank-timeline",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 70,
+  "titleEn": "Línea de tiempo de imperios por ranking",
+  "titleZh": "帝国排行时间轴",
+  "taglineEn": "Sigue cinco imperios por el mapa y mira cómo cada uno toma su lugar según su máxima extensión.",
+  "taglineZh": "沿时间轴看五个帝国的鼎盛版图，比较它们的最大疆域面积。",
+  "palette": [
+    "#393E41",
+    "#5CABCB",
+    "#EBEBEB",
+    "#FF8083",
+    "#F5B840",
+    "#389672",
+    "#9369BA",
+    "#E94C58"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "Los imperios más grandes • Cinco cumbres de 720 a 1920",
+  "demoTitleZh": "大帝国的鼎盛版图 · 公元720年至1920年",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic camera",
+    "Canvas Path2D coastline masks",
+    "Peak-area ranking bars",
+    "Milestone year scrubber"
+  ],
+  "bestForEn": [
+    "Geografía histórica",
+    "Comparaciones de territorio",
+    "Rankings a lo largo del tiempo"
+  ],
+  "bestForZh": [
+    "历史地理",
+    "疆域面积比较",
+    "历年排行演变"
+  ]
+}

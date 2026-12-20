@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:03,388
+Dos personas ganan el mismo sueldo Cada
+
+2
+00:00:03,400 --> 00:00:06,325
+quincena el dinero puede tomar dos caminos
+
+3
+00:00:07,188 --> 00:00:09,088
+Una paga un auto a crédito y
+
+4
+00:00:09,100 --> 00:00:11,612
+cada mes el dinero se va La
+
+5
+00:00:11,625 --> 00:00:13,912
+otra compra acciones y la empresa puede
+
+6
+00:00:13,925 --> 00:00:17,062
+darle parte de sus ganancias Si llegan
+
+7
+00:00:17,075 --> 00:00:21,275
+dividendos los reinvierte Activo o pasivo hacia
+
+8
+00:00:21,288 --> 00:00:22,512
+dónde fluye tu dinero

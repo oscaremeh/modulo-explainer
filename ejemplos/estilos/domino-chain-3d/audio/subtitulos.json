@@ -1,0 +1,720 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.824,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.438,
+      "text": "Un buen hábito empieza diminuto como este",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "buen",
+          "start": 0.275,
+          "end": 0.475
+        },
+        {
+          "text": "hábito",
+          "start": 0.487,
+          "end": 0.762
+        },
+        {
+          "text": "empieza",
+          "start": 0.775,
+          "end": 1.15
+        },
+        {
+          "text": "diminuto",
+          "start": 1.163,
+          "end": 1.725
+        },
+        {
+          "text": "como",
+          "start": 1.962,
+          "end": 2.212
+        },
+        {
+          "text": "este",
+          "start": 2.225,
+          "end": 2.438
+        }
+      ]
+    },
+    {
+      "start": 2.45,
+      "end": 4.5,
+      "text": "dominó y cada ficha es un poco",
+      "words": [
+        {
+          "text": "dominó",
+          "start": 2.45,
+          "end": 2.888
+        },
+        {
+          "text": "y",
+          "start": 3.163,
+          "end": 3.275
+        },
+        {
+          "text": "cada",
+          "start": 3.288,
+          "end": 3.562
+        },
+        {
+          "text": "ficha",
+          "start": 3.575,
+          "end": 3.913
+        },
+        {
+          "text": "es",
+          "start": 3.925,
+          "end": 4.05
+        },
+        {
+          "text": "un",
+          "start": 4.062,
+          "end": 4.2
+        },
+        {
+          "text": "poco",
+          "start": 4.213,
+          "end": 4.5
+        }
+      ]
+    },
+    {
+      "start": 4.513,
+      "end": 7.562,
+      "text": "más grande que la anterior Al principio",
+      "words": [
+        {
+          "text": "más",
+          "start": 4.513,
+          "end": 4.763
+        },
+        {
+          "text": "grande",
+          "start": 4.775,
+          "end": 5.125
+        },
+        {
+          "text": "que",
+          "start": 5.138,
+          "end": 5.263
+        },
+        {
+          "text": "la",
+          "start": 5.275,
+          "end": 5.363
+        },
+        {
+          "text": "anterior",
+          "start": 5.375,
+          "end": 5.975
+        },
+        {
+          "text": "Al",
+          "start": 6.838,
+          "end": 7.025
+        },
+        {
+          "text": "principio",
+          "start": 7.037,
+          "end": 7.562
+        }
+      ]
+    },
+    {
+      "start": 7.575,
+      "end": 9.725,
+      "text": "casi nadie nota el avance ni quien",
+      "words": [
+        {
+          "text": "casi",
+          "start": 7.575,
+          "end": 7.888
+        },
+        {
+          "text": "nadie",
+          "start": 7.9,
+          "end": 8.213
+        },
+        {
+          "text": "nota",
+          "start": 8.225,
+          "end": 8.525
+        },
+        {
+          "text": "el",
+          "start": 8.537,
+          "end": 8.625
+        },
+        {
+          "text": "avance",
+          "start": 8.637,
+          "end": 9.05
+        },
+        {
+          "text": "ni",
+          "start": 9.375,
+          "end": 9.5
+        },
+        {
+          "text": "quien",
+          "start": 9.512,
+          "end": 9.725
+        }
+      ]
+    },
+    {
+      "start": 9.738,
+      "end": 11.763,
+      "text": "lo mira de cerca pero cada logro",
+      "words": [
+        {
+          "text": "lo",
+          "start": 9.738,
+          "end": 9.825
+        },
+        {
+          "text": "mira",
+          "start": 9.838,
+          "end": 10.075
+        },
+        {
+          "text": "de",
+          "start": 10.088,
+          "end": 10.2
+        },
+        {
+          "text": "cerca",
+          "start": 10.213,
+          "end": 10.662
+        },
+        {
+          "text": "pero",
+          "start": 10.963,
+          "end": 11.188
+        },
+        {
+          "text": "cada",
+          "start": 11.2,
+          "end": 11.45
+        },
+        {
+          "text": "logro",
+          "start": 11.463,
+          "end": 11.763
+        }
+      ]
+    },
+    {
+      "start": 11.775,
+      "end": 14.012,
+      "text": "empuja al siguiente con más fuerza y",
+      "words": [
+        {
+          "text": "empuja",
+          "start": 11.775,
+          "end": 12.175
+        },
+        {
+          "text": "al",
+          "start": 12.188,
+          "end": 12.275
+        },
+        {
+          "text": "siguiente",
+          "start": 12.287,
+          "end": 12.75
+        },
+        {
+          "text": "con",
+          "start": 12.762,
+          "end": 12.95
+        },
+        {
+          "text": "más",
+          "start": 12.963,
+          "end": 13.162
+        },
+        {
+          "text": "fuerza",
+          "start": 13.175,
+          "end": 13.638
+        },
+        {
+          "text": "y",
+          "start": 13.912,
+          "end": 14.012
+        }
+      ]
+    },
+    {
+      "start": 14.025,
+      "end": 15.787,
+      "text": "los saltos se vuelven cada vez más",
+      "words": [
+        {
+          "text": "los",
+          "start": 14.025,
+          "end": 14.188
+        },
+        {
+          "text": "saltos",
+          "start": 14.2,
+          "end": 14.55
+        },
+        {
+          "text": "se",
+          "start": 14.562,
+          "end": 14.65
+        },
+        {
+          "text": "vuelven",
+          "start": 14.662,
+          "end": 15.025
+        },
+        {
+          "text": "cada",
+          "start": 15.037,
+          "end": 15.3
+        },
+        {
+          "text": "vez",
+          "start": 15.312,
+          "end": 15.562
+        },
+        {
+          "text": "más",
+          "start": 15.575,
+          "end": 15.787
+        }
+      ]
+    },
+    {
+      "start": 15.8,
+      "end": 19.175,
+      "text": "largos Al final la ficha treinta mide",
+      "words": [
+        {
+          "text": "largos",
+          "start": 15.8,
+          "end": 16.325
+        },
+        {
+          "text": "Al",
+          "start": 17.188,
+          "end": 17.375
+        },
+        {
+          "text": "final",
+          "start": 17.387,
+          "end": 17.775
+        },
+        {
+          "text": "la",
+          "start": 18.113,
+          "end": 18.213
+        },
+        {
+          "text": "ficha",
+          "start": 18.225,
+          "end": 18.538
+        },
+        {
+          "text": "treinta",
+          "start": 18.55,
+          "end": 18.875
+        },
+        {
+          "text": "mide",
+          "start": 18.887,
+          "end": 19.175
+        }
+      ]
+    },
+    {
+      "start": 19.188,
+      "end": 21.225,
+      "text": "unos cien metros más alta que los",
+      "words": [
+        {
+          "text": "unos",
+          "start": 19.188,
+          "end": 19.45
+        },
+        {
+          "text": "cien",
+          "start": 19.462,
+          "end": 19.662
+        },
+        {
+          "text": "metros",
+          "start": 19.675,
+          "end": 20.137
+        },
+        {
+          "text": "más",
+          "start": 20.375,
+          "end": 20.625
+        },
+        {
+          "text": "alta",
+          "start": 20.637,
+          "end": 20.912
+        },
+        {
+          "text": "que",
+          "start": 20.925,
+          "end": 21.05
+        },
+        {
+          "text": "los",
+          "start": 21.062,
+          "end": 21.225
+        }
+      ]
+    },
+    {
+      "start": 21.238,
+      "end": 21.95,
+      "text": "edificios",
+      "words": [
+        {
+          "text": "edificios",
+          "start": 21.238,
+          "end": 21.95
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "buen",
+      "start": 0.275,
+      "end": 0.475
+    },
+    {
+      "text": "hábito",
+      "start": 0.487,
+      "end": 0.762
+    },
+    {
+      "text": "empieza",
+      "start": 0.775,
+      "end": 1.15
+    },
+    {
+      "text": "diminuto",
+      "start": 1.163,
+      "end": 1.725
+    },
+    {
+      "text": "como",
+      "start": 1.962,
+      "end": 2.212
+    },
+    {
+      "text": "este",
+      "start": 2.225,
+      "end": 2.438
+    },
+    {
+      "text": "dominó",
+      "start": 2.45,
+      "end": 2.888
+    },
+    {
+      "text": "y",
+      "start": 3.163,
+      "end": 3.275
+    },
+    {
+      "text": "cada",
+      "start": 3.288,
+      "end": 3.562
+    },
+    {
+      "text": "ficha",
+      "start": 3.575,
+      "end": 3.913
+    },
+    {
+      "text": "es",
+      "start": 3.925,
+      "end": 4.05
+    },
+    {
+      "text": "un",
+      "start": 4.062,
+      "end": 4.2
+    },
+    {
+      "text": "poco",
+      "start": 4.213,
+      "end": 4.5
+    },
+    {
+      "text": "más",
+      "start": 4.513,
+      "end": 4.763
+    },
+    {
+      "text": "grande",
+      "start": 4.775,
+      "end": 5.125
+    },
+    {
+      "text": "que",
+      "start": 5.138,
+      "end": 5.263
+    },
+    {
+      "text": "la",
+      "start": 5.275,
+      "end": 5.363
+    },
+    {
+      "text": "anterior",
+      "start": 5.375,
+      "end": 5.975
+    },
+    {
+      "text": "Al",
+      "start": 6.838,
+      "end": 7.025
+    },
+    {
+      "text": "principio",
+      "start": 7.037,
+      "end": 7.562
+    },
+    {
+      "text": "casi",
+      "start": 7.575,
+      "end": 7.888
+    },
+    {
+      "text": "nadie",
+      "start": 7.9,
+      "end": 8.213
+    },
+    {
+      "text": "nota",
+      "start": 8.225,
+      "end": 8.525
+    },
+    {
+      "text": "el",
+      "start": 8.537,
+      "end": 8.625
+    },
+    {
+      "text": "avance",
+      "start": 8.637,
+      "end": 9.05
+    },
+    {
+      "text": "ni",
+      "start": 9.375,
+      "end": 9.5
+    },
+    {
+      "text": "quien",
+      "start": 9.512,
+      "end": 9.725
+    },
+    {
+      "text": "lo",
+      "start": 9.738,
+      "end": 9.825
+    },
+    {
+      "text": "mira",
+      "start": 9.838,
+      "end": 10.075
+    },
+    {
+      "text": "de",
+      "start": 10.088,
+      "end": 10.2
+    },
+    {
+      "text": "cerca",
+      "start": 10.213,
+      "end": 10.662
+    },
+    {
+      "text": "pero",
+      "start": 10.963,
+      "end": 11.188
+    },
+    {
+      "text": "cada",
+      "start": 11.2,
+      "end": 11.45
+    },
+    {
+      "text": "logro",
+      "start": 11.463,
+      "end": 11.763
+    },
+    {
+      "text": "empuja",
+      "start": 11.775,
+      "end": 12.175
+    },
+    {
+      "text": "al",
+      "start": 12.188,
+      "end": 12.275
+    },
+    {
+      "text": "siguiente",
+      "start": 12.287,
+      "end": 12.75
+    },
+    {
+      "text": "con",
+      "start": 12.762,
+      "end": 12.95
+    },
+    {
+      "text": "más",
+      "start": 12.963,
+      "end": 13.162
+    },
+    {
+      "text": "fuerza",
+      "start": 13.175,
+      "end": 13.638
+    },
+    {
+      "text": "y",
+      "start": 13.912,
+      "end": 14.012
+    },
+    {
+      "text": "los",
+      "start": 14.025,
+      "end": 14.188
+    },
+    {
+      "text": "saltos",
+      "start": 14.2,
+      "end": 14.55
+    },
+    {
+      "text": "se",
+      "start": 14.562,
+      "end": 14.65
+    },
+    {
+      "text": "vuelven",
+      "start": 14.662,
+      "end": 15.025
+    },
+    {
+      "text": "cada",
+      "start": 15.037,
+      "end": 15.3
+    },
+    {
+      "text": "vez",
+      "start": 15.312,
+      "end": 15.562
+    },
+    {
+      "text": "más",
+      "start": 15.575,
+      "end": 15.787
+    },
+    {
+      "text": "largos",
+      "start": 15.8,
+      "end": 16.325
+    },
+    {
+      "text": "Al",
+      "start": 17.188,
+      "end": 17.375
+    },
+    {
+      "text": "final",
+      "start": 17.387,
+      "end": 17.775
+    },
+    {
+      "text": "la",
+      "start": 18.113,
+      "end": 18.213
+    },
+    {
+      "text": "ficha",
+      "start": 18.225,
+      "end": 18.538
+    },
+    {
+      "text": "treinta",
+      "start": 18.55,
+      "end": 18.875
+    },
+    {
+      "text": "mide",
+      "start": 18.887,
+      "end": 19.175
+    },
+    {
+      "text": "unos",
+      "start": 19.188,
+      "end": 19.45
+    },
+    {
+      "text": "cien",
+      "start": 19.462,
+      "end": 19.662
+    },
+    {
+      "text": "metros",
+      "start": 19.675,
+      "end": 20.137
+    },
+    {
+      "text": "más",
+      "start": 20.375,
+      "end": 20.625
+    },
+    {
+      "text": "alta",
+      "start": 20.637,
+      "end": 20.912
+    },
+    {
+      "text": "que",
+      "start": 20.925,
+      "end": 21.05
+    },
+    {
+      "text": "los",
+      "start": 21.062,
+      "end": 21.225
+    },
+    {
+      "text": "edificios",
+      "start": 21.238,
+      "end": 21.95
+    }
+  ]
+}

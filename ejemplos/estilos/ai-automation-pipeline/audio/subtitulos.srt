@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,513
+Una cocinera graba un solo video preparando
+
+2
+00:00:02,525 --> 00:00:05,975
+mole La inteligencia artificial lo transcribe y
+
+3
+00:00:05,987 --> 00:00:09,350
+separa los mejores momentos De esa única
+
+4
+00:00:09,363 --> 00:00:11,812
+entrada sale un chorro de clips textos
+
+5
+00:00:11,825 --> 00:00:14,050
+para cada red y respuestas a clientes
+
+6
+00:00:14,912 --> 00:00:16,613
+Arma el flujo una vez y deja
+
+7
+00:00:16,625 --> 00:00:17,600
+que se multiplique

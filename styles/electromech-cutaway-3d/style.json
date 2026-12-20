@@ -1,0 +1,47 @@
+{
+  "id": "electromech-cutaway-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 101,
+  "titleEn": "Corte electromecánico en 3D",
+  "titleZh": "高精密三维电机与物理拆解",
+  "taglineEn": "Separa las piezas de un motor y sigue la corriente desde las bobinas de cobre hasta un ventilador que gira.",
+  "taglineZh": "沿轴拆开电机，观察线圈电流如何带动风扇旋转。",
+  "palette": [
+    "#F2F2F2",
+    "#9E9E9E",
+    "#29292C",
+    "#BFC1C3",
+    "#CB733B",
+    "#00F2FA",
+    "#F4AC19",
+    "#00C848",
+    "#FFED16"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Máquinas y accionamientos eléctricos",
+    "Electromagnetismo",
+    "Cortes de piezas mecánicas"
+  ],
+  "bestForZh": [
+    "电机与传动",
+    "电磁学",
+    "机械剖视动画"
+  ],
+  "demoTitleEn": "¿Cómo hace girar un ventilador un motor sin escobillas?",
+  "demoTitleZh": "无刷电机如何带动风扇？",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Lathed steel and wound copper",
+    "Six-step commutation",
+    "Projected annotations"
+  ]
+}

@@ -1,0 +1,1 @@
+Le haces una pregunta a una inteligencia artificial y hay dos caminos. Por la nube, viaja por internet hasta un centro de datos. Ahí la procesan servidores ajenos, que leen lo que escribes. En local, un equipo en tu escritorio responde sin internet y nada sale de casa.

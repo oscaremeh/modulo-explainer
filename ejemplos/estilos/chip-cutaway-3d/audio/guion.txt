@@ -1,0 +1,5 @@
+¿Qué hay dentro de una consola? Unos reguladores le dan energía estable al chip.
+Bajo la tapa hay silicio sobre capas de tarjeta.
+Pistas de cobre llevan las señales entre niveles.
+Al final, un transistor: si la compuerta recibe voltaje, pasan los electrones.
+Miles de millones de ellos caben en una consola portátil.

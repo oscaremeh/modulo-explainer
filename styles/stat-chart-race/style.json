@@ -1,0 +1,44 @@
+{
+  "id": "stat-chart-race",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 30,
+  "titleEn": "Carrera animada de gráficas de barras",
+  "titleZh": "动态排行榜赛跑图",
+  "taglineEn": "Sigue diez barras de colores a lo largo de mil años de cambios en el ranking.",
+  "taglineZh": "十条彩色横柱随年份交替领先，展现千年间的排名变化。",
+  "palette": [
+    "#FFFFFF",
+    "#131D32",
+    "#40B6B3",
+    "#F47358",
+    "#DA407C",
+    "#265AF1",
+    "#FFB734"
+  ],
+  "bgm": "cyber_grid",
+  "demoTitleEn": "¿De qué muere la gente? Una carrera simulada, 1000–2026",
+  "demoTitleZh": "人们因何离世？1000–2026 年模拟死因排行",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D bar race",
+    "Three.js orthographic projection",
+    "Procedural pictograms",
+    "Stacked area timeline"
+  ],
+  "bestForEn": [
+    "Rankings de largo plazo",
+    "Adopción de tecnología por categoría",
+    "Cambios en la participación de mercado"
+  ],
+  "bestForZh": [
+    "跨年代动态排行",
+    "各类技术普及趋势",
+    "市场份额变迁"
+  ]
+}

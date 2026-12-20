@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,275
+Le haces una pregunta a una inteligencia
+
+2
+00:00:02,288 --> 00:00:05,275
+artificial y hay dos caminos Por la
+
+3
+00:00:05,287 --> 00:00:07,750
+nube viaja por internet hasta un centro
+
+4
+00:00:07,763 --> 00:00:11,287
+de datos Ahí la procesan servidores ajenos
+
+5
+00:00:11,537 --> 00:00:14,350
+que leen lo que escribes En local
+
+6
+00:00:14,725 --> 00:00:16,625
+un equipo en tu escritorio responde sin
+
+7
+00:00:16,637 --> 00:00:18,488
+internet y nada sale de casa

@@ -1,0 +1,5 @@
+¿Por qué tu perfil carga más rápido la segunda vez?
+Un balanceador manda tu petición a uno de los servidores.
+La caché todavía no tiene tu perfil, así que el servidor lo lee de la base de datos,
+y luego guarda una copia de tu perfil en la caché.
+La segunda vez, la caché responde sola, sin tocar la base de datos.

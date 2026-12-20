@@ -1,0 +1,549 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.12,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.013,
+      "text": "Sobre una placa redonda de acero hay",
+      "words": [
+        {
+          "text": "Sobre",
+          "start": 0.1,
+          "end": 0.475
+        },
+        {
+          "text": "una",
+          "start": 0.487,
+          "end": 0.688
+        },
+        {
+          "text": "placa",
+          "start": 0.7,
+          "end": 1.025
+        },
+        {
+          "text": "redonda",
+          "start": 1.038,
+          "end": 1.425
+        },
+        {
+          "text": "de",
+          "start": 1.438,
+          "end": 1.55
+        },
+        {
+          "text": "acero",
+          "start": 1.562,
+          "end": 1.9
+        },
+        {
+          "text": "hay",
+          "start": 1.913,
+          "end": 2.013
+        }
+      ]
+    },
+    {
+      "start": 2.025,
+      "end": 5.037,
+      "text": "cientos de cuentas regadas sin orden Una",
+      "words": [
+        {
+          "text": "cientos",
+          "start": 2.025,
+          "end": 2.462
+        },
+        {
+          "text": "de",
+          "start": 2.475,
+          "end": 2.562
+        },
+        {
+          "text": "cuentas",
+          "start": 2.575,
+          "end": 2.988
+        },
+        {
+          "text": "regadas",
+          "start": 3.0,
+          "end": 3.4
+        },
+        {
+          "text": "sin",
+          "start": 3.413,
+          "end": 3.587
+        },
+        {
+          "text": "orden",
+          "start": 3.6,
+          "end": 3.988
+        },
+        {
+          "text": "Una",
+          "start": 4.85,
+          "end": 5.037
+        }
+      ]
+    },
+    {
+      "start": 5.05,
+      "end": 6.987,
+      "text": "bocina debajo la hace vibrar con un",
+      "words": [
+        {
+          "text": "bocina",
+          "start": 5.05,
+          "end": 5.438
+        },
+        {
+          "text": "debajo",
+          "start": 5.45,
+          "end": 5.85
+        },
+        {
+          "text": "la",
+          "start": 5.862,
+          "end": 6.037
+        },
+        {
+          "text": "hace",
+          "start": 6.05,
+          "end": 6.263
+        },
+        {
+          "text": "vibrar",
+          "start": 6.275,
+          "end": 6.638
+        },
+        {
+          "text": "con",
+          "start": 6.65,
+          "end": 6.838
+        },
+        {
+          "text": "un",
+          "start": 6.85,
+          "end": 6.987
+        }
+      ]
+    },
+    {
+      "start": 7.0,
+      "end": 10.213,
+      "text": "tono fijo y las cuentas brincan Poco",
+      "words": [
+        {
+          "text": "tono",
+          "start": 7.0,
+          "end": 7.25
+        },
+        {
+          "text": "fijo",
+          "start": 7.263,
+          "end": 7.65
+        },
+        {
+          "text": "y",
+          "start": 7.888,
+          "end": 7.975
+        },
+        {
+          "text": "las",
+          "start": 7.987,
+          "end": 8.175
+        },
+        {
+          "text": "cuentas",
+          "start": 8.188,
+          "end": 8.6
+        },
+        {
+          "text": "brincan",
+          "start": 8.613,
+          "end": 9.113
+        },
+        {
+          "text": "Poco",
+          "start": 9.975,
+          "end": 10.213
+        }
+      ]
+    },
+    {
+      "start": 10.225,
+      "end": 12.213,
+      "text": "a poco se juntan en círculos ahí",
+      "words": [
+        {
+          "text": "a",
+          "start": 10.225,
+          "end": 10.262
+        },
+        {
+          "text": "poco",
+          "start": 10.275,
+          "end": 10.55
+        },
+        {
+          "text": "se",
+          "start": 10.562,
+          "end": 10.675
+        },
+        {
+          "text": "juntan",
+          "start": 10.688,
+          "end": 11.05
+        },
+        {
+          "text": "en",
+          "start": 11.062,
+          "end": 11.162
+        },
+        {
+          "text": "círculos",
+          "start": 11.175,
+          "end": 11.763
+        },
+        {
+          "text": "ahí",
+          "start": 11.988,
+          "end": 12.213
+        }
+      ]
+    },
+    {
+      "start": 12.225,
+      "end": 14.875,
+      "text": "la placa casi no se mueve Al",
+      "words": [
+        {
+          "text": "la",
+          "start": 12.225,
+          "end": 12.35
+        },
+        {
+          "text": "placa",
+          "start": 12.363,
+          "end": 12.7
+        },
+        {
+          "text": "casi",
+          "start": 12.713,
+          "end": 13.075
+        },
+        {
+          "text": "no",
+          "start": 13.088,
+          "end": 13.263
+        },
+        {
+          "text": "se",
+          "start": 13.275,
+          "end": 13.4
+        },
+        {
+          "text": "mueve",
+          "start": 13.412,
+          "end": 13.812
+        },
+        {
+          "text": "Al",
+          "start": 14.675,
+          "end": 14.875
+        }
+      ]
+    },
+    {
+      "start": 14.887,
+      "end": 17.25,
+      "text": "apagar el sonido los anillos se quedan",
+      "words": [
+        {
+          "text": "apagar",
+          "start": 14.887,
+          "end": 15.25
+        },
+        {
+          "text": "el",
+          "start": 15.262,
+          "end": 15.35
+        },
+        {
+          "text": "sonido",
+          "start": 15.363,
+          "end": 15.825
+        },
+        {
+          "text": "los",
+          "start": 16.125,
+          "end": 16.275
+        },
+        {
+          "text": "anillos",
+          "start": 16.288,
+          "end": 16.675
+        },
+        {
+          "text": "se",
+          "start": 16.688,
+          "end": 16.8
+        },
+        {
+          "text": "quedan",
+          "start": 16.812,
+          "end": 17.25
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Sobre",
+      "start": 0.1,
+      "end": 0.475
+    },
+    {
+      "text": "una",
+      "start": 0.487,
+      "end": 0.688
+    },
+    {
+      "text": "placa",
+      "start": 0.7,
+      "end": 1.025
+    },
+    {
+      "text": "redonda",
+      "start": 1.038,
+      "end": 1.425
+    },
+    {
+      "text": "de",
+      "start": 1.438,
+      "end": 1.55
+    },
+    {
+      "text": "acero",
+      "start": 1.562,
+      "end": 1.9
+    },
+    {
+      "text": "hay",
+      "start": 1.913,
+      "end": 2.013
+    },
+    {
+      "text": "cientos",
+      "start": 2.025,
+      "end": 2.462
+    },
+    {
+      "text": "de",
+      "start": 2.475,
+      "end": 2.562
+    },
+    {
+      "text": "cuentas",
+      "start": 2.575,
+      "end": 2.988
+    },
+    {
+      "text": "regadas",
+      "start": 3.0,
+      "end": 3.4
+    },
+    {
+      "text": "sin",
+      "start": 3.413,
+      "end": 3.587
+    },
+    {
+      "text": "orden",
+      "start": 3.6,
+      "end": 3.988
+    },
+    {
+      "text": "Una",
+      "start": 4.85,
+      "end": 5.037
+    },
+    {
+      "text": "bocina",
+      "start": 5.05,
+      "end": 5.438
+    },
+    {
+      "text": "debajo",
+      "start": 5.45,
+      "end": 5.85
+    },
+    {
+      "text": "la",
+      "start": 5.862,
+      "end": 6.037
+    },
+    {
+      "text": "hace",
+      "start": 6.05,
+      "end": 6.263
+    },
+    {
+      "text": "vibrar",
+      "start": 6.275,
+      "end": 6.638
+    },
+    {
+      "text": "con",
+      "start": 6.65,
+      "end": 6.838
+    },
+    {
+      "text": "un",
+      "start": 6.85,
+      "end": 6.987
+    },
+    {
+      "text": "tono",
+      "start": 7.0,
+      "end": 7.25
+    },
+    {
+      "text": "fijo",
+      "start": 7.263,
+      "end": 7.65
+    },
+    {
+      "text": "y",
+      "start": 7.888,
+      "end": 7.975
+    },
+    {
+      "text": "las",
+      "start": 7.987,
+      "end": 8.175
+    },
+    {
+      "text": "cuentas",
+      "start": 8.188,
+      "end": 8.6
+    },
+    {
+      "text": "brincan",
+      "start": 8.613,
+      "end": 9.113
+    },
+    {
+      "text": "Poco",
+      "start": 9.975,
+      "end": 10.213
+    },
+    {
+      "text": "a",
+      "start": 10.225,
+      "end": 10.262
+    },
+    {
+      "text": "poco",
+      "start": 10.275,
+      "end": 10.55
+    },
+    {
+      "text": "se",
+      "start": 10.562,
+      "end": 10.675
+    },
+    {
+      "text": "juntan",
+      "start": 10.688,
+      "end": 11.05
+    },
+    {
+      "text": "en",
+      "start": 11.062,
+      "end": 11.162
+    },
+    {
+      "text": "círculos",
+      "start": 11.175,
+      "end": 11.763
+    },
+    {
+      "text": "ahí",
+      "start": 11.988,
+      "end": 12.213
+    },
+    {
+      "text": "la",
+      "start": 12.225,
+      "end": 12.35
+    },
+    {
+      "text": "placa",
+      "start": 12.363,
+      "end": 12.7
+    },
+    {
+      "text": "casi",
+      "start": 12.713,
+      "end": 13.075
+    },
+    {
+      "text": "no",
+      "start": 13.088,
+      "end": 13.263
+    },
+    {
+      "text": "se",
+      "start": 13.275,
+      "end": 13.4
+    },
+    {
+      "text": "mueve",
+      "start": 13.412,
+      "end": 13.812
+    },
+    {
+      "text": "Al",
+      "start": 14.675,
+      "end": 14.875
+    },
+    {
+      "text": "apagar",
+      "start": 14.887,
+      "end": 15.25
+    },
+    {
+      "text": "el",
+      "start": 15.262,
+      "end": 15.35
+    },
+    {
+      "text": "sonido",
+      "start": 15.363,
+      "end": 15.825
+    },
+    {
+      "text": "los",
+      "start": 16.125,
+      "end": 16.275
+    },
+    {
+      "text": "anillos",
+      "start": 16.288,
+      "end": 16.675
+    },
+    {
+      "text": "se",
+      "start": 16.688,
+      "end": 16.8
+    },
+    {
+      "text": "quedan",
+      "start": 16.812,
+      "end": 17.25
+    }
+  ]
+}

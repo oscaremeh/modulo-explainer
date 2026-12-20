@@ -1,0 +1,653 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.936,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.688,
+      "text": "Cuando el agua corre por un tubo",
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 0.1,
+          "end": 0.363
+        },
+        {
+          "text": "el",
+          "start": 0.375,
+          "end": 0.475
+        },
+        {
+          "text": "agua",
+          "start": 0.487,
+          "end": 0.7
+        },
+        {
+          "text": "corre",
+          "start": 0.713,
+          "end": 1.025
+        },
+        {
+          "text": "por",
+          "start": 1.038,
+          "end": 1.2
+        },
+        {
+          "text": "un",
+          "start": 1.212,
+          "end": 1.337
+        },
+        {
+          "text": "tubo",
+          "start": 1.35,
+          "end": 1.688
+        }
+      ]
+    },
+    {
+      "start": 1.95,
+      "end": 4.6,
+      "text": "dónde baja su presión Si el área",
+      "words": [
+        {
+          "text": "dónde",
+          "start": 1.95,
+          "end": 2.175
+        },
+        {
+          "text": "baja",
+          "start": 2.188,
+          "end": 2.45
+        },
+        {
+          "text": "su",
+          "start": 2.462,
+          "end": 2.6
+        },
+        {
+          "text": "presión",
+          "start": 2.612,
+          "end": 3.087
+        },
+        {
+          "text": "Si",
+          "start": 3.95,
+          "end": 4.213
+        },
+        {
+          "text": "el",
+          "start": 4.225,
+          "end": 4.362
+        },
+        {
+          "text": "área",
+          "start": 4.375,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "start": 4.612,
+      "end": 6.4,
+      "text": "del tubo baja a la mitad el",
+      "words": [
+        {
+          "text": "del",
+          "start": 4.612,
+          "end": 4.812
+        },
+        {
+          "text": "tubo",
+          "start": 4.825,
+          "end": 5.1
+        },
+        {
+          "text": "baja",
+          "start": 5.112,
+          "end": 5.4
+        },
+        {
+          "text": "a",
+          "start": 5.412,
+          "end": 5.438
+        },
+        {
+          "text": "la",
+          "start": 5.45,
+          "end": 5.538
+        },
+        {
+          "text": "mitad",
+          "start": 5.55,
+          "end": 5.912
+        },
+        {
+          "text": "el",
+          "start": 6.237,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "start": 6.412,
+      "end": 8.988,
+      "text": "agua va el doble de rápido Para",
+      "words": [
+        {
+          "text": "agua",
+          "start": 6.412,
+          "end": 6.637
+        },
+        {
+          "text": "va",
+          "start": 6.65,
+          "end": 6.812
+        },
+        {
+          "text": "el",
+          "start": 6.825,
+          "end": 6.938
+        },
+        {
+          "text": "doble",
+          "start": 6.95,
+          "end": 7.237
+        },
+        {
+          "text": "de",
+          "start": 7.25,
+          "end": 7.362
+        },
+        {
+          "text": "rápido",
+          "start": 7.375,
+          "end": 7.912
+        },
+        {
+          "text": "Para",
+          "start": 8.775,
+          "end": 8.988
+        }
+      ]
+    },
+    {
+      "start": 9.0,
+      "end": 12.0,
+      "text": "acelerar pierde presión en este ejemplo seis",
+      "words": [
+        {
+          "text": "acelerar",
+          "start": 9.0,
+          "end": 9.55
+        },
+        {
+          "text": "pierde",
+          "start": 9.562,
+          "end": 9.887
+        },
+        {
+          "text": "presión",
+          "start": 9.9,
+          "end": 10.338
+        },
+        {
+          "text": "en",
+          "start": 10.575,
+          "end": 10.688
+        },
+        {
+          "text": "este",
+          "start": 10.7,
+          "end": 10.938
+        },
+        {
+          "text": "ejemplo",
+          "start": 10.95,
+          "end": 11.425
+        },
+        {
+          "text": "seis",
+          "start": 11.688,
+          "end": 12.0
+        }
+      ]
+    },
+    {
+      "start": 12.012,
+      "end": 15.487,
+      "text": "kilopascales Si la salida sube un metro",
+      "words": [
+        {
+          "text": "kilopascales",
+          "start": 12.012,
+          "end": 12.95
+        },
+        {
+          "text": "Si",
+          "start": 13.812,
+          "end": 14.062
+        },
+        {
+          "text": "la",
+          "start": 14.075,
+          "end": 14.188
+        },
+        {
+          "text": "salida",
+          "start": 14.2,
+          "end": 14.612
+        },
+        {
+          "text": "sube",
+          "start": 14.625,
+          "end": 14.938
+        },
+        {
+          "text": "un",
+          "start": 14.95,
+          "end": 15.087
+        },
+        {
+          "text": "metro",
+          "start": 15.1,
+          "end": 15.487
+        }
+      ]
+    },
+    {
+      "start": 15.75,
+      "end": 18.463,
+      "text": "pierde casi diez más Por eso en",
+      "words": [
+        {
+          "text": "pierde",
+          "start": 15.75,
+          "end": 16.113
+        },
+        {
+          "text": "casi",
+          "start": 16.125,
+          "end": 16.462
+        },
+        {
+          "text": "diez",
+          "start": 16.475,
+          "end": 16.763
+        },
+        {
+          "text": "más",
+          "start": 16.775,
+          "end": 17.175
+        },
+        {
+          "text": "Por",
+          "start": 18.038,
+          "end": 18.2
+        },
+        {
+          "text": "eso",
+          "start": 18.212,
+          "end": 18.4
+        },
+        {
+          "text": "en",
+          "start": 18.413,
+          "end": 18.463
+        }
+      ]
+    },
+    {
+      "start": 18.475,
+      "end": 20.238,
+      "text": "los pisos altos el agua sale con",
+      "words": [
+        {
+          "text": "los",
+          "start": 18.475,
+          "end": 18.625
+        },
+        {
+          "text": "pisos",
+          "start": 18.637,
+          "end": 19.012
+        },
+        {
+          "text": "altos",
+          "start": 19.025,
+          "end": 19.362
+        },
+        {
+          "text": "el",
+          "start": 19.375,
+          "end": 19.5
+        },
+        {
+          "text": "agua",
+          "start": 19.512,
+          "end": 19.712
+        },
+        {
+          "text": "sale",
+          "start": 19.725,
+          "end": 20.038
+        },
+        {
+          "text": "con",
+          "start": 20.05,
+          "end": 20.238
+        }
+      ]
+    },
+    {
+      "start": 20.25,
+      "end": 21.062,
+      "text": "menos fuerza",
+      "words": [
+        {
+          "text": "menos",
+          "start": 20.25,
+          "end": 20.562
+        },
+        {
+          "text": "fuerza",
+          "start": 20.575,
+          "end": 21.062
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuando",
+      "start": 0.1,
+      "end": 0.363
+    },
+    {
+      "text": "el",
+      "start": 0.375,
+      "end": 0.475
+    },
+    {
+      "text": "agua",
+      "start": 0.487,
+      "end": 0.7
+    },
+    {
+      "text": "corre",
+      "start": 0.713,
+      "end": 1.025
+    },
+    {
+      "text": "por",
+      "start": 1.038,
+      "end": 1.2
+    },
+    {
+      "text": "un",
+      "start": 1.212,
+      "end": 1.337
+    },
+    {
+      "text": "tubo",
+      "start": 1.35,
+      "end": 1.688
+    },
+    {
+      "text": "dónde",
+      "start": 1.95,
+      "end": 2.175
+    },
+    {
+      "text": "baja",
+      "start": 2.188,
+      "end": 2.45
+    },
+    {
+      "text": "su",
+      "start": 2.462,
+      "end": 2.6
+    },
+    {
+      "text": "presión",
+      "start": 2.612,
+      "end": 3.087
+    },
+    {
+      "text": "Si",
+      "start": 3.95,
+      "end": 4.213
+    },
+    {
+      "text": "el",
+      "start": 4.225,
+      "end": 4.362
+    },
+    {
+      "text": "área",
+      "start": 4.375,
+      "end": 4.6
+    },
+    {
+      "text": "del",
+      "start": 4.612,
+      "end": 4.812
+    },
+    {
+      "text": "tubo",
+      "start": 4.825,
+      "end": 5.1
+    },
+    {
+      "text": "baja",
+      "start": 5.112,
+      "end": 5.4
+    },
+    {
+      "text": "a",
+      "start": 5.412,
+      "end": 5.438
+    },
+    {
+      "text": "la",
+      "start": 5.45,
+      "end": 5.538
+    },
+    {
+      "text": "mitad",
+      "start": 5.55,
+      "end": 5.912
+    },
+    {
+      "text": "el",
+      "start": 6.237,
+      "end": 6.4
+    },
+    {
+      "text": "agua",
+      "start": 6.412,
+      "end": 6.637
+    },
+    {
+      "text": "va",
+      "start": 6.65,
+      "end": 6.812
+    },
+    {
+      "text": "el",
+      "start": 6.825,
+      "end": 6.938
+    },
+    {
+      "text": "doble",
+      "start": 6.95,
+      "end": 7.237
+    },
+    {
+      "text": "de",
+      "start": 7.25,
+      "end": 7.362
+    },
+    {
+      "text": "rápido",
+      "start": 7.375,
+      "end": 7.912
+    },
+    {
+      "text": "Para",
+      "start": 8.775,
+      "end": 8.988
+    },
+    {
+      "text": "acelerar",
+      "start": 9.0,
+      "end": 9.55
+    },
+    {
+      "text": "pierde",
+      "start": 9.562,
+      "end": 9.887
+    },
+    {
+      "text": "presión",
+      "start": 9.9,
+      "end": 10.338
+    },
+    {
+      "text": "en",
+      "start": 10.575,
+      "end": 10.688
+    },
+    {
+      "text": "este",
+      "start": 10.7,
+      "end": 10.938
+    },
+    {
+      "text": "ejemplo",
+      "start": 10.95,
+      "end": 11.425
+    },
+    {
+      "text": "seis",
+      "start": 11.688,
+      "end": 12.0
+    },
+    {
+      "text": "kilopascales",
+      "start": 12.012,
+      "end": 12.95
+    },
+    {
+      "text": "Si",
+      "start": 13.812,
+      "end": 14.062
+    },
+    {
+      "text": "la",
+      "start": 14.075,
+      "end": 14.188
+    },
+    {
+      "text": "salida",
+      "start": 14.2,
+      "end": 14.612
+    },
+    {
+      "text": "sube",
+      "start": 14.625,
+      "end": 14.938
+    },
+    {
+      "text": "un",
+      "start": 14.95,
+      "end": 15.087
+    },
+    {
+      "text": "metro",
+      "start": 15.1,
+      "end": 15.487
+    },
+    {
+      "text": "pierde",
+      "start": 15.75,
+      "end": 16.113
+    },
+    {
+      "text": "casi",
+      "start": 16.125,
+      "end": 16.462
+    },
+    {
+      "text": "diez",
+      "start": 16.475,
+      "end": 16.763
+    },
+    {
+      "text": "más",
+      "start": 16.775,
+      "end": 17.175
+    },
+    {
+      "text": "Por",
+      "start": 18.038,
+      "end": 18.2
+    },
+    {
+      "text": "eso",
+      "start": 18.212,
+      "end": 18.4
+    },
+    {
+      "text": "en",
+      "start": 18.413,
+      "end": 18.463
+    },
+    {
+      "text": "los",
+      "start": 18.475,
+      "end": 18.625
+    },
+    {
+      "text": "pisos",
+      "start": 18.637,
+      "end": 19.012
+    },
+    {
+      "text": "altos",
+      "start": 19.025,
+      "end": 19.362
+    },
+    {
+      "text": "el",
+      "start": 19.375,
+      "end": 19.5
+    },
+    {
+      "text": "agua",
+      "start": 19.512,
+      "end": 19.712
+    },
+    {
+      "text": "sale",
+      "start": 19.725,
+      "end": 20.038
+    },
+    {
+      "text": "con",
+      "start": 20.05,
+      "end": 20.238
+    },
+    {
+      "text": "menos",
+      "start": 20.25,
+      "end": 20.562
+    },
+    {
+      "text": "fuerza",
+      "start": 20.575,
+      "end": 21.062
+    }
+  ]
+}

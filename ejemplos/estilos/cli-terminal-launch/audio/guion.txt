@@ -1,0 +1,1 @@
+Tu sitio está terminado y quieres publicarlo. Enciendes la consola. Escribes un solo comando con la carpeta que vas a subir. Presionas Enter. La herramienta revisa tus archivos y los sube a la nube. Listo: tu sitio ya está en línea para compartir.

@@ -1,0 +1,663 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.208,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.175,
+      "text": "Piensa en un avión de pasajeros inventado",
+      "words": [
+        {
+          "text": "Piensa",
+          "start": 0.1,
+          "end": 0.45
+        },
+        {
+          "text": "en",
+          "start": 0.463,
+          "end": 0.537
+        },
+        {
+          "text": "un",
+          "start": 0.55,
+          "end": 0.663
+        },
+        {
+          "text": "avión",
+          "start": 0.675,
+          "end": 0.938
+        },
+        {
+          "text": "de",
+          "start": 0.95,
+          "end": 1.037
+        },
+        {
+          "text": "pasajeros",
+          "start": 1.05,
+          "end": 1.613
+        },
+        {
+          "text": "inventado",
+          "start": 1.625,
+          "end": 2.175
+        }
+      ]
+    },
+    {
+      "start": 2.188,
+      "end": 4.975,
+      "text": "para cruzar sobre el Polo Norte Con",
+      "words": [
+        {
+          "text": "para",
+          "start": 2.188,
+          "end": 2.4
+        },
+        {
+          "text": "cruzar",
+          "start": 2.413,
+          "end": 2.8
+        },
+        {
+          "text": "sobre",
+          "start": 2.812,
+          "end": 3.087
+        },
+        {
+          "text": "el",
+          "start": 3.1,
+          "end": 3.2
+        },
+        {
+          "text": "Polo",
+          "start": 3.212,
+          "end": 3.487
+        },
+        {
+          "text": "Norte",
+          "start": 3.5,
+          "end": 3.925
+        },
+        {
+          "text": "Con",
+          "start": 4.787,
+          "end": 4.975
+        }
+      ]
+    },
+    {
+      "start": 4.987,
+      "end": 7.225,
+      "text": "la cabina llena su primer diseño no",
+      "words": [
+        {
+          "text": "la",
+          "start": 4.987,
+          "end": 5.075
+        },
+        {
+          "text": "cabina",
+          "start": 5.088,
+          "end": 5.45
+        },
+        {
+          "text": "llena",
+          "start": 5.463,
+          "end": 5.825
+        },
+        {
+          "text": "su",
+          "start": 6.112,
+          "end": 6.237
+        },
+        {
+          "text": "primer",
+          "start": 6.25,
+          "end": 6.588
+        },
+        {
+          "text": "diseño",
+          "start": 6.6,
+          "end": 7.05
+        },
+        {
+          "text": "no",
+          "start": 7.062,
+          "end": 7.225
+        }
+      ]
+    },
+    {
+      "start": 7.237,
+      "end": 10.088,
+      "text": "alcanza a llegar tan lejos Por eso",
+      "words": [
+        {
+          "text": "alcanza",
+          "start": 7.237,
+          "end": 7.712
+        },
+        {
+          "text": "a",
+          "start": 7.725,
+          "end": 7.762
+        },
+        {
+          "text": "llegar",
+          "start": 7.775,
+          "end": 8.125
+        },
+        {
+          "text": "tan",
+          "start": 8.137,
+          "end": 8.312
+        },
+        {
+          "text": "lejos",
+          "start": 8.325,
+          "end": 8.837
+        },
+        {
+          "text": "Por",
+          "start": 9.7,
+          "end": 9.862
+        },
+        {
+          "text": "eso",
+          "start": 9.875,
+          "end": 10.088
+        }
+      ]
+    },
+    {
+      "start": 10.1,
+      "end": 12.363,
+      "text": "le alargan las alas así gasta menos",
+      "words": [
+        {
+          "text": "le",
+          "start": 10.1,
+          "end": 10.188
+        },
+        {
+          "text": "alargan",
+          "start": 10.2,
+          "end": 10.587
+        },
+        {
+          "text": "las",
+          "start": 10.6,
+          "end": 10.762
+        },
+        {
+          "text": "alas",
+          "start": 10.775,
+          "end": 11.162
+        },
+        {
+          "text": "así",
+          "start": 11.412,
+          "end": 11.675
+        },
+        {
+          "text": "gasta",
+          "start": 11.688,
+          "end": 12.012
+        },
+        {
+          "text": "menos",
+          "start": 12.025,
+          "end": 12.363
+        }
+      ]
+    },
+    {
+      "start": 12.375,
+      "end": 15.288,
+      "text": "combustible en el viaje Ahora la ruta",
+      "words": [
+        {
+          "text": "combustible",
+          "start": 12.375,
+          "end": 13.0
+        },
+        {
+          "text": "en",
+          "start": 13.012,
+          "end": 13.112
+        },
+        {
+          "text": "el",
+          "start": 13.125,
+          "end": 13.225
+        },
+        {
+          "text": "viaje",
+          "start": 13.238,
+          "end": 13.65
+        },
+        {
+          "text": "Ahora",
+          "start": 14.512,
+          "end": 14.85
+        },
+        {
+          "text": "la",
+          "start": 14.863,
+          "end": 14.975
+        },
+        {
+          "text": "ruta",
+          "start": 14.988,
+          "end": 15.288
+        }
+      ]
+    },
+    {
+      "start": 15.3,
+      "end": 17.337,
+      "text": "de Alaska a Noruega por encima del",
+      "words": [
+        {
+          "text": "de",
+          "start": 15.3,
+          "end": 15.4
+        },
+        {
+          "text": "Alaska",
+          "start": 15.412,
+          "end": 15.812
+        },
+        {
+          "text": "a",
+          "start": 15.825,
+          "end": 15.85
+        },
+        {
+          "text": "Noruega",
+          "start": 15.863,
+          "end": 16.363
+        },
+        {
+          "text": "por",
+          "start": 16.625,
+          "end": 16.762
+        },
+        {
+          "text": "encima",
+          "start": 16.775,
+          "end": 17.137
+        },
+        {
+          "text": "del",
+          "start": 17.15,
+          "end": 17.337
+        }
+      ]
+    },
+    {
+      "start": 17.35,
+      "end": 21.025,
+      "text": "polo cabe sin escalas Mismo avión lleno",
+      "words": [
+        {
+          "text": "polo",
+          "start": 17.35,
+          "end": 17.713
+        },
+        {
+          "text": "cabe",
+          "start": 17.975,
+          "end": 18.225
+        },
+        {
+          "text": "sin",
+          "start": 18.238,
+          "end": 18.438
+        },
+        {
+          "text": "escalas",
+          "start": 18.45,
+          "end": 19.087
+        },
+        {
+          "text": "Mismo",
+          "start": 19.95,
+          "end": 20.35
+        },
+        {
+          "text": "avión",
+          "start": 20.363,
+          "end": 20.663
+        },
+        {
+          "text": "lleno",
+          "start": 20.675,
+          "end": 21.025
+        }
+      ]
+    },
+    {
+      "start": 21.288,
+      "end": 22.325,
+      "text": "una escala menos",
+      "words": [
+        {
+          "text": "una",
+          "start": 21.288,
+          "end": 21.425
+        },
+        {
+          "text": "escala",
+          "start": 21.438,
+          "end": 21.8
+        },
+        {
+          "text": "menos",
+          "start": 21.812,
+          "end": 22.325
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Piensa",
+      "start": 0.1,
+      "end": 0.45
+    },
+    {
+      "text": "en",
+      "start": 0.463,
+      "end": 0.537
+    },
+    {
+      "text": "un",
+      "start": 0.55,
+      "end": 0.663
+    },
+    {
+      "text": "avión",
+      "start": 0.675,
+      "end": 0.938
+    },
+    {
+      "text": "de",
+      "start": 0.95,
+      "end": 1.037
+    },
+    {
+      "text": "pasajeros",
+      "start": 1.05,
+      "end": 1.613
+    },
+    {
+      "text": "inventado",
+      "start": 1.625,
+      "end": 2.175
+    },
+    {
+      "text": "para",
+      "start": 2.188,
+      "end": 2.4
+    },
+    {
+      "text": "cruzar",
+      "start": 2.413,
+      "end": 2.8
+    },
+    {
+      "text": "sobre",
+      "start": 2.812,
+      "end": 3.087
+    },
+    {
+      "text": "el",
+      "start": 3.1,
+      "end": 3.2
+    },
+    {
+      "text": "Polo",
+      "start": 3.212,
+      "end": 3.487
+    },
+    {
+      "text": "Norte",
+      "start": 3.5,
+      "end": 3.925
+    },
+    {
+      "text": "Con",
+      "start": 4.787,
+      "end": 4.975
+    },
+    {
+      "text": "la",
+      "start": 4.987,
+      "end": 5.075
+    },
+    {
+      "text": "cabina",
+      "start": 5.088,
+      "end": 5.45
+    },
+    {
+      "text": "llena",
+      "start": 5.463,
+      "end": 5.825
+    },
+    {
+      "text": "su",
+      "start": 6.112,
+      "end": 6.237
+    },
+    {
+      "text": "primer",
+      "start": 6.25,
+      "end": 6.588
+    },
+    {
+      "text": "diseño",
+      "start": 6.6,
+      "end": 7.05
+    },
+    {
+      "text": "no",
+      "start": 7.062,
+      "end": 7.225
+    },
+    {
+      "text": "alcanza",
+      "start": 7.237,
+      "end": 7.712
+    },
+    {
+      "text": "a",
+      "start": 7.725,
+      "end": 7.762
+    },
+    {
+      "text": "llegar",
+      "start": 7.775,
+      "end": 8.125
+    },
+    {
+      "text": "tan",
+      "start": 8.137,
+      "end": 8.312
+    },
+    {
+      "text": "lejos",
+      "start": 8.325,
+      "end": 8.837
+    },
+    {
+      "text": "Por",
+      "start": 9.7,
+      "end": 9.862
+    },
+    {
+      "text": "eso",
+      "start": 9.875,
+      "end": 10.088
+    },
+    {
+      "text": "le",
+      "start": 10.1,
+      "end": 10.188
+    },
+    {
+      "text": "alargan",
+      "start": 10.2,
+      "end": 10.587
+    },
+    {
+      "text": "las",
+      "start": 10.6,
+      "end": 10.762
+    },
+    {
+      "text": "alas",
+      "start": 10.775,
+      "end": 11.162
+    },
+    {
+      "text": "así",
+      "start": 11.412,
+      "end": 11.675
+    },
+    {
+      "text": "gasta",
+      "start": 11.688,
+      "end": 12.012
+    },
+    {
+      "text": "menos",
+      "start": 12.025,
+      "end": 12.363
+    },
+    {
+      "text": "combustible",
+      "start": 12.375,
+      "end": 13.0
+    },
+    {
+      "text": "en",
+      "start": 13.012,
+      "end": 13.112
+    },
+    {
+      "text": "el",
+      "start": 13.125,
+      "end": 13.225
+    },
+    {
+      "text": "viaje",
+      "start": 13.238,
+      "end": 13.65
+    },
+    {
+      "text": "Ahora",
+      "start": 14.512,
+      "end": 14.85
+    },
+    {
+      "text": "la",
+      "start": 14.863,
+      "end": 14.975
+    },
+    {
+      "text": "ruta",
+      "start": 14.988,
+      "end": 15.288
+    },
+    {
+      "text": "de",
+      "start": 15.3,
+      "end": 15.4
+    },
+    {
+      "text": "Alaska",
+      "start": 15.412,
+      "end": 15.812
+    },
+    {
+      "text": "a",
+      "start": 15.825,
+      "end": 15.85
+    },
+    {
+      "text": "Noruega",
+      "start": 15.863,
+      "end": 16.363
+    },
+    {
+      "text": "por",
+      "start": 16.625,
+      "end": 16.762
+    },
+    {
+      "text": "encima",
+      "start": 16.775,
+      "end": 17.137
+    },
+    {
+      "text": "del",
+      "start": 17.15,
+      "end": 17.337
+    },
+    {
+      "text": "polo",
+      "start": 17.35,
+      "end": 17.713
+    },
+    {
+      "text": "cabe",
+      "start": 17.975,
+      "end": 18.225
+    },
+    {
+      "text": "sin",
+      "start": 18.238,
+      "end": 18.438
+    },
+    {
+      "text": "escalas",
+      "start": 18.45,
+      "end": 19.087
+    },
+    {
+      "text": "Mismo",
+      "start": 19.95,
+      "end": 20.35
+    },
+    {
+      "text": "avión",
+      "start": 20.363,
+      "end": 20.663
+    },
+    {
+      "text": "lleno",
+      "start": 20.675,
+      "end": 21.025
+    },
+    {
+      "text": "una",
+      "start": 21.288,
+      "end": 21.425
+    },
+    {
+      "text": "escala",
+      "start": 21.438,
+      "end": 21.8
+    },
+    {
+      "text": "menos",
+      "start": 21.812,
+      "end": 22.325
+    }
+  ]
+}

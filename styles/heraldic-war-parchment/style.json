@@ -1,0 +1,44 @@
+{
+  "id": "heraldic-war-parchment",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "titleEn": "Mapa de batalla heráldico en pergamino",
+  "titleZh": "古地图兵推与纹章动画",
+  "taglineEn": "Retratos de marfil y estandartes dorados siguen a dos ejércitos sobre un mapa en relieve color carmesí.",
+  "taglineZh": "象牙色雕像与鎏金军旗标出两军在绛红地形图上的行进路线。",
+  "palette": [
+    "#681B20",
+    "#44151B",
+    "#485D5B",
+    "#181509",
+    "#375328",
+    "#C8B8A9",
+    "#FFFCD7"
+  ],
+  "bestForEn": [
+    "Historias de campañas militares",
+    "Mapas de fronteras",
+    "Reconstrucciones de batallas"
+  ],
+  "bestForZh": [
+    "战役史",
+    "疆域变迁",
+    "战局推演"
+  ],
+  "demoTitleEn": "La batalla del Drava",
+  "demoTitleZh": "德拉瓦河之战",
+  "duration": 24,
+  "fps": 30,
+  "bgm": "docu_drone",
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D hillshading",
+    "Three.js spline paths",
+    "Seeded engraving and parchment grain"
+  ],
+  "order": 81
+}

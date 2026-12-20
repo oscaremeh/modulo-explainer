@@ -1,0 +1,42 @@
+{
+  "id": "phone-spatial-reel",
+  "station": "01-product-launch",
+  "stationTitleEn": "Productos y apps",
+  "stationTitleZh": "产品揭幕与独立开发",
+  "order": 3,
+  "titleEn": "Reel de estudio para apps móviles",
+  "titleZh": "3D 移动应用摄影棚",
+  "taglineEn": "Smartphone 3D en un ciclorama cálido, con ondas en vivo en la isla superior de la pantalla y tarjetas deslizables.",
+  "taglineZh": "暖调摄影棚灯光下的 3D 手机旋转特写，呈现顶部胶囊区声波与卡片交互。",
+  "palette": [
+    "#F5EFE6",
+    "#111827",
+    "#2563EB",
+    "#EC4899",
+    "#10B981"
+  ],
+  "bgm": "bento_warm",
+  "bestForEn": [
+    "Lanzamientos de apps móviles estrella",
+    "Promos de asistentes de voz con IA y fintech",
+    "Avances para tiendas de apps y anuncios en video vertical"
+  ],
+  "bestForZh": [
+    "移动应用首发大片",
+    "AI 语音助手与金融科技宣传片",
+    "应用商店预览与竖屏投放广告"
+  ],
+  "demoTitleEn": "Lanza apps móviles en un estudio 3D cálido",
+  "demoTitleZh": "告别平庸录屏：暖棚 3D 手机实机大片",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js PBR",
+    "Top pill status UI",
+    "Warm Cyclorama",
+    "3D Callout Tracking"
+  ]
+}

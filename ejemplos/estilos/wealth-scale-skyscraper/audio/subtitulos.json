@@ -1,0 +1,549 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.864,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.45,
+      "text": "Cuántos cubos hacen mil millones de pesos",
+      "words": [
+        {
+          "text": "Cuántos",
+          "start": 0.1,
+          "end": 0.475
+        },
+        {
+          "text": "cubos",
+          "start": 0.487,
+          "end": 0.837
+        },
+        {
+          "text": "hacen",
+          "start": 0.85,
+          "end": 1.113
+        },
+        {
+          "text": "mil",
+          "start": 1.125,
+          "end": 1.337
+        },
+        {
+          "text": "millones",
+          "start": 1.35,
+          "end": 1.8
+        },
+        {
+          "text": "de",
+          "start": 1.812,
+          "end": 1.9
+        },
+        {
+          "text": "pesos",
+          "start": 1.913,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "start": 3.312,
+      "end": 5.475,
+      "text": "Imagina que cada cubo dorado vale un",
+      "words": [
+        {
+          "text": "Imagina",
+          "start": 3.312,
+          "end": 3.875
+        },
+        {
+          "text": "que",
+          "start": 3.888,
+          "end": 4.038
+        },
+        {
+          "text": "cada",
+          "start": 4.05,
+          "end": 4.325
+        },
+        {
+          "text": "cubo",
+          "start": 4.338,
+          "end": 4.65
+        },
+        {
+          "text": "dorado",
+          "start": 4.662,
+          "end": 5.037
+        },
+        {
+          "text": "vale",
+          "start": 5.05,
+          "end": 5.325
+        },
+        {
+          "text": "un",
+          "start": 5.338,
+          "end": 5.475
+        }
+      ]
+    },
+    {
+      "start": 5.487,
+      "end": 8.562,
+      "text": "millón de pesos Diez cubos ya suman",
+      "words": [
+        {
+          "text": "millón",
+          "start": 5.487,
+          "end": 5.812
+        },
+        {
+          "text": "de",
+          "start": 5.825,
+          "end": 5.913
+        },
+        {
+          "text": "pesos",
+          "start": 5.925,
+          "end": 6.462
+        },
+        {
+          "text": "Diez",
+          "start": 7.325,
+          "end": 7.638
+        },
+        {
+          "text": "cubos",
+          "start": 7.65,
+          "end": 8.025
+        },
+        {
+          "text": "ya",
+          "start": 8.037,
+          "end": 8.175
+        },
+        {
+          "text": "suman",
+          "start": 8.188,
+          "end": 8.562
+        }
+      ]
+    },
+    {
+      "start": 8.575,
+      "end": 11.725,
+      "text": "diez millones Cien cubos llegan a cien",
+      "words": [
+        {
+          "text": "diez",
+          "start": 8.575,
+          "end": 8.837
+        },
+        {
+          "text": "millones",
+          "start": 8.85,
+          "end": 9.463
+        },
+        {
+          "text": "Cien",
+          "start": 10.325,
+          "end": 10.688
+        },
+        {
+          "text": "cubos",
+          "start": 10.7,
+          "end": 11.062
+        },
+        {
+          "text": "llegan",
+          "start": 11.075,
+          "end": 11.387
+        },
+        {
+          "text": "a",
+          "start": 11.4,
+          "end": 11.45
+        },
+        {
+          "text": "cien",
+          "start": 11.463,
+          "end": 11.725
+        }
+      ]
+    },
+    {
+      "start": 11.738,
+      "end": 15.275,
+      "text": "millones Ahora acomoda cuarenta cubos en cada",
+      "words": [
+        {
+          "text": "millones",
+          "start": 11.738,
+          "end": 12.375
+        },
+        {
+          "text": "Ahora",
+          "start": 13.238,
+          "end": 13.562
+        },
+        {
+          "text": "acomoda",
+          "start": 13.575,
+          "end": 14.012
+        },
+        {
+          "text": "cuarenta",
+          "start": 14.025,
+          "end": 14.45
+        },
+        {
+          "text": "cubos",
+          "start": 14.463,
+          "end": 14.85
+        },
+        {
+          "text": "en",
+          "start": 14.863,
+          "end": 14.988
+        },
+        {
+          "text": "cada",
+          "start": 15.0,
+          "end": 15.275
+        }
+      ]
+    },
+    {
+      "start": 15.287,
+      "end": 18.363,
+      "text": "piso de la torre Con veinticinco pisos",
+      "words": [
+        {
+          "text": "piso",
+          "start": 15.287,
+          "end": 15.612
+        },
+        {
+          "text": "de",
+          "start": 15.625,
+          "end": 15.725
+        },
+        {
+          "text": "la",
+          "start": 15.738,
+          "end": 15.838
+        },
+        {
+          "text": "torre",
+          "start": 15.85,
+          "end": 16.262
+        },
+        {
+          "text": "Con",
+          "start": 17.125,
+          "end": 17.312
+        },
+        {
+          "text": "veinticinco",
+          "start": 17.325,
+          "end": 17.975
+        },
+        {
+          "text": "pisos",
+          "start": 17.988,
+          "end": 18.363
+        }
+      ]
+    },
+    {
+      "start": 18.375,
+      "end": 20.988,
+      "text": "juntas mil cubos mil millones de pesos",
+      "words": [
+        {
+          "text": "juntas",
+          "start": 18.375,
+          "end": 18.775
+        },
+        {
+          "text": "mil",
+          "start": 18.788,
+          "end": 18.95
+        },
+        {
+          "text": "cubos",
+          "start": 18.962,
+          "end": 19.412
+        },
+        {
+          "text": "mil",
+          "start": 19.65,
+          "end": 19.862
+        },
+        {
+          "text": "millones",
+          "start": 19.875,
+          "end": 20.337
+        },
+        {
+          "text": "de",
+          "start": 20.35,
+          "end": 20.438
+        },
+        {
+          "text": "pesos",
+          "start": 20.45,
+          "end": 20.988
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuántos",
+      "start": 0.1,
+      "end": 0.475
+    },
+    {
+      "text": "cubos",
+      "start": 0.487,
+      "end": 0.837
+    },
+    {
+      "text": "hacen",
+      "start": 0.85,
+      "end": 1.113
+    },
+    {
+      "text": "mil",
+      "start": 1.125,
+      "end": 1.337
+    },
+    {
+      "text": "millones",
+      "start": 1.35,
+      "end": 1.8
+    },
+    {
+      "text": "de",
+      "start": 1.812,
+      "end": 1.9
+    },
+    {
+      "text": "pesos",
+      "start": 1.913,
+      "end": 2.45
+    },
+    {
+      "text": "Imagina",
+      "start": 3.312,
+      "end": 3.875
+    },
+    {
+      "text": "que",
+      "start": 3.888,
+      "end": 4.038
+    },
+    {
+      "text": "cada",
+      "start": 4.05,
+      "end": 4.325
+    },
+    {
+      "text": "cubo",
+      "start": 4.338,
+      "end": 4.65
+    },
+    {
+      "text": "dorado",
+      "start": 4.662,
+      "end": 5.037
+    },
+    {
+      "text": "vale",
+      "start": 5.05,
+      "end": 5.325
+    },
+    {
+      "text": "un",
+      "start": 5.338,
+      "end": 5.475
+    },
+    {
+      "text": "millón",
+      "start": 5.487,
+      "end": 5.812
+    },
+    {
+      "text": "de",
+      "start": 5.825,
+      "end": 5.913
+    },
+    {
+      "text": "pesos",
+      "start": 5.925,
+      "end": 6.462
+    },
+    {
+      "text": "Diez",
+      "start": 7.325,
+      "end": 7.638
+    },
+    {
+      "text": "cubos",
+      "start": 7.65,
+      "end": 8.025
+    },
+    {
+      "text": "ya",
+      "start": 8.037,
+      "end": 8.175
+    },
+    {
+      "text": "suman",
+      "start": 8.188,
+      "end": 8.562
+    },
+    {
+      "text": "diez",
+      "start": 8.575,
+      "end": 8.837
+    },
+    {
+      "text": "millones",
+      "start": 8.85,
+      "end": 9.463
+    },
+    {
+      "text": "Cien",
+      "start": 10.325,
+      "end": 10.688
+    },
+    {
+      "text": "cubos",
+      "start": 10.7,
+      "end": 11.062
+    },
+    {
+      "text": "llegan",
+      "start": 11.075,
+      "end": 11.387
+    },
+    {
+      "text": "a",
+      "start": 11.4,
+      "end": 11.45
+    },
+    {
+      "text": "cien",
+      "start": 11.463,
+      "end": 11.725
+    },
+    {
+      "text": "millones",
+      "start": 11.738,
+      "end": 12.375
+    },
+    {
+      "text": "Ahora",
+      "start": 13.238,
+      "end": 13.562
+    },
+    {
+      "text": "acomoda",
+      "start": 13.575,
+      "end": 14.012
+    },
+    {
+      "text": "cuarenta",
+      "start": 14.025,
+      "end": 14.45
+    },
+    {
+      "text": "cubos",
+      "start": 14.463,
+      "end": 14.85
+    },
+    {
+      "text": "en",
+      "start": 14.863,
+      "end": 14.988
+    },
+    {
+      "text": "cada",
+      "start": 15.0,
+      "end": 15.275
+    },
+    {
+      "text": "piso",
+      "start": 15.287,
+      "end": 15.612
+    },
+    {
+      "text": "de",
+      "start": 15.625,
+      "end": 15.725
+    },
+    {
+      "text": "la",
+      "start": 15.738,
+      "end": 15.838
+    },
+    {
+      "text": "torre",
+      "start": 15.85,
+      "end": 16.262
+    },
+    {
+      "text": "Con",
+      "start": 17.125,
+      "end": 17.312
+    },
+    {
+      "text": "veinticinco",
+      "start": 17.325,
+      "end": 17.975
+    },
+    {
+      "text": "pisos",
+      "start": 17.988,
+      "end": 18.363
+    },
+    {
+      "text": "juntas",
+      "start": 18.375,
+      "end": 18.775
+    },
+    {
+      "text": "mil",
+      "start": 18.788,
+      "end": 18.95
+    },
+    {
+      "text": "cubos",
+      "start": 18.962,
+      "end": 19.412
+    },
+    {
+      "text": "mil",
+      "start": 19.65,
+      "end": 19.862
+    },
+    {
+      "text": "millones",
+      "start": 19.875,
+      "end": 20.337
+    },
+    {
+      "text": "de",
+      "start": 20.35,
+      "end": 20.438
+    },
+    {
+      "text": "pesos",
+      "start": 20.45,
+      "end": 20.988
+    }
+  ]
+}

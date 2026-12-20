@@ -1,0 +1,42 @@
+{
+  "id": "year-recap-stories",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 13,
+  "titleEn": "Resumen anual en tarjetas",
+  "titleZh": "年度盘点几何画报",
+  "taglineEn": "Listones geométricos en movimiento, contadores de logros que giran, momentos destacados en ranking y una tarjeta final de perfil.",
+  "taglineZh": "高饱和几何色带、滚动里程碑计数器、年度榜单与总结卡片。",
+  "palette": [
+    "#1E0038",
+    "#FF007F",
+    "#CCFF00",
+    "#00F5D4",
+    "#FF6D00"
+  ],
+  "bgm": "kinetic_drums",
+  "bestForEn": [
+    "Resúmenes anuales para productos, SaaS y creadores",
+    "Videos de resumen del año en GitHub y logros de la comunidad",
+    "Tarjetas coleccionables de perfil y logros para compartir"
+  ],
+  "bestForZh": [
+    "产品、App 与创作者年度总结战报",
+    "GitHub 年度回顾与社区破圈里程碑大片",
+    "高转发个人成就卡与年度创作者人格揭晓"
+  ],
+  "demoTitleEn": "Tu 2026 en movimiento — Arquitecto visual del Top 0.2%",
+  "demoTitleZh": "2026 年度动态视觉战报：全球前 0.2% 视觉架构师",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Starburst Ribbons",
+    "Rolling Odometer",
+    "Memphis Geometry",
+    "3D Holo Tarot"
+  ]
+}

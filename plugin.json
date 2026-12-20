@@ -1,0 +1,20 @@
+{
+  "name": "modulo-explainer",
+  "displayName": "Módulo Explainer",
+  "version": "1.0.0",
+  "description": "Haz videos explicativos con más de 100 estilos en 3D y animación, solo con código y sin pagar APIs de imagen o video. Elige entre 132 plantillas en 8 categorías, con lanzamientos de productos en 3D, demos de terminal y videos cortos.",
+  "logo": "docs/logo.svg",
+  "suggestedPrompts": [
+    "Abre el Estudio Módulo Explainer y ayúdame a elegir uno de los más de 100 estilos o una plantilla de lanzamiento",
+    "Haz un video de 20 segundos del lanzamiento de mi herramienta con una laptop 3D (estilo laptop-3d-showcase)",
+    "Haz un video vertical 9:16 tipo documental de investigación o con mapa, con voz en español y audio a -14 LUFS"
+  ],
+  "author": {
+    "name": "Oscar Medina"
+  },
+  "homepage": "https://github.com/oscaremeh/modulo-explainer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oscaremeh/modulo-explainer.git"
+  }
+}

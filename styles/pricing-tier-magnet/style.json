@@ -1,0 +1,42 @@
+{
+  "id": "pricing-tier-magnet",
+  "order": 9,
+  "station": "01-product-launch",
+  "stationTitleEn": "Productos y apps",
+  "stationTitleZh": "产品揭幕与独立开发",
+  "titleEn": "Precios SaaS con el plan Pro en el reflector",
+  "titleZh": "高转化定价页聚光灯演示",
+  "taglineEn": "Tres planes de vidrio giran alrededor de un interruptor de cobro antes de que el grupo Pro se convierta en ingreso mensual.",
+  "taglineZh": "三张玻璃套餐卡围绕账期开关展开，最后以专业版订阅数推算月经常性收入。",
+  "palette": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#2563EB",
+    "#D4AF37",
+    "#14161C"
+  ],
+  "bgm": "bento_warm",
+  "bestForEn": [
+    "Lanzamientos de precios de SaaS",
+    "Explicaciones de ciclos de cobro",
+    "Historias de ingresos por suscripción"
+  ],
+  "bestForZh": [
+    "SaaS 定价发布",
+    "账期切换演示",
+    "订阅收入拆解"
+  ],
+  "demoTitleEn": "El cambio a pago anual",
+  "demoTitleZh": "切换到年付",
+  "tech": [
+    "Fluted architectural plinths",
+    "Gilded magnetic collector",
+    "Curved silver bead trajectories",
+    "Daylight contact shadows"
+  ],
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ]
+}

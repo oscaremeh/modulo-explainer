@@ -1,0 +1,42 @@
+{
+  "id": "siege-fortress-diagram",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 67,
+  "titleEn": "Diagrama de fortaleza bajo asedio",
+  "titleZh": "要塞攻城剖面图解",
+  "taglineEn": "Un mapa grabado de Candia se inclina y cobra relieve mientras pasan veintiún años en la costa de Creta.",
+  "taglineZh": "坎迪亚的俯视版画地图缓缓倾转，城墙剖面浮现，克里特岛上的二十一年围城随之展开。",
+  "palette": [
+    "#209FE4",
+    "#699342",
+    "#F5E3BD",
+    "#91232B",
+    "#201A1C"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Cronologías de asedios",
+    "Ciudades portuarias amuralladas",
+    "Cortes arquitectónicos"
+  ],
+  "bestForZh": [
+    "围城年表",
+    "港口城市史",
+    "建筑剖面"
+  ],
+  "demoTitleEn": "Candia · 21 años bajo asedio",
+  "demoTitleZh": "坎迪亚围城二十一年",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas ink and relief shading",
+    "Seeded map engraving",
+    "ExplainerStage"
+  ]
+}

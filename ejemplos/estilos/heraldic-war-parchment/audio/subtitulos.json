@@ -1,0 +1,616 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.944,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.362,
+      "text": "En el año 6 Tiberio prepara un",
+      "words": [
+        {
+          "text": "En",
+          "start": 0.1,
+          "end": 0.287
+        },
+        {
+          "text": "el",
+          "start": 0.3,
+          "end": 0.45
+        },
+        {
+          "text": "año",
+          "start": 0.463,
+          "end": 0.675
+        },
+        {
+          "text": "6",
+          "start": 0.688,
+          "end": 1.075
+        },
+        {
+          "text": "Tiberio",
+          "start": 1.337,
+          "end": 1.75
+        },
+        {
+          "text": "prepara",
+          "start": 1.762,
+          "end": 2.2
+        },
+        {
+          "text": "un",
+          "start": 2.212,
+          "end": 2.362
+        }
+      ]
+    },
+    {
+      "start": 2.375,
+      "end": 5.1,
+      "text": "ataque al norte del Danubio Pero a",
+      "words": [
+        {
+          "text": "ataque",
+          "start": 2.375,
+          "end": 2.775
+        },
+        {
+          "text": "al",
+          "start": 2.788,
+          "end": 2.913
+        },
+        {
+          "text": "norte",
+          "start": 2.925,
+          "end": 3.275
+        },
+        {
+          "text": "del",
+          "start": 3.288,
+          "end": 3.45
+        },
+        {
+          "text": "Danubio",
+          "start": 3.462,
+          "end": 3.987
+        },
+        {
+          "text": "Pero",
+          "start": 4.85,
+          "end": 5.062
+        },
+        {
+          "text": "a",
+          "start": 5.075,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "start": 5.112,
+      "end": 7.788,
+      "text": "sus espaldas estalla una rebelión y Cecina",
+      "words": [
+        {
+          "text": "sus",
+          "start": 5.112,
+          "end": 5.312
+        },
+        {
+          "text": "espaldas",
+          "start": 5.325,
+          "end": 5.838
+        },
+        {
+          "text": "estalla",
+          "start": 5.85,
+          "end": 6.25
+        },
+        {
+          "text": "una",
+          "start": 6.263,
+          "end": 6.463
+        },
+        {
+          "text": "rebelión",
+          "start": 6.475,
+          "end": 6.975
+        },
+        {
+          "text": "y",
+          "start": 7.287,
+          "end": 7.325
+        },
+        {
+          "text": "Cecina",
+          "start": 7.338,
+          "end": 7.788
+        }
+      ]
+    },
+    {
+      "start": 7.8,
+      "end": 10.875,
+      "text": "acude con sus legiones Frente a frente",
+      "words": [
+        {
+          "text": "acude",
+          "start": 7.8,
+          "end": 8.162
+        },
+        {
+          "text": "con",
+          "start": 8.175,
+          "end": 8.338
+        },
+        {
+          "text": "sus",
+          "start": 8.35,
+          "end": 8.55
+        },
+        {
+          "text": "legiones",
+          "start": 8.562,
+          "end": 9.213
+        },
+        {
+          "text": "Frente",
+          "start": 10.075,
+          "end": 10.4
+        },
+        {
+          "text": "a",
+          "start": 10.412,
+          "end": 10.45
+        },
+        {
+          "text": "frente",
+          "start": 10.463,
+          "end": 10.875
+        }
+      ]
+    },
+    {
+      "start": 11.188,
+      "end": 13.037,
+      "text": "el águila romana y los rebeldes de",
+      "words": [
+        {
+          "text": "el",
+          "start": 11.188,
+          "end": 11.387
+        },
+        {
+          "text": "águila",
+          "start": 11.4,
+          "end": 11.725
+        },
+        {
+          "text": "romana",
+          "start": 11.738,
+          "end": 12.188
+        },
+        {
+          "text": "y",
+          "start": 12.2,
+          "end": 12.275
+        },
+        {
+          "text": "los",
+          "start": 12.287,
+          "end": 12.487
+        },
+        {
+          "text": "rebeldes",
+          "start": 12.5,
+          "end": 12.963
+        },
+        {
+          "text": "de",
+          "start": 12.975,
+          "end": 13.037
+        }
+      ]
+    },
+    {
+      "start": 13.05,
+      "end": 16.487,
+      "text": "Batón Chocan cerca del río Drava Roma",
+      "words": [
+        {
+          "text": "Batón",
+          "start": 13.05,
+          "end": 13.525
+        },
+        {
+          "text": "Chocan",
+          "start": 14.4,
+          "end": 14.75
+        },
+        {
+          "text": "cerca",
+          "start": 14.762,
+          "end": 15.1
+        },
+        {
+          "text": "del",
+          "start": 15.113,
+          "end": 15.288
+        },
+        {
+          "text": "río",
+          "start": 15.3,
+          "end": 15.562
+        },
+        {
+          "text": "Drava",
+          "start": 15.575,
+          "end": 15.938
+        },
+        {
+          "text": "Roma",
+          "start": 16.212,
+          "end": 16.487
+        }
+      ]
+    },
+    {
+      "start": 16.5,
+      "end": 20.087,
+      "text": "gana con muchas bajas Tiberio debe volver",
+      "words": [
+        {
+          "text": "gana",
+          "start": 16.5,
+          "end": 16.837
+        },
+        {
+          "text": "con",
+          "start": 17.062,
+          "end": 17.238
+        },
+        {
+          "text": "muchas",
+          "start": 17.25,
+          "end": 17.663
+        },
+        {
+          "text": "bajas",
+          "start": 17.675,
+          "end": 18.2
+        },
+        {
+          "text": "Tiberio",
+          "start": 19.062,
+          "end": 19.475
+        },
+        {
+          "text": "debe",
+          "start": 19.488,
+          "end": 19.7
+        },
+        {
+          "text": "volver",
+          "start": 19.712,
+          "end": 20.087
+        }
+      ]
+    },
+    {
+      "start": 20.363,
+      "end": 22.062,
+      "text": "y la guerra durará tres años",
+      "words": [
+        {
+          "text": "y",
+          "start": 20.363,
+          "end": 20.413
+        },
+        {
+          "text": "la",
+          "start": 20.425,
+          "end": 20.55
+        },
+        {
+          "text": "guerra",
+          "start": 20.562,
+          "end": 20.85
+        },
+        {
+          "text": "durará",
+          "start": 20.863,
+          "end": 21.262
+        },
+        {
+          "text": "tres",
+          "start": 21.275,
+          "end": 21.562
+        },
+        {
+          "text": "años",
+          "start": 21.575,
+          "end": 22.062
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "En",
+      "start": 0.1,
+      "end": 0.287
+    },
+    {
+      "text": "el",
+      "start": 0.3,
+      "end": 0.45
+    },
+    {
+      "text": "año",
+      "start": 0.463,
+      "end": 0.675
+    },
+    {
+      "text": "6",
+      "start": 0.688,
+      "end": 1.075
+    },
+    {
+      "text": "Tiberio",
+      "start": 1.337,
+      "end": 1.75
+    },
+    {
+      "text": "prepara",
+      "start": 1.762,
+      "end": 2.2
+    },
+    {
+      "text": "un",
+      "start": 2.212,
+      "end": 2.362
+    },
+    {
+      "text": "ataque",
+      "start": 2.375,
+      "end": 2.775
+    },
+    {
+      "text": "al",
+      "start": 2.788,
+      "end": 2.913
+    },
+    {
+      "text": "norte",
+      "start": 2.925,
+      "end": 3.275
+    },
+    {
+      "text": "del",
+      "start": 3.288,
+      "end": 3.45
+    },
+    {
+      "text": "Danubio",
+      "start": 3.462,
+      "end": 3.987
+    },
+    {
+      "text": "Pero",
+      "start": 4.85,
+      "end": 5.062
+    },
+    {
+      "text": "a",
+      "start": 5.075,
+      "end": 5.1
+    },
+    {
+      "text": "sus",
+      "start": 5.112,
+      "end": 5.312
+    },
+    {
+      "text": "espaldas",
+      "start": 5.325,
+      "end": 5.838
+    },
+    {
+      "text": "estalla",
+      "start": 5.85,
+      "end": 6.25
+    },
+    {
+      "text": "una",
+      "start": 6.263,
+      "end": 6.463
+    },
+    {
+      "text": "rebelión",
+      "start": 6.475,
+      "end": 6.975
+    },
+    {
+      "text": "y",
+      "start": 7.287,
+      "end": 7.325
+    },
+    {
+      "text": "Cecina",
+      "start": 7.338,
+      "end": 7.788
+    },
+    {
+      "text": "acude",
+      "start": 7.8,
+      "end": 8.162
+    },
+    {
+      "text": "con",
+      "start": 8.175,
+      "end": 8.338
+    },
+    {
+      "text": "sus",
+      "start": 8.35,
+      "end": 8.55
+    },
+    {
+      "text": "legiones",
+      "start": 8.562,
+      "end": 9.213
+    },
+    {
+      "text": "Frente",
+      "start": 10.075,
+      "end": 10.4
+    },
+    {
+      "text": "a",
+      "start": 10.412,
+      "end": 10.45
+    },
+    {
+      "text": "frente",
+      "start": 10.463,
+      "end": 10.875
+    },
+    {
+      "text": "el",
+      "start": 11.188,
+      "end": 11.387
+    },
+    {
+      "text": "águila",
+      "start": 11.4,
+      "end": 11.725
+    },
+    {
+      "text": "romana",
+      "start": 11.738,
+      "end": 12.188
+    },
+    {
+      "text": "y",
+      "start": 12.2,
+      "end": 12.275
+    },
+    {
+      "text": "los",
+      "start": 12.287,
+      "end": 12.487
+    },
+    {
+      "text": "rebeldes",
+      "start": 12.5,
+      "end": 12.963
+    },
+    {
+      "text": "de",
+      "start": 12.975,
+      "end": 13.037
+    },
+    {
+      "text": "Batón",
+      "start": 13.05,
+      "end": 13.525
+    },
+    {
+      "text": "Chocan",
+      "start": 14.4,
+      "end": 14.75
+    },
+    {
+      "text": "cerca",
+      "start": 14.762,
+      "end": 15.1
+    },
+    {
+      "text": "del",
+      "start": 15.113,
+      "end": 15.288
+    },
+    {
+      "text": "río",
+      "start": 15.3,
+      "end": 15.562
+    },
+    {
+      "text": "Drava",
+      "start": 15.575,
+      "end": 15.938
+    },
+    {
+      "text": "Roma",
+      "start": 16.212,
+      "end": 16.487
+    },
+    {
+      "text": "gana",
+      "start": 16.5,
+      "end": 16.837
+    },
+    {
+      "text": "con",
+      "start": 17.062,
+      "end": 17.238
+    },
+    {
+      "text": "muchas",
+      "start": 17.25,
+      "end": 17.663
+    },
+    {
+      "text": "bajas",
+      "start": 17.675,
+      "end": 18.2
+    },
+    {
+      "text": "Tiberio",
+      "start": 19.062,
+      "end": 19.475
+    },
+    {
+      "text": "debe",
+      "start": 19.488,
+      "end": 19.7
+    },
+    {
+      "text": "volver",
+      "start": 19.712,
+      "end": 20.087
+    },
+    {
+      "text": "y",
+      "start": 20.363,
+      "end": 20.413
+    },
+    {
+      "text": "la",
+      "start": 20.425,
+      "end": 20.55
+    },
+    {
+      "text": "guerra",
+      "start": 20.562,
+      "end": 20.85
+    },
+    {
+      "text": "durará",
+      "start": 20.863,
+      "end": 21.262
+    },
+    {
+      "text": "tres",
+      "start": 21.275,
+      "end": 21.562
+    },
+    {
+      "text": "años",
+      "start": 21.575,
+      "end": 22.062
+    }
+  ]
+}

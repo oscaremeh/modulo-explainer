@@ -1,0 +1,44 @@
+{
+  "id": "civil-monolith-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 100,
+  "titleEn": "Ingeniería civil en 3D estilizado",
+  "titleZh": "电影感三维建筑与工程科普",
+  "taglineEn": "Un barco de carga se acerca a un puente bajo. Cuatro contrapesos bajan mientras el camino sube por encima del mástil.",
+  "taglineZh": "货船驶近低桥，四组配重同步下沉，桥面升至桅杆上方。",
+  "palette": [
+    "#DEDBCD",
+    "#944347",
+    "#C98A37",
+    "#12181E",
+    "#1F2520",
+    "#F3F6F5"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Ingeniería civil",
+    "Arquitectura en movimiento",
+    "Infraestructura portuaria"
+  ],
+  "bestForZh": [
+    "土木工程",
+    "可动建筑",
+    "港口基础设施"
+  ],
+  "demoTitleEn": "El camino que se eleva",
+  "demoTitleZh": "会升起的路",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "ACES filmic lighting",
+    "Planar reflections",
+    "Projected callouts"
+  ]
+}

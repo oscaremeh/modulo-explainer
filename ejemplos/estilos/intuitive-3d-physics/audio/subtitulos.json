@@ -1,0 +1,586 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.752,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.65,
+      "text": "Un chip está lleno de interruptores diminutos",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "chip",
+          "start": 0.275,
+          "end": 0.512
+        },
+        {
+          "text": "está",
+          "start": 0.525,
+          "end": 0.775
+        },
+        {
+          "text": "lleno",
+          "start": 0.787,
+          "end": 1.087
+        },
+        {
+          "text": "de",
+          "start": 1.1,
+          "end": 1.2
+        },
+        {
+          "text": "interruptores",
+          "start": 1.212,
+          "end": 1.938
+        },
+        {
+          "text": "diminutos",
+          "start": 1.95,
+          "end": 2.65
+        }
+      ]
+    },
+    {
+      "start": 3.513,
+      "end": 5.15,
+      "text": "Baja el voltaje de control y la",
+      "words": [
+        {
+          "text": "Baja",
+          "start": 3.513,
+          "end": 3.825
+        },
+        {
+          "text": "el",
+          "start": 3.837,
+          "end": 3.9
+        },
+        {
+          "text": "voltaje",
+          "start": 3.913,
+          "end": 4.375
+        },
+        {
+          "text": "de",
+          "start": 4.388,
+          "end": 4.487
+        },
+        {
+          "text": "control",
+          "start": 4.5,
+          "end": 4.95
+        },
+        {
+          "text": "y",
+          "start": 4.963,
+          "end": 5.013
+        },
+        {
+          "text": "la",
+          "start": 5.025,
+          "end": 5.15
+        }
+      ]
+    },
+    {
+      "start": 5.162,
+      "end": 8.3,
+      "text": "corriente se apaga Un aislante separa la",
+      "words": [
+        {
+          "text": "corriente",
+          "start": 5.162,
+          "end": 5.675
+        },
+        {
+          "text": "se",
+          "start": 5.688,
+          "end": 5.8
+        },
+        {
+          "text": "apaga",
+          "start": 5.812,
+          "end": 6.237
+        },
+        {
+          "text": "Un",
+          "start": 7.1,
+          "end": 7.25
+        },
+        {
+          "text": "aislante",
+          "start": 7.263,
+          "end": 7.788
+        },
+        {
+          "text": "separa",
+          "start": 7.8,
+          "end": 8.188
+        },
+        {
+          "text": "la",
+          "start": 8.2,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "start": 8.312,
+      "end": 12.262,
+      "text": "compuerta del silicio Con carga positiva atrae",
+      "words": [
+        {
+          "text": "compuerta",
+          "start": 8.312,
+          "end": 8.85
+        },
+        {
+          "text": "del",
+          "start": 8.863,
+          "end": 9.038
+        },
+        {
+          "text": "silicio",
+          "start": 9.05,
+          "end": 9.575
+        },
+        {
+          "text": "Con",
+          "start": 10.438,
+          "end": 10.637
+        },
+        {
+          "text": "carga",
+          "start": 10.65,
+          "end": 10.963
+        },
+        {
+          "text": "positiva",
+          "start": 10.975,
+          "end": 11.562
+        },
+        {
+          "text": "atrae",
+          "start": 11.825,
+          "end": 12.262
+        }
+      ]
+    },
+    {
+      "start": 12.275,
+      "end": 14.325,
+      "text": "electrones que cruzan de la fuente al",
+      "words": [
+        {
+          "text": "electrones",
+          "start": 12.275,
+          "end": 12.95
+        },
+        {
+          "text": "que",
+          "start": 13.188,
+          "end": 13.325
+        },
+        {
+          "text": "cruzan",
+          "start": 13.338,
+          "end": 13.7
+        },
+        {
+          "text": "de",
+          "start": 13.713,
+          "end": 13.8
+        },
+        {
+          "text": "la",
+          "start": 13.812,
+          "end": 13.912
+        },
+        {
+          "text": "fuente",
+          "start": 13.925,
+          "end": 14.238
+        },
+        {
+          "text": "al",
+          "start": 14.25,
+          "end": 14.325
+        }
+      ]
+    },
+    {
+      "start": 14.338,
+      "end": 17.712,
+      "text": "drenador La corriente se dibuja al revés",
+      "words": [
+        {
+          "text": "drenador",
+          "start": 14.338,
+          "end": 14.938
+        },
+        {
+          "text": "La",
+          "start": 15.8,
+          "end": 15.963
+        },
+        {
+          "text": "corriente",
+          "start": 15.975,
+          "end": 16.488
+        },
+        {
+          "text": "se",
+          "start": 16.5,
+          "end": 16.625
+        },
+        {
+          "text": "dibuja",
+          "start": 16.637,
+          "end": 17.1
+        },
+        {
+          "text": "al",
+          "start": 17.113,
+          "end": 17.188
+        },
+        {
+          "text": "revés",
+          "start": 17.2,
+          "end": 17.712
+        }
+      ]
+    },
+    {
+      "start": 18.575,
+      "end": 20.875,
+      "text": "La pila no cambia pero más voltaje",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.575,
+          "end": 18.75
+        },
+        {
+          "text": "pila",
+          "start": 18.762,
+          "end": 19.037
+        },
+        {
+          "text": "no",
+          "start": 19.05,
+          "end": 19.2
+        },
+        {
+          "text": "cambia",
+          "start": 19.212,
+          "end": 19.65
+        },
+        {
+          "text": "pero",
+          "start": 19.938,
+          "end": 20.137
+        },
+        {
+          "text": "más",
+          "start": 20.15,
+          "end": 20.4
+        },
+        {
+          "text": "voltaje",
+          "start": 20.413,
+          "end": 20.875
+        }
+      ]
+    },
+    {
+      "start": 20.887,
+      "end": 21.875,
+      "text": "da más corriente",
+      "words": [
+        {
+          "text": "da",
+          "start": 20.887,
+          "end": 21.012
+        },
+        {
+          "text": "más",
+          "start": 21.025,
+          "end": 21.275
+        },
+        {
+          "text": "corriente",
+          "start": 21.288,
+          "end": 21.875
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "chip",
+      "start": 0.275,
+      "end": 0.512
+    },
+    {
+      "text": "está",
+      "start": 0.525,
+      "end": 0.775
+    },
+    {
+      "text": "lleno",
+      "start": 0.787,
+      "end": 1.087
+    },
+    {
+      "text": "de",
+      "start": 1.1,
+      "end": 1.2
+    },
+    {
+      "text": "interruptores",
+      "start": 1.212,
+      "end": 1.938
+    },
+    {
+      "text": "diminutos",
+      "start": 1.95,
+      "end": 2.65
+    },
+    {
+      "text": "Baja",
+      "start": 3.513,
+      "end": 3.825
+    },
+    {
+      "text": "el",
+      "start": 3.837,
+      "end": 3.9
+    },
+    {
+      "text": "voltaje",
+      "start": 3.913,
+      "end": 4.375
+    },
+    {
+      "text": "de",
+      "start": 4.388,
+      "end": 4.487
+    },
+    {
+      "text": "control",
+      "start": 4.5,
+      "end": 4.95
+    },
+    {
+      "text": "y",
+      "start": 4.963,
+      "end": 5.013
+    },
+    {
+      "text": "la",
+      "start": 5.025,
+      "end": 5.15
+    },
+    {
+      "text": "corriente",
+      "start": 5.162,
+      "end": 5.675
+    },
+    {
+      "text": "se",
+      "start": 5.688,
+      "end": 5.8
+    },
+    {
+      "text": "apaga",
+      "start": 5.812,
+      "end": 6.237
+    },
+    {
+      "text": "Un",
+      "start": 7.1,
+      "end": 7.25
+    },
+    {
+      "text": "aislante",
+      "start": 7.263,
+      "end": 7.788
+    },
+    {
+      "text": "separa",
+      "start": 7.8,
+      "end": 8.188
+    },
+    {
+      "text": "la",
+      "start": 8.2,
+      "end": 8.3
+    },
+    {
+      "text": "compuerta",
+      "start": 8.312,
+      "end": 8.85
+    },
+    {
+      "text": "del",
+      "start": 8.863,
+      "end": 9.038
+    },
+    {
+      "text": "silicio",
+      "start": 9.05,
+      "end": 9.575
+    },
+    {
+      "text": "Con",
+      "start": 10.438,
+      "end": 10.637
+    },
+    {
+      "text": "carga",
+      "start": 10.65,
+      "end": 10.963
+    },
+    {
+      "text": "positiva",
+      "start": 10.975,
+      "end": 11.562
+    },
+    {
+      "text": "atrae",
+      "start": 11.825,
+      "end": 12.262
+    },
+    {
+      "text": "electrones",
+      "start": 12.275,
+      "end": 12.95
+    },
+    {
+      "text": "que",
+      "start": 13.188,
+      "end": 13.325
+    },
+    {
+      "text": "cruzan",
+      "start": 13.338,
+      "end": 13.7
+    },
+    {
+      "text": "de",
+      "start": 13.713,
+      "end": 13.8
+    },
+    {
+      "text": "la",
+      "start": 13.812,
+      "end": 13.912
+    },
+    {
+      "text": "fuente",
+      "start": 13.925,
+      "end": 14.238
+    },
+    {
+      "text": "al",
+      "start": 14.25,
+      "end": 14.325
+    },
+    {
+      "text": "drenador",
+      "start": 14.338,
+      "end": 14.938
+    },
+    {
+      "text": "La",
+      "start": 15.8,
+      "end": 15.963
+    },
+    {
+      "text": "corriente",
+      "start": 15.975,
+      "end": 16.488
+    },
+    {
+      "text": "se",
+      "start": 16.5,
+      "end": 16.625
+    },
+    {
+      "text": "dibuja",
+      "start": 16.637,
+      "end": 17.1
+    },
+    {
+      "text": "al",
+      "start": 17.113,
+      "end": 17.188
+    },
+    {
+      "text": "revés",
+      "start": 17.2,
+      "end": 17.712
+    },
+    {
+      "text": "La",
+      "start": 18.575,
+      "end": 18.75
+    },
+    {
+      "text": "pila",
+      "start": 18.762,
+      "end": 19.037
+    },
+    {
+      "text": "no",
+      "start": 19.05,
+      "end": 19.2
+    },
+    {
+      "text": "cambia",
+      "start": 19.212,
+      "end": 19.65
+    },
+    {
+      "text": "pero",
+      "start": 19.938,
+      "end": 20.137
+    },
+    {
+      "text": "más",
+      "start": 20.15,
+      "end": 20.4
+    },
+    {
+      "text": "voltaje",
+      "start": 20.413,
+      "end": 20.875
+    },
+    {
+      "text": "da",
+      "start": 20.887,
+      "end": 21.012
+    },
+    {
+      "text": "más",
+      "start": 21.025,
+      "end": 21.275
+    },
+    {
+      "text": "corriente",
+      "start": 21.288,
+      "end": 21.875
+    }
+  ]
+}

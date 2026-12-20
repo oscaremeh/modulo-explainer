@@ -1,0 +1,46 @@
+{
+  "id": "science-scale-journeys",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 102,
+  "titleEn": "Aeroespacio 3D y escala cósmica",
+  "titleZh": "航天与星际尺度三维演进",
+  "taglineEn": "Sigue un avión de investigación plateado sobre las nubes y luego aléjate de un arco solar hasta el universo observable.",
+  "taglineZh": "贴近云海中的银色科考飞机，再从太阳边缘的日珥拉远，直至可观测宇宙。",
+  "palette": [
+    "#CFD4C4",
+    "#525E69",
+    "#F9F6E8",
+    "#B1110C",
+    "#E87F36",
+    "#483C6C",
+    "#3D84B2",
+    "#112732",
+    "#000000"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Documentales de aviación",
+    "Física solar",
+    "Comparaciones de escala astronómica"
+  ],
+  "bestForZh": [
+    "航空纪录片",
+    "太阳物理",
+    "天文尺度对比"
+  ],
+  "demoTitleEn": "Más allá de las nubes",
+  "demoTitleZh": "云海之上",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js perspective geometry and software depth buffer",
+    "Procedural cloud relief and reflective metal",
+    "Solar filaments and layered stellar shells"
+  ]
+}

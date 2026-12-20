@@ -1,0 +1,653 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.048,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.987,
+      "text": "Cuenta una leyenda que un rey quiso",
+      "words": [
+        {
+          "text": "Cuenta",
+          "start": 0.1,
+          "end": 0.412
+        },
+        {
+          "text": "una",
+          "start": 0.425,
+          "end": 0.613
+        },
+        {
+          "text": "leyenda",
+          "start": 0.625,
+          "end": 1.087
+        },
+        {
+          "text": "que",
+          "start": 1.1,
+          "end": 1.238
+        },
+        {
+          "text": "un",
+          "start": 1.25,
+          "end": 1.4
+        },
+        {
+          "text": "rey",
+          "start": 1.413,
+          "end": 1.625
+        },
+        {
+          "text": "quiso",
+          "start": 1.637,
+          "end": 1.987
+        }
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 5.175,
+      "text": "premiar al inventor del ajedrez El sabio",
+      "words": [
+        {
+          "text": "premiar",
+          "start": 2.0,
+          "end": 2.388
+        },
+        {
+          "text": "al",
+          "start": 2.4,
+          "end": 2.5
+        },
+        {
+          "text": "inventor",
+          "start": 2.513,
+          "end": 2.988
+        },
+        {
+          "text": "del",
+          "start": 3.0,
+          "end": 3.15
+        },
+        {
+          "text": "ajedrez",
+          "start": 3.163,
+          "end": 3.763
+        },
+        {
+          "text": "El",
+          "start": 4.625,
+          "end": 4.825
+        },
+        {
+          "text": "sabio",
+          "start": 4.838,
+          "end": 5.175
+        }
+      ]
+    },
+    {
+      "start": 5.188,
+      "end": 6.513,
+      "text": "pidió un grano de trigo en la",
+      "words": [
+        {
+          "text": "pidió",
+          "start": 5.188,
+          "end": 5.475
+        },
+        {
+          "text": "un",
+          "start": 5.487,
+          "end": 5.587
+        },
+        {
+          "text": "grano",
+          "start": 5.6,
+          "end": 5.9
+        },
+        {
+          "text": "de",
+          "start": 5.912,
+          "end": 6.025
+        },
+        {
+          "text": "trigo",
+          "start": 6.037,
+          "end": 6.35
+        },
+        {
+          "text": "en",
+          "start": 6.362,
+          "end": 6.425
+        },
+        {
+          "text": "la",
+          "start": 6.438,
+          "end": 6.513
+        }
+      ]
+    },
+    {
+      "start": 6.525,
+      "end": 8.8,
+      "text": "primera casilla dos en la segunda y",
+      "words": [
+        {
+          "text": "primera",
+          "start": 6.525,
+          "end": 6.913
+        },
+        {
+          "text": "casilla",
+          "start": 6.925,
+          "end": 7.425
+        },
+        {
+          "text": "dos",
+          "start": 7.737,
+          "end": 7.938
+        },
+        {
+          "text": "en",
+          "start": 7.95,
+          "end": 8.037
+        },
+        {
+          "text": "la",
+          "start": 8.05,
+          "end": 8.113
+        },
+        {
+          "text": "segunda",
+          "start": 8.125,
+          "end": 8.637
+        },
+        {
+          "text": "y",
+          "start": 8.65,
+          "end": 8.8
+        }
+      ]
+    },
+    {
+      "start": 8.812,
+      "end": 11.837,
+      "text": "el doble en cada casilla siguiente Al",
+      "words": [
+        {
+          "text": "el",
+          "start": 8.812,
+          "end": 8.925
+        },
+        {
+          "text": "doble",
+          "start": 8.938,
+          "end": 9.225
+        },
+        {
+          "text": "en",
+          "start": 9.238,
+          "end": 9.388
+        },
+        {
+          "text": "cada",
+          "start": 9.4,
+          "end": 9.675
+        },
+        {
+          "text": "casilla",
+          "start": 9.688,
+          "end": 10.15
+        },
+        {
+          "text": "siguiente",
+          "start": 10.162,
+          "end": 10.775
+        },
+        {
+          "text": "Al",
+          "start": 11.637,
+          "end": 11.837
+        }
+      ]
+    },
+    {
+      "start": 11.85,
+      "end": 14.75,
+      "text": "rey le pareció un premio pequeño Pero",
+      "words": [
+        {
+          "text": "rey",
+          "start": 11.85,
+          "end": 12.088
+        },
+        {
+          "text": "le",
+          "start": 12.1,
+          "end": 12.213
+        },
+        {
+          "text": "pareció",
+          "start": 12.225,
+          "end": 12.637
+        },
+        {
+          "text": "un",
+          "start": 12.65,
+          "end": 12.775
+        },
+        {
+          "text": "premio",
+          "start": 12.787,
+          "end": 13.137
+        },
+        {
+          "text": "pequeño",
+          "start": 13.15,
+          "end": 13.675
+        },
+        {
+          "text": "Pero",
+          "start": 14.537,
+          "end": 14.75
+        }
+      ]
+    },
+    {
+      "start": 14.762,
+      "end": 17.525,
+      "text": "tras cuatro duplicaciones ya eran dieciséis y",
+      "words": [
+        {
+          "text": "tras",
+          "start": 14.762,
+          "end": 14.987
+        },
+        {
+          "text": "cuatro",
+          "start": 15.0,
+          "end": 15.3
+        },
+        {
+          "text": "duplicaciones",
+          "start": 15.312,
+          "end": 16.1
+        },
+        {
+          "text": "ya",
+          "start": 16.113,
+          "end": 16.312
+        },
+        {
+          "text": "eran",
+          "start": 16.325,
+          "end": 16.537
+        },
+        {
+          "text": "dieciséis",
+          "start": 16.55,
+          "end": 17.163
+        },
+        {
+          "text": "y",
+          "start": 17.425,
+          "end": 17.525
+        }
+      ]
+    },
+    {
+      "start": 17.538,
+      "end": 19.587,
+      "text": "al final no alcanzaba todo el trigo",
+      "words": [
+        {
+          "text": "al",
+          "start": 17.538,
+          "end": 17.638
+        },
+        {
+          "text": "final",
+          "start": 17.65,
+          "end": 18.025
+        },
+        {
+          "text": "no",
+          "start": 18.038,
+          "end": 18.238
+        },
+        {
+          "text": "alcanzaba",
+          "start": 18.25,
+          "end": 18.85
+        },
+        {
+          "text": "todo",
+          "start": 18.863,
+          "end": 19.137
+        },
+        {
+          "text": "el",
+          "start": 19.15,
+          "end": 19.262
+        },
+        {
+          "text": "trigo",
+          "start": 19.275,
+          "end": 19.587
+        }
+      ]
+    },
+    {
+      "start": 19.6,
+      "end": 20.188,
+      "text": "del mundo",
+      "words": [
+        {
+          "text": "del",
+          "start": 19.6,
+          "end": 19.75
+        },
+        {
+          "text": "mundo",
+          "start": 19.762,
+          "end": 20.188
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuenta",
+      "start": 0.1,
+      "end": 0.412
+    },
+    {
+      "text": "una",
+      "start": 0.425,
+      "end": 0.613
+    },
+    {
+      "text": "leyenda",
+      "start": 0.625,
+      "end": 1.087
+    },
+    {
+      "text": "que",
+      "start": 1.1,
+      "end": 1.238
+    },
+    {
+      "text": "un",
+      "start": 1.25,
+      "end": 1.4
+    },
+    {
+      "text": "rey",
+      "start": 1.413,
+      "end": 1.625
+    },
+    {
+      "text": "quiso",
+      "start": 1.637,
+      "end": 1.987
+    },
+    {
+      "text": "premiar",
+      "start": 2.0,
+      "end": 2.388
+    },
+    {
+      "text": "al",
+      "start": 2.4,
+      "end": 2.5
+    },
+    {
+      "text": "inventor",
+      "start": 2.513,
+      "end": 2.988
+    },
+    {
+      "text": "del",
+      "start": 3.0,
+      "end": 3.15
+    },
+    {
+      "text": "ajedrez",
+      "start": 3.163,
+      "end": 3.763
+    },
+    {
+      "text": "El",
+      "start": 4.625,
+      "end": 4.825
+    },
+    {
+      "text": "sabio",
+      "start": 4.838,
+      "end": 5.175
+    },
+    {
+      "text": "pidió",
+      "start": 5.188,
+      "end": 5.475
+    },
+    {
+      "text": "un",
+      "start": 5.487,
+      "end": 5.587
+    },
+    {
+      "text": "grano",
+      "start": 5.6,
+      "end": 5.9
+    },
+    {
+      "text": "de",
+      "start": 5.912,
+      "end": 6.025
+    },
+    {
+      "text": "trigo",
+      "start": 6.037,
+      "end": 6.35
+    },
+    {
+      "text": "en",
+      "start": 6.362,
+      "end": 6.425
+    },
+    {
+      "text": "la",
+      "start": 6.438,
+      "end": 6.513
+    },
+    {
+      "text": "primera",
+      "start": 6.525,
+      "end": 6.913
+    },
+    {
+      "text": "casilla",
+      "start": 6.925,
+      "end": 7.425
+    },
+    {
+      "text": "dos",
+      "start": 7.737,
+      "end": 7.938
+    },
+    {
+      "text": "en",
+      "start": 7.95,
+      "end": 8.037
+    },
+    {
+      "text": "la",
+      "start": 8.05,
+      "end": 8.113
+    },
+    {
+      "text": "segunda",
+      "start": 8.125,
+      "end": 8.637
+    },
+    {
+      "text": "y",
+      "start": 8.65,
+      "end": 8.8
+    },
+    {
+      "text": "el",
+      "start": 8.812,
+      "end": 8.925
+    },
+    {
+      "text": "doble",
+      "start": 8.938,
+      "end": 9.225
+    },
+    {
+      "text": "en",
+      "start": 9.238,
+      "end": 9.388
+    },
+    {
+      "text": "cada",
+      "start": 9.4,
+      "end": 9.675
+    },
+    {
+      "text": "casilla",
+      "start": 9.688,
+      "end": 10.15
+    },
+    {
+      "text": "siguiente",
+      "start": 10.162,
+      "end": 10.775
+    },
+    {
+      "text": "Al",
+      "start": 11.637,
+      "end": 11.837
+    },
+    {
+      "text": "rey",
+      "start": 11.85,
+      "end": 12.088
+    },
+    {
+      "text": "le",
+      "start": 12.1,
+      "end": 12.213
+    },
+    {
+      "text": "pareció",
+      "start": 12.225,
+      "end": 12.637
+    },
+    {
+      "text": "un",
+      "start": 12.65,
+      "end": 12.775
+    },
+    {
+      "text": "premio",
+      "start": 12.787,
+      "end": 13.137
+    },
+    {
+      "text": "pequeño",
+      "start": 13.15,
+      "end": 13.675
+    },
+    {
+      "text": "Pero",
+      "start": 14.537,
+      "end": 14.75
+    },
+    {
+      "text": "tras",
+      "start": 14.762,
+      "end": 14.987
+    },
+    {
+      "text": "cuatro",
+      "start": 15.0,
+      "end": 15.3
+    },
+    {
+      "text": "duplicaciones",
+      "start": 15.312,
+      "end": 16.1
+    },
+    {
+      "text": "ya",
+      "start": 16.113,
+      "end": 16.312
+    },
+    {
+      "text": "eran",
+      "start": 16.325,
+      "end": 16.537
+    },
+    {
+      "text": "dieciséis",
+      "start": 16.55,
+      "end": 17.163
+    },
+    {
+      "text": "y",
+      "start": 17.425,
+      "end": 17.525
+    },
+    {
+      "text": "al",
+      "start": 17.538,
+      "end": 17.638
+    },
+    {
+      "text": "final",
+      "start": 17.65,
+      "end": 18.025
+    },
+    {
+      "text": "no",
+      "start": 18.038,
+      "end": 18.238
+    },
+    {
+      "text": "alcanzaba",
+      "start": 18.25,
+      "end": 18.85
+    },
+    {
+      "text": "todo",
+      "start": 18.863,
+      "end": 19.137
+    },
+    {
+      "text": "el",
+      "start": 19.15,
+      "end": 19.262
+    },
+    {
+      "text": "trigo",
+      "start": 19.275,
+      "end": 19.587
+    },
+    {
+      "text": "del",
+      "start": 19.6,
+      "end": 19.75
+    },
+    {
+      "text": "mundo",
+      "start": 19.762,
+      "end": 20.188
+    }
+  ]
+}

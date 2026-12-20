@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,962
+Siempre gana el que pelea Un halcón
+
+2
+00:00:02,975 --> 00:00:04,738
+le roba la comida a una paloma
+
+3
+00:00:05,050 --> 00:00:07,475
+pero dos halcones chocan y pierden energía
+
+4
+00:00:08,338 --> 00:00:11,638
+Dos palomas se la reparten Más energía
+
+5
+00:00:11,950 --> 00:00:15,125
+más crías generación tras generación ganan las
+
+6
+00:00:15,137 --> 00:00:18,800
+palomas Los halcones aún roban pero pelear
+
+7
+00:00:18,812 --> 00:00:21,788
+cuesta Al final dos de tres son
+
+8
+00:00:21,800 --> 00:00:22,438
+palomas

@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.592,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.688,
+      "text": "Imagina una armadora de autos eléctricos en",
+      "words": [
+        {
+          "text": "Imagina",
+          "start": 0.1,
+          "end": 0.675
+        },
+        {
+          "text": "una",
+          "start": 0.688,
+          "end": 0.9
+        },
+        {
+          "text": "armadora",
+          "start": 0.912,
+          "end": 1.375
+        },
+        {
+          "text": "de",
+          "start": 1.387,
+          "end": 1.525
+        },
+        {
+          "text": "autos",
+          "start": 1.538,
+          "end": 1.9
+        },
+        {
+          "text": "eléctricos",
+          "start": 1.913,
+          "end": 2.55
+        },
+        {
+          "text": "en",
+          "start": 2.562,
+          "end": 2.688
+        }
+      ]
+    },
+    {
+      "start": 2.7,
+      "end": 6.1,
+      "text": "el norte de México Por ejemplo entrega",
+      "words": [
+        {
+          "text": "el",
+          "start": 2.7,
+          "end": 2.838
+        },
+        {
+          "text": "norte",
+          "start": 2.85,
+          "end": 3.188
+        },
+        {
+          "text": "de",
+          "start": 3.2,
+          "end": 3.288
+        },
+        {
+          "text": "México",
+          "start": 3.3,
+          "end": 3.837
+        },
+        {
+          "text": "Por",
+          "start": 4.7,
+          "end": 4.862
+        },
+        {
+          "text": "ejemplo",
+          "start": 4.875,
+          "end": 5.362
+        },
+        {
+          "text": "entrega",
+          "start": 5.612,
+          "end": 6.1
+        }
+      ]
+    },
+    {
+      "start": 6.112,
+      "end": 8.488,
+      "text": "quinientos ochenta mil autos al año el",
+      "words": [
+        {
+          "text": "quinientos",
+          "start": 6.112,
+          "end": 6.675
+        },
+        {
+          "text": "ochenta",
+          "start": 6.688,
+          "end": 7.05
+        },
+        {
+          "text": "mil",
+          "start": 7.062,
+          "end": 7.275
+        },
+        {
+          "text": "autos",
+          "start": 7.287,
+          "end": 7.625
+        },
+        {
+          "text": "al",
+          "start": 7.638,
+          "end": 7.763
+        },
+        {
+          "text": "año",
+          "start": 7.775,
+          "end": 8.075
+        },
+        {
+          "text": "el",
+          "start": 8.338,
+          "end": 8.488
+        }
+      ]
+    },
+    {
+      "start": 8.5,
+      "end": 11.762,
+      "text": "mejor trimestre es el último Dos modelos",
+      "words": [
+        {
+          "text": "mejor",
+          "start": 8.5,
+          "end": 8.85
+        },
+        {
+          "text": "trimestre",
+          "start": 8.863,
+          "end": 9.425
+        },
+        {
+          "text": "es",
+          "start": 9.438,
+          "end": 9.6
+        },
+        {
+          "text": "el",
+          "start": 9.613,
+          "end": 9.725
+        },
+        {
+          "text": "último",
+          "start": 9.738,
+          "end": 10.188
+        },
+        {
+          "text": "Dos",
+          "start": 11.05,
+          "end": 11.338
+        },
+        {
+          "text": "modelos",
+          "start": 11.35,
+          "end": 11.762
+        }
+      ]
+    },
+    {
+      "start": 11.775,
+      "end": 14.812,
+      "text": "suman nueve de cada diez entregas Con",
+      "words": [
+        {
+          "text": "suman",
+          "start": 11.775,
+          "end": 12.1
+        },
+        {
+          "text": "nueve",
+          "start": 12.113,
+          "end": 12.363
+        },
+        {
+          "text": "de",
+          "start": 12.375,
+          "end": 12.5
+        },
+        {
+          "text": "cada",
+          "start": 12.512,
+          "end": 12.775
+        },
+        {
+          "text": "diez",
+          "start": 12.787,
+          "end": 13.088
+        },
+        {
+          "text": "entregas",
+          "start": 13.1,
+          "end": 13.775
+        },
+        {
+          "text": "Con",
+          "start": 14.637,
+          "end": 14.812
+        }
+      ]
+    },
+    {
+      "start": 14.825,
+      "end": 17.375,
+      "text": "el ritmo del último trimestre superaría los",
+      "words": [
+        {
+          "text": "el",
+          "start": 14.825,
+          "end": 14.938
+        },
+        {
+          "text": "ritmo",
+          "start": 14.95,
+          "end": 15.262
+        },
+        {
+          "text": "del",
+          "start": 15.275,
+          "end": 15.438
+        },
+        {
+          "text": "último",
+          "start": 15.45,
+          "end": 15.8
+        },
+        {
+          "text": "trimestre",
+          "start": 15.812,
+          "end": 16.387
+        },
+        {
+          "text": "superaría",
+          "start": 16.637,
+          "end": 17.225
+        },
+        {
+          "text": "los",
+          "start": 17.238,
+          "end": 17.375
+        }
+      ]
+    },
+    {
+      "start": 17.387,
+      "end": 20.887,
+      "text": "seiscientos mil En promedio sale un auto",
+      "words": [
+        {
+          "text": "seiscientos",
+          "start": 17.387,
+          "end": 17.975
+        },
+        {
+          "text": "mil",
+          "start": 17.988,
+          "end": 18.262
+        },
+        {
+          "text": "En",
+          "start": 19.125,
+          "end": 19.312
+        },
+        {
+          "text": "promedio",
+          "start": 19.325,
+          "end": 19.85
+        },
+        {
+          "text": "sale",
+          "start": 20.15,
+          "end": 20.438
+        },
+        {
+          "text": "un",
+          "start": 20.45,
+          "end": 20.6
+        },
+        {
+          "text": "auto",
+          "start": 20.613,
+          "end": 20.887
+        }
+      ]
+    },
+    {
+      "start": 20.9,
+      "end": 22.725,
+      "text": "cada cincuenta y cuatro segundos",
+      "words": [
+        {
+          "text": "cada",
+          "start": 20.9,
+          "end": 21.162
+        },
+        {
+          "text": "cincuenta",
+          "start": 21.175,
+          "end": 21.637
+        },
+        {
+          "text": "y",
+          "start": 21.65,
+          "end": 21.7
+        },
+        {
+          "text": "cuatro",
+          "start": 21.712,
+          "end": 22.037
+        },
+        {
+          "text": "segundos",
+          "start": 22.05,
+          "end": 22.725
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Imagina",
+      "start": 0.1,
+      "end": 0.675
+    },
+    {
+      "text": "una",
+      "start": 0.688,
+      "end": 0.9
+    },
+    {
+      "text": "armadora",
+      "start": 0.912,
+      "end": 1.375
+    },
+    {
+      "text": "de",
+      "start": 1.387,
+      "end": 1.525
+    },
+    {
+      "text": "autos",
+      "start": 1.538,
+      "end": 1.9
+    },
+    {
+      "text": "eléctricos",
+      "start": 1.913,
+      "end": 2.55
+    },
+    {
+      "text": "en",
+      "start": 2.562,
+      "end": 2.688
+    },
+    {
+      "text": "el",
+      "start": 2.7,
+      "end": 2.838
+    },
+    {
+      "text": "norte",
+      "start": 2.85,
+      "end": 3.188
+    },
+    {
+      "text": "de",
+      "start": 3.2,
+      "end": 3.288
+    },
+    {
+      "text": "México",
+      "start": 3.3,
+      "end": 3.837
+    },
+    {
+      "text": "Por",
+      "start": 4.7,
+      "end": 4.862
+    },
+    {
+      "text": "ejemplo",
+      "start": 4.875,
+      "end": 5.362
+    },
+    {
+      "text": "entrega",
+      "start": 5.612,
+      "end": 6.1
+    },
+    {
+      "text": "quinientos",
+      "start": 6.112,
+      "end": 6.675
+    },
+    {
+      "text": "ochenta",
+      "start": 6.688,
+      "end": 7.05
+    },
+    {
+      "text": "mil",
+      "start": 7.062,
+      "end": 7.275
+    },
+    {
+      "text": "autos",
+      "start": 7.287,
+      "end": 7.625
+    },
+    {
+      "text": "al",
+      "start": 7.638,
+      "end": 7.763
+    },
+    {
+      "text": "año",
+      "start": 7.775,
+      "end": 8.075
+    },
+    {
+      "text": "el",
+      "start": 8.338,
+      "end": 8.488
+    },
+    {
+      "text": "mejor",
+      "start": 8.5,
+      "end": 8.85
+    },
+    {
+      "text": "trimestre",
+      "start": 8.863,
+      "end": 9.425
+    },
+    {
+      "text": "es",
+      "start": 9.438,
+      "end": 9.6
+    },
+    {
+      "text": "el",
+      "start": 9.613,
+      "end": 9.725
+    },
+    {
+      "text": "último",
+      "start": 9.738,
+      "end": 10.188
+    },
+    {
+      "text": "Dos",
+      "start": 11.05,
+      "end": 11.338
+    },
+    {
+      "text": "modelos",
+      "start": 11.35,
+      "end": 11.762
+    },
+    {
+      "text": "suman",
+      "start": 11.775,
+      "end": 12.1
+    },
+    {
+      "text": "nueve",
+      "start": 12.113,
+      "end": 12.363
+    },
+    {
+      "text": "de",
+      "start": 12.375,
+      "end": 12.5
+    },
+    {
+      "text": "cada",
+      "start": 12.512,
+      "end": 12.775
+    },
+    {
+      "text": "diez",
+      "start": 12.787,
+      "end": 13.088
+    },
+    {
+      "text": "entregas",
+      "start": 13.1,
+      "end": 13.775
+    },
+    {
+      "text": "Con",
+      "start": 14.637,
+      "end": 14.812
+    },
+    {
+      "text": "el",
+      "start": 14.825,
+      "end": 14.938
+    },
+    {
+      "text": "ritmo",
+      "start": 14.95,
+      "end": 15.262
+    },
+    {
+      "text": "del",
+      "start": 15.275,
+      "end": 15.438
+    },
+    {
+      "text": "último",
+      "start": 15.45,
+      "end": 15.8
+    },
+    {
+      "text": "trimestre",
+      "start": 15.812,
+      "end": 16.387
+    },
+    {
+      "text": "superaría",
+      "start": 16.637,
+      "end": 17.225
+    },
+    {
+      "text": "los",
+      "start": 17.238,
+      "end": 17.375
+    },
+    {
+      "text": "seiscientos",
+      "start": 17.387,
+      "end": 17.975
+    },
+    {
+      "text": "mil",
+      "start": 17.988,
+      "end": 18.262
+    },
+    {
+      "text": "En",
+      "start": 19.125,
+      "end": 19.312
+    },
+    {
+      "text": "promedio",
+      "start": 19.325,
+      "end": 19.85
+    },
+    {
+      "text": "sale",
+      "start": 20.15,
+      "end": 20.438
+    },
+    {
+      "text": "un",
+      "start": 20.45,
+      "end": 20.6
+    },
+    {
+      "text": "auto",
+      "start": 20.613,
+      "end": 20.887
+    },
+    {
+      "text": "cada",
+      "start": 20.9,
+      "end": 21.162
+    },
+    {
+      "text": "cincuenta",
+      "start": 21.175,
+      "end": 21.637
+    },
+    {
+      "text": "y",
+      "start": 21.65,
+      "end": 21.7
+    },
+    {
+      "text": "cuatro",
+      "start": 21.712,
+      "end": 22.037
+    },
+    {
+      "text": "segundos",
+      "start": 22.05,
+      "end": 22.725
+    }
+  ]
+}

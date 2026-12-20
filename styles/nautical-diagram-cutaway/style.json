@@ -1,0 +1,44 @@
+{
+  "id": "nautical-diagram-cutaway",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 109,
+  "titleEn": "Cortes de ingeniería naval",
+  "titleZh": "航海工程矢量剖视图解",
+  "taglineEn": "Sigue un trimarán desde arriba hasta la línea de flotación y descubre cómo un flotador pequeño puede enderezar un barco inclinado.",
+  "taglineZh": "从俯视图切到水线下的剖面，看小小的侧船体如何帮三体船回正。",
+  "palette": [
+    "#04224A",
+    "#007ACE",
+    "#67E5FF",
+    "#F6FBFF",
+    "#FF9827",
+    "#FF303A",
+    "#B5FF32"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "¿Por qué tres cascos?",
+  "demoTitleZh": "为什么要用三个船体？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas 2D hull lofts",
+    "Animated section planes",
+    "Buoyancy vectors"
+  ],
+  "bestForEn": [
+    "Diseño de barcos y arquitectura naval",
+    "Lecciones de flotación y estabilidad",
+    "Comparaciones de ingeniería marina"
+  ],
+  "bestForZh": [
+    "船型设计与船舶构造",
+    "浮力与稳性教学",
+    "海洋工程方案对比"
+  ]
+}

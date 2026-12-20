@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,525
+Cada glóbulo rojo lleva oxígeno y regresa
+
+2
+00:00:02,538 --> 00:00:05,225
+al corazón por las venas Más de
+
+3
+00:00:05,237 --> 00:00:06,900
+la mitad de la sangre es plasma
+
+4
+00:00:07,225 --> 00:00:10,450
+un líquido amarillento En la pierna la
+
+5
+00:00:10,463 --> 00:00:12,338
+vena safena sube la sangre desde el
+
+6
+00:00:12,350 --> 00:00:15,812
+tobillo contra la gravedad Sus válvulas se
+
+7
+00:00:15,825 --> 00:00:17,550
+abren al paso y se cierran para
+
+8
+00:00:17,562 --> 00:00:20,950
+que no regrese Si fallan aparecen las
+
+9
+00:00:20,962 --> 00:00:21,562
+várices

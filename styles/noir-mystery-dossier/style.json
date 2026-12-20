@@ -1,0 +1,44 @@
+{
+  "id": "noir-mystery-dossier",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 51,
+  "titleEn": "Expediente de misterio oscuro y minimalista",
+  "titleZh": "极简暗黑悬案档案",
+  "taglineEn": "Un retrato en tinta lleva a un solo descanso de escalera en rojo y a dos testigos, con setenta y cinco minutos de diferencia.",
+  "taglineZh": "从一幅黑白版画走进红色楼梯平台，追溯两次目击之间的七十五分钟。",
+  "palette": [
+    "#101010",
+    "#EAE9E5",
+    "#C9CDD0",
+    "#D83D43",
+    "#98B7BA",
+    "#C7AD79"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Investigaciones históricas",
+    "Relatos de testigos",
+    "Reconstrucciones arquitectónicas"
+  ],
+  "bestForZh": [
+    "历史悬案",
+    "证词对照",
+    "建筑空间还原"
+  ],
+  "demoTitleEn": "El descanso de la escalera en George Yard",
+  "demoTitleZh": "乔治巷的楼梯平台",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js perspective survey",
+    "Instanced plaster architecture",
+    "ACES filmic lighting and soft shadows",
+    "Canvas engraving and movable type"
+  ]
+}

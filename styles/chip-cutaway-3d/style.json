@@ -1,0 +1,45 @@
+{
+  "id": "chip-cutaway-3d",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 39,
+  "titleEn": "Corte 3D de microchip y silicio",
+  "titleZh": "三维芯片与硬件剖视",
+  "taglineEn": "Sigue un procesador desde sus reguladores de voltaje hasta un solo canal que conduce.",
+  "taglineZh": "从主板供电区推向芯片内部，看晶体管的导电沟道如何形成。",
+  "palette": [
+    "#1E1E1E",
+    "#BEBFBA",
+    "#58615E",
+    "#AAA9A3",
+    "#C77B4E",
+    "#FBEC65",
+    "#30D7F4"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Arquitectura de CPU y electrónica",
+    "Desarmado de productos",
+    "Explicaciones sobre semiconductores"
+  ],
+  "bestForZh": [
+    "处理器架构与电子电路",
+    "消费硬件拆解",
+    "半导体原理科普"
+  ],
+  "demoTitleEn": "Dentro de un procesador · De la alimentación a un solo interruptor",
+  "demoTitleZh": "拆开处理器 · 从主板供电到一枚晶体管",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Instanced components",
+    "Procedural PCB and die textures",
+    "Projected callouts"
+  ]
+}

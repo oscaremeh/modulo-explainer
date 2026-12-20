@@ -1,0 +1,43 @@
+{
+  "id": "kinetic-data-poster",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 29,
+  "titleEn": "Póster de datos en movimiento",
+  "titleZh": "动能数据海报",
+  "taglineEn": "Un sedán eléctrico rojo corre del piso de la fábrica a un conteo global de entregas, una gráfica ilustrada a la vez.",
+  "taglineZh": "一辆红色电动轿车驶出工厂，带出季度排名、车型占比和全球交付节奏。",
+  "palette": [
+    "#211E36",
+    "#FFCF49",
+    "#F9F7EF",
+    "#EA2643",
+    "#829BCD",
+    "#100F19"
+  ],
+  "bgm": "cyber_grid",
+  "demoTitleEn": "El ascenso de una marca de autos eléctricos en 2023",
+  "demoTitleZh": "一家电动车企的 2023 年交付成绩单",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas vector illustration",
+    "Area-scaled symbols",
+    "Ranked bars and projections"
+  ],
+  "bestForEn": [
+    "Lanzamientos de autos eléctricos y hardware",
+    "Resultados trimestrales de empresas",
+    "Comparaciones de mezcla de productos y crecimiento"
+  ],
+  "bestForZh": [
+    "电动车与硬件新品",
+    "企业季度业绩解读",
+    "产品结构和增长对比"
+  ]
+}

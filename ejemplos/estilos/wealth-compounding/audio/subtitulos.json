@@ -1,0 +1,566 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.776,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.825,
+      "text": "Cuánto puede crecer un pedazo de tu",
+      "words": [
+        {
+          "text": "Cuánto",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "puede",
+          "start": 0.412,
+          "end": 0.675
+        },
+        {
+          "text": "crecer",
+          "start": 0.688,
+          "end": 1.038
+        },
+        {
+          "text": "un",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "pedazo",
+          "start": 1.163,
+          "end": 1.575
+        },
+        {
+          "text": "de",
+          "start": 1.587,
+          "end": 1.7
+        },
+        {
+          "text": "tu",
+          "start": 1.712,
+          "end": 1.825
+        }
+      ]
+    },
+    {
+      "start": 1.837,
+      "end": 5.163,
+      "text": "sueldo Por ejemplo de cada mil apartas",
+      "words": [
+        {
+          "text": "sueldo",
+          "start": 1.837,
+          "end": 2.312
+        },
+        {
+          "text": "Por",
+          "start": 3.175,
+          "end": 3.325
+        },
+        {
+          "text": "ejemplo",
+          "start": 3.337,
+          "end": 3.8
+        },
+        {
+          "text": "de",
+          "start": 4.075,
+          "end": 4.175
+        },
+        {
+          "text": "cada",
+          "start": 4.188,
+          "end": 4.45
+        },
+        {
+          "text": "mil",
+          "start": 4.463,
+          "end": 4.688
+        },
+        {
+          "text": "apartas",
+          "start": 4.7,
+          "end": 5.163
+        }
+      ]
+    },
+    {
+      "start": 5.175,
+      "end": 8.463,
+      "text": "doscientos Con ocho por ciento anual el",
+      "words": [
+        {
+          "text": "doscientos",
+          "start": 5.175,
+          "end": 5.875
+        },
+        {
+          "text": "Con",
+          "start": 6.737,
+          "end": 6.95
+        },
+        {
+          "text": "ocho",
+          "start": 6.963,
+          "end": 7.188
+        },
+        {
+          "text": "por",
+          "start": 7.2,
+          "end": 7.375
+        },
+        {
+          "text": "ciento",
+          "start": 7.388,
+          "end": 7.688
+        },
+        {
+          "text": "anual",
+          "start": 7.7,
+          "end": 8.05
+        },
+        {
+          "text": "el",
+          "start": 8.338,
+          "end": 8.463
+        }
+      ]
+    },
+    {
+      "start": 8.475,
+      "end": 11.925,
+      "text": "interés gana interés Al año diez los",
+      "words": [
+        {
+          "text": "interés",
+          "start": 8.475,
+          "end": 8.95
+        },
+        {
+          "text": "gana",
+          "start": 8.963,
+          "end": 9.213
+        },
+        {
+          "text": "interés",
+          "start": 9.225,
+          "end": 9.825
+        },
+        {
+          "text": "Al",
+          "start": 10.688,
+          "end": 10.9
+        },
+        {
+          "text": "año",
+          "start": 10.912,
+          "end": 11.125
+        },
+        {
+          "text": "diez",
+          "start": 11.137,
+          "end": 11.5
+        },
+        {
+          "text": "los",
+          "start": 11.775,
+          "end": 11.925
+        }
+      ]
+    },
+    {
+      "start": 11.938,
+      "end": 15.7,
+      "text": "intereses superan tu depósito Cada década el",
+      "words": [
+        {
+          "text": "intereses",
+          "start": 11.938,
+          "end": 12.463
+        },
+        {
+          "text": "superan",
+          "start": 12.475,
+          "end": 12.925
+        },
+        {
+          "text": "tu",
+          "start": 12.938,
+          "end": 13.05
+        },
+        {
+          "text": "depósito",
+          "start": 13.062,
+          "end": 13.688
+        },
+        {
+          "text": "Cada",
+          "start": 14.55,
+          "end": 14.788
+        },
+        {
+          "text": "década",
+          "start": 14.8,
+          "end": 15.288
+        },
+        {
+          "text": "el",
+          "start": 15.537,
+          "end": 15.7
+        }
+      ]
+    },
+    {
+      "start": 15.713,
+      "end": 18.688,
+      "text": "saldo más que se duplica En cuarenta",
+      "words": [
+        {
+          "text": "saldo",
+          "start": 15.713,
+          "end": 16.062
+        },
+        {
+          "text": "más",
+          "start": 16.075,
+          "end": 16.312
+        },
+        {
+          "text": "que",
+          "start": 16.325,
+          "end": 16.438
+        },
+        {
+          "text": "se",
+          "start": 16.45,
+          "end": 16.575
+        },
+        {
+          "text": "duplica",
+          "start": 16.587,
+          "end": 17.15
+        },
+        {
+          "text": "En",
+          "start": 18.025,
+          "end": 18.188
+        },
+        {
+          "text": "cuarenta",
+          "start": 18.2,
+          "end": 18.688
+        }
+      ]
+    },
+    {
+      "start": 18.7,
+      "end": 21.125,
+      "text": "años doscientos se vuelven unos cuatro mil",
+      "words": [
+        {
+          "text": "años",
+          "start": 18.7,
+          "end": 19.05
+        },
+        {
+          "text": "doscientos",
+          "start": 19.337,
+          "end": 19.837
+        },
+        {
+          "text": "se",
+          "start": 19.85,
+          "end": 19.95
+        },
+        {
+          "text": "vuelven",
+          "start": 19.962,
+          "end": 20.312
+        },
+        {
+          "text": "unos",
+          "start": 20.325,
+          "end": 20.613
+        },
+        {
+          "text": "cuatro",
+          "start": 20.625,
+          "end": 20.913
+        },
+        {
+          "text": "mil",
+          "start": 20.925,
+          "end": 21.125
+        }
+      ]
+    },
+    {
+      "start": 21.137,
+      "end": 21.912,
+      "text": "trescientos",
+      "words": [
+        {
+          "text": "trescientos",
+          "start": 21.137,
+          "end": 21.912
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuánto",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "text": "puede",
+      "start": 0.412,
+      "end": 0.675
+    },
+    {
+      "text": "crecer",
+      "start": 0.688,
+      "end": 1.038
+    },
+    {
+      "text": "un",
+      "start": 1.05,
+      "end": 1.15
+    },
+    {
+      "text": "pedazo",
+      "start": 1.163,
+      "end": 1.575
+    },
+    {
+      "text": "de",
+      "start": 1.587,
+      "end": 1.7
+    },
+    {
+      "text": "tu",
+      "start": 1.712,
+      "end": 1.825
+    },
+    {
+      "text": "sueldo",
+      "start": 1.837,
+      "end": 2.312
+    },
+    {
+      "text": "Por",
+      "start": 3.175,
+      "end": 3.325
+    },
+    {
+      "text": "ejemplo",
+      "start": 3.337,
+      "end": 3.8
+    },
+    {
+      "text": "de",
+      "start": 4.075,
+      "end": 4.175
+    },
+    {
+      "text": "cada",
+      "start": 4.188,
+      "end": 4.45
+    },
+    {
+      "text": "mil",
+      "start": 4.463,
+      "end": 4.688
+    },
+    {
+      "text": "apartas",
+      "start": 4.7,
+      "end": 5.163
+    },
+    {
+      "text": "doscientos",
+      "start": 5.175,
+      "end": 5.875
+    },
+    {
+      "text": "Con",
+      "start": 6.737,
+      "end": 6.95
+    },
+    {
+      "text": "ocho",
+      "start": 6.963,
+      "end": 7.188
+    },
+    {
+      "text": "por",
+      "start": 7.2,
+      "end": 7.375
+    },
+    {
+      "text": "ciento",
+      "start": 7.388,
+      "end": 7.688
+    },
+    {
+      "text": "anual",
+      "start": 7.7,
+      "end": 8.05
+    },
+    {
+      "text": "el",
+      "start": 8.338,
+      "end": 8.463
+    },
+    {
+      "text": "interés",
+      "start": 8.475,
+      "end": 8.95
+    },
+    {
+      "text": "gana",
+      "start": 8.963,
+      "end": 9.213
+    },
+    {
+      "text": "interés",
+      "start": 9.225,
+      "end": 9.825
+    },
+    {
+      "text": "Al",
+      "start": 10.688,
+      "end": 10.9
+    },
+    {
+      "text": "año",
+      "start": 10.912,
+      "end": 11.125
+    },
+    {
+      "text": "diez",
+      "start": 11.137,
+      "end": 11.5
+    },
+    {
+      "text": "los",
+      "start": 11.775,
+      "end": 11.925
+    },
+    {
+      "text": "intereses",
+      "start": 11.938,
+      "end": 12.463
+    },
+    {
+      "text": "superan",
+      "start": 12.475,
+      "end": 12.925
+    },
+    {
+      "text": "tu",
+      "start": 12.938,
+      "end": 13.05
+    },
+    {
+      "text": "depósito",
+      "start": 13.062,
+      "end": 13.688
+    },
+    {
+      "text": "Cada",
+      "start": 14.55,
+      "end": 14.788
+    },
+    {
+      "text": "década",
+      "start": 14.8,
+      "end": 15.288
+    },
+    {
+      "text": "el",
+      "start": 15.537,
+      "end": 15.7
+    },
+    {
+      "text": "saldo",
+      "start": 15.713,
+      "end": 16.062
+    },
+    {
+      "text": "más",
+      "start": 16.075,
+      "end": 16.312
+    },
+    {
+      "text": "que",
+      "start": 16.325,
+      "end": 16.438
+    },
+    {
+      "text": "se",
+      "start": 16.45,
+      "end": 16.575
+    },
+    {
+      "text": "duplica",
+      "start": 16.587,
+      "end": 17.15
+    },
+    {
+      "text": "En",
+      "start": 18.025,
+      "end": 18.188
+    },
+    {
+      "text": "cuarenta",
+      "start": 18.2,
+      "end": 18.688
+    },
+    {
+      "text": "años",
+      "start": 18.7,
+      "end": 19.05
+    },
+    {
+      "text": "doscientos",
+      "start": 19.337,
+      "end": 19.837
+    },
+    {
+      "text": "se",
+      "start": 19.85,
+      "end": 19.95
+    },
+    {
+      "text": "vuelven",
+      "start": 19.962,
+      "end": 20.312
+    },
+    {
+      "text": "unos",
+      "start": 20.325,
+      "end": 20.613
+    },
+    {
+      "text": "cuatro",
+      "start": 20.625,
+      "end": 20.913
+    },
+    {
+      "text": "mil",
+      "start": 20.925,
+      "end": 21.125
+    },
+    {
+      "text": "trescientos",
+      "start": 21.137,
+      "end": 21.912
+    }
+  ]
+}

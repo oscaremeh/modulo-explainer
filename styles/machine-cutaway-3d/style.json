@@ -1,0 +1,43 @@
+{
+  "id": "machine-cutaway-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 104,
+  "titleEn": "Corte 3D de ingeniería",
+  "titleZh": "三维机械剖视拆解",
+  "taglineEn": "Sigue una pieza en movimiento desde la máquina completa hasta un corte que funciona, y de regreso.",
+  "taglineZh": "从整机追到运动部件，剖开外壳看清原理，再回到现场看它如何做功。",
+  "palette": [
+    "#090A0C",
+    "#F4B633",
+    "#C6CDD2",
+    "#40C363",
+    "#169BFF",
+    "#FF5627"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "Dentro de un bulldozer: cómo se levanta la cuchilla",
+  "demoTitleZh": "拆开推土机，铲刀是怎么升起来的？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js hard-surface modeling",
+    "Split cylinder meshes",
+    "Pivot-driven hydraulic linkage",
+    "Projected Canvas labels"
+  ],
+  "bestForEn": [
+    "Maquinaria de construcción",
+    "Sistemas hidráulicos",
+    "Recorridos por ensambles en vista explosionada"
+  ],
+  "bestForZh": [
+    "工程机械科普",
+    "液压系统原理",
+    "零部件爆炸拆解"
+  ]
+}

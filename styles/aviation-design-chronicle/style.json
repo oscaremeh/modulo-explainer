@@ -1,0 +1,43 @@
+{
+  "id": "aviation-design-chronicle",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 49,
+  "titleEn": "Corte cinematográfico 3D de aviación",
+  "titleZh": "电影级三维航空器纪实",
+  "taglineEn": "Gira alrededor de un avión polar, quítale su piel plateada y sigue la ruta que le dio forma a sus alas.",
+  "taglineZh": "环绕极地客机，剖开银色机身，再从航线图看懂机翼为何加长。",
+  "palette": [
+    "#141426",
+    "#144555",
+    "#77CEC7",
+    "#F6FBF3",
+    "#FFC662",
+    "#CD502B"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "Aurora • Sobre el Polo Norte",
+  "demoTitleZh": "极光号飞越北极",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js lofted airframe and exposed cabin ribs",
+    "Procedural metal skin, ice ridges and layered cloud fields",
+    "Orthographic wing comparison and polar route projection",
+    "Time-driven perspective camera and Canvas compositing"
+  ],
+  "bestForEn": [
+    "Historias del diseño de aviones de pasajeros",
+    "Cortes de ingeniería",
+    "Documentales de rutas polares"
+  ],
+  "bestForZh": [
+    "民航机型演变",
+    "工程结构剖视",
+    "极地航线纪录片"
+  ]
+}

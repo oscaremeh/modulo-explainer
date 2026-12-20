@@ -1,0 +1,41 @@
+{
+  "id": "social-thread-viral",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 12,
+  "titleEn": "Desglose de hilos y chats",
+  "titleZh": "社媒长帖与对话拆解",
+  "taglineEn": "Hilo de publicaciones en ángulo 3D junto con fragmentos del chat del equipo y zoom óptico para resaltar.",
+  "taglineZh": "微倾三维视角呈现热门推文串、团队对话记录与关键细节放大批注。",
+  "palette": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#0284C7",
+    "#F43F5E",
+    "#14161C"
+  ],
+  "bgm": "kinetic_drums",
+  "bestForEn": [
+    "Historias de fundadores que construyen en público y desgloses de hilos virales en redes",
+    "Desgloses de retorno de inversión en SaaS y videos cortos con capturas de chats filtrados",
+    "Ganchos de prueba social con alta retención para videos cortos verticales"
+  ],
+  "bestForZh": [
+    "创始人 Build in Public 爆款神帖拆解",
+    "SaaS 降本增效对比与群聊账单实锤",
+    "高完播率短视频社交实证开场钩子"
+  ],
+  "demoTitleEn": "Cómo 200 líneas de JS encendieron un hilo con 4.8M de vistas",
+  "demoTitleZh": "200 行代码引爆 480 万浏览：社交神帖与零外包账单实锤",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Folded paper geometry",
+    "Branching flight formation",
+    "Gallery daylight and soft shadows"
+  ]
+}

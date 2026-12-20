@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,513
+Tu sitio está terminado y quieres publicarlo
+
+2
+00:00:03,375 --> 00:00:06,925
+Enciendes la consola Escribes un solo comando
+
+3
+00:00:06,938 --> 00:00:08,625
+con la carpeta que vas a subir
+
+4
+00:00:09,488 --> 00:00:13,375
+Presionas Enter La herramienta revisa tus archivos
+
+5
+00:00:13,387 --> 00:00:15,800
+y los sube a la nube Listo
+
+6
+00:00:16,075 --> 00:00:17,738
+tu sitio ya está en línea para
+
+7
+00:00:17,750 --> 00:00:18,425
+compartir

@@ -1,0 +1,683 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.168,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.213,
+      "text": "Un agujero negro no brilla pero el",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.25
+        },
+        {
+          "text": "agujero",
+          "start": 0.263,
+          "end": 0.688
+        },
+        {
+          "text": "negro",
+          "start": 0.7,
+          "end": 1.025
+        },
+        {
+          "text": "no",
+          "start": 1.038,
+          "end": 1.213
+        },
+        {
+          "text": "brilla",
+          "start": 1.225,
+          "end": 1.613
+        },
+        {
+          "text": "pero",
+          "start": 1.925,
+          "end": 2.125
+        },
+        {
+          "text": "el",
+          "start": 2.138,
+          "end": 2.213
+        }
+      ]
+    },
+    {
+      "start": 2.225,
+      "end": 3.975,
+      "text": "gas que gira a su alrededor sí",
+      "words": [
+        {
+          "text": "gas",
+          "start": 2.225,
+          "end": 2.45
+        },
+        {
+          "text": "que",
+          "start": 2.462,
+          "end": 2.587
+        },
+        {
+          "text": "gira",
+          "start": 2.6,
+          "end": 2.962
+        },
+        {
+          "text": "a",
+          "start": 2.975,
+          "end": 3.013
+        },
+        {
+          "text": "su",
+          "start": 3.025,
+          "end": 3.15
+        },
+        {
+          "text": "alrededor",
+          "start": 3.163,
+          "end": 3.688
+        },
+        {
+          "text": "sí",
+          "start": 3.7,
+          "end": 3.975
+        }
+      ]
+    },
+    {
+      "start": 4.85,
+      "end": 6.763,
+      "text": "La gravedad dobla la luz y la",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.85,
+          "end": 5.012
+        },
+        {
+          "text": "gravedad",
+          "start": 5.025,
+          "end": 5.525
+        },
+        {
+          "text": "dobla",
+          "start": 5.537,
+          "end": 5.837
+        },
+        {
+          "text": "la",
+          "start": 5.85,
+          "end": 5.95
+        },
+        {
+          "text": "luz",
+          "start": 5.963,
+          "end": 6.288
+        },
+        {
+          "text": "y",
+          "start": 6.55,
+          "end": 6.625
+        },
+        {
+          "text": "la",
+          "start": 6.638,
+          "end": 6.763
+        }
+      ]
+    },
+    {
+      "start": 6.775,
+      "end": 8.7,
+      "text": "parte de atrás del disco aparece como",
+      "words": [
+        {
+          "text": "parte",
+          "start": 6.775,
+          "end": 7.1
+        },
+        {
+          "text": "de",
+          "start": 7.112,
+          "end": 7.2
+        },
+        {
+          "text": "atrás",
+          "start": 7.213,
+          "end": 7.513
+        },
+        {
+          "text": "del",
+          "start": 7.525,
+          "end": 7.675
+        },
+        {
+          "text": "disco",
+          "start": 7.688,
+          "end": 8.012
+        },
+        {
+          "text": "aparece",
+          "start": 8.025,
+          "end": 8.463
+        },
+        {
+          "text": "como",
+          "start": 8.475,
+          "end": 8.7
+        }
+      ]
+    },
+    {
+      "start": 8.713,
+      "end": 11.338,
+      "text": "un arco encima El lado que viene",
+      "words": [
+        {
+          "text": "un",
+          "start": 8.713,
+          "end": 8.9
+        },
+        {
+          "text": "arco",
+          "start": 8.912,
+          "end": 9.15
+        },
+        {
+          "text": "encima",
+          "start": 9.162,
+          "end": 9.65
+        },
+        {
+          "text": "El",
+          "start": 10.512,
+          "end": 10.688
+        },
+        {
+          "text": "lado",
+          "start": 10.7,
+          "end": 10.925
+        },
+        {
+          "text": "que",
+          "start": 10.938,
+          "end": 11.05
+        },
+        {
+          "text": "viene",
+          "start": 11.062,
+          "end": 11.338
+        }
+      ]
+    },
+    {
+      "start": 11.35,
+      "end": 13.037,
+      "text": "hacia nosotros brilla más y se ve",
+      "words": [
+        {
+          "text": "hacia",
+          "start": 11.35,
+          "end": 11.55
+        },
+        {
+          "text": "nosotros",
+          "start": 11.562,
+          "end": 12.062
+        },
+        {
+          "text": "brilla",
+          "start": 12.075,
+          "end": 12.375
+        },
+        {
+          "text": "más",
+          "start": 12.387,
+          "end": 12.662
+        },
+        {
+          "text": "y",
+          "start": 12.675,
+          "end": 12.738
+        },
+        {
+          "text": "se",
+          "start": 12.75,
+          "end": 12.9
+        },
+        {
+          "text": "ve",
+          "start": 12.912,
+          "end": 13.037
+        }
+      ]
+    },
+    {
+      "start": 13.05,
+      "end": 16.088,
+      "text": "más azul En medio queda una sombra",
+      "words": [
+        {
+          "text": "más",
+          "start": 13.05,
+          "end": 13.3
+        },
+        {
+          "text": "azul",
+          "start": 13.312,
+          "end": 13.7
+        },
+        {
+          "text": "En",
+          "start": 14.575,
+          "end": 14.75
+        },
+        {
+          "text": "medio",
+          "start": 14.762,
+          "end": 15.087
+        },
+        {
+          "text": "queda",
+          "start": 15.1,
+          "end": 15.387
+        },
+        {
+          "text": "una",
+          "start": 15.4,
+          "end": 15.6
+        },
+        {
+          "text": "sombra",
+          "start": 15.613,
+          "end": 16.088
+        }
+      ]
+    },
+    {
+      "start": 16.95,
+      "end": 18.988,
+      "text": "Por eso en las fotos se ve",
+      "words": [
+        {
+          "text": "Por",
+          "start": 16.95,
+          "end": 17.137
+        },
+        {
+          "text": "eso",
+          "start": 17.15,
+          "end": 17.462
+        },
+        {
+          "text": "en",
+          "start": 17.688,
+          "end": 17.837
+        },
+        {
+          "text": "las",
+          "start": 17.85,
+          "end": 17.988
+        },
+        {
+          "text": "fotos",
+          "start": 18.0,
+          "end": 18.413
+        },
+        {
+          "text": "se",
+          "start": 18.65,
+          "end": 18.837
+        },
+        {
+          "text": "ve",
+          "start": 18.85,
+          "end": 18.988
+        }
+      ]
+    },
+    {
+      "start": 19.0,
+      "end": 20.3,
+      "text": "como un anillo de luz",
+      "words": [
+        {
+          "text": "como",
+          "start": 19.0,
+          "end": 19.225
+        },
+        {
+          "text": "un",
+          "start": 19.238,
+          "end": 19.413
+        },
+        {
+          "text": "anillo",
+          "start": 19.425,
+          "end": 19.762
+        },
+        {
+          "text": "de",
+          "start": 19.775,
+          "end": 19.875
+        },
+        {
+          "text": "luz",
+          "start": 19.887,
+          "end": 20.3
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.25
+    },
+    {
+      "text": "agujero",
+      "start": 0.263,
+      "end": 0.688
+    },
+    {
+      "text": "negro",
+      "start": 0.7,
+      "end": 1.025
+    },
+    {
+      "text": "no",
+      "start": 1.038,
+      "end": 1.213
+    },
+    {
+      "text": "brilla",
+      "start": 1.225,
+      "end": 1.613
+    },
+    {
+      "text": "pero",
+      "start": 1.925,
+      "end": 2.125
+    },
+    {
+      "text": "el",
+      "start": 2.138,
+      "end": 2.213
+    },
+    {
+      "text": "gas",
+      "start": 2.225,
+      "end": 2.45
+    },
+    {
+      "text": "que",
+      "start": 2.462,
+      "end": 2.587
+    },
+    {
+      "text": "gira",
+      "start": 2.6,
+      "end": 2.962
+    },
+    {
+      "text": "a",
+      "start": 2.975,
+      "end": 3.013
+    },
+    {
+      "text": "su",
+      "start": 3.025,
+      "end": 3.15
+    },
+    {
+      "text": "alrededor",
+      "start": 3.163,
+      "end": 3.688
+    },
+    {
+      "text": "sí",
+      "start": 3.7,
+      "end": 3.975
+    },
+    {
+      "text": "La",
+      "start": 4.85,
+      "end": 5.012
+    },
+    {
+      "text": "gravedad",
+      "start": 5.025,
+      "end": 5.525
+    },
+    {
+      "text": "dobla",
+      "start": 5.537,
+      "end": 5.837
+    },
+    {
+      "text": "la",
+      "start": 5.85,
+      "end": 5.95
+    },
+    {
+      "text": "luz",
+      "start": 5.963,
+      "end": 6.288
+    },
+    {
+      "text": "y",
+      "start": 6.55,
+      "end": 6.625
+    },
+    {
+      "text": "la",
+      "start": 6.638,
+      "end": 6.763
+    },
+    {
+      "text": "parte",
+      "start": 6.775,
+      "end": 7.1
+    },
+    {
+      "text": "de",
+      "start": 7.112,
+      "end": 7.2
+    },
+    {
+      "text": "atrás",
+      "start": 7.213,
+      "end": 7.513
+    },
+    {
+      "text": "del",
+      "start": 7.525,
+      "end": 7.675
+    },
+    {
+      "text": "disco",
+      "start": 7.688,
+      "end": 8.012
+    },
+    {
+      "text": "aparece",
+      "start": 8.025,
+      "end": 8.463
+    },
+    {
+      "text": "como",
+      "start": 8.475,
+      "end": 8.7
+    },
+    {
+      "text": "un",
+      "start": 8.713,
+      "end": 8.9
+    },
+    {
+      "text": "arco",
+      "start": 8.912,
+      "end": 9.15
+    },
+    {
+      "text": "encima",
+      "start": 9.162,
+      "end": 9.65
+    },
+    {
+      "text": "El",
+      "start": 10.512,
+      "end": 10.688
+    },
+    {
+      "text": "lado",
+      "start": 10.7,
+      "end": 10.925
+    },
+    {
+      "text": "que",
+      "start": 10.938,
+      "end": 11.05
+    },
+    {
+      "text": "viene",
+      "start": 11.062,
+      "end": 11.338
+    },
+    {
+      "text": "hacia",
+      "start": 11.35,
+      "end": 11.55
+    },
+    {
+      "text": "nosotros",
+      "start": 11.562,
+      "end": 12.062
+    },
+    {
+      "text": "brilla",
+      "start": 12.075,
+      "end": 12.375
+    },
+    {
+      "text": "más",
+      "start": 12.387,
+      "end": 12.662
+    },
+    {
+      "text": "y",
+      "start": 12.675,
+      "end": 12.738
+    },
+    {
+      "text": "se",
+      "start": 12.75,
+      "end": 12.9
+    },
+    {
+      "text": "ve",
+      "start": 12.912,
+      "end": 13.037
+    },
+    {
+      "text": "más",
+      "start": 13.05,
+      "end": 13.3
+    },
+    {
+      "text": "azul",
+      "start": 13.312,
+      "end": 13.7
+    },
+    {
+      "text": "En",
+      "start": 14.575,
+      "end": 14.75
+    },
+    {
+      "text": "medio",
+      "start": 14.762,
+      "end": 15.087
+    },
+    {
+      "text": "queda",
+      "start": 15.1,
+      "end": 15.387
+    },
+    {
+      "text": "una",
+      "start": 15.4,
+      "end": 15.6
+    },
+    {
+      "text": "sombra",
+      "start": 15.613,
+      "end": 16.088
+    },
+    {
+      "text": "Por",
+      "start": 16.95,
+      "end": 17.137
+    },
+    {
+      "text": "eso",
+      "start": 17.15,
+      "end": 17.462
+    },
+    {
+      "text": "en",
+      "start": 17.688,
+      "end": 17.837
+    },
+    {
+      "text": "las",
+      "start": 17.85,
+      "end": 17.988
+    },
+    {
+      "text": "fotos",
+      "start": 18.0,
+      "end": 18.413
+    },
+    {
+      "text": "se",
+      "start": 18.65,
+      "end": 18.837
+    },
+    {
+      "text": "ve",
+      "start": 18.85,
+      "end": 18.988
+    },
+    {
+      "text": "como",
+      "start": 19.0,
+      "end": 19.225
+    },
+    {
+      "text": "un",
+      "start": 19.238,
+      "end": 19.413
+    },
+    {
+      "text": "anillo",
+      "start": 19.425,
+      "end": 19.762
+    },
+    {
+      "text": "de",
+      "start": 19.775,
+      "end": 19.875
+    },
+    {
+      "text": "luz",
+      "start": 19.887,
+      "end": 20.3
+    }
+  ]
+}

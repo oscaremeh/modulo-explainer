@@ -1,0 +1,673 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.152,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.038,
+      "text": "Un avión de investigación vuela muy por",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.25
+        },
+        {
+          "text": "avión",
+          "start": 0.263,
+          "end": 0.538
+        },
+        {
+          "text": "de",
+          "start": 0.55,
+          "end": 0.613
+        },
+        {
+          "text": "investigación",
+          "start": 0.625,
+          "end": 1.35
+        },
+        {
+          "text": "vuela",
+          "start": 1.363,
+          "end": 1.625
+        },
+        {
+          "text": "muy",
+          "start": 1.637,
+          "end": 1.863
+        },
+        {
+          "text": "por",
+          "start": 1.875,
+          "end": 2.038
+        }
+      ]
+    },
+    {
+      "start": 2.05,
+      "end": 5.012,
+      "text": "encima de las nubes En pleno vuelo",
+      "words": [
+        {
+          "text": "encima",
+          "start": 2.05,
+          "end": 2.45
+        },
+        {
+          "text": "de",
+          "start": 2.462,
+          "end": 2.575
+        },
+        {
+          "text": "las",
+          "start": 2.587,
+          "end": 2.762
+        },
+        {
+          "text": "nubes",
+          "start": 2.775,
+          "end": 3.275
+        },
+        {
+          "text": "En",
+          "start": 4.138,
+          "end": 4.35
+        },
+        {
+          "text": "pleno",
+          "start": 4.362,
+          "end": 4.65
+        },
+        {
+          "text": "vuelo",
+          "start": 4.662,
+          "end": 5.012
+        }
+      ]
+    },
+    {
+      "start": 5.275,
+      "end": 7.087,
+      "text": "sus sensores miden la luz que llega",
+      "words": [
+        {
+          "text": "sus",
+          "start": 5.275,
+          "end": 5.425
+        },
+        {
+          "text": "sensores",
+          "start": 5.438,
+          "end": 5.963
+        },
+        {
+          "text": "miden",
+          "start": 5.975,
+          "end": 6.275
+        },
+        {
+          "text": "la",
+          "start": 6.287,
+          "end": 6.375
+        },
+        {
+          "text": "luz",
+          "start": 6.388,
+          "end": 6.65
+        },
+        {
+          "text": "que",
+          "start": 6.662,
+          "end": 6.775
+        },
+        {
+          "text": "llega",
+          "start": 6.787,
+          "end": 7.087
+        }
+      ]
+    },
+    {
+      "start": 7.1,
+      "end": 10.337,
+      "text": "del Sol Ahora alejémonos a lo ancho",
+      "words": [
+        {
+          "text": "del",
+          "start": 7.1,
+          "end": 7.275
+        },
+        {
+          "text": "Sol",
+          "start": 7.287,
+          "end": 7.612
+        },
+        {
+          "text": "Ahora",
+          "start": 8.475,
+          "end": 8.838
+        },
+        {
+          "text": "alejémonos",
+          "start": 8.85,
+          "end": 9.562
+        },
+        {
+          "text": "a",
+          "start": 9.812,
+          "end": 9.9
+        },
+        {
+          "text": "lo",
+          "start": 9.912,
+          "end": 10.062
+        },
+        {
+          "text": "ancho",
+          "start": 10.075,
+          "end": 10.337
+        }
+      ]
+    },
+    {
+      "start": 10.35,
+      "end": 12.375,
+      "text": "del Sol caben más de cien Tierras",
+      "words": [
+        {
+          "text": "del",
+          "start": 10.35,
+          "end": 10.512
+        },
+        {
+          "text": "Sol",
+          "start": 10.525,
+          "end": 10.787
+        },
+        {
+          "text": "caben",
+          "start": 10.8,
+          "end": 11.138
+        },
+        {
+          "text": "más",
+          "start": 11.15,
+          "end": 11.4
+        },
+        {
+          "text": "de",
+          "start": 11.412,
+          "end": 11.5
+        },
+        {
+          "text": "cien",
+          "start": 11.512,
+          "end": 11.812
+        },
+        {
+          "text": "Tierras",
+          "start": 11.825,
+          "end": 12.375
+        }
+      ]
+    },
+    {
+      "start": 13.238,
+      "end": 14.775,
+      "text": "Y el Sol es solo una estrella",
+      "words": [
+        {
+          "text": "Y",
+          "start": 13.238,
+          "end": 13.413
+        },
+        {
+          "text": "el",
+          "start": 13.425,
+          "end": 13.538
+        },
+        {
+          "text": "Sol",
+          "start": 13.55,
+          "end": 13.788
+        },
+        {
+          "text": "es",
+          "start": 13.8,
+          "end": 13.888
+        },
+        {
+          "text": "solo",
+          "start": 13.9,
+          "end": 14.15
+        },
+        {
+          "text": "una",
+          "start": 14.162,
+          "end": 14.338
+        },
+        {
+          "text": "estrella",
+          "start": 14.35,
+          "end": 14.775
+        }
+      ]
+    },
+    {
+      "start": 14.787,
+      "end": 16.975,
+      "text": "entre miles de millones de nuestra galaxia",
+      "words": [
+        {
+          "text": "entre",
+          "start": 14.787,
+          "end": 15.025
+        },
+        {
+          "text": "miles",
+          "start": 15.037,
+          "end": 15.387
+        },
+        {
+          "text": "de",
+          "start": 15.4,
+          "end": 15.475
+        },
+        {
+          "text": "millones",
+          "start": 15.488,
+          "end": 15.975
+        },
+        {
+          "text": "de",
+          "start": 15.988,
+          "end": 16.062
+        },
+        {
+          "text": "nuestra",
+          "start": 16.075,
+          "end": 16.387
+        },
+        {
+          "text": "galaxia",
+          "start": 16.4,
+          "end": 16.975
+        }
+      ]
+    },
+    {
+      "start": 17.837,
+      "end": 20.175,
+      "text": "Aun así lo que podemos observar no",
+      "words": [
+        {
+          "text": "Aun",
+          "start": 17.837,
+          "end": 18.112
+        },
+        {
+          "text": "así",
+          "start": 18.125,
+          "end": 18.413
+        },
+        {
+          "text": "lo",
+          "start": 18.75,
+          "end": 18.85
+        },
+        {
+          "text": "que",
+          "start": 18.863,
+          "end": 18.975
+        },
+        {
+          "text": "podemos",
+          "start": 18.988,
+          "end": 19.4
+        },
+        {
+          "text": "observar",
+          "start": 19.413,
+          "end": 19.95
+        },
+        {
+          "text": "no",
+          "start": 19.962,
+          "end": 20.175
+        }
+      ]
+    },
+    {
+      "start": 20.188,
+      "end": 21.275,
+      "text": "es todo el universo",
+      "words": [
+        {
+          "text": "es",
+          "start": 20.188,
+          "end": 20.363
+        },
+        {
+          "text": "todo",
+          "start": 20.375,
+          "end": 20.613
+        },
+        {
+          "text": "el",
+          "start": 20.625,
+          "end": 20.7
+        },
+        {
+          "text": "universo",
+          "start": 20.712,
+          "end": 21.275
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.25
+    },
+    {
+      "text": "avión",
+      "start": 0.263,
+      "end": 0.538
+    },
+    {
+      "text": "de",
+      "start": 0.55,
+      "end": 0.613
+    },
+    {
+      "text": "investigación",
+      "start": 0.625,
+      "end": 1.35
+    },
+    {
+      "text": "vuela",
+      "start": 1.363,
+      "end": 1.625
+    },
+    {
+      "text": "muy",
+      "start": 1.637,
+      "end": 1.863
+    },
+    {
+      "text": "por",
+      "start": 1.875,
+      "end": 2.038
+    },
+    {
+      "text": "encima",
+      "start": 2.05,
+      "end": 2.45
+    },
+    {
+      "text": "de",
+      "start": 2.462,
+      "end": 2.575
+    },
+    {
+      "text": "las",
+      "start": 2.587,
+      "end": 2.762
+    },
+    {
+      "text": "nubes",
+      "start": 2.775,
+      "end": 3.275
+    },
+    {
+      "text": "En",
+      "start": 4.138,
+      "end": 4.35
+    },
+    {
+      "text": "pleno",
+      "start": 4.362,
+      "end": 4.65
+    },
+    {
+      "text": "vuelo",
+      "start": 4.662,
+      "end": 5.012
+    },
+    {
+      "text": "sus",
+      "start": 5.275,
+      "end": 5.425
+    },
+    {
+      "text": "sensores",
+      "start": 5.438,
+      "end": 5.963
+    },
+    {
+      "text": "miden",
+      "start": 5.975,
+      "end": 6.275
+    },
+    {
+      "text": "la",
+      "start": 6.287,
+      "end": 6.375
+    },
+    {
+      "text": "luz",
+      "start": 6.388,
+      "end": 6.65
+    },
+    {
+      "text": "que",
+      "start": 6.662,
+      "end": 6.775
+    },
+    {
+      "text": "llega",
+      "start": 6.787,
+      "end": 7.087
+    },
+    {
+      "text": "del",
+      "start": 7.1,
+      "end": 7.275
+    },
+    {
+      "text": "Sol",
+      "start": 7.287,
+      "end": 7.612
+    },
+    {
+      "text": "Ahora",
+      "start": 8.475,
+      "end": 8.838
+    },
+    {
+      "text": "alejémonos",
+      "start": 8.85,
+      "end": 9.562
+    },
+    {
+      "text": "a",
+      "start": 9.812,
+      "end": 9.9
+    },
+    {
+      "text": "lo",
+      "start": 9.912,
+      "end": 10.062
+    },
+    {
+      "text": "ancho",
+      "start": 10.075,
+      "end": 10.337
+    },
+    {
+      "text": "del",
+      "start": 10.35,
+      "end": 10.512
+    },
+    {
+      "text": "Sol",
+      "start": 10.525,
+      "end": 10.787
+    },
+    {
+      "text": "caben",
+      "start": 10.8,
+      "end": 11.138
+    },
+    {
+      "text": "más",
+      "start": 11.15,
+      "end": 11.4
+    },
+    {
+      "text": "de",
+      "start": 11.412,
+      "end": 11.5
+    },
+    {
+      "text": "cien",
+      "start": 11.512,
+      "end": 11.812
+    },
+    {
+      "text": "Tierras",
+      "start": 11.825,
+      "end": 12.375
+    },
+    {
+      "text": "Y",
+      "start": 13.238,
+      "end": 13.413
+    },
+    {
+      "text": "el",
+      "start": 13.425,
+      "end": 13.538
+    },
+    {
+      "text": "Sol",
+      "start": 13.55,
+      "end": 13.788
+    },
+    {
+      "text": "es",
+      "start": 13.8,
+      "end": 13.888
+    },
+    {
+      "text": "solo",
+      "start": 13.9,
+      "end": 14.15
+    },
+    {
+      "text": "una",
+      "start": 14.162,
+      "end": 14.338
+    },
+    {
+      "text": "estrella",
+      "start": 14.35,
+      "end": 14.775
+    },
+    {
+      "text": "entre",
+      "start": 14.787,
+      "end": 15.025
+    },
+    {
+      "text": "miles",
+      "start": 15.037,
+      "end": 15.387
+    },
+    {
+      "text": "de",
+      "start": 15.4,
+      "end": 15.475
+    },
+    {
+      "text": "millones",
+      "start": 15.488,
+      "end": 15.975
+    },
+    {
+      "text": "de",
+      "start": 15.988,
+      "end": 16.062
+    },
+    {
+      "text": "nuestra",
+      "start": 16.075,
+      "end": 16.387
+    },
+    {
+      "text": "galaxia",
+      "start": 16.4,
+      "end": 16.975
+    },
+    {
+      "text": "Aun",
+      "start": 17.837,
+      "end": 18.112
+    },
+    {
+      "text": "así",
+      "start": 18.125,
+      "end": 18.413
+    },
+    {
+      "text": "lo",
+      "start": 18.75,
+      "end": 18.85
+    },
+    {
+      "text": "que",
+      "start": 18.863,
+      "end": 18.975
+    },
+    {
+      "text": "podemos",
+      "start": 18.988,
+      "end": 19.4
+    },
+    {
+      "text": "observar",
+      "start": 19.413,
+      "end": 19.95
+    },
+    {
+      "text": "no",
+      "start": 19.962,
+      "end": 20.175
+    },
+    {
+      "text": "es",
+      "start": 20.188,
+      "end": 20.363
+    },
+    {
+      "text": "todo",
+      "start": 20.375,
+      "end": 20.613
+    },
+    {
+      "text": "el",
+      "start": 20.625,
+      "end": 20.7
+    },
+    {
+      "text": "universo",
+      "start": 20.712,
+      "end": 21.275
+    }
+  ]
+}

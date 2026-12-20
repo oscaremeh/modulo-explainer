@@ -1,0 +1,1 @@
+¿Cómo decide un modelo de lenguaje la palabra que sigue? Primero, cada palabra se convierte en una lista de números. Con la atención, su se fija en gato para saber de quién se habla. Capa tras capa, el modelo ajusta esos números. Al final, softmax le da una probabilidad a cada opción. La más probable es leche.

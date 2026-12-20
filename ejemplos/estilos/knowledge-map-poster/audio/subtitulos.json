@@ -1,0 +1,586 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 24.096,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.8,
+      "text": "Tres ideas cambiaron cómo entendemos el universo",
+      "words": [
+        {
+          "text": "Tres",
+          "start": 0.1,
+          "end": 0.387
+        },
+        {
+          "text": "ideas",
+          "start": 0.4,
+          "end": 0.762
+        },
+        {
+          "text": "cambiaron",
+          "start": 0.775,
+          "end": 1.25
+        },
+        {
+          "text": "cómo",
+          "start": 1.262,
+          "end": 1.5
+        },
+        {
+          "text": "entendemos",
+          "start": 1.512,
+          "end": 2.112
+        },
+        {
+          "text": "el",
+          "start": 2.125,
+          "end": 2.225
+        },
+        {
+          "text": "universo",
+          "start": 2.237,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "start": 3.663,
+      "end": 6.35,
+      "text": "Newton una fuerza cambia el movimiento y",
+      "words": [
+        {
+          "text": "Newton",
+          "start": 3.663,
+          "end": 4.112
+        },
+        {
+          "text": "una",
+          "start": 4.412,
+          "end": 4.562
+        },
+        {
+          "text": "fuerza",
+          "start": 4.575,
+          "end": 4.95
+        },
+        {
+          "text": "cambia",
+          "start": 4.963,
+          "end": 5.288
+        },
+        {
+          "text": "el",
+          "start": 5.3,
+          "end": 5.362
+        },
+        {
+          "text": "movimiento",
+          "start": 5.375,
+          "end": 6.0
+        },
+        {
+          "text": "y",
+          "start": 6.263,
+          "end": 6.35
+        }
+      ]
+    },
+    {
+      "start": 6.362,
+      "end": 8.488,
+      "text": "la gravedad que tira la manzana también",
+      "words": [
+        {
+          "text": "la",
+          "start": 6.362,
+          "end": 6.475
+        },
+        {
+          "text": "gravedad",
+          "start": 6.487,
+          "end": 6.987
+        },
+        {
+          "text": "que",
+          "start": 7.0,
+          "end": 7.15
+        },
+        {
+          "text": "tira",
+          "start": 7.162,
+          "end": 7.438
+        },
+        {
+          "text": "la",
+          "start": 7.45,
+          "end": 7.538
+        },
+        {
+          "text": "manzana",
+          "start": 7.55,
+          "end": 8.05
+        },
+        {
+          "text": "también",
+          "start": 8.062,
+          "end": 8.488
+        }
+      ]
+    },
+    {
+      "start": 8.5,
+      "end": 11.613,
+      "text": "mueve a la Luna Einstein masa y",
+      "words": [
+        {
+          "text": "mueve",
+          "start": 8.5,
+          "end": 8.775
+        },
+        {
+          "text": "a",
+          "start": 8.787,
+          "end": 8.825
+        },
+        {
+          "text": "la",
+          "start": 8.838,
+          "end": 8.938
+        },
+        {
+          "text": "Luna",
+          "start": 8.95,
+          "end": 9.35
+        },
+        {
+          "text": "Einstein",
+          "start": 10.225,
+          "end": 10.825
+        },
+        {
+          "text": "masa",
+          "start": 11.137,
+          "end": 11.487
+        },
+        {
+          "text": "y",
+          "start": 11.5,
+          "end": 11.613
+        }
+      ]
+    },
+    {
+      "start": 11.625,
+      "end": 14.262,
+      "text": "energía son equivalentes y la masa curva",
+      "words": [
+        {
+          "text": "energía",
+          "start": 11.625,
+          "end": 12.113
+        },
+        {
+          "text": "son",
+          "start": 12.125,
+          "end": 12.35
+        },
+        {
+          "text": "equivalentes",
+          "start": 12.363,
+          "end": 13.113
+        },
+        {
+          "text": "y",
+          "start": 13.363,
+          "end": 13.45
+        },
+        {
+          "text": "la",
+          "start": 13.463,
+          "end": 13.588
+        },
+        {
+          "text": "masa",
+          "start": 13.6,
+          "end": 13.925
+        },
+        {
+          "text": "curva",
+          "start": 13.938,
+          "end": 14.262
+        }
+      ]
+    },
+    {
+      "start": 14.275,
+      "end": 17.75,
+      "text": "el espacio-tiempo Con la física cuántica la",
+      "words": [
+        {
+          "text": "el",
+          "start": 14.275,
+          "end": 14.363
+        },
+        {
+          "text": "espacio-tiempo",
+          "start": 14.375,
+          "end": 15.275
+        },
+        {
+          "text": "Con",
+          "start": 16.137,
+          "end": 16.312
+        },
+        {
+          "text": "la",
+          "start": 16.325,
+          "end": 16.412
+        },
+        {
+          "text": "física",
+          "start": 16.425,
+          "end": 16.838
+        },
+        {
+          "text": "cuántica",
+          "start": 16.85,
+          "end": 17.35
+        },
+        {
+          "text": "la",
+          "start": 17.663,
+          "end": 17.75
+        }
+      ]
+    },
+    {
+      "start": 17.762,
+      "end": 21.25,
+      "text": "luz viaja en paquetes los fotones Tres",
+      "words": [
+        {
+          "text": "luz",
+          "start": 17.762,
+          "end": 18.012
+        },
+        {
+          "text": "viaja",
+          "start": 18.025,
+          "end": 18.312
+        },
+        {
+          "text": "en",
+          "start": 18.325,
+          "end": 18.412
+        },
+        {
+          "text": "paquetes",
+          "start": 18.425,
+          "end": 19.025
+        },
+        {
+          "text": "los",
+          "start": 19.3,
+          "end": 19.438
+        },
+        {
+          "text": "fotones",
+          "start": 19.45,
+          "end": 20.113
+        },
+        {
+          "text": "Tres",
+          "start": 20.975,
+          "end": 21.25
+        }
+      ]
+    },
+    {
+      "start": 21.262,
+      "end": 23.225,
+      "text": "ecuaciones tres escalones",
+      "words": [
+        {
+          "text": "ecuaciones",
+          "start": 21.262,
+          "end": 21.938
+        },
+        {
+          "text": "tres",
+          "start": 22.212,
+          "end": 22.475
+        },
+        {
+          "text": "escalones",
+          "start": 22.488,
+          "end": 23.225
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Tres",
+      "start": 0.1,
+      "end": 0.387
+    },
+    {
+      "text": "ideas",
+      "start": 0.4,
+      "end": 0.762
+    },
+    {
+      "text": "cambiaron",
+      "start": 0.775,
+      "end": 1.25
+    },
+    {
+      "text": "cómo",
+      "start": 1.262,
+      "end": 1.5
+    },
+    {
+      "text": "entendemos",
+      "start": 1.512,
+      "end": 2.112
+    },
+    {
+      "text": "el",
+      "start": 2.125,
+      "end": 2.225
+    },
+    {
+      "text": "universo",
+      "start": 2.237,
+      "end": 2.8
+    },
+    {
+      "text": "Newton",
+      "start": 3.663,
+      "end": 4.112
+    },
+    {
+      "text": "una",
+      "start": 4.412,
+      "end": 4.562
+    },
+    {
+      "text": "fuerza",
+      "start": 4.575,
+      "end": 4.95
+    },
+    {
+      "text": "cambia",
+      "start": 4.963,
+      "end": 5.288
+    },
+    {
+      "text": "el",
+      "start": 5.3,
+      "end": 5.362
+    },
+    {
+      "text": "movimiento",
+      "start": 5.375,
+      "end": 6.0
+    },
+    {
+      "text": "y",
+      "start": 6.263,
+      "end": 6.35
+    },
+    {
+      "text": "la",
+      "start": 6.362,
+      "end": 6.475
+    },
+    {
+      "text": "gravedad",
+      "start": 6.487,
+      "end": 6.987
+    },
+    {
+      "text": "que",
+      "start": 7.0,
+      "end": 7.15
+    },
+    {
+      "text": "tira",
+      "start": 7.162,
+      "end": 7.438
+    },
+    {
+      "text": "la",
+      "start": 7.45,
+      "end": 7.538
+    },
+    {
+      "text": "manzana",
+      "start": 7.55,
+      "end": 8.05
+    },
+    {
+      "text": "también",
+      "start": 8.062,
+      "end": 8.488
+    },
+    {
+      "text": "mueve",
+      "start": 8.5,
+      "end": 8.775
+    },
+    {
+      "text": "a",
+      "start": 8.787,
+      "end": 8.825
+    },
+    {
+      "text": "la",
+      "start": 8.838,
+      "end": 8.938
+    },
+    {
+      "text": "Luna",
+      "start": 8.95,
+      "end": 9.35
+    },
+    {
+      "text": "Einstein",
+      "start": 10.225,
+      "end": 10.825
+    },
+    {
+      "text": "masa",
+      "start": 11.137,
+      "end": 11.487
+    },
+    {
+      "text": "y",
+      "start": 11.5,
+      "end": 11.613
+    },
+    {
+      "text": "energía",
+      "start": 11.625,
+      "end": 12.113
+    },
+    {
+      "text": "son",
+      "start": 12.125,
+      "end": 12.35
+    },
+    {
+      "text": "equivalentes",
+      "start": 12.363,
+      "end": 13.113
+    },
+    {
+      "text": "y",
+      "start": 13.363,
+      "end": 13.45
+    },
+    {
+      "text": "la",
+      "start": 13.463,
+      "end": 13.588
+    },
+    {
+      "text": "masa",
+      "start": 13.6,
+      "end": 13.925
+    },
+    {
+      "text": "curva",
+      "start": 13.938,
+      "end": 14.262
+    },
+    {
+      "text": "el",
+      "start": 14.275,
+      "end": 14.363
+    },
+    {
+      "text": "espacio-tiempo",
+      "start": 14.375,
+      "end": 15.275
+    },
+    {
+      "text": "Con",
+      "start": 16.137,
+      "end": 16.312
+    },
+    {
+      "text": "la",
+      "start": 16.325,
+      "end": 16.412
+    },
+    {
+      "text": "física",
+      "start": 16.425,
+      "end": 16.838
+    },
+    {
+      "text": "cuántica",
+      "start": 16.85,
+      "end": 17.35
+    },
+    {
+      "text": "la",
+      "start": 17.663,
+      "end": 17.75
+    },
+    {
+      "text": "luz",
+      "start": 17.762,
+      "end": 18.012
+    },
+    {
+      "text": "viaja",
+      "start": 18.025,
+      "end": 18.312
+    },
+    {
+      "text": "en",
+      "start": 18.325,
+      "end": 18.412
+    },
+    {
+      "text": "paquetes",
+      "start": 18.425,
+      "end": 19.025
+    },
+    {
+      "text": "los",
+      "start": 19.3,
+      "end": 19.438
+    },
+    {
+      "text": "fotones",
+      "start": 19.45,
+      "end": 20.113
+    },
+    {
+      "text": "Tres",
+      "start": 20.975,
+      "end": 21.25
+    },
+    {
+      "text": "ecuaciones",
+      "start": 21.262,
+      "end": 21.938
+    },
+    {
+      "text": "tres",
+      "start": 22.212,
+      "end": 22.475
+    },
+    {
+      "text": "escalones",
+      "start": 22.488,
+      "end": 23.225
+    }
+  ]
+}

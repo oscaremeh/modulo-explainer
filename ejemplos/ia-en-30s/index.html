@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Cómo piensa una IA? · 30 s</title>
+</head>
+<body>
+<script type="module">
+  import { ExplainerStage } from "/core/runtime/stage.js";
+  import { resolveScene, drawCutTransition } from "/core/runtime/cinema.js";
+  import { TAU, lerp, clamp, smoothstep, Easing, createRng, withAlpha, spring } from "/core/runtime/motion.js";
+
+  // ---------------------------------------------------------------------------
+  // 1. Guion y tiempos. Los tiempos salen de audio/subtitulos.json (edge-tts).
+  //    Cada línea de subtítulo tiene el mismo número de palabras que el guion,
+  //    así que a cada palabra le toca su tiempo exacto.
+  // ---------------------------------------------------------------------------
+  const LINEAS_TEXTO = [
+    "¿Una IA piensa como tú?",            // 0
+    "No. Hace algo más raro.",            // 1
+    "Lee tu frase palabra por palabra",   // 2
+    "y apuesta cuál sigue.",              // 3
+    "«El cielo es...»",                   // 4
+    "Azul: noventa por ciento.",          // 5
+    "Gris: siete.",                       // 6
+    "Pizza: casi cero.",                  // 7
+    "Elige una, la pega",                 // 8
+    "y vuelve a apostar.",                // 9
+    "Una y otra vez.",                    // 10
+    "Aprendió esas apuestas",             // 11
+    "leyendo millones de textos.",        // 12
+    "No piensa como tú: predice.",        // 13
+    "Y predice muy bien.",                // 14
+  ];
+
+  const datos = await fetch(new URL("./audio/subtitulos.json", import.meta.url)).then((r) => r.json());
+  const palabrasVoz = datos.words || [];
+  let cursor = 0;
+  const LINEAS = LINEAS_TEXTO.map((texto) => {
+    const partes = texto.split(/\s+/).filter(Boolean);
+    const ws = palabrasVoz.slice(cursor, cursor + partes.length);
+    cursor += partes.length;
+    const palabras = partes.map((p, i) => ({
+      texto: p,
+      start: ws[i] ? ws[i].start : 0,
+      end: ws[i] ? ws[i].end : 0,
+    }));
+    return { texto, palabras, start: palabras[0].start, end: palabras[palabras.length - 1].end };
+  });
+  LINEAS.forEach((l, i) => {
+    const sig = LINEAS[i + 1];
+    l.hasta = sig ? Math.min(sig.start - 0.06, l.end + 0.9) : l.end + 1.4;
+  });
+  // tw(línea, palabra) = segundo exacto en que la voz dice esa palabra
+  const tw = (li, wi = 0) => LINEAS[li].palabras[wi].start;
+  const DURACION = Math.round((datos.duration + 1.6) * 10) / 10;
+
+  const corte = (li) => tw(li) - 0.12;
+  const ESCENAS = [
+    { id: "gancho", start: 0, end: corte(2) },
+    { id: "lee", start: corte(2), end: corte(4) },
+    { id: "apuesta", start: corte(4), end: corte(8) },
+    { id: "cadena", start: corte(8), end: corte(11) },
+    { id: "libros", start: corte(11), end: corte(13) },
+    { id: "final", start: corte(13), end: DURACION },
+  ];
+  const CORTES = ESCENAS.slice(1).map((e) => e.start);
+
+  const EVENTOS = [
+    { t: 0.05, sfx: "whoosh", gain: 0.7 },
+    { t: tw(1, 0), sfx: "pop", gain: 0.75 },
+    { t: tw(1, 1), sfx: "riser", gain: 0.5 },
+    { t: corte(2), sfx: "whoosh", gain: 0.7 },
+    { t: tw(2, 0) + 0.25, sfx: "click", gain: 0.6 },
+    { t: tw(2, 3), sfx: "click", gain: 0.6 },
+    { t: tw(2, 5), sfx: "click", gain: 0.6 },
+    { t: tw(3, 1), sfx: "data_tick", gain: 0.6 },
+    { t: corte(4), sfx: "whoosh", gain: 0.7 },
+    { t: tw(5, 0), sfx: "chime", gain: 0.7 },
+    { t: tw(6, 0), sfx: "pop", gain: 0.65 },
+    { t: tw(7, 0), sfx: "pop", gain: 0.65 },
+    { t: corte(8), sfx: "whoosh", gain: 0.7 },
+    { t: tw(8, 3), sfx: "click", gain: 0.7 },
+    { t: tw(10, 0), sfx: "click", gain: 0.6 },
+    { t: tw(10, 2), sfx: "click", gain: 0.6 },
+    { t: tw(10, 3), sfx: "click", gain: 0.6 },
+    { t: corte(11), sfx: "paper_flip", gain: 0.75 },
+    { t: tw(12, 1), sfx: "riser", gain: 0.6 },
+    { t: corte(13), sfx: "whoosh", gain: 0.7 },
+    { t: tw(13, 4), sfx: "sub_drop", gain: 0.8 },
+    { t: tw(14, 2), sfx: "chime", gain: 0.75 },
+  ];
+
+  const st = new ExplainerStage({
+    id: "ia-en-30s",
+    title: "¿Cómo piensa una IA? Predice la siguiente palabra",
+    fps: 30,
+    duration: DURACION,
+    bg: "#1B1446",
+    chapters: ESCENAS.map((e) => ({ start: e.start, end: e.end, title: e.id })),
+    captions: LINEAS.map((l) => ({ start: l.start, end: l.hasta, text: l.texto })),
+    events: EVENTOS,
+  });
+  st.meta.bgm = "editorial_pulse";
+  st.meta.lang = "es";
+  st.meta.guion = LINEAS_TEXTO.join(" ");
+  st.meta.voz = datos.voice;
+
+  // ---------------------------------------------------------------------------
+  // 2. Paleta y utilidades de dibujo (vector plano, formas redondas, 2 tonos)
+  // ---------------------------------------------------------------------------
+  const g = st.ctx;
+  const { sin, cos, PI } = Math;
+  const C = {
+    noche: "#1B1446", noche2: "#2B1E6B", tinta: "#120C33",
+    menta: "#56FFE8", turquesa: "#23C7B0", turquesa2: "#179A8B",
+    oro: "#FFD349", coral: "#FF5770", rosa: "#FF8FB1", rosa2: "#E0577F",
+    lila: "#C692C6", azul: "#3D9BFF", gris: "#9AA3B5", naranja: "#FF8A3D",
+    blanco: "#FFFFFF", hueso: "#F2F4FF", sombra: "#C3CBEA",
+  };
+  const FUENTE = '"Avenir Next", Avenir, Futura, "Trebuchet MS", sans-serif';
+  const rng = createRng("ia-en-30s-estrellas");
+  const ESTRELLAS = Array.from({ length: 150 }, () => [rng(), rng(), rng(), rng()]);
+  const rngLibros = createRng("ia-en-30s-libros");
+  const LIBROS = Array.from({ length: 46 }, () => [rngLibros(), rngLibros(), rngLibros()]);
+  const COLORES_LIBRO = ["#FF5770", "#FFD349", "#23C7B0", "#3D9BFF", "#C692C6", "#FF8A3D", "#56FFE8", "#F2F4FF"];
+  const pulso = (t, at, k = 6) => Math.exp(-(((t - at) * k) ** 2));
+  const ease = (t, a, b) => Easing.easeInOutCubic(clamp((t - a) / (b - a)));
+  const aparece = (t, a, d = 0.35) => Easing.easeOutCubic(clamp((t - a) / d));
+
+  function pinta(color, ancho) {
+    if (ancho) { g.strokeStyle = color; g.lineWidth = ancho; g.stroke(); }
+    else { g.fillStyle = color; g.fill(); }
+  }
+  function ovalo(x, y, rx, ry, color, ancho, ang = 0) {
+    g.beginPath(); g.ellipse(x, y, Math.max(0.1, rx), Math.max(0.1, ry), ang, 0, TAU); pinta(color, ancho);
+  }
+  function disco(x, y, r, color, ancho) { ovalo(x, y, r, r, color, ancho); }
+  function caja(x, y, w, h, r, color, ancho) {
+    g.beginPath(); g.roundRect(x, y, w, h, Math.min(r, Math.abs(h) / 2, Math.abs(w) / 2)); pinta(color, ancho);
+  }
+  function brillo(x, y, r, color, fuerza = 0.6) {
+    const grad = g.createRadialGradient(x, y, 0, x, y, r);
+    grad.addColorStop(0, withAlpha(color, fuerza));
+    grad.addColorStop(0.45, withAlpha(color, fuerza * 0.3));
+    grad.addColorStop(1, withAlpha(color, 0));
+    disco(x, y, r, grad);
+  }
+  function chispa(x, y, s, color = C.blanco, ang = 0) {
+    g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s);
+    g.beginPath();
+    g.moveTo(0, -1); g.quadraticCurveTo(0.12, -0.12, 1, 0); g.quadraticCurveTo(0.12, 0.12, 0, 1);
+    g.quadraticCurveTo(-0.12, 0.12, -1, 0); g.quadraticCurveTo(-0.12, -0.12, 0, -1);
+    pinta(color); g.restore();
+  }
+
+  function cielo(arriba, abajo, t, opts = {}) {
+    const { W, H } = st;
+    const grad = g.createLinearGradient(0, 0, 0, H);
+    grad.addColorStop(0, arriba); grad.addColorStop(1, abajo);
+    g.fillStyle = grad; g.fillRect(-50, -50, W + 100, H + 100);
+    if (opts.estrellas !== false) {
+      for (const [a, b, c, d] of ESTRELLAS) {
+        const x = ((a + t * 0.004 * (0.3 + d)) % 1) * W;
+        const y = b * H;
+        const tw_ = 0.55 + 0.45 * sin(t * (1.5 + 3 * d) + a * 40);
+        if (c > 0.93) chispa(x, y, 6 + 6 * tw_, withAlpha(C.blanco, 0.85));
+        else disco(x, y, (0.8 + 2.2 * c * c) * tw_, withAlpha(C.blanco, 0.35 + 0.5 * c));
+      }
+    }
+  }
+
+  function planeta(x, y, r, t) {
+    brillo(x, y, r * 2.2, C.lila, 0.25);
+    g.save(); g.translate(x, y); g.rotate(-0.35);
+    ovalo(0, 0, r * 1.9, r * 0.42, withAlpha(C.oro, 0.9), r * 0.09);
+    g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fillStyle = C.coral; g.fill();
+    g.save(); g.clip();
+    for (let i = -3; i <= 3; i++) caja(-r * 1.2, i * r * 0.3 + sin(t + i) * 3, r * 2.4, r * 0.13, r * 0.06, i % 2 ? "#FF7A6B" : "#E94562");
+    disco(r * 0.45, -r * 0.1, r, withAlpha(C.tinta, 0.28));
+    g.restore();
+    g.beginPath(); g.ellipse(0, 0, r * 1.9, r * 0.42, 0, 0, PI); g.strokeStyle = C.oro; g.lineWidth = r * 0.09; g.stroke();
+    g.restore();
+  }
+
+  // Robot: cabeza con pantalla, ojos que parpadean y antena con foco.
+  function robot(x, y, s, t, o = {}) {
+    const { mira = 0, arriba = 0, sonrisa = 0.6, foco = 0.4, guino = 0, salto = 0 } = o;
+    g.save(); g.translate(x, y - salto); g.scale(s, s);
+    ovalo(0, 205 + salto / s, 120, 18, withAlpha(C.tinta, 0.35));
+    // cuerpo
+    caja(-88, 40, 176, 150, 58, C.turquesa);
+    g.save(); g.beginPath(); g.roundRect(-88, 40, 176, 150, 58); g.clip();
+    caja(20, 30, 90, 180, 0, C.turquesa2); g.restore();
+    disco(0, 112, 26, C.oro); disco(0, 112, 14, "#FFF3B0");
+    // brazos
+    ovalo(-104, 112, 22, 44, C.turquesa2, 0, 0.25);
+    ovalo(104, 112, 22, 44, C.turquesa2, 0, -0.25);
+    // antena
+    g.beginPath(); g.moveTo(0, -128); g.lineTo(0, -178); g.strokeStyle = C.sombra; g.lineWidth = 9; g.lineCap = "round"; g.stroke();
+    brillo(0, -186, 70, C.oro, 0.25 + 0.6 * foco);
+    disco(0, -186, 18, C.oro); disco(-5, -191, 6, "#FFF8D6");
+    // cabeza
+    caja(-122, -132, 244, 182, 72, C.hueso);
+    g.save(); g.beginPath(); g.roundRect(-122, -132, 244, 182, 72); g.clip();
+    caja(40, -140, 100, 200, 0, C.sombra); g.restore();
+    caja(-92, -104, 184, 124, 48, C.tinta);
+    // ojos
+    const parpadeo = 1 - 0.92 * pulso((t % 3.3), 2.9, 18);
+    for (const lado of [-1, 1]) {
+      const cerrado = lado === 1 ? guino : 0;
+      const ex = lado * 40 + mira * 10;
+      const ey = -50 + arriba * -8;
+      const alto = 26 * parpadeo * (1 - 0.9 * cerrado);
+      brillo(ex, ey, 46, C.menta, 0.35);
+      ovalo(ex, ey, 19, alto, C.menta);
+      if (alto > 8) disco(ex - 6, ey - alto * 0.4, 5, C.blanco);
+    }
+    // boca
+    g.beginPath();
+    g.moveTo(-26, -6); g.quadraticCurveTo(0, -6 + 22 * sonrisa, 26, -6);
+    g.strokeStyle = C.menta; g.lineWidth = 7; g.lineCap = "round"; g.stroke();
+    g.restore();
+  }
+
+  function cerebro(x, y, s, t) {
+    g.save(); g.translate(x, y); g.scale(s, s);
+    brillo(0, 0, 150, C.rosa, 0.35);
+    ovalo(-28, 0, 70, 58, C.rosa);
+    ovalo(30, 0, 70, 58, C.rosa);
+    ovalo(30, 8, 62, 46, C.rosa2);
+    ovalo(26, 2, 62, 46, C.rosa);
+    g.lineCap = "round";
+    for (const [a, b, c, d] of [[-70, -10, -40, -30], [-60, 25, -20, 10], [-20, -40, 10, -20], [20, 20, 60, 5], [40, -35, 75, -15]]) {
+      g.beginPath(); g.moveTo(a, b); g.quadraticCurveTo((a + c) / 2, b - 18 + 6 * sin(t * 3), c, d);
+      g.strokeStyle = C.rosa2; g.lineWidth = 8; g.stroke();
+    }
+    g.restore();
+  }
+
+  // Dado plano con tres caras visibles; "rueda" cambia los puntos y gira.
+  function dado(x, y, s, giro, t, luz = 0) {
+    g.save(); g.translate(x, y); g.rotate(sin(giro) * 0.35); g.scale(s, s);
+    brillo(0, 0, 160, C.oro, 0.18 + 0.5 * luz);
+    const caras = [
+      { pts: [[0, -90], [80, -50], [0, -10], [-80, -50]], color: C.blanco },
+      { pts: [[-80, -50], [0, -10], [0, 90], [-80, 50]], color: C.hueso },
+      { pts: [[0, -10], [80, -50], [80, 50], [0, 90]], color: C.sombra },
+    ];
+    for (const c of caras) {
+      g.beginPath(); c.pts.forEach(([px, py], i) => (i ? g.lineTo(px, py) : g.moveTo(px, py))); g.closePath();
+      g.fillStyle = c.color; g.fill();
+      g.strokeStyle = withAlpha(C.tinta, 0.15); g.lineWidth = 4; g.stroke();
+    }
+    const n = 1 + (Math.floor(giro * 1.3) % 6 + 6) % 6;
+    const patrones = {
+      1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]],
+      4: [[-1, -1], [1, -1], [-1, 1], [1, 1]], 5: [[-1, -1], [1, -1], [0, 0], [-1, 1], [1, 1]],
+      6: [[-1, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [1, 1]],
+    };
+    // puntos en la cara superior (proyección isométrica simple)
+    for (const [u, v] of patrones[n]) {
+      const px = (u - v) * 26, py = -50 + (u + v) * 15;
+      ovalo(px, py, 9, 6, C.coral);
+    }
+    ovalo(-40, 20, 8, 11, C.tinta, 0, 0.5);
+    ovalo(40, 20, 8, 11, C.tinta, 0, -0.5);
+    ovalo(52, -10, 8, 11, C.tinta, 0, -0.5);
+    ovalo(28, 50, 8, 11, C.tinta, 0, -0.5);
+    g.restore();
+  }
+
+  // Ficha de palabra. Devuelve su ancho. El texto se registra para la revisión.
+  function anchoFicha(texto, size) {
+    g.save(); g.font = `800 ${size}px ${FUENTE}`;
+    const w = g.measureText(texto).width + size * 0.9;
+    g.restore();
+    return Math.max(size * 1.6, w);
+  }
+  function ficha(texto, cx, cy, size, o = {}) {
+    const { alfa = 1, w = anchoFicha(texto, size), fondo = C.hueso, borde = C.sombra, color = C.tinta, luz = 0, vacia = false } = o;
+    if (alfa <= 0.01) return w;
+    const h = size * 1.5;
+    g.save(); g.globalAlpha *= alfa;
+    if (luz > 0) brillo(cx, cy, w * 0.9, C.oro, 0.5 * luz);
+    if (vacia) {
+      caja(cx - w / 2, cy - h / 2, w, h, size * 0.38, withAlpha(C.oro, 0.14));
+      g.setLineDash([size * 0.22, size * 0.18]);
+      caja(cx - w / 2, cy - h / 2, w, h, size * 0.38, C.oro, 5);
+      g.setLineDash([]);
+    } else {
+      caja(cx - w / 2, cy - h / 2 + size * 0.12, w, h, size * 0.38, borde);
+      caja(cx - w / 2, cy - h / 2, w, h, size * 0.38, fondo);
+    }
+    g.restore();
+    if (texto) {
+      st.drawText(texto, cx, cy + size * 0.04, {
+        size, weight: 800, family: FUENTE, color, align: "center", baseline: "middle", alpha: alfa, role: "ficha",
+      });
+    }
+    return w;
+  }
+
+  function titulo(texto, x, y, size, o = {}) {
+    const { alfa = 1, color = C.blanco, align = "center", maxWidth = st.safe.w - 40 } = o;
+    if (alfa <= 0.01) return;
+    st.drawText(texto, x, y, {
+      size, weight: 800, family: FUENTE, color, align, baseline: "middle", alpha: alfa, maxWidth,
+      shadowBlur: 18, shadowColor: "rgba(10,6,30,0.55)", role: "titulo",
+    });
+  }
+
+  const CANDIDATOS = ["azul", "gris", "pizza", "alto", "feliz", "grande", "azul", "verde"];
+
+  // ---------------------------------------------------------------------------
+  // 3. Escenas
+  // ---------------------------------------------------------------------------
+  function gancho(t) {
+    const { W, H, isPortrait: P, safe } = st;
+    cielo(C.noche2, C.tinta, t);
+    planeta(P ? W * 0.8 : W * 0.88, P ? H * 0.88 : H * 0.17, P ? 64 : 80, t);
+    const tNo = tw(1, 0), tRaro = tw(1, 1);
+    const zoom = 1 + 0.18 * ease(t, tRaro, tRaro + 1.6);
+    const bx = P ? W * 0.5 : W * 0.34, by = P ? H * 0.38 : H * 0.53;
+    st.useCamera({ zoom, x: (bx - W / 2) * 0.35 * ease(t, tRaro, tRaro + 1.6), y: (by - H / 2) * 0.35 * ease(t, tRaro, tRaro + 1.6) }, () => {
+      const rx = P ? W * 0.5 : W * 0.7, ry = P ? H * 0.64 : H * 0.6;
+      const s = P ? 1.1 : 1.2;
+      robot(rx, ry, s, t, { mira: P ? 0 : -1, arriba: 1, foco: 0.4 + 0.6 * pulso(t, tNo, 3), sonrisa: t < tNo ? 0.2 : 0.8 });
+      // burbuja de pensamiento
+      const entra = spring(t - 0.1, { stiffness: 140, damping: 13 });
+      const r = 175 * entra;
+      const cx = P ? rx - 160 : rx - 260, cy = P ? ry - 300 : ry - 210;
+      disco(lerp(rx - 70, cx, 0.35), lerp(ry - 200, cy, 0.35), 18 * entra, C.hueso);
+      disco(lerp(rx - 70, cx, 0.6), lerp(ry - 200, cy, 0.6), 28 * entra, C.hueso);
+      disco(bx, by, r, C.hueso);
+      disco(bx + r * 0.25, by + r * 0.15, r * 0.88, withAlpha(C.sombra, 0.5));
+      disco(bx, by, r * 0.86, C.hueso);
+      const cambio = smoothstep(tNo - 0.08, tNo + 0.12, t);
+      if (cambio < 1) cerebro(bx, by, 1.05 * entra * (1 - cambio) * (1 + 0.04 * sin(t * 6)), t);
+      if (cambio > 0) {
+        const pop = spring(t - tNo, { stiffness: 260, damping: 12 });
+        dado(bx, by + 5, 0.95 * pop, (t - tNo) * 9 + 1, t, pulso(t, tNo, 4));
+        for (let i = 0; i < 6; i++) {
+          const a = (i / 6) * TAU + 0.3;
+          const k = clamp((t - tNo) / 0.6);
+          if (k > 0 && k < 1) chispa(bx + cos(a) * (130 + 120 * k), by + sin(a) * (130 + 120 * k), 16 * (1 - k), C.oro, a);
+        }
+      }
+    });
+    // Texto: «¿Piensa como tú?» se tacha en «No» y deja paso a «Algo más raro»
+    const ty = P ? safe.top + 150 : safe.top + 120;
+    const tx = P ? W / 2 : safe.left + 10;
+    const al = P ? "center" : "left";
+    const sale = 1 - smoothstep(tRaro - 0.25, tRaro, t);
+    const entraT = aparece(t, 0.15);
+    titulo("¿Piensa como tú?", tx, ty + 20 * (1 - entraT), P ? 92 : 100, { alfa: entraT * sale, align: al, maxWidth: P ? safe.w - 40 : 900 });
+    const tacha = ease(t, tNo, tNo + 0.35);
+    if (tacha > 0 && sale > 0) {
+      g.save(); g.globalAlpha = sale;
+      g.font = `800 ${P ? 92 : 100}px ${FUENTE}`;
+      const ancho = Math.min(g.measureText("¿Piensa como tú?").width, P ? safe.w - 40 : 900);
+      const x0 = P ? W / 2 - ancho / 2 : tx;
+      g.beginPath(); g.moveTo(x0 - 10, ty + 4); g.lineTo(x0 - 10 + (ancho + 20) * tacha, ty - 6);
+      g.strokeStyle = C.coral; g.lineWidth = 16; g.lineCap = "round"; g.stroke();
+      g.restore();
+    }
+    const otro = aparece(t, tRaro, 0.4);
+    titulo("Algo más raro…", tx, ty + 24 * (1 - otro), P ? 92 : 100, { alfa: otro, color: C.oro, align: al, maxWidth: P ? safe.w - 40 : 900 });
+  }
+
+  // Fila de fichas centrada. palabras: [{texto, t (llegada), vacia}]
+  function fila(t, items, cx, cy, size, gap) {
+    const anchos = items.map((it) => it.w || anchoFicha(it.texto, size));
+    const total = anchos.reduce((a, b) => a + b, 0) + gap * (items.length - 1);
+    let x = cx - total / 2;
+    const centros = [];
+    items.forEach((it, i) => {
+      const c = x + anchos[i] / 2;
+      centros.push(c);
+      x += anchos[i] + gap;
+    });
+    return { anchos, centros, total };
+  }
+
+  function lee(t) {
+    const { W, H, isPortrait: P, safe } = st;
+    cielo("#2A2470", C.tinta, t);
+    const size = P ? 60 : 84, gap = P ? 22 : 30;
+    const ancho = Math.max(...CANDIDATOS.map((c) => anchoFicha(c, size)));
+    const items = [
+      { texto: "El", t: tw(2, 0) + 0.2 },
+      { texto: "cielo", t: tw(2, 3) },
+      { texto: "es", t: tw(2, 5) },
+      { texto: "", t: tw(3, 1), vacia: true, w: ancho },
+    ];
+    const cx = P ? W / 2 : W * 0.6, cy = P ? H * 0.34 : H * 0.36;
+    const { centros, anchos } = fila(t, items, cx, cy, size, gap);
+    // banda transportadora
+    const bandaY = cy + size * 0.95;
+    caja(P ? safe.left : W * 0.3, bandaY, P ? safe.w : W * 0.62, 18, 9, withAlpha(C.blanco, 0.14));
+    for (let i = 0; i < 28; i++) {
+      const xx = (P ? safe.left : W * 0.3) + ((i * 60 - t * 120) % (P ? safe.w : W * 0.62) + (P ? safe.w : W * 0.62)) % (P ? safe.w : W * 0.62);
+      caja(xx, bandaY + 5, 26, 8, 4, withAlpha(C.blanco, 0.22));
+    }
+    // robot que escanea
+    const rx = P ? W / 2 : W * 0.17, ry = P ? H * 0.64 : H * 0.6;
+    const s = P ? 1.0 : 0.95;
+    let activo = -1;
+    items.forEach((it, i) => { if (t >= it.t) activo = i; });
+    const objetivoX = activo >= 0 ? centros[activo] : cx;
+    robot(rx, ry, s, t, { mira: P ? 0 : 1, arriba: P ? 1 : 0.4, foco: 0.5 + 0.5 * sin(t * 6) ** 2 });
+    // rayo de lectura
+    const ojoX = rx + (P ? 0 : 50 * s), ojoY = ry - 50 * s;
+    if (activo >= 0) {
+      g.save();
+      g.globalAlpha = 0.55 + 0.25 * sin(t * 10);
+      const grad = g.createLinearGradient(ojoX, ojoY, objetivoX, cy);
+      grad.addColorStop(0, withAlpha(C.menta, 0.65)); grad.addColorStop(1, withAlpha(C.menta, 0.08));
+      g.beginPath(); g.moveTo(ojoX, ojoY);
+      g.lineTo(objetivoX - anchos[activo] / 2, cy + size * 0.75);
+      g.lineTo(objetivoX + anchos[activo] / 2, cy + size * 0.75);
+      g.closePath(); g.fillStyle = grad; g.fill();
+      g.restore();
+    }
+    items.forEach((it, i) => {
+      const k = spring(t - it.t, { stiffness: 170, damping: 16 });
+      if (k <= 0) return;
+      const xx = lerp(W + 200, centros[i], clamp(k, 0, 1.2));
+      if (it.vacia) {
+        const idx = Math.floor((t - it.t) * 9) % CANDIDATOS.length;
+        const borde = clamp((safe.right - 10 - (xx + anchos[i] / 2)) / 90);
+        ficha("", xx, cy, size, { w: anchos[i], vacia: true, alfa: borde, luz: 0.5 + 0.3 * sin(t * 8) });
+        st.drawText(CANDIDATOS[idx], xx, cy + size * 0.04, {
+          size, weight: 800, family: FUENTE, color: C.oro, align: "center", baseline: "middle",
+          alpha: borde * 0.95, role: "ficha",
+        });
+        st.drawText("?", xx, cy - size * 1.35, { size: size * 1.1, weight: 800, family: FUENTE, color: C.oro, align: "center", baseline: "middle", alpha: borde, role: "signo" });
+      } else {
+        const borde = clamp((safe.right - 10 - (xx + anchos[i] / 2)) / 90);
+        ficha(it.texto, xx, cy, size, { alfa: borde, luz: i === activo ? pulso(t, it.t + 0.15, 3) : 0 });
+      }
+    });
+  }
+
+  function barra(t, etiqueta, valor, textoValor, color, fila_, inicio, o = {}) {
+    const { W, H, isPortrait: P, safe } = st;
+    const k = Easing.easeOutCubic(clamp((t - inicio) / 0.8));
+    const a = aparece(t, inicio - 0.1, 0.3);
+    if (a <= 0) return null;
+    const alto = P ? 64 : 66;
+    let x0, y, largo, ex, ey, vx, vy, eAlign;
+    if (P) {
+      y = H * (0.47 + fila_ * 0.13);
+      x0 = safe.left + 20; largo = safe.w - 40;
+      ex = x0; ey = y - alto * 0.5 - 40; eAlign = "left";
+      vx = safe.right - 20; vy = ey;
+    } else {
+      y = H * (0.46 + fila_ * 0.15);
+      x0 = 520; largo = 1060;
+      ex = x0 - 34; ey = y; eAlign = "right";
+      vx = null; vy = y;
+    }
+    g.save(); g.globalAlpha *= a;
+    caja(x0, y - alto / 2, largo, alto, alto / 2, withAlpha(C.blanco, 0.1));
+    const lleno = Math.max(alto, largo * valor * k);
+    if (o.gana) brillo(x0 + lleno, y, 160 * o.gana, color, 0.6 * o.gana);
+    caja(x0, y - alto / 2, lleno, alto, alto / 2, color);
+    caja(x0 + 10, y - alto / 2 + 10, Math.max(0, lleno - 20), alto * 0.22, alto * 0.11, withAlpha(C.blanco, 0.3));
+    g.restore();
+    titulo(etiqueta, ex, ey, P ? 56 : 62, { alfa: a, align: eAlign, maxWidth: P ? 420 : 360 });
+    const vTexto = textoValor(k);
+    if (P) titulo(vTexto, vx, vy, P ? 56 : 60, { alfa: a, align: "right", color: C.oro, maxWidth: 420 });
+    else titulo(vTexto, x0 + lleno + 30, vy, 60, { alfa: a, align: "left", color: C.oro, maxWidth: 360 });
+    return { x0, y, lleno, alto };
+  }
+
+  function rebanada(x, y, s, t, triste) {
+    g.save(); g.translate(x, y); g.rotate(0.15 * sin(t * 3)); g.scale(s, s);
+    g.beginPath(); g.moveTo(-50, -40); g.quadraticCurveTo(0, -60, 50, -40); g.lineTo(0, 60); g.closePath(); pinta("#FFC861");
+    caja(-55, -55, 110, 22, 11, "#D9833B");
+    disco(-14, -12, 10, C.coral); disco(14, 8, 9, C.coral); disco(-2, 30, 7, C.coral);
+    disco(-12, -30, 4, C.tinta); disco(12, -30, 4, C.tinta);
+    g.beginPath(); g.arc(0, triste ? -12 : -24, 9, triste ? PI * 1.15 : PI * 0.15, triste ? PI * 1.85 : PI * 0.85);
+    g.strokeStyle = C.tinta; g.lineWidth = 4; g.stroke();
+    g.restore();
+  }
+
+  function apuesta(t, p, t0) {
+    const { W, H, isPortrait: P, safe } = st;
+    cielo("#16365C", "#0A1830", t, {});
+    const tBarras = tw(5, 0) - 0.15;
+    const sube = ease(t, tBarras - 0.4, tBarras + 0.2);
+    // nubes suaves al fondo
+    for (let i = 0; i < 4; i++) {
+      const nx = ((i * 0.31 + t * 0.012) % 1.2 - 0.1) * W, ny = H * (0.12 + 0.2 * ((i * 0.53) % 1));
+      g.save(); g.globalAlpha = 0.08;
+      ovalo(nx, ny, 160, 48, C.blanco); ovalo(nx + 70, ny - 30, 90, 50, C.blanco);
+      g.restore();
+    }
+    // la frase: grande al centro y luego sube como encabezado
+    const sizeA = P ? 70 : 96, sizeB = P ? 50 : 62;
+    const size = lerp(sizeA, sizeB, sube);
+    const cy = lerp(P ? H * 0.38 : H * 0.44, P ? safe.top + 120 : safe.top + 70, sube);
+    const ganador = tw(7, 2) + 0.4;
+    const huecoTexto = t < ganador ? "" : "azul";
+    const ancho = anchoFicha("pizza", size) * 1.05;
+    const items = [{ texto: "El" }, { texto: "cielo" }, { texto: "es" }, { texto: huecoTexto, vacia: !huecoTexto, w: ancho }];
+    const { centros, anchos } = fila(t, items, W / 2, cy, size, P ? 18 : 26);
+    const entra = aparece(t, t0 + 0.05, 0.4);
+    items.forEach((it, i) => {
+      const dy = (1 - spring(t - t0 - i * 0.08, { stiffness: 200, damping: 15 })) * 80;
+      if (it.vacia) {
+        ficha("", centros[i], cy + dy, size, { w: anchos[i], vacia: true, alfa: entra, luz: 0.4 + 0.3 * sin(t * 6) });
+        if (t < tBarras) {
+          const idx = Math.floor((t - t0) * 6) % CANDIDATOS.length;
+          st.drawText("?", centros[i], cy + dy + size * 0.04, { size, weight: 800, family: FUENTE, color: C.oro, align: "center", baseline: "middle", alpha: entra, role: "ficha" });
+        }
+      } else {
+        ficha(it.texto, centros[i], cy + dy, size, {
+          alfa: entra,
+          fondo: it.texto === "azul" ? C.azul : C.hueso,
+          color: it.texto === "azul" ? C.blanco : C.tinta,
+          luz: it.texto === "azul" ? pulso(t, ganador, 2.5) : 0,
+        });
+      }
+    });
+    // dado que tira apuestas junto a la frase (solo antes de las barras)
+    if (t < tBarras + 0.3) {
+      const a = 1 - smoothstep(tBarras - 0.3, tBarras + 0.3, t);
+      g.save(); g.globalAlpha *= a * entra;
+      dado(P ? W / 2 : W / 2, P ? H * 0.6 : H * 0.72, P ? 0.8 : 0.7, t * 7, t, 0.4);
+      g.restore();
+    }
+    // barras de probabilidad
+    const gana = ease(t, ganador - 0.2, ganador + 0.5);
+    const b1 = barra(t, "azul", 0.9, (k) => `${Math.round(90 * k)} %`, C.azul, 0, tw(5, 0), { gana });
+    const b2 = barra(t, "gris", 0.07, (k) => `${Math.round(7 * k)} %`, C.gris, 1, tw(6, 0));
+    const b3 = barra(t, "pizza", 0.004, () => "casi 0 %", C.naranja, 2, tw(7, 0));
+    if (b3) {
+      const k = spring(t - tw(7, 0), { stiffness: 160, damping: 10 });
+      const triste = t > tw(7, 1);
+      const px = P ? W * 0.5 : b3.x0 + 520, py = P ? b3.y + 6 : b3.y;
+      rebanada(px, py - 4 * sin(t * 4), (P ? 0.75 : 0.85) * clamp(k, 0, 1.3), t, triste);
+    }
+    // estrellita para el ganador
+    if (b1 && gana > 0) {
+      chispa(b1.x0 + b1.lleno - 30, b1.y - b1.alto * 0.9, 26 * gana * (1 + 0.15 * sin(t * 8)), C.oro, t);
+    }
+  }
+
+  function cadena(t, p, t0) {
+    const { W, H, isPortrait: P, safe } = st;
+    cielo("#0F3B4F", "#071C27", t);
+    const size = P ? 62 : 84, gap = P ? 18 : 26;
+    const ancho = Math.max(...CANDIDATOS.map((c) => anchoFicha(c, size)));
+    const llegadas = [
+      { texto: "azul", t: tw(8, 3) },
+      { texto: "y", t: tw(9, 3) + 0.15 },
+      { texto: "el", t: tw(10, 0) },
+      { texto: "sol", t: tw(10, 2) },
+      { texto: "brilla", t: tw(10, 3) },
+    ];
+    const base = ["El", "cielo", "es"].map((texto) => ({ texto, t: -1 }));
+    const visibles = base.concat(llegadas.filter((l) => t >= l.t - 0.45));
+    const items = visibles.map((v) => ({ ...v, w: anchoFicha(v.texto, size) }));
+    items.push({ texto: "", vacia: true, w: ancho, t: -1 });
+    const cy = P ? H * 0.42 : H * 0.47;
+    // la fila crece a la derecha; se desliza para que la ficha nueva quede a la vista
+    const anchos = items.map((i) => i.w);
+    let xs = [], x = 0;
+    anchos.forEach((w) => { xs.push(x + w / 2); x += w + gap; });
+    const total = x - gap;
+    const disponible = safe.w - 80;
+    const meta = Math.max(0, total - disponible);
+    // desplazamiento suave: interpola entre estados por llegada
+    let desplaza = 0;
+    {
+      let prev = 0;
+      const pasos = [0];
+      const acum = [];
+      let w0 = ["El", "cielo", "es"].reduce((a, s) => a + anchoFicha(s, size) + gap, 0) + ancho;
+      for (const l of llegadas) { w0 += anchoFicha(l.texto, size) + gap; acum.push({ t: l.t - 0.45, off: Math.max(0, w0 - disponible) }); }
+      for (const a of acum) { const k = ease(t, a.t, a.t + 0.5); prev = lerp(prev, a.off, k); }
+      desplaza = prev;
+    }
+    const izquierda = Math.max(safe.left + 40, W / 2 - Math.min(total, disponible) / 2) - desplaza;
+    // flecha circular: "vuelve a apostar"
+    const slotX = izquierda + xs[xs.length - 1];
+    g.save();
+    g.translate(slotX, cy - size * 1.55);
+    g.rotate(t * 2.4);
+    g.beginPath(); g.arc(0, 0, size * 0.5, 0.3, TAU - 0.5); g.strokeStyle = withAlpha(C.menta, 0.85); g.lineWidth = 9; g.lineCap = "round"; g.stroke();
+    g.beginPath(); g.moveTo(size * 0.5 * cos(-0.5) + 14, size * 0.5 * sin(-0.5) - 4); g.lineTo(size * 0.5 * cos(-0.5), size * 0.5 * sin(-0.5) + 16); g.lineTo(size * 0.5 * cos(-0.5) - 12, size * 0.5 * sin(-0.5) - 6);
+    g.fillStyle = C.menta; g.fill();
+    g.restore();
+    dado(slotX, cy - size * 1.55, P ? 0.32 : 0.36, t * 8, t, 0.2);
+    // fichas
+    const borde = 90;
+    items.forEach((it, i) => {
+      const xx = izquierda + xs[i];
+      const caida = it.t > 0 ? spring(t - it.t, { stiffness: 220, damping: 14 }) : 1;
+      const yy = cy - (1 - caida) * (size * 3);
+      const alfaBorde = clamp((xx - anchos[i] / 2 - safe.left + 10) / borde) * clamp((safe.right - 10 - (xx + anchos[i] / 2)) / borde);
+      const a = (it.t > 0 ? clamp((t - (it.t - 0.45)) / 0.25) : 1) * alfaBorde;
+      if (it.vacia) {
+        ficha("", xx, cy, size, { w: it.w, vacia: true, alfa: alfaBorde, luz: 0.5 + 0.3 * sin(t * 7) });
+        const idx = Math.floor(t * 9) % CANDIDATOS.length;
+        st.drawText(CANDIDATOS[idx], xx, cy + size * 0.04, { size, weight: 800, family: FUENTE, color: C.oro, align: "center", baseline: "middle", alpha: 0.9 * alfaBorde, role: "ficha" });
+      } else {
+        const nueva = it.t > 0;
+        ficha(it.texto, xx, yy, size, {
+          alfa: a,
+          fondo: nueva ? (it.texto === "azul" ? C.azul : C.turquesa) : C.hueso,
+          color: nueva ? C.blanco : C.tinta,
+          borde: nueva ? C.turquesa2 : C.sombra,
+          luz: nueva ? pulso(t, it.t + 0.1, 3) : 0,
+        });
+      }
+    });
+    // robot pequeño abajo que observa
+    robot(P ? W / 2 : W * 0.5, P ? H * 0.68 : H * 0.74, P ? 0.7 : 0.55, t, { arriba: 1, foco: 0.3 + 0.7 * pulso(t % 0.8, 0.1, 6), salto: 14 * Math.abs(sin(t * 4)) });
+  }
+
+  function libros(t, p, t0) {
+    const { W, H, isPortrait: P, safe } = st;
+    const grad = g.createLinearGradient(0, 0, 0, H);
+    grad.addColorStop(0, "#5B2A86"); grad.addColorStop(0.55, "#C2477A"); grad.addColorStop(1, "#FF9E6D");
+    g.fillStyle = grad; g.fillRect(-50, -50, W + 100, H + 100);
+    brillo(W * 0.5, H * 0.95, W * 0.6, "#FFD9A0", 0.5);
+    const dur = t - t0;
+    const z = lerp(1, P ? 0.6 : 0.5, Easing.easeInOutCubic(clamp(dur / 3.2)));
+    const sueloY = H * 0.86;
+    const camY = sueloY - H / 2 - (H * 0.86 - H / 2) / z;
+    st.useCamera({ zoom: z, y: camY }, () => {
+      // torres lejanas: "millones" de textos
+      for (let i = -9; i <= 9; i++) {
+        if (i === 0) continue;
+        const alto = (300 + 900 * ((i * 0.37 + 0.5) % 1)) * smoothstep(t0 + 0.6 + Math.abs(i) * 0.08, t0 + 1.6 + Math.abs(i) * 0.08, t);
+        const ancho = 150;
+        const x = W / 2 + i * 230;
+        g.save(); g.globalAlpha = 0.5 - Math.abs(i) * 0.03;
+        for (let y = 0; y < alto; y += 26) caja(x - ancho / 2 + ((y / 26) % 2) * 8, sueloY - y - 24, ancho, 22, 6, i % 2 ? "#8E3C82" : "#7A3478");
+        g.restore();
+      }
+      // suelo
+      caja(-W, sueloY, W * 3, H * 2, 0, "#3A1D5E");
+      // torre principal: cada libro cae en su lugar
+      let yTop = sueloY;
+      LIBROS.forEach(([a, b, c], i) => {
+        const llega = t0 + 0.1 + Math.pow(i / LIBROS.length, 0.8) * 3.0;
+        const k = spring(t - llega, { stiffness: 260, damping: 18 });
+        const alto = 26 + 12 * a;
+        const ancho = 230 + 70 * b;
+        const y = yTop - alto;
+        yTop = y;
+        if (k <= 0) return;
+        const caidaY = y - (1 - clamp(k, 0, 1.1)) * 500;
+        g.save(); g.translate(W / 2 + (c - 0.5) * 40, caidaY + alto / 2); g.rotate((c - 0.5) * 0.08);
+        const col = COLORES_LIBRO[i % COLORES_LIBRO.length];
+        caja(-ancho / 2, -alto / 2, ancho, alto, 6, col);
+        caja(-ancho / 2 + 10, -alto / 2 + 4, ancho - 26, alto * 0.25, 3, withAlpha(C.blanco, 0.85));
+        caja(ancho / 2 - 34, -alto / 2, 12, alto, 0, withAlpha(C.tinta, 0.25));
+        g.restore();
+      });
+      // el robot lee arriba de la torre
+      let altoTotal = 0, visibles = 0;
+      LIBROS.forEach(([a], i) => { const llega = t0 + 0.1 + Math.pow(i / LIBROS.length, 0.8) * 3.0; if (t >= llega + 0.15) { altoTotal += 26 + 12 * a; visibles++; } });
+      const ry = sueloY - altoTotal - 205 * 0.6;
+      robot(W / 2, ry, 0.6, t, { arriba: -1, mira: 0.3 * sin(t * 2.5), foco: 0.5 + 0.5 * sin(t * 5) ** 2 });
+      // libro abierto en sus manos
+      g.save(); g.translate(W / 2, ry + 70);
+      g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(-40, -14, -80, 0); g.lineTo(-80, 40); g.quadraticCurveTo(-40, 26, 0, 40); g.closePath(); pinta(C.blanco);
+      g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(40, -14, 80, 0); g.lineTo(80, 40); g.quadraticCurveTo(40, 26, 0, 40); g.closePath(); pinta(C.hueso);
+      g.restore();
+    });
+    // páginas que vuelan
+    for (let i = 0; i < 14; i++) {
+      const q = ((t - t0) * 0.35 + i / 14) % 1;
+      const x = W * ((i * 0.618) % 1);
+      const y = H * (1 - q * 1.2);
+      g.save(); g.translate(x, y); g.rotate(q * 6 + i);
+      caja(-18, -24, 36, 48, 4, withAlpha(C.blanco, 0.5 * sin(PI * q)));
+      g.restore();
+    }
+    const tMill = tw(12, 1);
+    const a = aparece(t, tMill - 0.1, 0.35);
+    titulo("Millones de textos", W / 2, (P ? safe.top + 190 : safe.top + 90) + 30 * (1 - a), P ? 96 : 104, { alfa: a, color: C.blanco });
+    const a2 = aparece(t, t0 + 0.2, 0.3) * (1 - aparece(t, tMill - 0.3, 0.2));
+    titulo("Así aprendió a apostar", W / 2, P ? safe.top + 190 : safe.top + 90, P ? 72 : 80, { alfa: a2, color: "#FFE3C4" });
+  }
+
+  function final(t, p, t0) {
+    const { W, H, isPortrait: P, safe } = st;
+    cielo(C.noche2, C.tinta, t);
+    planeta(P ? W * 0.18 : W * 0.12, P ? H * 0.1 : H * 0.2, P ? 60 : 70, t);
+    const tPredice = tw(13, 4), tBien = tw(14, 2);
+    const rx = W / 2, ry = P ? H * 0.66 : H * 0.68;
+    const sBase = P ? 1.15 : 1.0;
+    const salto = 30 * Math.max(0, sin(clamp((t - tBien) / 0.5) * PI));
+    st.useCamera({ zoom: 1 + 0.05 * ease(t, t0, DURACION), y: -8 * ease(t, t0, DURACION) }, () => {
+      brillo(rx, ry - 40, P ? 520 : 460, C.oro, 0.12 + 0.25 * aparece(t, tPredice, 0.6));
+      robot(rx, ry, sBase, t, {
+        arriba: 0.6, sonrisa: t > tPredice ? 1 : 0.5, foco: 0.4 + 0.6 * aparece(t, tPredice, 0.3),
+        guino: pulso(t, tBien + 0.5, 3.5), salto,
+      });
+      // ráfaga de chispas en «muy bien»
+      for (let i = 0; i < 12; i++) {
+        const k = clamp((t - tBien) / 1.1);
+        if (k <= 0 || k >= 1) continue;
+        const a = (i / 12) * TAU;
+        chispa(rx + cos(a) * (180 + 260 * k), ry - 60 + sin(a) * (150 + 200 * k), 22 * (1 - k), i % 2 ? C.oro : C.menta, a);
+      }
+    });
+    const tNo = t0 + 0.05;
+    const yNo = P ? safe.top + 230 : safe.top + 70;
+    const yPred = P ? safe.top + 400 : safe.top + 210;
+    const ySub = P ? safe.top + 560 : safe.top + 340;
+    const aNo = aparece(t, tNo, 0.35) * (1 - aparece(t, tBien - 0.25, 0.3));
+    titulo("No piensa como tú.", W / 2, yNo + 20 * (1 - aparece(t, tNo, 0.35)), P ? 70 : 72, { alfa: aNo, color: "#E7E3FF" });
+    const aP = spring(t - tPredice + 0.05, { stiffness: 200, damping: 12 });
+    if (aP > 0) titulo("Predice.", W / 2, yPred, (P ? 170 : 170) * clamp(0.7 + 0.3 * aP, 0, 1.08), { alfa: clamp(aP * 1.5), color: C.oro });
+    const aS = aparece(t, tBien - 0.1, 0.4);
+    titulo("la siguiente palabra", W / 2, ySub + 20 * (1 - aS), P ? 62 : 64, { alfa: aS, color: C.menta });
+  }
+
+  // ---------------------------------------------------------------------------
+  // 4. Subtítulos en español, palabra por palabra con el tiempo real de la voz
+  // ---------------------------------------------------------------------------
+  function subtitulos(t) {
+    const linea = LINEAS.find((l) => t >= l.start - 0.08 && t < l.hasta);
+    if (!linea) return;
+    const { W, H, isPortrait: P, safe } = st;
+    const entra = Easing.easeOutCubic(clamp((t - (linea.start - 0.08)) / 0.15));
+    const sale = Easing.easeOutCubic(clamp((linea.hasta - t) / 0.12));
+    const alfa = Math.min(entra, sale);
+    let size = P ? 52 : 46;
+    const maxW = safe.w - (P ? 60 : 300);
+    g.save();
+    g.font = `800 ${size}px ${FUENTE}`;
+    const esp = size * 0.3;
+    let anchos = linea.palabras.map((w) => g.measureText(w.texto).width);
+    let total = anchos.reduce((a, b) => a + b, 0) + esp * (anchos.length - 1);
+    if (total > maxW) {
+      const r = maxW / total; size *= r;
+      anchos = anchos.map((a) => a * r); total = maxW;
+    }
+    const cy = P ? H - 360 : safe.bottom - 40;
+    const padX = 34, padY = 18;
+    g.globalAlpha = alfa;
+    g.fillStyle = "rgba(18, 12, 51, 0.78)";
+    g.beginPath(); g.roundRect(W / 2 - total / 2 - padX, cy - size / 2 - padY + 6 * (1 - entra), total + padX * 2, size + padY * 2, 22); g.fill();
+    g.restore();
+    let x = W / 2 - total / 2;
+    linea.palabras.forEach((w, i) => {
+      const dicha = t >= w.start;
+      const actual = dicha && (i === linea.palabras.length - 1 || t < linea.palabras[i + 1].start);
+      st.drawText(w.texto, x, cy + 2 + 6 * (1 - entra), {
+        size, weight: 800, family: FUENTE, align: "left", baseline: "middle",
+        color: actual ? C.oro : C.blanco, alpha: alfa * (dicha ? 1 : 0.6), role: "caption",
+      });
+      x += anchos[i] + esp;
+    });
+  }
+
+  const ESCENA_FN = [gancho, lee, apuesta, cadena, libros, final];
+  st.start((t) => {
+    const { index, progress } = resolveScene(t, ESCENAS);
+    g.save();
+    g.lineCap = "round"; g.lineJoin = "round";
+    ESCENA_FN[index](t, progress, ESCENAS[index].start);
+    g.restore();
+    drawCutTransition(st, t, CORTES, "flash", { window: 0.14, color: "#FFF6E0" });
+    subtitulos(t);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "id": "cinema-code-diff",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 23,
+  "titleEn": "Diff de código y flamegraph",
+  "titleZh": "代码重构与性能火焰图",
+  "taglineEn": "Editor limpio en modo oscuro que muestra un refactor de algoritmo en vivo junto a un flamegraph de latencia que se colapsa.",
+  "taglineZh": "深色编辑器逐行呈现算法精简过程，右侧同步联动延迟骤降曲线。",
+  "palette": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#DC2626",
+    "#059669",
+    "#18181B"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Notas de versión de herramientas para desarrolladores y compiladores",
+    "Casos de estudio de optimización de rendimiento",
+    "Demos de PR y refactors con asistentes de código con IA"
+  ],
+  "bestForZh": [
+    "开发者工具与编译器更新发布",
+    "后端性能调优与重构实战复盘",
+    "AI 编程助手 PR 自动优化演示"
+  ],
+  "demoTitleEn": "De un cuello de botella O(n²) a 220x más rápido en 4 líneas",
+  "demoTitleZh": "四行代码干掉 O(n²) 瓶颈：延迟从 840ms 暴降至 3.8ms",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Machined brass rail bench",
+    "Eight ejecting iron sorts",
+    "Four-to-one timed traversal"
+  ]
+}

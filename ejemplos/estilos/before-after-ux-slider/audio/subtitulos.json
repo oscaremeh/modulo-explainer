@@ -1,0 +1,509 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.416,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.213,
+      "text": "Pagar el predial solía ser un laberinto",
+      "words": [
+        {
+          "text": "Pagar",
+          "start": 0.1,
+          "end": 0.412
+        },
+        {
+          "text": "el",
+          "start": 0.425,
+          "end": 0.525
+        },
+        {
+          "text": "predial",
+          "start": 0.537,
+          "end": 0.938
+        },
+        {
+          "text": "solía",
+          "start": 0.95,
+          "end": 1.325
+        },
+        {
+          "text": "ser",
+          "start": 1.337,
+          "end": 1.562
+        },
+        {
+          "text": "un",
+          "start": 1.575,
+          "end": 1.65
+        },
+        {
+          "text": "laberinto",
+          "start": 1.663,
+          "end": 2.213
+        }
+      ]
+    },
+    {
+      "start": 2.487,
+      "end": 5.325,
+      "text": "botones avisos y formularios peleando por tu",
+      "words": [
+        {
+          "text": "botones",
+          "start": 2.487,
+          "end": 3.062
+        },
+        {
+          "text": "avisos",
+          "start": 3.3,
+          "end": 3.787
+        },
+        {
+          "text": "y",
+          "start": 3.8,
+          "end": 3.85
+        },
+        {
+          "text": "formularios",
+          "start": 3.862,
+          "end": 4.55
+        },
+        {
+          "text": "peleando",
+          "start": 4.562,
+          "end": 5.025
+        },
+        {
+          "text": "por",
+          "start": 5.037,
+          "end": 5.237
+        },
+        {
+          "text": "tu",
+          "start": 5.25,
+          "end": 5.325
+        }
+      ]
+    },
+    {
+      "start": 5.338,
+      "end": 8.675,
+      "text": "atención El rediseño pasa como una lupa",
+      "words": [
+        {
+          "text": "atención",
+          "start": 5.338,
+          "end": 5.925
+        },
+        {
+          "text": "El",
+          "start": 6.787,
+          "end": 6.975
+        },
+        {
+          "text": "rediseño",
+          "start": 6.987,
+          "end": 7.537
+        },
+        {
+          "text": "pasa",
+          "start": 7.55,
+          "end": 7.85
+        },
+        {
+          "text": "como",
+          "start": 7.862,
+          "end": 8.088
+        },
+        {
+          "text": "una",
+          "start": 8.1,
+          "end": 8.325
+        },
+        {
+          "text": "lupa",
+          "start": 8.338,
+          "end": 8.675
+        }
+      ]
+    },
+    {
+      "start": 8.688,
+      "end": 11.5,
+      "text": "y ordena cada pantalla Se van los",
+      "words": [
+        {
+          "text": "y",
+          "start": 8.688,
+          "end": 8.8
+        },
+        {
+          "text": "ordena",
+          "start": 8.812,
+          "end": 9.188
+        },
+        {
+          "text": "cada",
+          "start": 9.2,
+          "end": 9.5
+        },
+        {
+          "text": "pantalla",
+          "start": 9.512,
+          "end": 10.1
+        },
+        {
+          "text": "Se",
+          "start": 10.963,
+          "end": 11.188
+        },
+        {
+          "text": "van",
+          "start": 11.2,
+          "end": 11.35
+        },
+        {
+          "text": "los",
+          "start": 11.363,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "start": 11.512,
+      "end": 15.275,
+      "text": "campos repetidos y quedan tres pasos Escribes",
+      "words": [
+        {
+          "text": "campos",
+          "start": 11.512,
+          "end": 11.875
+        },
+        {
+          "text": "repetidos",
+          "start": 11.887,
+          "end": 12.562
+        },
+        {
+          "text": "y",
+          "start": 12.575,
+          "end": 12.662
+        },
+        {
+          "text": "quedan",
+          "start": 12.675,
+          "end": 13.025
+        },
+        {
+          "text": "tres",
+          "start": 13.037,
+          "end": 13.3
+        },
+        {
+          "text": "pasos",
+          "start": 13.312,
+          "end": 13.85
+        },
+        {
+          "text": "Escribes",
+          "start": 14.713,
+          "end": 15.275
+        }
+      ]
+    },
+    {
+      "start": 15.287,
+      "end": 17.612,
+      "text": "tu cuenta confirmas el monto y pagas",
+      "words": [
+        {
+          "text": "tu",
+          "start": 15.287,
+          "end": 15.4
+        },
+        {
+          "text": "cuenta",
+          "start": 15.412,
+          "end": 15.825
+        },
+        {
+          "text": "confirmas",
+          "start": 16.062,
+          "end": 16.65
+        },
+        {
+          "text": "el",
+          "start": 16.663,
+          "end": 16.775
+        },
+        {
+          "text": "monto",
+          "start": 16.788,
+          "end": 17.125
+        },
+        {
+          "text": "y",
+          "start": 17.137,
+          "end": 17.2
+        },
+        {
+          "text": "pagas",
+          "start": 17.212,
+          "end": 17.612
+        }
+      ]
+    },
+    {
+      "start": 17.625,
+      "end": 18.55,
+      "text": "desde el celular",
+      "words": [
+        {
+          "text": "desde",
+          "start": 17.625,
+          "end": 17.875
+        },
+        {
+          "text": "el",
+          "start": 17.887,
+          "end": 17.962
+        },
+        {
+          "text": "celular",
+          "start": 17.975,
+          "end": 18.55
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Pagar",
+      "start": 0.1,
+      "end": 0.412
+    },
+    {
+      "text": "el",
+      "start": 0.425,
+      "end": 0.525
+    },
+    {
+      "text": "predial",
+      "start": 0.537,
+      "end": 0.938
+    },
+    {
+      "text": "solía",
+      "start": 0.95,
+      "end": 1.325
+    },
+    {
+      "text": "ser",
+      "start": 1.337,
+      "end": 1.562
+    },
+    {
+      "text": "un",
+      "start": 1.575,
+      "end": 1.65
+    },
+    {
+      "text": "laberinto",
+      "start": 1.663,
+      "end": 2.213
+    },
+    {
+      "text": "botones",
+      "start": 2.487,
+      "end": 3.062
+    },
+    {
+      "text": "avisos",
+      "start": 3.3,
+      "end": 3.787
+    },
+    {
+      "text": "y",
+      "start": 3.8,
+      "end": 3.85
+    },
+    {
+      "text": "formularios",
+      "start": 3.862,
+      "end": 4.55
+    },
+    {
+      "text": "peleando",
+      "start": 4.562,
+      "end": 5.025
+    },
+    {
+      "text": "por",
+      "start": 5.037,
+      "end": 5.237
+    },
+    {
+      "text": "tu",
+      "start": 5.25,
+      "end": 5.325
+    },
+    {
+      "text": "atención",
+      "start": 5.338,
+      "end": 5.925
+    },
+    {
+      "text": "El",
+      "start": 6.787,
+      "end": 6.975
+    },
+    {
+      "text": "rediseño",
+      "start": 6.987,
+      "end": 7.537
+    },
+    {
+      "text": "pasa",
+      "start": 7.55,
+      "end": 7.85
+    },
+    {
+      "text": "como",
+      "start": 7.862,
+      "end": 8.088
+    },
+    {
+      "text": "una",
+      "start": 8.1,
+      "end": 8.325
+    },
+    {
+      "text": "lupa",
+      "start": 8.338,
+      "end": 8.675
+    },
+    {
+      "text": "y",
+      "start": 8.688,
+      "end": 8.8
+    },
+    {
+      "text": "ordena",
+      "start": 8.812,
+      "end": 9.188
+    },
+    {
+      "text": "cada",
+      "start": 9.2,
+      "end": 9.5
+    },
+    {
+      "text": "pantalla",
+      "start": 9.512,
+      "end": 10.1
+    },
+    {
+      "text": "Se",
+      "start": 10.963,
+      "end": 11.188
+    },
+    {
+      "text": "van",
+      "start": 11.2,
+      "end": 11.35
+    },
+    {
+      "text": "los",
+      "start": 11.363,
+      "end": 11.5
+    },
+    {
+      "text": "campos",
+      "start": 11.512,
+      "end": 11.875
+    },
+    {
+      "text": "repetidos",
+      "start": 11.887,
+      "end": 12.562
+    },
+    {
+      "text": "y",
+      "start": 12.575,
+      "end": 12.662
+    },
+    {
+      "text": "quedan",
+      "start": 12.675,
+      "end": 13.025
+    },
+    {
+      "text": "tres",
+      "start": 13.037,
+      "end": 13.3
+    },
+    {
+      "text": "pasos",
+      "start": 13.312,
+      "end": 13.85
+    },
+    {
+      "text": "Escribes",
+      "start": 14.713,
+      "end": 15.275
+    },
+    {
+      "text": "tu",
+      "start": 15.287,
+      "end": 15.4
+    },
+    {
+      "text": "cuenta",
+      "start": 15.412,
+      "end": 15.825
+    },
+    {
+      "text": "confirmas",
+      "start": 16.062,
+      "end": 16.65
+    },
+    {
+      "text": "el",
+      "start": 16.663,
+      "end": 16.775
+    },
+    {
+      "text": "monto",
+      "start": 16.788,
+      "end": 17.125
+    },
+    {
+      "text": "y",
+      "start": 17.137,
+      "end": 17.2
+    },
+    {
+      "text": "pagas",
+      "start": 17.212,
+      "end": 17.612
+    },
+    {
+      "text": "desde",
+      "start": 17.625,
+      "end": 17.875
+    },
+    {
+      "text": "el",
+      "start": 17.887,
+      "end": 17.962
+    },
+    {
+      "text": "celular",
+      "start": 17.975,
+      "end": 18.55
+    }
+  ]
+}

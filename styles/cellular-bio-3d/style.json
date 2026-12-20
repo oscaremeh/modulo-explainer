@@ -1,0 +1,47 @@
+{
+  "id": "cellular-bio-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 97,
+  "titleEn": "Biología microscópica 3D bioluminiscente",
+  "titleZh": "微距三维细胞与分子生命世界",
+  "taglineEn": "Viaja de una red de capilares, a través de una célula translúcida, hasta la maquinaria que gira en la membrana de una mitocondria.",
+  "taglineZh": "从毛细血管穿入半透明细胞，沿线粒体内膜追踪旋转的分子马达。",
+  "palette": [
+    "#4F0A1E",
+    "#E7C1C3",
+    "#032B34",
+    "#176864",
+    "#95C9C2",
+    "#C8ECF4",
+    "#29424E",
+    "#628997",
+    "#183643"
+  ],
+  "bestForEn": [
+    "Biología celular",
+    "Mecanismos de acción moleculares",
+    "Animación biomédica"
+  ],
+  "bestForZh": [
+    "细胞生物学",
+    "分子作用机制",
+    "生物医学动画"
+  ],
+  "demoTitleEn": "Dentro de una célula • El motor del ATP",
+  "demoTitleZh": "细胞深处的 ATP 马达",
+  "duration": 24,
+  "fps": 30,
+  "bgm": "minimal_pad",
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Refractive membranes",
+    "Instanced phospholipids",
+    "Depth of field"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kinetic-stomp-drums",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 11,
+  "titleEn": "Tipografía de percusión a golpes",
+  "titleZh": "节奏撞色满版字卡",
+  "taglineEn": "Inversiones de color a pantalla completa y golpes tipográficos al ritmo, hechos para teasers de ritmo rápido.",
+  "taglineZh": "随节拍切换的高饱和撞色背景与满屏动态排印，适合快节奏概念预告。",
+  "palette": [
+    "#BEF264",
+    "#09090B",
+    "#2563EB",
+    "#FB7185",
+    "#FFFFFF"
+  ],
+  "bgm": "kinetic_drums",
+  "bestForEn": [
+    "Teasers de producto de alta energía y aperturas llamativas",
+    "Anuncios de lanzamiento en redes de video corto que detienen el scroll",
+    "Videos para emocionar en presentaciones y manifiestos audaces de creadores"
+  ],
+  "bestForZh": [
+    "高燃产品快闪预告片与开场热场片",
+    "短视频平台黄金前 3 秒停滑广告",
+    "极简发布会节奏字卡与品牌宣言"
+  ],
+  "demoTitleEn": "Deja de scrollear. Escribe un prompt. Ten tu propio estudio.",
+  "demoTitleZh": "停止划走！写下一句提示词，拥有你的 60 帧片场",
+  "duration": 18,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Beat Color Inversion",
+    "Spring Type Slam",
+    "Kinetic Sunburst",
+    "Percussion Camera"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "infographics-flat-motion",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 21,
+  "titleEn": "Infografía animada plana y llamativa",
+  "titleZh": "高饱和扁平矢量科普剧场",
+  "taglineEn": "Un corredor lleva un cupón de cuatro dólares desde la escalinata del banco hasta un mercado lleno de gente y un salón de clases.",
+  "taglineZh": "跟着经纪人手中的四美元息票，从银行门前走进交易市场和教室。",
+  "palette": [
+    "#2DC9B3",
+    "#6FE0CC",
+    "#D9A947",
+    "#AD3131",
+    "#6C8782",
+    "#0D0C2B",
+    "#F5F3E7"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Explicaciones de economía",
+    "Historias de políticas públicas",
+    "Animaciones para el salón de clases"
+  ],
+  "bestForZh": [
+    "经济原理解说",
+    "公共政策故事",
+    "课堂科普动画"
+  ],
+  "demoTitleEn": "El cupón de cuatro dólares",
+  "demoTitleZh": "四美元的息票",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D",
+    "Articulated character rigs",
+    "ExplainerStage camera",
+    "Three.js vector math"
+  ]
+}

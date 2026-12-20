@@ -1,0 +1,509 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.936,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.6,
+      "text": "La obsidiana es vidrio volcánico lava que",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.1,
+          "end": 0.25
+        },
+        {
+          "text": "obsidiana",
+          "start": 0.263,
+          "end": 0.788
+        },
+        {
+          "text": "es",
+          "start": 0.8,
+          "end": 0.938
+        },
+        {
+          "text": "vidrio",
+          "start": 0.95,
+          "end": 1.262
+        },
+        {
+          "text": "volcánico",
+          "start": 1.275,
+          "end": 1.912
+        },
+        {
+          "text": "lava",
+          "start": 2.25,
+          "end": 2.475
+        },
+        {
+          "text": "que",
+          "start": 2.487,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "start": 2.612,
+      "end": 4.412,
+      "text": "se enfrió tan rápido que no formó",
+      "words": [
+        {
+          "text": "se",
+          "start": 2.612,
+          "end": 2.725
+        },
+        {
+          "text": "enfrió",
+          "start": 2.737,
+          "end": 3.05
+        },
+        {
+          "text": "tan",
+          "start": 3.062,
+          "end": 3.288
+        },
+        {
+          "text": "rápido",
+          "start": 3.3,
+          "end": 3.712
+        },
+        {
+          "text": "que",
+          "start": 3.725,
+          "end": 3.85
+        },
+        {
+          "text": "no",
+          "start": 3.862,
+          "end": 4.037
+        },
+        {
+          "text": "formó",
+          "start": 4.05,
+          "end": 4.412
+        }
+      ]
+    },
+    {
+      "start": 4.425,
+      "end": 8.0,
+      "text": "cristales Al golpearla se parte en lajas",
+      "words": [
+        {
+          "text": "cristales",
+          "start": 4.425,
+          "end": 5.162
+        },
+        {
+          "text": "Al",
+          "start": 6.025,
+          "end": 6.2
+        },
+        {
+          "text": "golpearla",
+          "start": 6.213,
+          "end": 6.812
+        },
+        {
+          "text": "se",
+          "start": 7.062,
+          "end": 7.2
+        },
+        {
+          "text": "parte",
+          "start": 7.213,
+          "end": 7.538
+        },
+        {
+          "text": "en",
+          "start": 7.55,
+          "end": 7.638
+        },
+        {
+          "text": "lajas",
+          "start": 7.65,
+          "end": 8.0
+        }
+      ]
+    },
+    {
+      "start": 8.012,
+      "end": 11.438,
+      "text": "con filos muy finos A contraluz sus",
+      "words": [
+        {
+          "text": "con",
+          "start": 8.012,
+          "end": 8.212
+        },
+        {
+          "text": "filos",
+          "start": 8.225,
+          "end": 8.6
+        },
+        {
+          "text": "muy",
+          "start": 8.613,
+          "end": 8.788
+        },
+        {
+          "text": "finos",
+          "start": 8.8,
+          "end": 9.338
+        },
+        {
+          "text": "A",
+          "start": 10.2,
+          "end": 10.325
+        },
+        {
+          "text": "contraluz",
+          "start": 10.338,
+          "end": 10.938
+        },
+        {
+          "text": "sus",
+          "start": 11.175,
+          "end": 11.438
+        }
+      ]
+    },
+    {
+      "start": 11.45,
+      "end": 14.562,
+      "text": "bordes delgados dejan pasar la luz Por",
+      "words": [
+        {
+          "text": "bordes",
+          "start": 11.45,
+          "end": 11.8
+        },
+        {
+          "text": "delgados",
+          "start": 11.812,
+          "end": 12.287
+        },
+        {
+          "text": "dejan",
+          "start": 12.3,
+          "end": 12.625
+        },
+        {
+          "text": "pasar",
+          "start": 12.637,
+          "end": 13.0
+        },
+        {
+          "text": "la",
+          "start": 13.012,
+          "end": 13.1
+        },
+        {
+          "text": "luz",
+          "start": 13.113,
+          "end": 13.538
+        },
+        {
+          "text": "Por",
+          "start": 14.4,
+          "end": 14.562
+        }
+      ]
+    },
+    {
+      "start": 14.575,
+      "end": 16.712,
+      "text": "eso en Mesoamérica se usó para navajas",
+      "words": [
+        {
+          "text": "eso",
+          "start": 14.575,
+          "end": 14.762
+        },
+        {
+          "text": "en",
+          "start": 14.775,
+          "end": 14.838
+        },
+        {
+          "text": "Mesoamérica",
+          "start": 14.85,
+          "end": 15.5
+        },
+        {
+          "text": "se",
+          "start": 15.512,
+          "end": 15.65
+        },
+        {
+          "text": "usó",
+          "start": 15.662,
+          "end": 15.912
+        },
+        {
+          "text": "para",
+          "start": 15.925,
+          "end": 16.137
+        },
+        {
+          "text": "navajas",
+          "start": 16.15,
+          "end": 16.712
+        }
+      ]
+    },
+    {
+      "start": 16.938,
+      "end": 18.075,
+      "text": "puntas y espejos",
+      "words": [
+        {
+          "text": "puntas",
+          "start": 16.938,
+          "end": 17.363
+        },
+        {
+          "text": "y",
+          "start": 17.375,
+          "end": 17.413
+        },
+        {
+          "text": "espejos",
+          "start": 17.425,
+          "end": 18.075
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "La",
+      "start": 0.1,
+      "end": 0.25
+    },
+    {
+      "text": "obsidiana",
+      "start": 0.263,
+      "end": 0.788
+    },
+    {
+      "text": "es",
+      "start": 0.8,
+      "end": 0.938
+    },
+    {
+      "text": "vidrio",
+      "start": 0.95,
+      "end": 1.262
+    },
+    {
+      "text": "volcánico",
+      "start": 1.275,
+      "end": 1.912
+    },
+    {
+      "text": "lava",
+      "start": 2.25,
+      "end": 2.475
+    },
+    {
+      "text": "que",
+      "start": 2.487,
+      "end": 2.6
+    },
+    {
+      "text": "se",
+      "start": 2.612,
+      "end": 2.725
+    },
+    {
+      "text": "enfrió",
+      "start": 2.737,
+      "end": 3.05
+    },
+    {
+      "text": "tan",
+      "start": 3.062,
+      "end": 3.288
+    },
+    {
+      "text": "rápido",
+      "start": 3.3,
+      "end": 3.712
+    },
+    {
+      "text": "que",
+      "start": 3.725,
+      "end": 3.85
+    },
+    {
+      "text": "no",
+      "start": 3.862,
+      "end": 4.037
+    },
+    {
+      "text": "formó",
+      "start": 4.05,
+      "end": 4.412
+    },
+    {
+      "text": "cristales",
+      "start": 4.425,
+      "end": 5.162
+    },
+    {
+      "text": "Al",
+      "start": 6.025,
+      "end": 6.2
+    },
+    {
+      "text": "golpearla",
+      "start": 6.213,
+      "end": 6.812
+    },
+    {
+      "text": "se",
+      "start": 7.062,
+      "end": 7.2
+    },
+    {
+      "text": "parte",
+      "start": 7.213,
+      "end": 7.538
+    },
+    {
+      "text": "en",
+      "start": 7.55,
+      "end": 7.638
+    },
+    {
+      "text": "lajas",
+      "start": 7.65,
+      "end": 8.0
+    },
+    {
+      "text": "con",
+      "start": 8.012,
+      "end": 8.212
+    },
+    {
+      "text": "filos",
+      "start": 8.225,
+      "end": 8.6
+    },
+    {
+      "text": "muy",
+      "start": 8.613,
+      "end": 8.788
+    },
+    {
+      "text": "finos",
+      "start": 8.8,
+      "end": 9.338
+    },
+    {
+      "text": "A",
+      "start": 10.2,
+      "end": 10.325
+    },
+    {
+      "text": "contraluz",
+      "start": 10.338,
+      "end": 10.938
+    },
+    {
+      "text": "sus",
+      "start": 11.175,
+      "end": 11.438
+    },
+    {
+      "text": "bordes",
+      "start": 11.45,
+      "end": 11.8
+    },
+    {
+      "text": "delgados",
+      "start": 11.812,
+      "end": 12.287
+    },
+    {
+      "text": "dejan",
+      "start": 12.3,
+      "end": 12.625
+    },
+    {
+      "text": "pasar",
+      "start": 12.637,
+      "end": 13.0
+    },
+    {
+      "text": "la",
+      "start": 13.012,
+      "end": 13.1
+    },
+    {
+      "text": "luz",
+      "start": 13.113,
+      "end": 13.538
+    },
+    {
+      "text": "Por",
+      "start": 14.4,
+      "end": 14.562
+    },
+    {
+      "text": "eso",
+      "start": 14.575,
+      "end": 14.762
+    },
+    {
+      "text": "en",
+      "start": 14.775,
+      "end": 14.838
+    },
+    {
+      "text": "Mesoamérica",
+      "start": 14.85,
+      "end": 15.5
+    },
+    {
+      "text": "se",
+      "start": 15.512,
+      "end": 15.65
+    },
+    {
+      "text": "usó",
+      "start": 15.662,
+      "end": 15.912
+    },
+    {
+      "text": "para",
+      "start": 15.925,
+      "end": 16.137
+    },
+    {
+      "text": "navajas",
+      "start": 16.15,
+      "end": 16.712
+    },
+    {
+      "text": "puntas",
+      "start": 16.938,
+      "end": 17.363
+    },
+    {
+      "text": "y",
+      "start": 17.375,
+      "end": 17.413
+    },
+    {
+      "text": "espejos",
+      "start": 17.425,
+      "end": 18.075
+    }
+  ]
+}

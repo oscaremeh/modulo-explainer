@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,312
+Este chip nació para los videojuegos y
+
+2
+00:00:02,325 --> 00:00:04,025
+hoy ayuda a las máquinas a ver
+
+3
+00:00:04,888 --> 00:00:07,000
+En los años noventa cada curva de
+
+4
+00:00:07,013 --> 00:00:08,938
+un juego de trenes cambiaba miles de
+
+5
+00:00:08,950 --> 00:00:12,650
+píxeles La solución calcular muchos a la
+
+6
+00:00:12,662 --> 00:00:16,062
+vez en paralelo Reconocer una paloma en
+
+7
+00:00:16,075 --> 00:00:19,288
+una foto exige millones de cuentas Hoy
+
+8
+00:00:19,587 --> 00:00:22,375
+pasillos enteros de estos chips entrenan modelos
+
+9
+00:00:22,387 --> 00:00:22,837
+así

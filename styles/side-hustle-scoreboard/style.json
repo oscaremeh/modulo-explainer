@@ -1,0 +1,42 @@
+{
+  "id": "side-hustle-scoreboard",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 35,
+  "titleEn": "Tablero de niveles y ranking por ROI",
+  "titleZh": "商业回报排行计分板",
+  "taglineEn": "Pon cinco negocios de creadores en la misma hoja de calificación de noventa días.",
+  "taglineZh": "用同一张九十天成绩单比较五种数字业务。",
+  "palette": [
+    "#DCEAF7",
+    "#1E4E8C",
+    "#FFFFFF",
+    "#D4AF37",
+    "#0F172A"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Comparaciones de negocios de creadores",
+    "Casos de estudio de ROI",
+    "Reseñas de productos digitales"
+  ],
+  "bestForZh": [
+    "创作者商业对比",
+    "投入回报案例",
+    "数字产品评测"
+  ],
+  "demoTitleEn": "La prueba de los $1K · Cinco modelos en una sola hoja de calificación",
+  "demoTitleZh": "首个千美元测试 · 五种模式同榜",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Architectural material studies",
+    "Staggered load and rebound",
+    "Telescoping titanium column",
+    "Sunlit plaza shadows"
+  ]
+}

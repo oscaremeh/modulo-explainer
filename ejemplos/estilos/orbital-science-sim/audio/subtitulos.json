@@ -1,0 +1,663 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.592,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Un agujero negro no deja escapar la",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.25
+        },
+        {
+          "text": "agujero",
+          "start": 0.263,
+          "end": 0.688
+        },
+        {
+          "text": "negro",
+          "start": 0.7,
+          "end": 1.062
+        },
+        {
+          "text": "no",
+          "start": 1.075,
+          "end": 1.275
+        },
+        {
+          "text": "deja",
+          "start": 1.288,
+          "end": 1.525
+        },
+        {
+          "text": "escapar",
+          "start": 1.538,
+          "end": 2.0
+        },
+        {
+          "text": "la",
+          "start": 2.013,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "start": 2.112,
+      "end": 5.913,
+      "text": "luz ningún telescopio lo ve directamente Pero",
+      "words": [
+        {
+          "text": "luz",
+          "start": 2.112,
+          "end": 2.438
+        },
+        {
+          "text": "ningún",
+          "start": 2.712,
+          "end": 3.087
+        },
+        {
+          "text": "telescopio",
+          "start": 3.1,
+          "end": 3.737
+        },
+        {
+          "text": "lo",
+          "start": 3.75,
+          "end": 3.862
+        },
+        {
+          "text": "ve",
+          "start": 3.875,
+          "end": 4.0
+        },
+        {
+          "text": "directamente",
+          "start": 4.013,
+          "end": 4.85
+        },
+        {
+          "text": "Pero",
+          "start": 5.713,
+          "end": 5.913
+        }
+      ]
+    },
+    {
+      "start": 5.925,
+      "end": 8.25,
+      "text": "las estrellas lanzan gas y ese gas",
+      "words": [
+        {
+          "text": "las",
+          "start": 5.925,
+          "end": 6.1
+        },
+        {
+          "text": "estrellas",
+          "start": 6.112,
+          "end": 6.638
+        },
+        {
+          "text": "lanzan",
+          "start": 6.65,
+          "end": 7.05
+        },
+        {
+          "text": "gas",
+          "start": 7.062,
+          "end": 7.4
+        },
+        {
+          "text": "y",
+          "start": 7.638,
+          "end": 7.788
+        },
+        {
+          "text": "ese",
+          "start": 7.8,
+          "end": 8.025
+        },
+        {
+          "text": "gas",
+          "start": 8.037,
+          "end": 8.25
+        }
+      ]
+    },
+    {
+      "start": 8.262,
+      "end": 11.475,
+      "text": "sí brilla Cerca del agujero el gas",
+      "words": [
+        {
+          "text": "sí",
+          "start": 8.262,
+          "end": 8.387
+        },
+        {
+          "text": "brilla",
+          "start": 8.4,
+          "end": 8.812
+        },
+        {
+          "text": "Cerca",
+          "start": 9.675,
+          "end": 10.125
+        },
+        {
+          "text": "del",
+          "start": 10.137,
+          "end": 10.287
+        },
+        {
+          "text": "agujero",
+          "start": 10.3,
+          "end": 10.8
+        },
+        {
+          "text": "el",
+          "start": 11.075,
+          "end": 11.237
+        },
+        {
+          "text": "gas",
+          "start": 11.25,
+          "end": 11.475
+        }
+      ]
+    },
+    {
+      "start": 11.488,
+      "end": 13.125,
+      "text": "gira en un disco y se calienta",
+      "words": [
+        {
+          "text": "gira",
+          "start": 11.488,
+          "end": 11.75
+        },
+        {
+          "text": "en",
+          "start": 11.762,
+          "end": 11.85
+        },
+        {
+          "text": "un",
+          "start": 11.863,
+          "end": 12.0
+        },
+        {
+          "text": "disco",
+          "start": 12.012,
+          "end": 12.412
+        },
+        {
+          "text": "y",
+          "start": 12.425,
+          "end": 12.475
+        },
+        {
+          "text": "se",
+          "start": 12.488,
+          "end": 12.638
+        },
+        {
+          "text": "calienta",
+          "start": 12.65,
+          "end": 13.125
+        }
+      ]
+    },
+    {
+      "start": 13.137,
+      "end": 16.75,
+      "text": "muchísimo La gravedad dobla su luz vemos",
+      "words": [
+        {
+          "text": "muchísimo",
+          "start": 13.137,
+          "end": 13.787
+        },
+        {
+          "text": "La",
+          "start": 14.65,
+          "end": 14.812
+        },
+        {
+          "text": "gravedad",
+          "start": 14.825,
+          "end": 15.337
+        },
+        {
+          "text": "dobla",
+          "start": 15.35,
+          "end": 15.637
+        },
+        {
+          "text": "su",
+          "start": 15.65,
+          "end": 15.787
+        },
+        {
+          "text": "luz",
+          "start": 15.8,
+          "end": 16.125
+        },
+        {
+          "text": "vemos",
+          "start": 16.4,
+          "end": 16.75
+        }
+      ]
+    },
+    {
+      "start": 16.762,
+      "end": 18.475,
+      "text": "hasta la parte de atrás del disco",
+      "words": [
+        {
+          "text": "hasta",
+          "start": 16.762,
+          "end": 16.988
+        },
+        {
+          "text": "la",
+          "start": 17.0,
+          "end": 17.113
+        },
+        {
+          "text": "parte",
+          "start": 17.125,
+          "end": 17.462
+        },
+        {
+          "text": "de",
+          "start": 17.475,
+          "end": 17.575
+        },
+        {
+          "text": "atrás",
+          "start": 17.587,
+          "end": 17.887
+        },
+        {
+          "text": "del",
+          "start": 17.9,
+          "end": 18.037
+        },
+        {
+          "text": "disco",
+          "start": 18.05,
+          "end": 18.475
+        }
+      ]
+    },
+    {
+      "start": 19.337,
+      "end": 21.625,
+      "text": "En medio queda una sombra la silueta",
+      "words": [
+        {
+          "text": "En",
+          "start": 19.337,
+          "end": 19.512
+        },
+        {
+          "text": "medio",
+          "start": 19.525,
+          "end": 19.85
+        },
+        {
+          "text": "queda",
+          "start": 19.863,
+          "end": 20.137
+        },
+        {
+          "text": "una",
+          "start": 20.15,
+          "end": 20.337
+        },
+        {
+          "text": "sombra",
+          "start": 20.35,
+          "end": 20.763
+        },
+        {
+          "text": "la",
+          "start": 21.075,
+          "end": 21.162
+        },
+        {
+          "text": "silueta",
+          "start": 21.175,
+          "end": 21.625
+        }
+      ]
+    },
+    {
+      "start": 21.637,
+      "end": 22.713,
+      "text": "del agujero negro",
+      "words": [
+        {
+          "text": "del",
+          "start": 21.637,
+          "end": 21.812
+        },
+        {
+          "text": "agujero",
+          "start": 21.825,
+          "end": 22.287
+        },
+        {
+          "text": "negro",
+          "start": 22.3,
+          "end": 22.713
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.25
+    },
+    {
+      "text": "agujero",
+      "start": 0.263,
+      "end": 0.688
+    },
+    {
+      "text": "negro",
+      "start": 0.7,
+      "end": 1.062
+    },
+    {
+      "text": "no",
+      "start": 1.075,
+      "end": 1.275
+    },
+    {
+      "text": "deja",
+      "start": 1.288,
+      "end": 1.525
+    },
+    {
+      "text": "escapar",
+      "start": 1.538,
+      "end": 2.0
+    },
+    {
+      "text": "la",
+      "start": 2.013,
+      "end": 2.1
+    },
+    {
+      "text": "luz",
+      "start": 2.112,
+      "end": 2.438
+    },
+    {
+      "text": "ningún",
+      "start": 2.712,
+      "end": 3.087
+    },
+    {
+      "text": "telescopio",
+      "start": 3.1,
+      "end": 3.737
+    },
+    {
+      "text": "lo",
+      "start": 3.75,
+      "end": 3.862
+    },
+    {
+      "text": "ve",
+      "start": 3.875,
+      "end": 4.0
+    },
+    {
+      "text": "directamente",
+      "start": 4.013,
+      "end": 4.85
+    },
+    {
+      "text": "Pero",
+      "start": 5.713,
+      "end": 5.913
+    },
+    {
+      "text": "las",
+      "start": 5.925,
+      "end": 6.1
+    },
+    {
+      "text": "estrellas",
+      "start": 6.112,
+      "end": 6.638
+    },
+    {
+      "text": "lanzan",
+      "start": 6.65,
+      "end": 7.05
+    },
+    {
+      "text": "gas",
+      "start": 7.062,
+      "end": 7.4
+    },
+    {
+      "text": "y",
+      "start": 7.638,
+      "end": 7.788
+    },
+    {
+      "text": "ese",
+      "start": 7.8,
+      "end": 8.025
+    },
+    {
+      "text": "gas",
+      "start": 8.037,
+      "end": 8.25
+    },
+    {
+      "text": "sí",
+      "start": 8.262,
+      "end": 8.387
+    },
+    {
+      "text": "brilla",
+      "start": 8.4,
+      "end": 8.812
+    },
+    {
+      "text": "Cerca",
+      "start": 9.675,
+      "end": 10.125
+    },
+    {
+      "text": "del",
+      "start": 10.137,
+      "end": 10.287
+    },
+    {
+      "text": "agujero",
+      "start": 10.3,
+      "end": 10.8
+    },
+    {
+      "text": "el",
+      "start": 11.075,
+      "end": 11.237
+    },
+    {
+      "text": "gas",
+      "start": 11.25,
+      "end": 11.475
+    },
+    {
+      "text": "gira",
+      "start": 11.488,
+      "end": 11.75
+    },
+    {
+      "text": "en",
+      "start": 11.762,
+      "end": 11.85
+    },
+    {
+      "text": "un",
+      "start": 11.863,
+      "end": 12.0
+    },
+    {
+      "text": "disco",
+      "start": 12.012,
+      "end": 12.412
+    },
+    {
+      "text": "y",
+      "start": 12.425,
+      "end": 12.475
+    },
+    {
+      "text": "se",
+      "start": 12.488,
+      "end": 12.638
+    },
+    {
+      "text": "calienta",
+      "start": 12.65,
+      "end": 13.125
+    },
+    {
+      "text": "muchísimo",
+      "start": 13.137,
+      "end": 13.787
+    },
+    {
+      "text": "La",
+      "start": 14.65,
+      "end": 14.812
+    },
+    {
+      "text": "gravedad",
+      "start": 14.825,
+      "end": 15.337
+    },
+    {
+      "text": "dobla",
+      "start": 15.35,
+      "end": 15.637
+    },
+    {
+      "text": "su",
+      "start": 15.65,
+      "end": 15.787
+    },
+    {
+      "text": "luz",
+      "start": 15.8,
+      "end": 16.125
+    },
+    {
+      "text": "vemos",
+      "start": 16.4,
+      "end": 16.75
+    },
+    {
+      "text": "hasta",
+      "start": 16.762,
+      "end": 16.988
+    },
+    {
+      "text": "la",
+      "start": 17.0,
+      "end": 17.113
+    },
+    {
+      "text": "parte",
+      "start": 17.125,
+      "end": 17.462
+    },
+    {
+      "text": "de",
+      "start": 17.475,
+      "end": 17.575
+    },
+    {
+      "text": "atrás",
+      "start": 17.587,
+      "end": 17.887
+    },
+    {
+      "text": "del",
+      "start": 17.9,
+      "end": 18.037
+    },
+    {
+      "text": "disco",
+      "start": 18.05,
+      "end": 18.475
+    },
+    {
+      "text": "En",
+      "start": 19.337,
+      "end": 19.512
+    },
+    {
+      "text": "medio",
+      "start": 19.525,
+      "end": 19.85
+    },
+    {
+      "text": "queda",
+      "start": 19.863,
+      "end": 20.137
+    },
+    {
+      "text": "una",
+      "start": 20.15,
+      "end": 20.337
+    },
+    {
+      "text": "sombra",
+      "start": 20.35,
+      "end": 20.763
+    },
+    {
+      "text": "la",
+      "start": 21.075,
+      "end": 21.162
+    },
+    {
+      "text": "silueta",
+      "start": 21.175,
+      "end": 21.625
+    },
+    {
+      "text": "del",
+      "start": 21.637,
+      "end": 21.812
+    },
+    {
+      "text": "agujero",
+      "start": 21.825,
+      "end": 22.287
+    },
+    {
+      "text": "negro",
+      "start": 22.3,
+      "end": 22.713
+    }
+  ]
+}

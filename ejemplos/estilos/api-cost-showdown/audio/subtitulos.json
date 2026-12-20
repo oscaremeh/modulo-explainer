@@ -1,0 +1,452 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 17.76,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.087,
+      "text": "Cuánto cuesta un litro de agua Depende",
+      "words": [
+        {
+          "text": "Cuánto",
+          "start": 0.1,
+          "end": 0.412
+        },
+        {
+          "text": "cuesta",
+          "start": 0.425,
+          "end": 0.762
+        },
+        {
+          "text": "un",
+          "start": 0.775,
+          "end": 0.888
+        },
+        {
+          "text": "litro",
+          "start": 0.9,
+          "end": 1.2
+        },
+        {
+          "text": "de",
+          "start": 1.212,
+          "end": 1.337
+        },
+        {
+          "text": "agua",
+          "start": 1.35,
+          "end": 1.738
+        },
+        {
+          "text": "Depende",
+          "start": 2.6,
+          "end": 3.087
+        }
+      ]
+    },
+    {
+      "start": 3.1,
+      "end": 6.425,
+      "text": "de dónde salga En botella por ejemplo",
+      "words": [
+        {
+          "text": "de",
+          "start": 3.1,
+          "end": 3.212
+        },
+        {
+          "text": "dónde",
+          "start": 3.225,
+          "end": 3.5
+        },
+        {
+          "text": "salga",
+          "start": 3.513,
+          "end": 3.988
+        },
+        {
+          "text": "En",
+          "start": 4.85,
+          "end": 5.025
+        },
+        {
+          "text": "botella",
+          "start": 5.037,
+          "end": 5.525
+        },
+        {
+          "text": "por",
+          "start": 5.787,
+          "end": 5.938
+        },
+        {
+          "text": "ejemplo",
+          "start": 5.95,
+          "end": 6.425
+        }
+      ]
+    },
+    {
+      "start": 6.662,
+      "end": 9.962,
+      "text": "unos diez pesos De la llave apenas",
+      "words": [
+        {
+          "text": "unos",
+          "start": 6.662,
+          "end": 6.962
+        },
+        {
+          "text": "diez",
+          "start": 6.975,
+          "end": 7.212
+        },
+        {
+          "text": "pesos",
+          "start": 7.225,
+          "end": 7.762
+        },
+        {
+          "text": "De",
+          "start": 8.625,
+          "end": 8.787
+        },
+        {
+          "text": "la",
+          "start": 8.8,
+          "end": 8.9
+        },
+        {
+          "text": "llave",
+          "start": 8.912,
+          "end": 9.262
+        },
+        {
+          "text": "apenas",
+          "start": 9.512,
+          "end": 9.962
+        }
+      ]
+    },
+    {
+      "start": 9.975,
+      "end": 12.163,
+      "text": "un centavo aunque luego la filtres o",
+      "words": [
+        {
+          "text": "un",
+          "start": 9.975,
+          "end": 10.1
+        },
+        {
+          "text": "centavo",
+          "start": 10.113,
+          "end": 10.688
+        },
+        {
+          "text": "aunque",
+          "start": 10.887,
+          "end": 11.2
+        },
+        {
+          "text": "luego",
+          "start": 11.213,
+          "end": 11.488
+        },
+        {
+          "text": "la",
+          "start": 11.5,
+          "end": 11.613
+        },
+        {
+          "text": "filtres",
+          "start": 11.625,
+          "end": 12.1
+        },
+        {
+          "text": "o",
+          "start": 12.113,
+          "end": 12.163
+        }
+      ]
+    },
+    {
+      "start": 12.175,
+      "end": 15.1,
+      "text": "la hiervas Por el mismo litro la",
+      "words": [
+        {
+          "text": "la",
+          "start": 12.175,
+          "end": 12.275
+        },
+        {
+          "text": "hiervas",
+          "start": 12.287,
+          "end": 12.85
+        },
+        {
+          "text": "Por",
+          "start": 13.713,
+          "end": 13.875
+        },
+        {
+          "text": "el",
+          "start": 13.887,
+          "end": 13.987
+        },
+        {
+          "text": "mismo",
+          "start": 14.0,
+          "end": 14.325
+        },
+        {
+          "text": "litro",
+          "start": 14.338,
+          "end": 14.725
+        },
+        {
+          "text": "la",
+          "start": 15.037,
+          "end": 15.1
+        }
+      ]
+    },
+    {
+      "start": 15.113,
+      "end": 16.887,
+      "text": "botella cuesta mil veces más",
+      "words": [
+        {
+          "text": "botella",
+          "start": 15.113,
+          "end": 15.55
+        },
+        {
+          "text": "cuesta",
+          "start": 15.562,
+          "end": 15.875
+        },
+        {
+          "text": "mil",
+          "start": 15.887,
+          "end": 16.1
+        },
+        {
+          "text": "veces",
+          "start": 16.113,
+          "end": 16.475
+        },
+        {
+          "text": "más",
+          "start": 16.488,
+          "end": 16.887
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuánto",
+      "start": 0.1,
+      "end": 0.412
+    },
+    {
+      "text": "cuesta",
+      "start": 0.425,
+      "end": 0.762
+    },
+    {
+      "text": "un",
+      "start": 0.775,
+      "end": 0.888
+    },
+    {
+      "text": "litro",
+      "start": 0.9,
+      "end": 1.2
+    },
+    {
+      "text": "de",
+      "start": 1.212,
+      "end": 1.337
+    },
+    {
+      "text": "agua",
+      "start": 1.35,
+      "end": 1.738
+    },
+    {
+      "text": "Depende",
+      "start": 2.6,
+      "end": 3.087
+    },
+    {
+      "text": "de",
+      "start": 3.1,
+      "end": 3.212
+    },
+    {
+      "text": "dónde",
+      "start": 3.225,
+      "end": 3.5
+    },
+    {
+      "text": "salga",
+      "start": 3.513,
+      "end": 3.988
+    },
+    {
+      "text": "En",
+      "start": 4.85,
+      "end": 5.025
+    },
+    {
+      "text": "botella",
+      "start": 5.037,
+      "end": 5.525
+    },
+    {
+      "text": "por",
+      "start": 5.787,
+      "end": 5.938
+    },
+    {
+      "text": "ejemplo",
+      "start": 5.95,
+      "end": 6.425
+    },
+    {
+      "text": "unos",
+      "start": 6.662,
+      "end": 6.962
+    },
+    {
+      "text": "diez",
+      "start": 6.975,
+      "end": 7.212
+    },
+    {
+      "text": "pesos",
+      "start": 7.225,
+      "end": 7.762
+    },
+    {
+      "text": "De",
+      "start": 8.625,
+      "end": 8.787
+    },
+    {
+      "text": "la",
+      "start": 8.8,
+      "end": 8.9
+    },
+    {
+      "text": "llave",
+      "start": 8.912,
+      "end": 9.262
+    },
+    {
+      "text": "apenas",
+      "start": 9.512,
+      "end": 9.962
+    },
+    {
+      "text": "un",
+      "start": 9.975,
+      "end": 10.1
+    },
+    {
+      "text": "centavo",
+      "start": 10.113,
+      "end": 10.688
+    },
+    {
+      "text": "aunque",
+      "start": 10.887,
+      "end": 11.2
+    },
+    {
+      "text": "luego",
+      "start": 11.213,
+      "end": 11.488
+    },
+    {
+      "text": "la",
+      "start": 11.5,
+      "end": 11.613
+    },
+    {
+      "text": "filtres",
+      "start": 11.625,
+      "end": 12.1
+    },
+    {
+      "text": "o",
+      "start": 12.113,
+      "end": 12.163
+    },
+    {
+      "text": "la",
+      "start": 12.175,
+      "end": 12.275
+    },
+    {
+      "text": "hiervas",
+      "start": 12.287,
+      "end": 12.85
+    },
+    {
+      "text": "Por",
+      "start": 13.713,
+      "end": 13.875
+    },
+    {
+      "text": "el",
+      "start": 13.887,
+      "end": 13.987
+    },
+    {
+      "text": "mismo",
+      "start": 14.0,
+      "end": 14.325
+    },
+    {
+      "text": "litro",
+      "start": 14.338,
+      "end": 14.725
+    },
+    {
+      "text": "la",
+      "start": 15.037,
+      "end": 15.1
+    },
+    {
+      "text": "botella",
+      "start": 15.113,
+      "end": 15.55
+    },
+    {
+      "text": "cuesta",
+      "start": 15.562,
+      "end": 15.875
+    },
+    {
+      "text": "mil",
+      "start": 15.887,
+      "end": 16.1
+    },
+    {
+      "text": "veces",
+      "start": 16.113,
+      "end": 16.475
+    },
+    {
+      "text": "más",
+      "start": 16.488,
+      "end": 16.887
+    }
+  ]
+}

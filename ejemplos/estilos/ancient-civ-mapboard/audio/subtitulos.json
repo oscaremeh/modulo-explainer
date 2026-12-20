@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.592,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.175,
+      "text": "De dónde vinieron los filisteos Hacia el",
+      "words": [
+        {
+          "text": "De",
+          "start": 0.1,
+          "end": 0.238
+        },
+        {
+          "text": "dónde",
+          "start": 0.25,
+          "end": 0.512
+        },
+        {
+          "text": "vinieron",
+          "start": 0.525,
+          "end": 0.963
+        },
+        {
+          "text": "los",
+          "start": 0.975,
+          "end": 1.1
+        },
+        {
+          "text": "filisteos",
+          "start": 1.113,
+          "end": 1.875
+        },
+        {
+          "text": "Hacia",
+          "start": 2.737,
+          "end": 3.062
+        },
+        {
+          "text": "el",
+          "start": 3.075,
+          "end": 3.175
+        }
+      ]
+    },
+    {
+      "start": 3.188,
+      "end": 5.688,
+      "text": "año mil doscientos antes de Cristo varios",
+      "words": [
+        {
+          "text": "año",
+          "start": 3.188,
+          "end": 3.388
+        },
+        {
+          "text": "mil",
+          "start": 3.4,
+          "end": 3.575
+        },
+        {
+          "text": "doscientos",
+          "start": 3.587,
+          "end": 4.125
+        },
+        {
+          "text": "antes",
+          "start": 4.138,
+          "end": 4.45
+        },
+        {
+          "text": "de",
+          "start": 4.463,
+          "end": 4.55
+        },
+        {
+          "text": "Cristo",
+          "start": 4.562,
+          "end": 4.987
+        },
+        {
+          "text": "varios",
+          "start": 5.325,
+          "end": 5.688
+        }
+      ]
+    },
+    {
+      "start": 5.7,
+      "end": 9.4,
+      "text": "pueblos cruzaron el Mediterráneo Algunos se quedaron",
+      "words": [
+        {
+          "text": "pueblos",
+          "start": 5.7,
+          "end": 6.075
+        },
+        {
+          "text": "cruzaron",
+          "start": 6.088,
+          "end": 6.6
+        },
+        {
+          "text": "el",
+          "start": 6.612,
+          "end": 6.737
+        },
+        {
+          "text": "Mediterráneo",
+          "start": 6.75,
+          "end": 7.537
+        },
+        {
+          "text": "Algunos",
+          "start": 8.4,
+          "end": 8.838
+        },
+        {
+          "text": "se",
+          "start": 8.85,
+          "end": 8.95
+        },
+        {
+          "text": "quedaron",
+          "start": 8.963,
+          "end": 9.4
+        }
+      ]
+    },
+    {
+      "start": 9.412,
+      "end": 12.088,
+      "text": "en la costa sur de Canaán Ahí",
+      "words": [
+        {
+          "text": "en",
+          "start": 9.412,
+          "end": 9.525
+        },
+        {
+          "text": "la",
+          "start": 9.537,
+          "end": 9.625
+        },
+        {
+          "text": "costa",
+          "start": 9.637,
+          "end": 9.987
+        },
+        {
+          "text": "sur",
+          "start": 10.0,
+          "end": 10.25
+        },
+        {
+          "text": "de",
+          "start": 10.262,
+          "end": 10.362
+        },
+        {
+          "text": "Canaán",
+          "start": 10.375,
+          "end": 10.912
+        },
+        {
+          "text": "Ahí",
+          "start": 11.775,
+          "end": 12.088
+        }
+      ]
+    },
+    {
+      "start": 12.1,
+      "end": 14.7,
+      "text": "estaban Gaza Ascalón y Asdod junto al",
+      "words": [
+        {
+          "text": "estaban",
+          "start": 12.1,
+          "end": 12.525
+        },
+        {
+          "text": "Gaza",
+          "start": 12.537,
+          "end": 12.887
+        },
+        {
+          "text": "Ascalón",
+          "start": 13.125,
+          "end": 13.637
+        },
+        {
+          "text": "y",
+          "start": 13.65,
+          "end": 13.725
+        },
+        {
+          "text": "Asdod",
+          "start": 13.738,
+          "end": 14.075
+        },
+        {
+          "text": "junto",
+          "start": 14.312,
+          "end": 14.6
+        },
+        {
+          "text": "al",
+          "start": 14.613,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "start": 14.713,
+      "end": 18.825,
+      "text": "mar. Ecrón y Gat tierra adentro La",
+      "words": [
+        {
+          "text": "mar.",
+          "start": 14.713,
+          "end": 15.075
+        },
+        {
+          "text": "Ecrón",
+          "start": 15.938,
+          "end": 16.325
+        },
+        {
+          "text": "y",
+          "start": 16.337,
+          "end": 16.387
+        },
+        {
+          "text": "Gat",
+          "start": 16.4,
+          "end": 16.7
+        },
+        {
+          "text": "tierra",
+          "start": 16.975,
+          "end": 17.288
+        },
+        {
+          "text": "adentro",
+          "start": 17.3,
+          "end": 17.788
+        },
+        {
+          "text": "La",
+          "start": 18.65,
+          "end": 18.825
+        }
+      ]
+    },
+    {
+      "start": 18.837,
+      "end": 21.113,
+      "text": "pista es su cerámica hecha ahí pero",
+      "words": [
+        {
+          "text": "pista",
+          "start": 18.837,
+          "end": 19.2
+        },
+        {
+          "text": "es",
+          "start": 19.212,
+          "end": 19.3
+        },
+        {
+          "text": "su",
+          "start": 19.312,
+          "end": 19.413
+        },
+        {
+          "text": "cerámica",
+          "start": 19.425,
+          "end": 20.038
+        },
+        {
+          "text": "hecha",
+          "start": 20.312,
+          "end": 20.625
+        },
+        {
+          "text": "ahí",
+          "start": 20.637,
+          "end": 20.863
+        },
+        {
+          "text": "pero",
+          "start": 20.875,
+          "end": 21.113
+        }
+      ]
+    },
+    {
+      "start": 21.125,
+      "end": 22.725,
+      "text": "pintada al estilo del Egeo",
+      "words": [
+        {
+          "text": "pintada",
+          "start": 21.125,
+          "end": 21.613
+        },
+        {
+          "text": "al",
+          "start": 21.625,
+          "end": 21.725
+        },
+        {
+          "text": "estilo",
+          "start": 21.738,
+          "end": 22.125
+        },
+        {
+          "text": "del",
+          "start": 22.137,
+          "end": 22.287
+        },
+        {
+          "text": "Egeo",
+          "start": 22.3,
+          "end": 22.725
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "De",
+      "start": 0.1,
+      "end": 0.238
+    },
+    {
+      "text": "dónde",
+      "start": 0.25,
+      "end": 0.512
+    },
+    {
+      "text": "vinieron",
+      "start": 0.525,
+      "end": 0.963
+    },
+    {
+      "text": "los",
+      "start": 0.975,
+      "end": 1.1
+    },
+    {
+      "text": "filisteos",
+      "start": 1.113,
+      "end": 1.875
+    },
+    {
+      "text": "Hacia",
+      "start": 2.737,
+      "end": 3.062
+    },
+    {
+      "text": "el",
+      "start": 3.075,
+      "end": 3.175
+    },
+    {
+      "text": "año",
+      "start": 3.188,
+      "end": 3.388
+    },
+    {
+      "text": "mil",
+      "start": 3.4,
+      "end": 3.575
+    },
+    {
+      "text": "doscientos",
+      "start": 3.587,
+      "end": 4.125
+    },
+    {
+      "text": "antes",
+      "start": 4.138,
+      "end": 4.45
+    },
+    {
+      "text": "de",
+      "start": 4.463,
+      "end": 4.55
+    },
+    {
+      "text": "Cristo",
+      "start": 4.562,
+      "end": 4.987
+    },
+    {
+      "text": "varios",
+      "start": 5.325,
+      "end": 5.688
+    },
+    {
+      "text": "pueblos",
+      "start": 5.7,
+      "end": 6.075
+    },
+    {
+      "text": "cruzaron",
+      "start": 6.088,
+      "end": 6.6
+    },
+    {
+      "text": "el",
+      "start": 6.612,
+      "end": 6.737
+    },
+    {
+      "text": "Mediterráneo",
+      "start": 6.75,
+      "end": 7.537
+    },
+    {
+      "text": "Algunos",
+      "start": 8.4,
+      "end": 8.838
+    },
+    {
+      "text": "se",
+      "start": 8.85,
+      "end": 8.95
+    },
+    {
+      "text": "quedaron",
+      "start": 8.963,
+      "end": 9.4
+    },
+    {
+      "text": "en",
+      "start": 9.412,
+      "end": 9.525
+    },
+    {
+      "text": "la",
+      "start": 9.537,
+      "end": 9.625
+    },
+    {
+      "text": "costa",
+      "start": 9.637,
+      "end": 9.987
+    },
+    {
+      "text": "sur",
+      "start": 10.0,
+      "end": 10.25
+    },
+    {
+      "text": "de",
+      "start": 10.262,
+      "end": 10.362
+    },
+    {
+      "text": "Canaán",
+      "start": 10.375,
+      "end": 10.912
+    },
+    {
+      "text": "Ahí",
+      "start": 11.775,
+      "end": 12.088
+    },
+    {
+      "text": "estaban",
+      "start": 12.1,
+      "end": 12.525
+    },
+    {
+      "text": "Gaza",
+      "start": 12.537,
+      "end": 12.887
+    },
+    {
+      "text": "Ascalón",
+      "start": 13.125,
+      "end": 13.637
+    },
+    {
+      "text": "y",
+      "start": 13.65,
+      "end": 13.725
+    },
+    {
+      "text": "Asdod",
+      "start": 13.738,
+      "end": 14.075
+    },
+    {
+      "text": "junto",
+      "start": 14.312,
+      "end": 14.6
+    },
+    {
+      "text": "al",
+      "start": 14.613,
+      "end": 14.7
+    },
+    {
+      "text": "mar.",
+      "start": 14.713,
+      "end": 15.075
+    },
+    {
+      "text": "Ecrón",
+      "start": 15.938,
+      "end": 16.325
+    },
+    {
+      "text": "y",
+      "start": 16.337,
+      "end": 16.387
+    },
+    {
+      "text": "Gat",
+      "start": 16.4,
+      "end": 16.7
+    },
+    {
+      "text": "tierra",
+      "start": 16.975,
+      "end": 17.288
+    },
+    {
+      "text": "adentro",
+      "start": 17.3,
+      "end": 17.788
+    },
+    {
+      "text": "La",
+      "start": 18.65,
+      "end": 18.825
+    },
+    {
+      "text": "pista",
+      "start": 18.837,
+      "end": 19.2
+    },
+    {
+      "text": "es",
+      "start": 19.212,
+      "end": 19.3
+    },
+    {
+      "text": "su",
+      "start": 19.312,
+      "end": 19.413
+    },
+    {
+      "text": "cerámica",
+      "start": 19.425,
+      "end": 20.038
+    },
+    {
+      "text": "hecha",
+      "start": 20.312,
+      "end": 20.625
+    },
+    {
+      "text": "ahí",
+      "start": 20.637,
+      "end": 20.863
+    },
+    {
+      "text": "pero",
+      "start": 20.875,
+      "end": 21.113
+    },
+    {
+      "text": "pintada",
+      "start": 21.125,
+      "end": 21.613
+    },
+    {
+      "text": "al",
+      "start": 21.625,
+      "end": 21.725
+    },
+    {
+      "text": "estilo",
+      "start": 21.738,
+      "end": 22.125
+    },
+    {
+      "text": "del",
+      "start": 22.137,
+      "end": 22.287
+    },
+    {
+      "text": "Egeo",
+      "start": 22.3,
+      "end": 22.725
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.424,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.95,
+      "text": "Mismo lugar dos épocas hace unos cinco",
+      "words": [
+        {
+          "text": "Mismo",
+          "start": 0.1,
+          "end": 0.488
+        },
+        {
+          "text": "lugar",
+          "start": 0.5,
+          "end": 0.863
+        },
+        {
+          "text": "dos",
+          "start": 1.15,
+          "end": 1.375
+        },
+        {
+          "text": "épocas",
+          "start": 1.387,
+          "end": 1.925
+        },
+        {
+          "text": "hace",
+          "start": 2.138,
+          "end": 2.388
+        },
+        {
+          "text": "unos",
+          "start": 2.4,
+          "end": 2.637
+        },
+        {
+          "text": "cinco",
+          "start": 2.65,
+          "end": 2.95
+        }
+      ]
+    },
+    {
+      "start": 2.962,
+      "end": 6.05,
+      "text": "mil años y hoy Según una hipótesis",
+      "words": [
+        {
+          "text": "mil",
+          "start": 2.962,
+          "end": 3.188
+        },
+        {
+          "text": "años",
+          "start": 3.2,
+          "end": 3.55
+        },
+        {
+          "text": "y",
+          "start": 3.562,
+          "end": 3.663
+        },
+        {
+          "text": "hoy",
+          "start": 3.675,
+          "end": 3.912
+        },
+        {
+          "text": "Según",
+          "start": 4.775,
+          "end": 5.213
+        },
+        {
+          "text": "una",
+          "start": 5.225,
+          "end": 5.362
+        },
+        {
+          "text": "hipótesis",
+          "start": 5.375,
+          "end": 6.05
+        }
+      ]
+    },
+    {
+      "start": 6.312,
+      "end": 8.15,
+      "text": "la costa llegaba cerca de la ciudad",
+      "words": [
+        {
+          "text": "la",
+          "start": 6.312,
+          "end": 6.412
+        },
+        {
+          "text": "costa",
+          "start": 6.425,
+          "end": 6.763
+        },
+        {
+          "text": "llegaba",
+          "start": 6.775,
+          "end": 7.175
+        },
+        {
+          "text": "cerca",
+          "start": 7.188,
+          "end": 7.55
+        },
+        {
+          "text": "de",
+          "start": 7.562,
+          "end": 7.675
+        },
+        {
+          "text": "la",
+          "start": 7.688,
+          "end": 7.775
+        },
+        {
+          "text": "ciudad",
+          "start": 7.787,
+          "end": 8.15
+        }
+      ]
+    },
+    {
+      "start": 8.162,
+      "end": 11.15,
+      "text": "de Ur Dos ríos bajaban cargados de",
+      "words": [
+        {
+          "text": "de",
+          "start": 8.162,
+          "end": 8.275
+        },
+        {
+          "text": "Ur",
+          "start": 8.287,
+          "end": 8.6
+        },
+        {
+          "text": "Dos",
+          "start": 9.475,
+          "end": 9.775
+        },
+        {
+          "text": "ríos",
+          "start": 9.787,
+          "end": 10.088
+        },
+        {
+          "text": "bajaban",
+          "start": 10.1,
+          "end": 10.537
+        },
+        {
+          "text": "cargados",
+          "start": 10.55,
+          "end": 11.062
+        },
+        {
+          "text": "de",
+          "start": 11.075,
+          "end": 11.15
+        }
+      ]
+    },
+    {
+      "start": 11.162,
+      "end": 14.025,
+      "text": "lodo Donde el agua se frena el",
+      "words": [
+        {
+          "text": "lodo",
+          "start": 11.162,
+          "end": 11.512
+        },
+        {
+          "text": "Donde",
+          "start": 12.375,
+          "end": 12.688
+        },
+        {
+          "text": "el",
+          "start": 12.7,
+          "end": 12.837
+        },
+        {
+          "text": "agua",
+          "start": 12.85,
+          "end": 13.05
+        },
+        {
+          "text": "se",
+          "start": 13.062,
+          "end": 13.188
+        },
+        {
+          "text": "frena",
+          "start": 13.2,
+          "end": 13.575
+        },
+        {
+          "text": "el",
+          "start": 13.838,
+          "end": 14.025
+        }
+      ]
+    },
+    {
+      "start": 14.037,
+      "end": 17.425,
+      "text": "lodo se asienta Capa tras capa crece",
+      "words": [
+        {
+          "text": "lodo",
+          "start": 14.037,
+          "end": 14.3
+        },
+        {
+          "text": "se",
+          "start": 14.312,
+          "end": 14.425
+        },
+        {
+          "text": "asienta",
+          "start": 14.438,
+          "end": 14.95
+        },
+        {
+          "text": "Capa",
+          "start": 15.812,
+          "end": 16.1
+        },
+        {
+          "text": "tras",
+          "start": 16.113,
+          "end": 16.338
+        },
+        {
+          "text": "capa",
+          "start": 16.35,
+          "end": 16.75
+        },
+        {
+          "text": "crece",
+          "start": 17.075,
+          "end": 17.425
+        }
+      ]
+    },
+    {
+      "start": 17.438,
+      "end": 20.3,
+      "text": "un delta Los ríos le ganaron tierra",
+      "words": [
+        {
+          "text": "un",
+          "start": 17.438,
+          "end": 17.575
+        },
+        {
+          "text": "delta",
+          "start": 17.587,
+          "end": 18.0
+        },
+        {
+          "text": "Los",
+          "start": 18.863,
+          "end": 19.113
+        },
+        {
+          "text": "ríos",
+          "start": 19.125,
+          "end": 19.425
+        },
+        {
+          "text": "le",
+          "start": 19.438,
+          "end": 19.512
+        },
+        {
+          "text": "ganaron",
+          "start": 19.525,
+          "end": 19.975
+        },
+        {
+          "text": "tierra",
+          "start": 19.988,
+          "end": 20.3
+        }
+      ]
+    },
+    {
+      "start": 20.312,
+      "end": 21.975,
+      "text": "al mar y Ur quedó lejos de",
+      "words": [
+        {
+          "text": "al",
+          "start": 20.312,
+          "end": 20.413
+        },
+        {
+          "text": "mar",
+          "start": 20.425,
+          "end": 20.663
+        },
+        {
+          "text": "y",
+          "start": 20.962,
+          "end": 21.037
+        },
+        {
+          "text": "Ur",
+          "start": 21.05,
+          "end": 21.213
+        },
+        {
+          "text": "quedó",
+          "start": 21.225,
+          "end": 21.488
+        },
+        {
+          "text": "lejos",
+          "start": 21.5,
+          "end": 21.887
+        },
+        {
+          "text": "de",
+          "start": 21.9,
+          "end": 21.975
+        }
+      ]
+    },
+    {
+      "start": 21.988,
+      "end": 22.55,
+      "text": "la costa",
+      "words": [
+        {
+          "text": "la",
+          "start": 21.988,
+          "end": 22.088
+        },
+        {
+          "text": "costa",
+          "start": 22.1,
+          "end": 22.55
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Mismo",
+      "start": 0.1,
+      "end": 0.488
+    },
+    {
+      "text": "lugar",
+      "start": 0.5,
+      "end": 0.863
+    },
+    {
+      "text": "dos",
+      "start": 1.15,
+      "end": 1.375
+    },
+    {
+      "text": "épocas",
+      "start": 1.387,
+      "end": 1.925
+    },
+    {
+      "text": "hace",
+      "start": 2.138,
+      "end": 2.388
+    },
+    {
+      "text": "unos",
+      "start": 2.4,
+      "end": 2.637
+    },
+    {
+      "text": "cinco",
+      "start": 2.65,
+      "end": 2.95
+    },
+    {
+      "text": "mil",
+      "start": 2.962,
+      "end": 3.188
+    },
+    {
+      "text": "años",
+      "start": 3.2,
+      "end": 3.55
+    },
+    {
+      "text": "y",
+      "start": 3.562,
+      "end": 3.663
+    },
+    {
+      "text": "hoy",
+      "start": 3.675,
+      "end": 3.912
+    },
+    {
+      "text": "Según",
+      "start": 4.775,
+      "end": 5.213
+    },
+    {
+      "text": "una",
+      "start": 5.225,
+      "end": 5.362
+    },
+    {
+      "text": "hipótesis",
+      "start": 5.375,
+      "end": 6.05
+    },
+    {
+      "text": "la",
+      "start": 6.312,
+      "end": 6.412
+    },
+    {
+      "text": "costa",
+      "start": 6.425,
+      "end": 6.763
+    },
+    {
+      "text": "llegaba",
+      "start": 6.775,
+      "end": 7.175
+    },
+    {
+      "text": "cerca",
+      "start": 7.188,
+      "end": 7.55
+    },
+    {
+      "text": "de",
+      "start": 7.562,
+      "end": 7.675
+    },
+    {
+      "text": "la",
+      "start": 7.688,
+      "end": 7.775
+    },
+    {
+      "text": "ciudad",
+      "start": 7.787,
+      "end": 8.15
+    },
+    {
+      "text": "de",
+      "start": 8.162,
+      "end": 8.275
+    },
+    {
+      "text": "Ur",
+      "start": 8.287,
+      "end": 8.6
+    },
+    {
+      "text": "Dos",
+      "start": 9.475,
+      "end": 9.775
+    },
+    {
+      "text": "ríos",
+      "start": 9.787,
+      "end": 10.088
+    },
+    {
+      "text": "bajaban",
+      "start": 10.1,
+      "end": 10.537
+    },
+    {
+      "text": "cargados",
+      "start": 10.55,
+      "end": 11.062
+    },
+    {
+      "text": "de",
+      "start": 11.075,
+      "end": 11.15
+    },
+    {
+      "text": "lodo",
+      "start": 11.162,
+      "end": 11.512
+    },
+    {
+      "text": "Donde",
+      "start": 12.375,
+      "end": 12.688
+    },
+    {
+      "text": "el",
+      "start": 12.7,
+      "end": 12.837
+    },
+    {
+      "text": "agua",
+      "start": 12.85,
+      "end": 13.05
+    },
+    {
+      "text": "se",
+      "start": 13.062,
+      "end": 13.188
+    },
+    {
+      "text": "frena",
+      "start": 13.2,
+      "end": 13.575
+    },
+    {
+      "text": "el",
+      "start": 13.838,
+      "end": 14.025
+    },
+    {
+      "text": "lodo",
+      "start": 14.037,
+      "end": 14.3
+    },
+    {
+      "text": "se",
+      "start": 14.312,
+      "end": 14.425
+    },
+    {
+      "text": "asienta",
+      "start": 14.438,
+      "end": 14.95
+    },
+    {
+      "text": "Capa",
+      "start": 15.812,
+      "end": 16.1
+    },
+    {
+      "text": "tras",
+      "start": 16.113,
+      "end": 16.338
+    },
+    {
+      "text": "capa",
+      "start": 16.35,
+      "end": 16.75
+    },
+    {
+      "text": "crece",
+      "start": 17.075,
+      "end": 17.425
+    },
+    {
+      "text": "un",
+      "start": 17.438,
+      "end": 17.575
+    },
+    {
+      "text": "delta",
+      "start": 17.587,
+      "end": 18.0
+    },
+    {
+      "text": "Los",
+      "start": 18.863,
+      "end": 19.113
+    },
+    {
+      "text": "ríos",
+      "start": 19.125,
+      "end": 19.425
+    },
+    {
+      "text": "le",
+      "start": 19.438,
+      "end": 19.512
+    },
+    {
+      "text": "ganaron",
+      "start": 19.525,
+      "end": 19.975
+    },
+    {
+      "text": "tierra",
+      "start": 19.988,
+      "end": 20.3
+    },
+    {
+      "text": "al",
+      "start": 20.312,
+      "end": 20.413
+    },
+    {
+      "text": "mar",
+      "start": 20.425,
+      "end": 20.663
+    },
+    {
+      "text": "y",
+      "start": 20.962,
+      "end": 21.037
+    },
+    {
+      "text": "Ur",
+      "start": 21.05,
+      "end": 21.213
+    },
+    {
+      "text": "quedó",
+      "start": 21.225,
+      "end": 21.488
+    },
+    {
+      "text": "lejos",
+      "start": 21.5,
+      "end": 21.887
+    },
+    {
+      "text": "de",
+      "start": 21.9,
+      "end": 21.975
+    },
+    {
+      "text": "la",
+      "start": 21.988,
+      "end": 22.088
+    },
+    {
+      "text": "costa",
+      "start": 22.1,
+      "end": 22.55
+    }
+  ]
+}

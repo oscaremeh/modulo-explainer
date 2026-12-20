@@ -1,0 +1,41 @@
+{
+  "id": "viral-retention-hook",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 19,
+  "titleEn": "Gancho de 3 segundos que rompe el patrón",
+  "titleZh": "黄金 3 秒完播钩子解剖",
+  "taglineEn": "Una gota regresa de un salto a la pipeta y plantea una pregunta que mantiene unido todo el corte.",
+  "taglineZh": "水滴倒跳回滴管，反常的一帧抛出问题，牵引观众看到揭晓。",
+  "palette": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#E11D48",
+    "#2563EB",
+    "#14161C"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Clases de edición para creadores",
+    "Análisis de ganchos para videos cortos",
+    "Recorridos por la analítica de retención"
+  ],
+  "bestForZh": [
+    "创作者剪辑课",
+    "短视频开头拆解",
+    "留存数据讲解"
+  ],
+  "demoTitleEn": "¿Por qué subió la gota?",
+  "demoTitleZh": "水滴为什么往上走？",
+  "tech": [
+    "Stratified limestone cutaway",
+    "Hinged magnetic bridge",
+    "Analytical rolling and free fall"
+  ],
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ]
+}

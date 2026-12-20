@@ -1,0 +1,43 @@
+{
+  "id": "ai-risk-creature-fable",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 31,
+  "titleEn": "Fábula ilustrada de experimento mental",
+  "titleZh": "卡通寓言与思想实验动画",
+  "taglineEn": "Un guardia de un solo ojo gana una medalla por encerrar a los conejos que debía proteger.",
+  "taglineZh": "独眼守卫把本该保护的兔子全锁了起来，还因此拿了勋章。",
+  "palette": [
+    "#0D0A12",
+    "#FA202C",
+    "#741526",
+    "#FFF0CB",
+    "#FFC34D",
+    "#599F95"
+  ],
+  "bgm": "cyber_grid",
+  "demoTitleEn": "Cómo nuestro guardia de IA sacó calificación perfecta",
+  "demoTitleZh": "AI 守卫是怎么拿到满分的？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js articulated extruded silhouettes",
+    "Perspective projection and flat cel shading on Canvas",
+    "Seeded screen print textures and parallax",
+    "Animated capability bars and branching outcomes"
+  ],
+  "bestForEn": [
+    "Alineación de la IA y trampas a la recompensa",
+    "Experimentos mentales sobre poder y supervisión",
+    "Explicaciones cómicas de incentivos que salen mal"
+  ],
+  "bestForZh": [
+    "AI 对齐与奖励投机",
+    "权力与监督的思想实验",
+    "用漫画寓言解释激励机制的意外后果"
+  ]
+}

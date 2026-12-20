@@ -1,0 +1,46 @@
+{
+  "id": "wealth-scale-skyscraper",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 89,
+  "titleEn": "Comparación de tamaños en 3D a escala de ciudad",
+  "titleZh": "三维城市尺度对比",
+  "taglineEn": "Párate junto a un cubo de un millón de dólares y luego mira cómo mil de ellos se elevan sobre la ciudad.",
+  "taglineZh": "从一块代表百万美元的金色立方体出发，看一千块如何叠成高楼。",
+  "palette": [
+    "#040710",
+    "#1467D3",
+    "#FFEA19",
+    "#FF2010",
+    "#FAFCFF",
+    "#E8A62C"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Comparaciones de millones contra miles de millones",
+    "Órdenes de magnitud",
+    "Volumen y número de pisos"
+  ],
+  "bestForZh": [
+    "百万与十亿量级对比",
+    "数量级科普",
+    "体积与楼层换算"
+  ],
+  "demoTitleEn": "¿Cuántos cubos de un millón de dólares hacen mil millones?",
+  "demoTitleZh": "十亿美元能叠出多少块百万美元立方体？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js instanced beveled cubes",
+    "Procedural Earth and atmospheric scattering",
+    "Perspective camera cuts and projected rulers",
+    "ACES filmic lighting and directional shadows"
+  ],
+  "featured": true,
+  "featuredRank": 1,
+  "fps": 30
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ink-docu-essay",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 48,
+  "titleEn": "Ensayo en tinta monocroma y carmesí",
+  "titleZh": "冷灰线条与单点猩红视觉随笔",
+  "taglineEn": "Una sombra ofrece un minuto más. Un reloj en el buró guarda el recibo.",
+  "taglineZh": "影子说，再看一分钟。床头的闹钟记下了代价。",
+  "palette": [
+    "#0C0C0C",
+    "#040404",
+    "#2B2C3E",
+    "#646470",
+    "#DFDECD",
+    "#EEE9D5",
+    "#CF2D32"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "La noche es tuya",
+  "demoTitleZh": "夜晚属于你",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas ink silhouettes and articulated character poses",
+    "Three.js Bézier paths for charge transfer and marker strokes",
+    "Hand-lettered captions and seven-segment clock",
+    "Seeded grain, localized light and dual-aspect camera blocking"
+  ],
+  "bestForEn": [
+    "Ensayos personales sobre la atención y el sueño",
+    "Investigaciones visuales de costos ocultos",
+    "Parábolas psicológicas cortas"
+  ],
+  "bestForZh": [
+    "注意力与睡眠随笔",
+    "隐性成本调查",
+    "心理寓言短片"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tech-empire-noir",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 40,
+  "titleEn": "Documental oscuro de imperios tecnológicos",
+  "titleZh": "暗黑科技与商业纪实",
+  "taglineEn": "Sigue un chip gráfico desde un simulador de vuelo hasta los racks de un centro de datos de IA.",
+  "taglineZh": "跟着一枚图形芯片，从飞行模拟器走进 AI 数据中心。",
+  "palette": [
+    "#07111E",
+    "#343438",
+    "#CDCDCE",
+    "#FEFEFE",
+    "#83BDD1",
+    "#FFC728",
+    "#C50035",
+    "#62330D"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Historias de la tecnología",
+    "Cadenas de suministro de semiconductores",
+    "Documentales de negocios"
+  ],
+  "bestForZh": [
+    "科技发展史",
+    "半导体产业链",
+    "商业纪实"
+  ],
+  "demoTitleEn": "Un fabricante de chips | De los videojuegos a la IA",
+  "demoTitleZh": "一家芯片巨头｜从游戏到人工智能",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js projection and Canvas 2D compositing",
+    "Layered macro focus and seeded grain",
+    "Animated CRT flight simulator",
+    "Chalk trusses and parallel signal paths",
+    "Illustrated photographic plate and frosted glass"
+  ]
+}

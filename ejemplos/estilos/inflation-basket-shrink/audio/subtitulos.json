@@ -1,0 +1,586 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.608,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.3,
+      "text": "Cuánto compra un billete de cien dólares",
+      "words": [
+        {
+          "text": "Cuánto",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "compra",
+          "start": 0.412,
+          "end": 0.738
+        },
+        {
+          "text": "un",
+          "start": 0.75,
+          "end": 0.85
+        },
+        {
+          "text": "billete",
+          "start": 0.863,
+          "end": 1.263
+        },
+        {
+          "text": "de",
+          "start": 1.275,
+          "end": 1.4
+        },
+        {
+          "text": "cien",
+          "start": 1.413,
+          "end": 1.675
+        },
+        {
+          "text": "dólares",
+          "start": 1.688,
+          "end": 2.3
+        }
+      ]
+    },
+    {
+      "start": 3.163,
+      "end": 5.325,
+      "text": "En mil novecientos noventa y cinco llenaba",
+      "words": [
+        {
+          "text": "En",
+          "start": 3.163,
+          "end": 3.337
+        },
+        {
+          "text": "mil",
+          "start": 3.35,
+          "end": 3.513
+        },
+        {
+          "text": "novecientos",
+          "start": 3.525,
+          "end": 4.112
+        },
+        {
+          "text": "noventa",
+          "start": 4.125,
+          "end": 4.45
+        },
+        {
+          "text": "y",
+          "start": 4.463,
+          "end": 4.5
+        },
+        {
+          "text": "cinco",
+          "start": 4.513,
+          "end": 4.875
+        },
+        {
+          "text": "llenaba",
+          "start": 4.888,
+          "end": 5.325
+        }
+      ]
+    },
+    {
+      "start": 5.338,
+      "end": 8.575,
+      "text": "una canasta Por la inflación hoy compra",
+      "words": [
+        {
+          "text": "una",
+          "start": 5.338,
+          "end": 5.562
+        },
+        {
+          "text": "canasta",
+          "start": 5.575,
+          "end": 6.125
+        },
+        {
+          "text": "Por",
+          "start": 6.987,
+          "end": 7.162
+        },
+        {
+          "text": "la",
+          "start": 7.175,
+          "end": 7.25
+        },
+        {
+          "text": "inflación",
+          "start": 7.263,
+          "end": 7.825
+        },
+        {
+          "text": "hoy",
+          "start": 8.062,
+          "end": 8.2
+        },
+        {
+          "text": "compra",
+          "start": 8.213,
+          "end": 8.575
+        }
+      ]
+    },
+    {
+      "start": 8.588,
+      "end": 11.588,
+      "text": "menos de la mitad Por ejemplo una",
+      "words": [
+        {
+          "text": "menos",
+          "start": 8.588,
+          "end": 8.938
+        },
+        {
+          "text": "de",
+          "start": 8.95,
+          "end": 9.025
+        },
+        {
+          "text": "la",
+          "start": 9.037,
+          "end": 9.112
+        },
+        {
+          "text": "mitad",
+          "start": 9.125,
+          "end": 9.6
+        },
+        {
+          "text": "Por",
+          "start": 10.463,
+          "end": 10.613
+        },
+        {
+          "text": "ejemplo",
+          "start": 10.625,
+          "end": 11.1
+        },
+        {
+          "text": "una",
+          "start": 11.425,
+          "end": 11.588
+        }
+      ]
+    },
+    {
+      "start": 11.6,
+      "end": 13.8,
+      "text": "bolsa de avena cuesta igual pero trae",
+      "words": [
+        {
+          "text": "bolsa",
+          "start": 11.6,
+          "end": 11.925
+        },
+        {
+          "text": "de",
+          "start": 11.938,
+          "end": 12.037
+        },
+        {
+          "text": "avena",
+          "start": 12.05,
+          "end": 12.325
+        },
+        {
+          "text": "cuesta",
+          "start": 12.338,
+          "end": 12.638
+        },
+        {
+          "text": "igual",
+          "start": 12.65,
+          "end": 13.013
+        },
+        {
+          "text": "pero",
+          "start": 13.275,
+          "end": 13.488
+        },
+        {
+          "text": "trae",
+          "start": 13.5,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "start": 13.812,
+      "end": 17.475,
+      "text": "menos gramos Eso es reduflación cada gramo",
+      "words": [
+        {
+          "text": "menos",
+          "start": 13.812,
+          "end": 14.175
+        },
+        {
+          "text": "gramos",
+          "start": 14.188,
+          "end": 14.7
+        },
+        {
+          "text": "Eso",
+          "start": 15.562,
+          "end": 15.863
+        },
+        {
+          "text": "es",
+          "start": 15.875,
+          "end": 16.012
+        },
+        {
+          "text": "reduflación",
+          "start": 16.025,
+          "end": 16.65
+        },
+        {
+          "text": "cada",
+          "start": 16.913,
+          "end": 17.163
+        },
+        {
+          "text": "gramo",
+          "start": 17.175,
+          "end": 17.475
+        }
+      ]
+    },
+    {
+      "start": 17.488,
+      "end": 20.837,
+      "text": "sale más caro El efectivo guardado pierde",
+      "words": [
+        {
+          "text": "sale",
+          "start": 17.488,
+          "end": 17.788
+        },
+        {
+          "text": "más",
+          "start": 17.8,
+          "end": 18.038
+        },
+        {
+          "text": "caro",
+          "start": 18.05,
+          "end": 18.413
+        },
+        {
+          "text": "El",
+          "start": 19.275,
+          "end": 19.45
+        },
+        {
+          "text": "efectivo",
+          "start": 19.462,
+          "end": 19.95
+        },
+        {
+          "text": "guardado",
+          "start": 19.962,
+          "end": 20.438
+        },
+        {
+          "text": "pierde",
+          "start": 20.45,
+          "end": 20.837
+        }
+      ]
+    },
+    {
+      "start": 20.85,
+      "end": 21.738,
+      "text": "poder de compra",
+      "words": [
+        {
+          "text": "poder",
+          "start": 20.85,
+          "end": 21.175
+        },
+        {
+          "text": "de",
+          "start": 21.188,
+          "end": 21.275
+        },
+        {
+          "text": "compra",
+          "start": 21.288,
+          "end": 21.738
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuánto",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "text": "compra",
+      "start": 0.412,
+      "end": 0.738
+    },
+    {
+      "text": "un",
+      "start": 0.75,
+      "end": 0.85
+    },
+    {
+      "text": "billete",
+      "start": 0.863,
+      "end": 1.263
+    },
+    {
+      "text": "de",
+      "start": 1.275,
+      "end": 1.4
+    },
+    {
+      "text": "cien",
+      "start": 1.413,
+      "end": 1.675
+    },
+    {
+      "text": "dólares",
+      "start": 1.688,
+      "end": 2.3
+    },
+    {
+      "text": "En",
+      "start": 3.163,
+      "end": 3.337
+    },
+    {
+      "text": "mil",
+      "start": 3.35,
+      "end": 3.513
+    },
+    {
+      "text": "novecientos",
+      "start": 3.525,
+      "end": 4.112
+    },
+    {
+      "text": "noventa",
+      "start": 4.125,
+      "end": 4.45
+    },
+    {
+      "text": "y",
+      "start": 4.463,
+      "end": 4.5
+    },
+    {
+      "text": "cinco",
+      "start": 4.513,
+      "end": 4.875
+    },
+    {
+      "text": "llenaba",
+      "start": 4.888,
+      "end": 5.325
+    },
+    {
+      "text": "una",
+      "start": 5.338,
+      "end": 5.562
+    },
+    {
+      "text": "canasta",
+      "start": 5.575,
+      "end": 6.125
+    },
+    {
+      "text": "Por",
+      "start": 6.987,
+      "end": 7.162
+    },
+    {
+      "text": "la",
+      "start": 7.175,
+      "end": 7.25
+    },
+    {
+      "text": "inflación",
+      "start": 7.263,
+      "end": 7.825
+    },
+    {
+      "text": "hoy",
+      "start": 8.062,
+      "end": 8.2
+    },
+    {
+      "text": "compra",
+      "start": 8.213,
+      "end": 8.575
+    },
+    {
+      "text": "menos",
+      "start": 8.588,
+      "end": 8.938
+    },
+    {
+      "text": "de",
+      "start": 8.95,
+      "end": 9.025
+    },
+    {
+      "text": "la",
+      "start": 9.037,
+      "end": 9.112
+    },
+    {
+      "text": "mitad",
+      "start": 9.125,
+      "end": 9.6
+    },
+    {
+      "text": "Por",
+      "start": 10.463,
+      "end": 10.613
+    },
+    {
+      "text": "ejemplo",
+      "start": 10.625,
+      "end": 11.1
+    },
+    {
+      "text": "una",
+      "start": 11.425,
+      "end": 11.588
+    },
+    {
+      "text": "bolsa",
+      "start": 11.6,
+      "end": 11.925
+    },
+    {
+      "text": "de",
+      "start": 11.938,
+      "end": 12.037
+    },
+    {
+      "text": "avena",
+      "start": 12.05,
+      "end": 12.325
+    },
+    {
+      "text": "cuesta",
+      "start": 12.338,
+      "end": 12.638
+    },
+    {
+      "text": "igual",
+      "start": 12.65,
+      "end": 13.013
+    },
+    {
+      "text": "pero",
+      "start": 13.275,
+      "end": 13.488
+    },
+    {
+      "text": "trae",
+      "start": 13.5,
+      "end": 13.8
+    },
+    {
+      "text": "menos",
+      "start": 13.812,
+      "end": 14.175
+    },
+    {
+      "text": "gramos",
+      "start": 14.188,
+      "end": 14.7
+    },
+    {
+      "text": "Eso",
+      "start": 15.562,
+      "end": 15.863
+    },
+    {
+      "text": "es",
+      "start": 15.875,
+      "end": 16.012
+    },
+    {
+      "text": "reduflación",
+      "start": 16.025,
+      "end": 16.65
+    },
+    {
+      "text": "cada",
+      "start": 16.913,
+      "end": 17.163
+    },
+    {
+      "text": "gramo",
+      "start": 17.175,
+      "end": 17.475
+    },
+    {
+      "text": "sale",
+      "start": 17.488,
+      "end": 17.788
+    },
+    {
+      "text": "más",
+      "start": 17.8,
+      "end": 18.038
+    },
+    {
+      "text": "caro",
+      "start": 18.05,
+      "end": 18.413
+    },
+    {
+      "text": "El",
+      "start": 19.275,
+      "end": 19.45
+    },
+    {
+      "text": "efectivo",
+      "start": 19.462,
+      "end": 19.95
+    },
+    {
+      "text": "guardado",
+      "start": 19.962,
+      "end": 20.438
+    },
+    {
+      "text": "pierde",
+      "start": 20.45,
+      "end": 20.837
+    },
+    {
+      "text": "poder",
+      "start": 20.85,
+      "end": 21.175
+    },
+    {
+      "text": "de",
+      "start": 21.188,
+      "end": 21.275
+    },
+    {
+      "text": "compra",
+      "start": 21.288,
+      "end": 21.738
+    }
+  ]
+}

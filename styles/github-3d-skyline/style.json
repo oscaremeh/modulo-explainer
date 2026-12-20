@@ -1,0 +1,42 @@
+{
+  "id": "github-3d-skyline",
+  "station": "01-product-launch",
+  "stationTitleEn": "Productos y apps",
+  "stationTitleZh": "产品揭幕与独立开发",
+  "order": 5,
+  "titleEn": "Horizonte de commits",
+  "titleZh": "开源贡献 3D 天际线",
+  "taglineEn": "Ciudad 3D isométrica de torres esmeralda de contribuciones, con vuelo de cámara a baja altura e hitos de lanzamiento.",
+  "taglineZh": "由代码提交矩阵生长出的三维翡翠城市群，配低空掠过镜头与发布里程碑。",
+  "palette": [
+    "#060D14",
+    "#10B981",
+    "#34D399",
+    "#FACC15",
+    "#E2E8F0"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Anuncios de repositorios open source en GitHub",
+    "Resúmenes del año e hitos para desarrolladores",
+    "Tráilers de lanzamiento v2.0 de CLI, SDK y frameworks"
+  ],
+  "bestForZh": [
+    "GitHub 开源项目首发与冲榜宣传片",
+    "开发者年度贡献回顾与里程碑短片",
+    "CLI 工具、SDK 与开源框架大版本发布片"
+  ],
+  "demoTitleEn": "Convierte cada commit en un lanzamiento open source en 3D",
+  "demoTitleZh": "从第一行代码到发布日：GitHub 3D 摩天楼官宣片",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js Skyline",
+    "16x7 Commit Grid",
+    "3D Drone Flythrough",
+    "PRNG Spring Towers"
+  ]
+}

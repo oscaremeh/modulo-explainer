@@ -1,0 +1,48 @@
+{
+  "id": "medical-cutaway-3d",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 94,
+  "titleEn": "Corte clínico 3D de tejidos",
+  "titleZh": "三维医疗器官与药理剖视",
+  "taglineEn": "Sigue un rocío fino por un conducto nasal translúcido hasta la superficie de la mucosa.",
+  "taglineZh": "从半透明鼻腔剖面一路跟随雾滴，直至黏膜表面。",
+  "palette": [
+    "#E4FFF6",
+    "#81C8B8",
+    "#204C3D",
+    "#FDD0C5",
+    "#FBD4DA",
+    "#FBEF56",
+    "#A7364F",
+    "#502628",
+    "#BBDFE6",
+    "#745F5E"
+  ],
+  "bgm": "minimal_pad",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "bestForEn": [
+    "Anatomía de las vías respiratorias",
+    "Animación de dispositivos farmacéuticos",
+    "Cortes microscópicos de tejido"
+  ],
+  "bestForZh": [
+    "呼吸道解剖",
+    "药械演示",
+    "微观组织剖视"
+  ],
+  "demoTitleEn": "Dentro de la nariz • El viaje de una gotita",
+  "demoTitleZh": "一滴鼻喷雾的旅程",
+  "tech": [
+    "Three.js",
+    "Parametric anatomy",
+    "Fresnel cutaway",
+    "Instanced cells"
+  ]
+}

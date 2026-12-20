@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,737
+Una ciudad junto a la bahía abre
+
+2
+00:00:01,750 --> 00:00:04,713
+su primera línea de metro Pronto otra
+
+3
+00:00:04,725 --> 00:00:07,650
+línea la cruza en el centro Después
+
+4
+00:00:07,987 --> 00:00:09,363
+un túnel lleva el tren bajo el
+
+5
+00:00:09,375 --> 00:00:12,387
+río hasta el puerto Nuevas líneas unen
+
+6
+00:00:12,400 --> 00:00:14,938
+la otra orilla con el resto Un
+
+7
+00:00:14,950 --> 00:00:18,100
+ramal llega hasta el aeropuerto Un siglo
+
+8
+00:00:18,113 --> 00:00:21,100
+después cada transbordo une barrios lejanos en
+
+9
+00:00:21,113 --> 00:00:21,962
+una sola red

@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,312
+Un buldócer mueve su cuchilla con aceite
+
+2
+00:00:02,325 --> 00:00:05,100
+a presión Todo pasa dentro de estos
+
+3
+00:00:05,112 --> 00:00:08,938
+cilindros Adentro un pistón unido al vástago
+
+4
+00:00:08,950 --> 00:00:11,575
+se desliza por el barril Si el
+
+5
+00:00:11,588 --> 00:00:13,900
+aceite entra por este lado el vástago
+
+6
+00:00:13,912 --> 00:00:16,613
+se recoge Si entra por el otro
+
+7
+00:00:16,913 --> 00:00:19,738
+lo empuja hacia afuera Como el aceite
+
+8
+00:00:19,750 --> 00:00:22,075
+casi no se comprime la cuchilla sube
+
+9
+00:00:22,087 --> 00:00:22,537
+firme

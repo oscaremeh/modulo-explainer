@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,113
+Por qué una brigada médica pediría una
+
+2
+00:00:02,125 --> 00:00:06,038
+tercera ambulancia En este ejemplo ficticio tiene
+
+3
+00:00:06,050 --> 00:00:08,738
+tres equipos de cuatro paramédicos pero solo
+
+4
+00:00:08,750 --> 00:00:11,775
+dos ambulancias El equipo C tiene un
+
+5
+00:00:11,787 --> 00:00:14,288
+hueco en su tarjeta sin vehículo debe
+
+6
+00:00:14,300 --> 00:00:17,037
+esperar a que otro regrese Con una
+
+7
+00:00:17,050 --> 00:00:19,375
+ambulancia más cada equipo sale por su
+
+8
+00:00:19,387 --> 00:00:21,325
+cuenta con el mismo personal

@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,825
+El vuelo 408 es inventado pero el
+
+2
+00:00:02,837 --> 00:00:05,637
+método es real En la pantalla del
+
+3
+00:00:05,650 --> 00:00:08,062
+radar el avión todavía gira sobre la
+
+4
+00:00:08,075 --> 00:00:11,388
+costa De pronto su eco se congela
+
+5
+00:00:12,262 --> 00:00:14,112
+Una caja negra guarda las voces de
+
+6
+00:00:14,125 --> 00:00:17,125
+la cabina La otra registra altitud y
+
+7
+00:00:17,137 --> 00:00:20,825
+velocidad segundo a segundo Juntas cuentan lo
+
+8
+00:00:20,837 --> 00:00:22,038
+que el radar ya no vio

@@ -1,0 +1,693 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.368,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.887,
+      "text": "Por qué tu perfil carga más rápido",
+      "words": [
+        {
+          "text": "Por",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "qué",
+          "start": 0.275,
+          "end": 0.4
+        },
+        {
+          "text": "tu",
+          "start": 0.412,
+          "end": 0.512
+        },
+        {
+          "text": "perfil",
+          "start": 0.525,
+          "end": 0.925
+        },
+        {
+          "text": "carga",
+          "start": 0.938,
+          "end": 1.25
+        },
+        {
+          "text": "más",
+          "start": 1.262,
+          "end": 1.512
+        },
+        {
+          "text": "rápido",
+          "start": 1.525,
+          "end": 1.887
+        }
+      ]
+    },
+    {
+      "start": 1.9,
+      "end": 4.987,
+      "text": "la segunda vez Un balanceador manda tu",
+      "words": [
+        {
+          "text": "la",
+          "start": 1.9,
+          "end": 2.0
+        },
+        {
+          "text": "segunda",
+          "start": 2.013,
+          "end": 2.425
+        },
+        {
+          "text": "vez",
+          "start": 2.438,
+          "end": 2.837
+        },
+        {
+          "text": "Un",
+          "start": 3.7,
+          "end": 3.85
+        },
+        {
+          "text": "balanceador",
+          "start": 3.862,
+          "end": 4.513
+        },
+        {
+          "text": "manda",
+          "start": 4.525,
+          "end": 4.85
+        },
+        {
+          "text": "tu",
+          "start": 4.862,
+          "end": 4.987
+        }
+      ]
+    },
+    {
+      "start": 5.0,
+      "end": 7.887,
+      "text": "petición a uno de los servidores La",
+      "words": [
+        {
+          "text": "petición",
+          "start": 5.0,
+          "end": 5.537
+        },
+        {
+          "text": "a",
+          "start": 5.55,
+          "end": 5.587
+        },
+        {
+          "text": "uno",
+          "start": 5.6,
+          "end": 5.875
+        },
+        {
+          "text": "de",
+          "start": 5.888,
+          "end": 5.987
+        },
+        {
+          "text": "los",
+          "start": 6.0,
+          "end": 6.112
+        },
+        {
+          "text": "servidores",
+          "start": 6.125,
+          "end": 6.862
+        },
+        {
+          "text": "La",
+          "start": 7.725,
+          "end": 7.887
+        }
+      ]
+    },
+    {
+      "start": 7.9,
+      "end": 10.3,
+      "text": "caché todavía no tiene tu perfil así",
+      "words": [
+        {
+          "text": "caché",
+          "start": 7.9,
+          "end": 8.238
+        },
+        {
+          "text": "todavía",
+          "start": 8.25,
+          "end": 8.713
+        },
+        {
+          "text": "no",
+          "start": 8.725,
+          "end": 8.875
+        },
+        {
+          "text": "tiene",
+          "start": 8.887,
+          "end": 9.162
+        },
+        {
+          "text": "tu",
+          "start": 9.175,
+          "end": 9.288
+        },
+        {
+          "text": "perfil",
+          "start": 9.3,
+          "end": 9.75
+        },
+        {
+          "text": "así",
+          "start": 10.05,
+          "end": 10.3
+        }
+      ]
+    },
+    {
+      "start": 10.312,
+      "end": 11.637,
+      "text": "que el servidor lo lee de la",
+      "words": [
+        {
+          "text": "que",
+          "start": 10.312,
+          "end": 10.438
+        },
+        {
+          "text": "el",
+          "start": 10.45,
+          "end": 10.537
+        },
+        {
+          "text": "servidor",
+          "start": 10.55,
+          "end": 11.05
+        },
+        {
+          "text": "lo",
+          "start": 11.062,
+          "end": 11.15
+        },
+        {
+          "text": "lee",
+          "start": 11.162,
+          "end": 11.387
+        },
+        {
+          "text": "de",
+          "start": 11.4,
+          "end": 11.525
+        },
+        {
+          "text": "la",
+          "start": 11.537,
+          "end": 11.637
+        }
+      ]
+    },
+    {
+      "start": 11.65,
+      "end": 14.438,
+      "text": "base de datos y luego guarda una",
+      "words": [
+        {
+          "text": "base",
+          "start": 11.65,
+          "end": 11.95
+        },
+        {
+          "text": "de",
+          "start": 11.963,
+          "end": 12.05
+        },
+        {
+          "text": "datos",
+          "start": 12.062,
+          "end": 12.588
+        },
+        {
+          "text": "y",
+          "start": 13.45,
+          "end": 13.575
+        },
+        {
+          "text": "luego",
+          "start": 13.588,
+          "end": 13.875
+        },
+        {
+          "text": "guarda",
+          "start": 13.887,
+          "end": 14.225
+        },
+        {
+          "text": "una",
+          "start": 14.238,
+          "end": 14.438
+        }
+      ]
+    },
+    {
+      "start": 14.45,
+      "end": 16.15,
+      "text": "copia de tu perfil en la caché",
+      "words": [
+        {
+          "text": "copia",
+          "start": 14.45,
+          "end": 14.787
+        },
+        {
+          "text": "de",
+          "start": 14.8,
+          "end": 14.913
+        },
+        {
+          "text": "tu",
+          "start": 14.925,
+          "end": 15.05
+        },
+        {
+          "text": "perfil",
+          "start": 15.062,
+          "end": 15.488
+        },
+        {
+          "text": "en",
+          "start": 15.5,
+          "end": 15.588
+        },
+        {
+          "text": "la",
+          "start": 15.6,
+          "end": 15.675
+        },
+        {
+          "text": "caché",
+          "start": 15.688,
+          "end": 16.15
+        }
+      ]
+    },
+    {
+      "start": 17.025,
+      "end": 19.562,
+      "text": "La segunda vez la caché responde sola",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.025,
+          "end": 17.175
+        },
+        {
+          "text": "segunda",
+          "start": 17.188,
+          "end": 17.6
+        },
+        {
+          "text": "vez",
+          "start": 17.613,
+          "end": 17.95
+        },
+        {
+          "text": "la",
+          "start": 18.212,
+          "end": 18.325
+        },
+        {
+          "text": "caché",
+          "start": 18.337,
+          "end": 18.662
+        },
+        {
+          "text": "responde",
+          "start": 18.675,
+          "end": 19.163
+        },
+        {
+          "text": "sola",
+          "start": 19.175,
+          "end": 19.562
+        }
+      ]
+    },
+    {
+      "start": 19.825,
+      "end": 21.488,
+      "text": "sin tocar la base de datos",
+      "words": [
+        {
+          "text": "sin",
+          "start": 19.825,
+          "end": 20.037
+        },
+        {
+          "text": "tocar",
+          "start": 20.05,
+          "end": 20.4
+        },
+        {
+          "text": "la",
+          "start": 20.413,
+          "end": 20.5
+        },
+        {
+          "text": "base",
+          "start": 20.512,
+          "end": 20.825
+        },
+        {
+          "text": "de",
+          "start": 20.837,
+          "end": 20.938
+        },
+        {
+          "text": "datos",
+          "start": 20.95,
+          "end": 21.488
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Por",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "qué",
+      "start": 0.275,
+      "end": 0.4
+    },
+    {
+      "text": "tu",
+      "start": 0.412,
+      "end": 0.512
+    },
+    {
+      "text": "perfil",
+      "start": 0.525,
+      "end": 0.925
+    },
+    {
+      "text": "carga",
+      "start": 0.938,
+      "end": 1.25
+    },
+    {
+      "text": "más",
+      "start": 1.262,
+      "end": 1.512
+    },
+    {
+      "text": "rápido",
+      "start": 1.525,
+      "end": 1.887
+    },
+    {
+      "text": "la",
+      "start": 1.9,
+      "end": 2.0
+    },
+    {
+      "text": "segunda",
+      "start": 2.013,
+      "end": 2.425
+    },
+    {
+      "text": "vez",
+      "start": 2.438,
+      "end": 2.837
+    },
+    {
+      "text": "Un",
+      "start": 3.7,
+      "end": 3.85
+    },
+    {
+      "text": "balanceador",
+      "start": 3.862,
+      "end": 4.513
+    },
+    {
+      "text": "manda",
+      "start": 4.525,
+      "end": 4.85
+    },
+    {
+      "text": "tu",
+      "start": 4.862,
+      "end": 4.987
+    },
+    {
+      "text": "petición",
+      "start": 5.0,
+      "end": 5.537
+    },
+    {
+      "text": "a",
+      "start": 5.55,
+      "end": 5.587
+    },
+    {
+      "text": "uno",
+      "start": 5.6,
+      "end": 5.875
+    },
+    {
+      "text": "de",
+      "start": 5.888,
+      "end": 5.987
+    },
+    {
+      "text": "los",
+      "start": 6.0,
+      "end": 6.112
+    },
+    {
+      "text": "servidores",
+      "start": 6.125,
+      "end": 6.862
+    },
+    {
+      "text": "La",
+      "start": 7.725,
+      "end": 7.887
+    },
+    {
+      "text": "caché",
+      "start": 7.9,
+      "end": 8.238
+    },
+    {
+      "text": "todavía",
+      "start": 8.25,
+      "end": 8.713
+    },
+    {
+      "text": "no",
+      "start": 8.725,
+      "end": 8.875
+    },
+    {
+      "text": "tiene",
+      "start": 8.887,
+      "end": 9.162
+    },
+    {
+      "text": "tu",
+      "start": 9.175,
+      "end": 9.288
+    },
+    {
+      "text": "perfil",
+      "start": 9.3,
+      "end": 9.75
+    },
+    {
+      "text": "así",
+      "start": 10.05,
+      "end": 10.3
+    },
+    {
+      "text": "que",
+      "start": 10.312,
+      "end": 10.438
+    },
+    {
+      "text": "el",
+      "start": 10.45,
+      "end": 10.537
+    },
+    {
+      "text": "servidor",
+      "start": 10.55,
+      "end": 11.05
+    },
+    {
+      "text": "lo",
+      "start": 11.062,
+      "end": 11.15
+    },
+    {
+      "text": "lee",
+      "start": 11.162,
+      "end": 11.387
+    },
+    {
+      "text": "de",
+      "start": 11.4,
+      "end": 11.525
+    },
+    {
+      "text": "la",
+      "start": 11.537,
+      "end": 11.637
+    },
+    {
+      "text": "base",
+      "start": 11.65,
+      "end": 11.95
+    },
+    {
+      "text": "de",
+      "start": 11.963,
+      "end": 12.05
+    },
+    {
+      "text": "datos",
+      "start": 12.062,
+      "end": 12.588
+    },
+    {
+      "text": "y",
+      "start": 13.45,
+      "end": 13.575
+    },
+    {
+      "text": "luego",
+      "start": 13.588,
+      "end": 13.875
+    },
+    {
+      "text": "guarda",
+      "start": 13.887,
+      "end": 14.225
+    },
+    {
+      "text": "una",
+      "start": 14.238,
+      "end": 14.438
+    },
+    {
+      "text": "copia",
+      "start": 14.45,
+      "end": 14.787
+    },
+    {
+      "text": "de",
+      "start": 14.8,
+      "end": 14.913
+    },
+    {
+      "text": "tu",
+      "start": 14.925,
+      "end": 15.05
+    },
+    {
+      "text": "perfil",
+      "start": 15.062,
+      "end": 15.488
+    },
+    {
+      "text": "en",
+      "start": 15.5,
+      "end": 15.588
+    },
+    {
+      "text": "la",
+      "start": 15.6,
+      "end": 15.675
+    },
+    {
+      "text": "caché",
+      "start": 15.688,
+      "end": 16.15
+    },
+    {
+      "text": "La",
+      "start": 17.025,
+      "end": 17.175
+    },
+    {
+      "text": "segunda",
+      "start": 17.188,
+      "end": 17.6
+    },
+    {
+      "text": "vez",
+      "start": 17.613,
+      "end": 17.95
+    },
+    {
+      "text": "la",
+      "start": 18.212,
+      "end": 18.325
+    },
+    {
+      "text": "caché",
+      "start": 18.337,
+      "end": 18.662
+    },
+    {
+      "text": "responde",
+      "start": 18.675,
+      "end": 19.163
+    },
+    {
+      "text": "sola",
+      "start": 19.175,
+      "end": 19.562
+    },
+    {
+      "text": "sin",
+      "start": 19.825,
+      "end": 20.037
+    },
+    {
+      "text": "tocar",
+      "start": 20.05,
+      "end": 20.4
+    },
+    {
+      "text": "la",
+      "start": 20.413,
+      "end": 20.5
+    },
+    {
+      "text": "base",
+      "start": 20.512,
+      "end": 20.825
+    },
+    {
+      "text": "de",
+      "start": 20.837,
+      "end": 20.938
+    },
+    {
+      "text": "datos",
+      "start": 20.95,
+      "end": 21.488
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Para cruzar la ciudad hay dos puentes sobre el río. Una búsqueda avanza a ciegas: revisa primero los cruces más cercanos. La otra suma cuánto falta, en línea recta, hasta la meta. Así llega antes, mientras la primera sigue explorando la otra orilla. Las dos hallan la misma ruta, pero una revisó casi la mitad de cruces.

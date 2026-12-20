@@ -1,0 +1,643 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.352,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.2,
+      "text": "Ya casi es diciembre y nadie organiza",
+      "words": [
+        {
+          "text": "Ya",
+          "start": 0.1,
+          "end": 0.287
+        },
+        {
+          "text": "casi",
+          "start": 0.3,
+          "end": 0.662
+        },
+        {
+          "text": "es",
+          "start": 0.675,
+          "end": 0.788
+        },
+        {
+          "text": "diciembre",
+          "start": 0.8,
+          "end": 1.3
+        },
+        {
+          "text": "y",
+          "start": 1.312,
+          "end": 1.375
+        },
+        {
+          "text": "nadie",
+          "start": 1.387,
+          "end": 1.688
+        },
+        {
+          "text": "organiza",
+          "start": 1.7,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "start": 2.212,
+      "end": 4.925,
+      "text": "la posada de la oficina El jefe",
+      "words": [
+        {
+          "text": "la",
+          "start": 2.212,
+          "end": 2.325
+        },
+        {
+          "text": "posada",
+          "start": 2.337,
+          "end": 2.75
+        },
+        {
+          "text": "de",
+          "start": 2.763,
+          "end": 2.888
+        },
+        {
+          "text": "la",
+          "start": 2.9,
+          "end": 2.975
+        },
+        {
+          "text": "oficina",
+          "start": 2.987,
+          "end": 3.55
+        },
+        {
+          "text": "El",
+          "start": 4.412,
+          "end": 4.6
+        },
+        {
+          "text": "jefe",
+          "start": 4.612,
+          "end": 4.925
+        }
+      ]
+    },
+    {
+      "start": 4.938,
+      "end": 8.2,
+      "text": "tiene una idea formar un comité En",
+      "words": [
+        {
+          "text": "tiene",
+          "start": 4.938,
+          "end": 5.213
+        },
+        {
+          "text": "una",
+          "start": 5.225,
+          "end": 5.4
+        },
+        {
+          "text": "idea",
+          "start": 5.412,
+          "end": 5.787
+        },
+        {
+          "text": "formar",
+          "start": 6.037,
+          "end": 6.45
+        },
+        {
+          "text": "un",
+          "start": 6.463,
+          "end": 6.562
+        },
+        {
+          "text": "comité",
+          "start": 6.575,
+          "end": 7.125
+        },
+        {
+          "text": "En",
+          "start": 8.0,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "start": 8.213,
+      "end": 10.35,
+      "text": "cada junta casi todo el tiempo se",
+      "words": [
+        {
+          "text": "cada",
+          "start": 8.213,
+          "end": 8.45
+        },
+        {
+          "text": "junta",
+          "start": 8.463,
+          "end": 8.888
+        },
+        {
+          "text": "casi",
+          "start": 9.162,
+          "end": 9.475
+        },
+        {
+          "text": "todo",
+          "start": 9.488,
+          "end": 9.725
+        },
+        {
+          "text": "el",
+          "start": 9.738,
+          "end": 9.825
+        },
+        {
+          "text": "tiempo",
+          "start": 9.838,
+          "end": 10.188
+        },
+        {
+          "text": "se",
+          "start": 10.2,
+          "end": 10.35
+        }
+      ]
+    },
+    {
+      "start": 10.363,
+      "end": 12.987,
+      "text": "va en esperar a Toño Las juntas",
+      "words": [
+        {
+          "text": "va",
+          "start": 10.363,
+          "end": 10.513
+        },
+        {
+          "text": "en",
+          "start": 10.525,
+          "end": 10.613
+        },
+        {
+          "text": "esperar",
+          "start": 10.625,
+          "end": 11.05
+        },
+        {
+          "text": "a",
+          "start": 11.062,
+          "end": 11.113
+        },
+        {
+          "text": "Toño",
+          "start": 11.125,
+          "end": 11.537
+        },
+        {
+          "text": "Las",
+          "start": 12.4,
+          "end": 12.625
+        },
+        {
+          "text": "juntas",
+          "start": 12.637,
+          "end": 12.987
+        }
+      ]
+    },
+    {
+      "start": 13.0,
+      "end": 15.562,
+      "text": "suben las decisiones no y el comité",
+      "words": [
+        {
+          "text": "suben",
+          "start": 13.0,
+          "end": 13.35
+        },
+        {
+          "text": "las",
+          "start": 13.675,
+          "end": 13.812
+        },
+        {
+          "text": "decisiones",
+          "start": 13.825,
+          "end": 14.45
+        },
+        {
+          "text": "no",
+          "start": 14.463,
+          "end": 14.688
+        },
+        {
+          "text": "y",
+          "start": 14.963,
+          "end": 15.062
+        },
+        {
+          "text": "el",
+          "start": 15.075,
+          "end": 15.175
+        },
+        {
+          "text": "comité",
+          "start": 15.188,
+          "end": 15.562
+        }
+      ]
+    },
+    {
+      "start": 15.575,
+      "end": 18.7,
+      "text": "agenda otra junta Por fin llega Toño",
+      "words": [
+        {
+          "text": "agenda",
+          "start": 15.575,
+          "end": 15.987
+        },
+        {
+          "text": "otra",
+          "start": 16.0,
+          "end": 16.25
+        },
+        {
+          "text": "junta",
+          "start": 16.262,
+          "end": 16.712
+        },
+        {
+          "text": "Por",
+          "start": 17.575,
+          "end": 17.762
+        },
+        {
+          "text": "fin",
+          "start": 17.775,
+          "end": 18.0
+        },
+        {
+          "text": "llega",
+          "start": 18.012,
+          "end": 18.287
+        },
+        {
+          "text": "Toño",
+          "start": 18.3,
+          "end": 18.7
+        }
+      ]
+    },
+    {
+      "start": 18.975,
+      "end": 21.95,
+      "text": "perdón por llegar tarde Ya hicimos la",
+      "words": [
+        {
+          "text": "perdón",
+          "start": 18.975,
+          "end": 19.363
+        },
+        {
+          "text": "por",
+          "start": 19.375,
+          "end": 19.525
+        },
+        {
+          "text": "llegar",
+          "start": 19.538,
+          "end": 19.875
+        },
+        {
+          "text": "tarde",
+          "start": 19.887,
+          "end": 20.3
+        },
+        {
+          "text": "Ya",
+          "start": 21.163,
+          "end": 21.375
+        },
+        {
+          "text": "hicimos",
+          "start": 21.387,
+          "end": 21.863
+        },
+        {
+          "text": "la",
+          "start": 21.875,
+          "end": 21.95
+        }
+      ]
+    },
+    {
+      "start": 21.962,
+      "end": 22.475,
+      "text": "posada",
+      "words": [
+        {
+          "text": "posada",
+          "start": 21.962,
+          "end": 22.475
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Ya",
+      "start": 0.1,
+      "end": 0.287
+    },
+    {
+      "text": "casi",
+      "start": 0.3,
+      "end": 0.662
+    },
+    {
+      "text": "es",
+      "start": 0.675,
+      "end": 0.788
+    },
+    {
+      "text": "diciembre",
+      "start": 0.8,
+      "end": 1.3
+    },
+    {
+      "text": "y",
+      "start": 1.312,
+      "end": 1.375
+    },
+    {
+      "text": "nadie",
+      "start": 1.387,
+      "end": 1.688
+    },
+    {
+      "text": "organiza",
+      "start": 1.7,
+      "end": 2.2
+    },
+    {
+      "text": "la",
+      "start": 2.212,
+      "end": 2.325
+    },
+    {
+      "text": "posada",
+      "start": 2.337,
+      "end": 2.75
+    },
+    {
+      "text": "de",
+      "start": 2.763,
+      "end": 2.888
+    },
+    {
+      "text": "la",
+      "start": 2.9,
+      "end": 2.975
+    },
+    {
+      "text": "oficina",
+      "start": 2.987,
+      "end": 3.55
+    },
+    {
+      "text": "El",
+      "start": 4.412,
+      "end": 4.6
+    },
+    {
+      "text": "jefe",
+      "start": 4.612,
+      "end": 4.925
+    },
+    {
+      "text": "tiene",
+      "start": 4.938,
+      "end": 5.213
+    },
+    {
+      "text": "una",
+      "start": 5.225,
+      "end": 5.4
+    },
+    {
+      "text": "idea",
+      "start": 5.412,
+      "end": 5.787
+    },
+    {
+      "text": "formar",
+      "start": 6.037,
+      "end": 6.45
+    },
+    {
+      "text": "un",
+      "start": 6.463,
+      "end": 6.562
+    },
+    {
+      "text": "comité",
+      "start": 6.575,
+      "end": 7.125
+    },
+    {
+      "text": "En",
+      "start": 8.0,
+      "end": 8.2
+    },
+    {
+      "text": "cada",
+      "start": 8.213,
+      "end": 8.45
+    },
+    {
+      "text": "junta",
+      "start": 8.463,
+      "end": 8.888
+    },
+    {
+      "text": "casi",
+      "start": 9.162,
+      "end": 9.475
+    },
+    {
+      "text": "todo",
+      "start": 9.488,
+      "end": 9.725
+    },
+    {
+      "text": "el",
+      "start": 9.738,
+      "end": 9.825
+    },
+    {
+      "text": "tiempo",
+      "start": 9.838,
+      "end": 10.188
+    },
+    {
+      "text": "se",
+      "start": 10.2,
+      "end": 10.35
+    },
+    {
+      "text": "va",
+      "start": 10.363,
+      "end": 10.513
+    },
+    {
+      "text": "en",
+      "start": 10.525,
+      "end": 10.613
+    },
+    {
+      "text": "esperar",
+      "start": 10.625,
+      "end": 11.05
+    },
+    {
+      "text": "a",
+      "start": 11.062,
+      "end": 11.113
+    },
+    {
+      "text": "Toño",
+      "start": 11.125,
+      "end": 11.537
+    },
+    {
+      "text": "Las",
+      "start": 12.4,
+      "end": 12.625
+    },
+    {
+      "text": "juntas",
+      "start": 12.637,
+      "end": 12.987
+    },
+    {
+      "text": "suben",
+      "start": 13.0,
+      "end": 13.35
+    },
+    {
+      "text": "las",
+      "start": 13.675,
+      "end": 13.812
+    },
+    {
+      "text": "decisiones",
+      "start": 13.825,
+      "end": 14.45
+    },
+    {
+      "text": "no",
+      "start": 14.463,
+      "end": 14.688
+    },
+    {
+      "text": "y",
+      "start": 14.963,
+      "end": 15.062
+    },
+    {
+      "text": "el",
+      "start": 15.075,
+      "end": 15.175
+    },
+    {
+      "text": "comité",
+      "start": 15.188,
+      "end": 15.562
+    },
+    {
+      "text": "agenda",
+      "start": 15.575,
+      "end": 15.987
+    },
+    {
+      "text": "otra",
+      "start": 16.0,
+      "end": 16.25
+    },
+    {
+      "text": "junta",
+      "start": 16.262,
+      "end": 16.712
+    },
+    {
+      "text": "Por",
+      "start": 17.575,
+      "end": 17.762
+    },
+    {
+      "text": "fin",
+      "start": 17.775,
+      "end": 18.0
+    },
+    {
+      "text": "llega",
+      "start": 18.012,
+      "end": 18.287
+    },
+    {
+      "text": "Toño",
+      "start": 18.3,
+      "end": 18.7
+    },
+    {
+      "text": "perdón",
+      "start": 18.975,
+      "end": 19.363
+    },
+    {
+      "text": "por",
+      "start": 19.375,
+      "end": 19.525
+    },
+    {
+      "text": "llegar",
+      "start": 19.538,
+      "end": 19.875
+    },
+    {
+      "text": "tarde",
+      "start": 19.887,
+      "end": 20.3
+    },
+    {
+      "text": "Ya",
+      "start": 21.163,
+      "end": 21.375
+    },
+    {
+      "text": "hicimos",
+      "start": 21.387,
+      "end": 21.863
+    },
+    {
+      "text": "la",
+      "start": 21.875,
+      "end": 21.95
+    },
+    {
+      "text": "posada",
+      "start": 21.962,
+      "end": 22.475
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,975
+Cómo se enfría un chip de inteligencia
+
+2
+00:00:01,988 --> 00:00:05,125
+artificial Por un tubo entra líquido frío
+
+3
+00:00:05,138 --> 00:00:06,963
+y sale caliente por el otro lado
+
+4
+00:00:07,825 --> 00:00:10,188
+Los dos ventiladores soplan aire para enfriar
+
+5
+00:00:10,200 --> 00:00:13,250
+el resto de la tarjeta Debajo la
+
+6
+00:00:13,262 --> 00:00:15,662
+memoria envía datos a los dos procesadores
+
+7
+00:00:15,675 --> 00:00:17,462
+a través de una base de silicio
+
+8
+00:00:18,325 --> 00:00:20,338
+La cámara de vapor reparte ese calor
+
+9
+00:00:20,350 --> 00:00:22,050
+y el cobre lo pasa al líquido

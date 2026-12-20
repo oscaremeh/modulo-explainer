@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,263
+En la feria de ciencias el público
+
+2
+00:00:02,275 --> 00:00:05,463
+vota por su proyecto favorito Cada ficha
+
+3
+00:00:05,475 --> 00:00:07,025
+que cae es un voto y el
+
+4
+00:00:07,037 --> 00:00:09,725
+contador avanza De noventa y nueve a
+
+5
+00:00:09,738 --> 00:00:13,200
+cien giran las tres ruedas juntas Al
+
+6
+00:00:13,213 --> 00:00:15,350
+cerrar la feria el primer lugar es
+
+7
+00:00:15,363 --> 00:00:16,425
+para el más votado

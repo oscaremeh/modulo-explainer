@@ -1,0 +1,46 @@
+{
+  "id": "crime-room-3d",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 46,
+  "titleEn": "Escena del crimen isométrica 3D",
+  "titleZh": "三维案件空间还原",
+  "taglineEn": "Se abre una puerta de acero. Sigue una caminata de siete segundos por la bóveda y luego lee la ruta en el plano.",
+  "taglineZh": "钢门开启，镜头跟随人影走过金库走廊。七秒后，俯视蓝图显出完整路径。",
+  "palette": [
+    "#0A1420",
+    "#90A4AF",
+    "#72E6FF",
+    "#FFAA42",
+    "#FF3752",
+    "#F4F4EC"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "Siete segundos en el Cuarto B (versión del director)",
+  "demoTitleZh": "B 室的七秒（导演剪辑版）",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js Physical World · noir-maquette",
+    "ACES filmic tone mapping and PCF soft shadows",
+    "Instanced architecture and articulated vault hardware",
+    "Procedural light shafts and seeded airborne dust",
+    "Two-link leg IK and camera-projected plan drawings"
+  ],
+  "bestForEn": [
+    "Investigaciones espaciales",
+    "Líneas de tiempo de testigos",
+    "Cortes arquitectónicos"
+  ],
+  "bestForZh": [
+    "空间调查",
+    "目击时间线还原",
+    "建筑剖面演示"
+  ],
+  "featured": true,
+  "featuredRank": 7
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,125
+Todo barco que sale del golfo Pérsico
+
+2
+00:00:02,138 --> 00:00:04,300
+tiene una sola salida al mar abierto
+
+3
+00:00:05,162 --> 00:00:07,588
+Es el estrecho de Ormuz los petroleros
+
+4
+00:00:07,600 --> 00:00:09,812
+van en dos carriles uno de entrada
+
+5
+00:00:09,825 --> 00:00:12,450
+y otro de salida Entre Irán y
+
+6
+00:00:12,463 --> 00:00:15,013
+Omán el paso se angosta una puerta
+
+7
+00:00:15,025 --> 00:00:18,387
+estrecha para tanto tráfico La mayor parte
+
+8
+00:00:18,400 --> 00:00:20,475
+del crudo sigue hacia Asia si este
+
+9
+00:00:20,488 --> 00:00:22,637
+paso se cierra el mundo lo nota

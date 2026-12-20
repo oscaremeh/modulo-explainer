@@ -1,0 +1,576 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.376,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.675,
+      "text": "La dopamina lleva mensajes entre neuronas Una",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.1,
+          "end": 0.238
+        },
+        {
+          "text": "dopamina",
+          "start": 0.25,
+          "end": 0.75
+        },
+        {
+          "text": "lleva",
+          "start": 0.762,
+          "end": 1.012
+        },
+        {
+          "text": "mensajes",
+          "start": 1.025,
+          "end": 1.625
+        },
+        {
+          "text": "entre",
+          "start": 1.637,
+          "end": 1.9
+        },
+        {
+          "text": "neuronas",
+          "start": 1.913,
+          "end": 2.612
+        },
+        {
+          "text": "Una",
+          "start": 3.475,
+          "end": 3.675
+        }
+      ]
+    },
+    {
+      "start": 3.688,
+      "end": 5.388,
+      "text": "vesícula se abre en la membrana y",
+      "words": [
+        {
+          "text": "vesícula",
+          "start": 3.688,
+          "end": 4.213
+        },
+        {
+          "text": "se",
+          "start": 4.225,
+          "end": 4.4
+        },
+        {
+          "text": "abre",
+          "start": 4.412,
+          "end": 4.625
+        },
+        {
+          "text": "en",
+          "start": 4.638,
+          "end": 4.713
+        },
+        {
+          "text": "la",
+          "start": 4.725,
+          "end": 4.812
+        },
+        {
+          "text": "membrana",
+          "start": 4.825,
+          "end": 5.325
+        },
+        {
+          "text": "y",
+          "start": 5.338,
+          "end": 5.388
+        }
+      ]
+    },
+    {
+      "start": 5.4,
+      "end": 8.475,
+      "text": "la suelta Del otro lado encaja en",
+      "words": [
+        {
+          "text": "la",
+          "start": 5.4,
+          "end": 5.513
+        },
+        {
+          "text": "suelta",
+          "start": 5.525,
+          "end": 6.025
+        },
+        {
+          "text": "Del",
+          "start": 6.888,
+          "end": 7.138
+        },
+        {
+          "text": "otro",
+          "start": 7.15,
+          "end": 7.388
+        },
+        {
+          "text": "lado",
+          "start": 7.4,
+          "end": 7.738
+        },
+        {
+          "text": "encaja",
+          "start": 7.963,
+          "end": 8.4
+        },
+        {
+          "text": "en",
+          "start": 8.412,
+          "end": 8.475
+        }
+      ]
+    },
+    {
+      "start": 8.488,
+      "end": 12.962,
+      "text": "sus receptores Luego unos transportadores la regresan",
+      "words": [
+        {
+          "text": "sus",
+          "start": 8.488,
+          "end": 8.7
+        },
+        {
+          "text": "receptores",
+          "start": 8.713,
+          "end": 9.5
+        },
+        {
+          "text": "Luego",
+          "start": 10.363,
+          "end": 10.763
+        },
+        {
+          "text": "unos",
+          "start": 11.062,
+          "end": 11.325
+        },
+        {
+          "text": "transportadores",
+          "start": 11.338,
+          "end": 12.213
+        },
+        {
+          "text": "la",
+          "start": 12.225,
+          "end": 12.312
+        },
+        {
+          "text": "regresan",
+          "start": 12.325,
+          "end": 12.962
+        }
+      ]
+    },
+    {
+      "start": 13.825,
+      "end": 16.65,
+      "text": "Un premio rápido como una notificación da",
+      "words": [
+        {
+          "text": "Un",
+          "start": 13.825,
+          "end": 13.987
+        },
+        {
+          "text": "premio",
+          "start": 14.0,
+          "end": 14.338
+        },
+        {
+          "text": "rápido",
+          "start": 14.35,
+          "end": 14.825
+        },
+        {
+          "text": "como",
+          "start": 15.05,
+          "end": 15.263
+        },
+        {
+          "text": "una",
+          "start": 15.275,
+          "end": 15.488
+        },
+        {
+          "text": "notificación",
+          "start": 15.5,
+          "end": 16.288
+        },
+        {
+          "text": "da",
+          "start": 16.55,
+          "end": 16.65
+        }
+      ]
+    },
+    {
+      "start": 16.663,
+      "end": 19.475,
+      "text": "un pico breve y una caída Lo",
+      "words": [
+        {
+          "text": "un",
+          "start": 16.663,
+          "end": 16.812
+        },
+        {
+          "text": "pico",
+          "start": 16.825,
+          "end": 17.15
+        },
+        {
+          "text": "breve",
+          "start": 17.163,
+          "end": 17.488
+        },
+        {
+          "text": "y",
+          "start": 17.5,
+          "end": 17.675
+        },
+        {
+          "text": "una",
+          "start": 17.688,
+          "end": 17.9
+        },
+        {
+          "text": "caída",
+          "start": 17.913,
+          "end": 18.438
+        },
+        {
+          "text": "Lo",
+          "start": 19.312,
+          "end": 19.475
+        }
+      ]
+    },
+    {
+      "start": 19.488,
+      "end": 21.812,
+      "text": "que logras con esfuerzo sube lento pero",
+      "words": [
+        {
+          "text": "que",
+          "start": 19.488,
+          "end": 19.613
+        },
+        {
+          "text": "logras",
+          "start": 19.625,
+          "end": 20.012
+        },
+        {
+          "text": "con",
+          "start": 20.025,
+          "end": 20.175
+        },
+        {
+          "text": "esfuerzo",
+          "start": 20.188,
+          "end": 20.65
+        },
+        {
+          "text": "sube",
+          "start": 20.663,
+          "end": 20.938
+        },
+        {
+          "text": "lento",
+          "start": 20.95,
+          "end": 21.363
+        },
+        {
+          "text": "pero",
+          "start": 21.613,
+          "end": 21.812
+        }
+      ]
+    },
+    {
+      "start": 21.825,
+      "end": 22.5,
+      "text": "dura más",
+      "words": [
+        {
+          "text": "dura",
+          "start": 21.825,
+          "end": 22.062
+        },
+        {
+          "text": "más",
+          "start": 22.075,
+          "end": 22.5
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "La",
+      "start": 0.1,
+      "end": 0.238
+    },
+    {
+      "text": "dopamina",
+      "start": 0.25,
+      "end": 0.75
+    },
+    {
+      "text": "lleva",
+      "start": 0.762,
+      "end": 1.012
+    },
+    {
+      "text": "mensajes",
+      "start": 1.025,
+      "end": 1.625
+    },
+    {
+      "text": "entre",
+      "start": 1.637,
+      "end": 1.9
+    },
+    {
+      "text": "neuronas",
+      "start": 1.913,
+      "end": 2.612
+    },
+    {
+      "text": "Una",
+      "start": 3.475,
+      "end": 3.675
+    },
+    {
+      "text": "vesícula",
+      "start": 3.688,
+      "end": 4.213
+    },
+    {
+      "text": "se",
+      "start": 4.225,
+      "end": 4.4
+    },
+    {
+      "text": "abre",
+      "start": 4.412,
+      "end": 4.625
+    },
+    {
+      "text": "en",
+      "start": 4.638,
+      "end": 4.713
+    },
+    {
+      "text": "la",
+      "start": 4.725,
+      "end": 4.812
+    },
+    {
+      "text": "membrana",
+      "start": 4.825,
+      "end": 5.325
+    },
+    {
+      "text": "y",
+      "start": 5.338,
+      "end": 5.388
+    },
+    {
+      "text": "la",
+      "start": 5.4,
+      "end": 5.513
+    },
+    {
+      "text": "suelta",
+      "start": 5.525,
+      "end": 6.025
+    },
+    {
+      "text": "Del",
+      "start": 6.888,
+      "end": 7.138
+    },
+    {
+      "text": "otro",
+      "start": 7.15,
+      "end": 7.388
+    },
+    {
+      "text": "lado",
+      "start": 7.4,
+      "end": 7.738
+    },
+    {
+      "text": "encaja",
+      "start": 7.963,
+      "end": 8.4
+    },
+    {
+      "text": "en",
+      "start": 8.412,
+      "end": 8.475
+    },
+    {
+      "text": "sus",
+      "start": 8.488,
+      "end": 8.7
+    },
+    {
+      "text": "receptores",
+      "start": 8.713,
+      "end": 9.5
+    },
+    {
+      "text": "Luego",
+      "start": 10.363,
+      "end": 10.763
+    },
+    {
+      "text": "unos",
+      "start": 11.062,
+      "end": 11.325
+    },
+    {
+      "text": "transportadores",
+      "start": 11.338,
+      "end": 12.213
+    },
+    {
+      "text": "la",
+      "start": 12.225,
+      "end": 12.312
+    },
+    {
+      "text": "regresan",
+      "start": 12.325,
+      "end": 12.962
+    },
+    {
+      "text": "Un",
+      "start": 13.825,
+      "end": 13.987
+    },
+    {
+      "text": "premio",
+      "start": 14.0,
+      "end": 14.338
+    },
+    {
+      "text": "rápido",
+      "start": 14.35,
+      "end": 14.825
+    },
+    {
+      "text": "como",
+      "start": 15.05,
+      "end": 15.263
+    },
+    {
+      "text": "una",
+      "start": 15.275,
+      "end": 15.488
+    },
+    {
+      "text": "notificación",
+      "start": 15.5,
+      "end": 16.288
+    },
+    {
+      "text": "da",
+      "start": 16.55,
+      "end": 16.65
+    },
+    {
+      "text": "un",
+      "start": 16.663,
+      "end": 16.812
+    },
+    {
+      "text": "pico",
+      "start": 16.825,
+      "end": 17.15
+    },
+    {
+      "text": "breve",
+      "start": 17.163,
+      "end": 17.488
+    },
+    {
+      "text": "y",
+      "start": 17.5,
+      "end": 17.675
+    },
+    {
+      "text": "una",
+      "start": 17.688,
+      "end": 17.9
+    },
+    {
+      "text": "caída",
+      "start": 17.913,
+      "end": 18.438
+    },
+    {
+      "text": "Lo",
+      "start": 19.312,
+      "end": 19.475
+    },
+    {
+      "text": "que",
+      "start": 19.488,
+      "end": 19.613
+    },
+    {
+      "text": "logras",
+      "start": 19.625,
+      "end": 20.012
+    },
+    {
+      "text": "con",
+      "start": 20.025,
+      "end": 20.175
+    },
+    {
+      "text": "esfuerzo",
+      "start": 20.188,
+      "end": 20.65
+    },
+    {
+      "text": "sube",
+      "start": 20.663,
+      "end": 20.938
+    },
+    {
+      "text": "lento",
+      "start": 20.95,
+      "end": 21.363
+    },
+    {
+      "text": "pero",
+      "start": 21.613,
+      "end": 21.812
+    },
+    {
+      "text": "dura",
+      "start": 21.825,
+      "end": 22.062
+    },
+    {
+      "text": "más",
+      "start": 22.075,
+      "end": 22.5
+    }
+  ]
+}

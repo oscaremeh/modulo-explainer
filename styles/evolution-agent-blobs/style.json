@@ -1,0 +1,43 @@
+{
+  "id": "evolution-agent-blobs",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 99,
+  "titleEn": "Agentes blob evolutivos",
+  "titleZh": "进化智能体斑点模拟",
+  "taglineEn": "Mira a dos blobs pelearse por la comida y luego sigue lo que cuesta esa pelea a lo largo de cincuenta generaciones.",
+  "taglineZh": "从两只小斑点争抢午餐开始，看一次争斗的代价如何改变五十代种群。",
+  "palette": [
+    "#1B1C1E",
+    "#F6F3EB",
+    "#F4EC66",
+    "#4799BF",
+    "#EF705B",
+    "#FFBD29"
+  ],
+  "bgm": "bento_warm",
+  "demoTitleEn": "Del día 1 a la generación 50: cómo surge la cooperación",
+  "demoTitleZh": "从第一天到第五十代：合作是如何出现的？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js instanced lathed characters",
+    "Seeded hawk–dove selection model",
+    "Pairwise contact resolution and food trajectories",
+    "Shape-preserving cubic population curves"
+  ],
+  "bestForEn": [
+    "Teoría de juegos evolutiva",
+    "Simulaciones con agentes",
+    "Cooperación que surge sola"
+  ],
+  "bestForZh": [
+    "演化博弈论",
+    "多智能体模拟",
+    "合作行为的涌现"
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.224,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.362,
+      "text": "El motor del ventilador de una computadora",
+      "words": [
+        {
+          "text": "El",
+          "start": 0.1,
+          "end": 0.275
+        },
+        {
+          "text": "motor",
+          "start": 0.287,
+          "end": 0.6
+        },
+        {
+          "text": "del",
+          "start": 0.613,
+          "end": 0.75
+        },
+        {
+          "text": "ventilador",
+          "start": 0.762,
+          "end": 1.337
+        },
+        {
+          "text": "de",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "una",
+          "start": 1.462,
+          "end": 1.662
+        },
+        {
+          "text": "computadora",
+          "start": 1.675,
+          "end": 2.362
+        }
+      ]
+    },
+    {
+      "start": 2.375,
+      "end": 5.325,
+      "text": "no tiene carbones que se gasten Sus",
+      "words": [
+        {
+          "text": "no",
+          "start": 2.375,
+          "end": 2.587
+        },
+        {
+          "text": "tiene",
+          "start": 2.6,
+          "end": 2.863
+        },
+        {
+          "text": "carbones",
+          "start": 2.875,
+          "end": 3.413
+        },
+        {
+          "text": "que",
+          "start": 3.425,
+          "end": 3.537
+        },
+        {
+          "text": "se",
+          "start": 3.55,
+          "end": 3.675
+        },
+        {
+          "text": "gasten",
+          "start": 3.688,
+          "end": 4.188
+        },
+        {
+          "text": "Sus",
+          "start": 5.05,
+          "end": 5.325
+        }
+      ]
+    },
+    {
+      "start": 5.338,
+      "end": 6.938,
+      "text": "imanes van en la tapa que gira",
+      "words": [
+        {
+          "text": "imanes",
+          "start": 5.338,
+          "end": 5.738
+        },
+        {
+          "text": "van",
+          "start": 5.75,
+          "end": 5.912
+        },
+        {
+          "text": "en",
+          "start": 5.925,
+          "end": 6.013
+        },
+        {
+          "text": "la",
+          "start": 6.025,
+          "end": 6.125
+        },
+        {
+          "text": "tapa",
+          "start": 6.138,
+          "end": 6.438
+        },
+        {
+          "text": "que",
+          "start": 6.45,
+          "end": 6.575
+        },
+        {
+          "text": "gira",
+          "start": 6.588,
+          "end": 6.938
+        }
+      ]
+    },
+    {
+      "start": 7.25,
+      "end": 10.325,
+      "text": "las bobinas se quedan quietas Un pequeño",
+      "words": [
+        {
+          "text": "las",
+          "start": 7.25,
+          "end": 7.4
+        },
+        {
+          "text": "bobinas",
+          "start": 7.412,
+          "end": 7.825
+        },
+        {
+          "text": "se",
+          "start": 7.838,
+          "end": 7.963
+        },
+        {
+          "text": "quedan",
+          "start": 7.975,
+          "end": 8.312
+        },
+        {
+          "text": "quietas",
+          "start": 8.325,
+          "end": 8.912
+        },
+        {
+          "text": "Un",
+          "start": 9.775,
+          "end": 9.925
+        },
+        {
+          "text": "pequeño",
+          "start": 9.938,
+          "end": 10.325
+        }
+      ]
+    },
+    {
+      "start": 10.338,
+      "end": 13.787,
+      "text": "circuito enciende las bobinas por turnos Así",
+      "words": [
+        {
+          "text": "circuito",
+          "start": 10.338,
+          "end": 10.8
+        },
+        {
+          "text": "enciende",
+          "start": 10.812,
+          "end": 11.225
+        },
+        {
+          "text": "las",
+          "start": 11.238,
+          "end": 11.388
+        },
+        {
+          "text": "bobinas",
+          "start": 11.4,
+          "end": 11.85
+        },
+        {
+          "text": "por",
+          "start": 11.863,
+          "end": 12.038
+        },
+        {
+          "text": "turnos",
+          "start": 12.05,
+          "end": 12.6
+        },
+        {
+          "text": "Así",
+          "start": 13.463,
+          "end": 13.787
+        }
+      ]
+    },
+    {
+      "start": 13.8,
+      "end": 16.012,
+      "text": "el campo magnético da vueltas y arrastra",
+      "words": [
+        {
+          "text": "el",
+          "start": 13.8,
+          "end": 13.913
+        },
+        {
+          "text": "campo",
+          "start": 13.925,
+          "end": 14.238
+        },
+        {
+          "text": "magnético",
+          "start": 14.25,
+          "end": 14.85
+        },
+        {
+          "text": "da",
+          "start": 14.863,
+          "end": 14.95
+        },
+        {
+          "text": "vueltas",
+          "start": 14.963,
+          "end": 15.45
+        },
+        {
+          "text": "y",
+          "start": 15.463,
+          "end": 15.537
+        },
+        {
+          "text": "arrastra",
+          "start": 15.55,
+          "end": 16.012
+        }
+      ]
+    },
+    {
+      "start": 16.025,
+      "end": 18.875,
+      "text": "a los imanes Y con ellos las",
+      "words": [
+        {
+          "text": "a",
+          "start": 16.025,
+          "end": 16.05
+        },
+        {
+          "text": "los",
+          "start": 16.062,
+          "end": 16.25
+        },
+        {
+          "text": "imanes",
+          "start": 16.262,
+          "end": 16.825
+        },
+        {
+          "text": "Y",
+          "start": 17.688,
+          "end": 17.825
+        },
+        {
+          "text": "con",
+          "start": 17.837,
+          "end": 18.025
+        },
+        {
+          "text": "ellos",
+          "start": 18.038,
+          "end": 18.425
+        },
+        {
+          "text": "las",
+          "start": 18.688,
+          "end": 18.875
+        }
+      ]
+    },
+    {
+      "start": 18.887,
+      "end": 21.363,
+      "text": "aspas empujan el aire caliente hacia afuera",
+      "words": [
+        {
+          "text": "aspas",
+          "start": 18.887,
+          "end": 19.238
+        },
+        {
+          "text": "empujan",
+          "start": 19.25,
+          "end": 19.75
+        },
+        {
+          "text": "el",
+          "start": 19.762,
+          "end": 19.9
+        },
+        {
+          "text": "aire",
+          "start": 19.913,
+          "end": 20.163
+        },
+        {
+          "text": "caliente",
+          "start": 20.175,
+          "end": 20.675
+        },
+        {
+          "text": "hacia",
+          "start": 20.688,
+          "end": 20.913
+        },
+        {
+          "text": "afuera",
+          "start": 20.925,
+          "end": 21.363
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "El",
+      "start": 0.1,
+      "end": 0.275
+    },
+    {
+      "text": "motor",
+      "start": 0.287,
+      "end": 0.6
+    },
+    {
+      "text": "del",
+      "start": 0.613,
+      "end": 0.75
+    },
+    {
+      "text": "ventilador",
+      "start": 0.762,
+      "end": 1.337
+    },
+    {
+      "text": "de",
+      "start": 1.35,
+      "end": 1.45
+    },
+    {
+      "text": "una",
+      "start": 1.462,
+      "end": 1.662
+    },
+    {
+      "text": "computadora",
+      "start": 1.675,
+      "end": 2.362
+    },
+    {
+      "text": "no",
+      "start": 2.375,
+      "end": 2.587
+    },
+    {
+      "text": "tiene",
+      "start": 2.6,
+      "end": 2.863
+    },
+    {
+      "text": "carbones",
+      "start": 2.875,
+      "end": 3.413
+    },
+    {
+      "text": "que",
+      "start": 3.425,
+      "end": 3.537
+    },
+    {
+      "text": "se",
+      "start": 3.55,
+      "end": 3.675
+    },
+    {
+      "text": "gasten",
+      "start": 3.688,
+      "end": 4.188
+    },
+    {
+      "text": "Sus",
+      "start": 5.05,
+      "end": 5.325
+    },
+    {
+      "text": "imanes",
+      "start": 5.338,
+      "end": 5.738
+    },
+    {
+      "text": "van",
+      "start": 5.75,
+      "end": 5.912
+    },
+    {
+      "text": "en",
+      "start": 5.925,
+      "end": 6.013
+    },
+    {
+      "text": "la",
+      "start": 6.025,
+      "end": 6.125
+    },
+    {
+      "text": "tapa",
+      "start": 6.138,
+      "end": 6.438
+    },
+    {
+      "text": "que",
+      "start": 6.45,
+      "end": 6.575
+    },
+    {
+      "text": "gira",
+      "start": 6.588,
+      "end": 6.938
+    },
+    {
+      "text": "las",
+      "start": 7.25,
+      "end": 7.4
+    },
+    {
+      "text": "bobinas",
+      "start": 7.412,
+      "end": 7.825
+    },
+    {
+      "text": "se",
+      "start": 7.838,
+      "end": 7.963
+    },
+    {
+      "text": "quedan",
+      "start": 7.975,
+      "end": 8.312
+    },
+    {
+      "text": "quietas",
+      "start": 8.325,
+      "end": 8.912
+    },
+    {
+      "text": "Un",
+      "start": 9.775,
+      "end": 9.925
+    },
+    {
+      "text": "pequeño",
+      "start": 9.938,
+      "end": 10.325
+    },
+    {
+      "text": "circuito",
+      "start": 10.338,
+      "end": 10.8
+    },
+    {
+      "text": "enciende",
+      "start": 10.812,
+      "end": 11.225
+    },
+    {
+      "text": "las",
+      "start": 11.238,
+      "end": 11.388
+    },
+    {
+      "text": "bobinas",
+      "start": 11.4,
+      "end": 11.85
+    },
+    {
+      "text": "por",
+      "start": 11.863,
+      "end": 12.038
+    },
+    {
+      "text": "turnos",
+      "start": 12.05,
+      "end": 12.6
+    },
+    {
+      "text": "Así",
+      "start": 13.463,
+      "end": 13.787
+    },
+    {
+      "text": "el",
+      "start": 13.8,
+      "end": 13.913
+    },
+    {
+      "text": "campo",
+      "start": 13.925,
+      "end": 14.238
+    },
+    {
+      "text": "magnético",
+      "start": 14.25,
+      "end": 14.85
+    },
+    {
+      "text": "da",
+      "start": 14.863,
+      "end": 14.95
+    },
+    {
+      "text": "vueltas",
+      "start": 14.963,
+      "end": 15.45
+    },
+    {
+      "text": "y",
+      "start": 15.463,
+      "end": 15.537
+    },
+    {
+      "text": "arrastra",
+      "start": 15.55,
+      "end": 16.012
+    },
+    {
+      "text": "a",
+      "start": 16.025,
+      "end": 16.05
+    },
+    {
+      "text": "los",
+      "start": 16.062,
+      "end": 16.25
+    },
+    {
+      "text": "imanes",
+      "start": 16.262,
+      "end": 16.825
+    },
+    {
+      "text": "Y",
+      "start": 17.688,
+      "end": 17.825
+    },
+    {
+      "text": "con",
+      "start": 17.837,
+      "end": 18.025
+    },
+    {
+      "text": "ellos",
+      "start": 18.038,
+      "end": 18.425
+    },
+    {
+      "text": "las",
+      "start": 18.688,
+      "end": 18.875
+    },
+    {
+      "text": "aspas",
+      "start": 18.887,
+      "end": 19.238
+    },
+    {
+      "text": "empujan",
+      "start": 19.25,
+      "end": 19.75
+    },
+    {
+      "text": "el",
+      "start": 19.762,
+      "end": 19.9
+    },
+    {
+      "text": "aire",
+      "start": 19.913,
+      "end": 20.163
+    },
+    {
+      "text": "caliente",
+      "start": 20.175,
+      "end": 20.675
+    },
+    {
+      "text": "hacia",
+      "start": 20.688,
+      "end": 20.913
+    },
+    {
+      "text": "afuera",
+      "start": 20.925,
+      "end": 21.363
+    }
+  ]
+}

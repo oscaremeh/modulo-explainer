@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:03,125
+Qué hay dentro de una computadora Seis
+
+2
+00:00:03,138 --> 00:00:06,112
+piezas cada una en su hueco El
+
+3
+00:00:06,125 --> 00:00:08,825
+procesador calcula la lente capta luz y
+
+4
+00:00:08,838 --> 00:00:10,963
+una bobina de cobre ordena la corriente
+
+5
+00:00:11,825 --> 00:00:14,900
+Luego el núcleo de inteligencia artificial el
+
+6
+00:00:14,912 --> 00:00:17,875
+disipador y el ventilador Todo vuelve a
+
+7
+00:00:17,887 --> 00:00:18,475
+su lugar

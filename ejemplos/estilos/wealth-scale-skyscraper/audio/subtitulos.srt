@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,450
+Cuántos cubos hacen mil millones de pesos
+
+2
+00:00:03,312 --> 00:00:05,475
+Imagina que cada cubo dorado vale un
+
+3
+00:00:05,487 --> 00:00:08,562
+millón de pesos Diez cubos ya suman
+
+4
+00:00:08,575 --> 00:00:11,725
+diez millones Cien cubos llegan a cien
+
+5
+00:00:11,738 --> 00:00:15,275
+millones Ahora acomoda cuarenta cubos en cada
+
+6
+00:00:15,287 --> 00:00:18,363
+piso de la torre Con veinticinco pisos
+
+7
+00:00:18,375 --> 00:00:20,988
+juntas mil cubos mil millones de pesos

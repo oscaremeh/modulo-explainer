@@ -1,0 +1,46 @@
+{
+  "id": "blackhole-glsl",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 85,
+  "titleEn": "Agujero negro relativista",
+  "titleZh": "黑洞引力透镜着色器",
+  "taglineEn": "Cae con los pies por delante hacia un agujero negro y sigue la luz que viene del otro lado de su disco.",
+  "taglineZh": "以第一人称视角坠向黑洞，追踪吸积盘背面绕行而来的光。",
+  "palette": [
+    "#090519",
+    "#56245E",
+    "#FF5321",
+    "#FFBF52",
+    "#3865FC",
+    "#8EEBFF",
+    "#FFFDEB",
+    "#FF1015"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Explicaciones de astrofísica y ciencia dura",
+    "Presentaciones de tecnología profunda y motores de cómputo",
+    "Aperturas de documentales de cosmología"
+  ],
+  "bestForZh": [
+    "天体物理与硬核科学可视化",
+    "底层算力与物理引擎宣传片",
+    "宇宙纪录片高燃冷开场"
+  ],
+  "demoTitleEn": "¿Qué verías al caer hacia un agujero negro?",
+  "demoTitleZh": "坠向黑洞时，你会看见什么？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "GLSL Schwarzschild ray tracing",
+    "Doppler beaming",
+    "Articulated EVA suit"
+  ],
+  "fps": 30
+}

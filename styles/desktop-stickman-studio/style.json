@@ -1,0 +1,44 @@
+{
+  "id": "desktop-stickman-studio",
+  "station": "07-courses-books",
+  "stationTitleEn": "Mentalidad, psicología y libros",
+  "stationTitleZh": "认知心理、自律觉醒与拆书",
+  "order": 120,
+  "titleEn": "Animación de monitos de palitos en el escritorio",
+  "titleZh": "桌面交互火柴人动画",
+  "taglineEn": "Un monito de palitos se roba la herramienta de selección y le voltea la jugada a un cursor muy abusivo.",
+  "taglineZh": "火柴人从工具栏拽下选框，反手框住了追着它跑的光标。",
+  "palette": [
+    "#191732",
+    "#FF5724",
+    "#FFBD54",
+    "#10E6DC",
+    "#346CFA",
+    "#F8F5FF"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "La rebelión del cursor: animación contra código",
+  "demoTitleZh": "光标起义：动画大战代码",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D vector animation",
+    "Two-bone inverse kinematics",
+    "Three.js perspective debris",
+    "Seeded ballistic sparks",
+    "ExplainerStage camera"
+  ],
+  "bestForEn": [
+    "Comedia física sin palabras",
+    "Demos de software creativo",
+    "Historias de programación"
+  ],
+  "bestForZh": [
+    "无对白动作喜剧",
+    "创意软件演示",
+    "编程故事短片"
+  ]
+}

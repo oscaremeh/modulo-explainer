@@ -1,0 +1,576 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.728,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.387,
+      "text": "Basta un tonito del celular para sacarte",
+      "words": [
+        {
+          "text": "Basta",
+          "start": 0.1,
+          "end": 0.475
+        },
+        {
+          "text": "un",
+          "start": 0.487,
+          "end": 0.613
+        },
+        {
+          "text": "tonito",
+          "start": 0.625,
+          "end": 1.025
+        },
+        {
+          "text": "del",
+          "start": 1.038,
+          "end": 1.188
+        },
+        {
+          "text": "celular",
+          "start": 1.2,
+          "end": 1.663
+        },
+        {
+          "text": "para",
+          "start": 1.675,
+          "end": 1.887
+        },
+        {
+          "text": "sacarte",
+          "start": 1.9,
+          "end": 2.387
+        }
+      ]
+    },
+    {
+      "start": 2.4,
+      "end": 4.975,
+      "text": "de lo que haces Y volver cuesta",
+      "words": [
+        {
+          "text": "de",
+          "start": 2.4,
+          "end": 2.5
+        },
+        {
+          "text": "lo",
+          "start": 2.513,
+          "end": 2.613
+        },
+        {
+          "text": "que",
+          "start": 2.625,
+          "end": 2.775
+        },
+        {
+          "text": "haces",
+          "start": 2.788,
+          "end": 3.263
+        },
+        {
+          "text": "Y",
+          "start": 4.125,
+          "end": 4.263
+        },
+        {
+          "text": "volver",
+          "start": 4.275,
+          "end": 4.638
+        },
+        {
+          "text": "cuesta",
+          "start": 4.65,
+          "end": 4.975
+        }
+      ]
+    },
+    {
+      "start": 4.987,
+      "end": 8.562,
+      "text": "trabajo espera en qué estaba Un solo",
+      "words": [
+        {
+          "text": "trabajo",
+          "start": 4.987,
+          "end": 5.487
+        },
+        {
+          "text": "espera",
+          "start": 5.725,
+          "end": 6.237
+        },
+        {
+          "text": "en",
+          "start": 6.463,
+          "end": 6.625
+        },
+        {
+          "text": "qué",
+          "start": 6.638,
+          "end": 6.763
+        },
+        {
+          "text": "estaba",
+          "start": 6.775,
+          "end": 7.275
+        },
+        {
+          "text": "Un",
+          "start": 8.15,
+          "end": 8.312
+        },
+        {
+          "text": "solo",
+          "start": 8.325,
+          "end": 8.562
+        }
+      ]
+    },
+    {
+      "start": 8.575,
+      "end": 11.025,
+      "text": "aviso inclina la balanza hacia la distracción",
+      "words": [
+        {
+          "text": "aviso",
+          "start": 8.575,
+          "end": 8.862
+        },
+        {
+          "text": "inclina",
+          "start": 8.875,
+          "end": 9.3
+        },
+        {
+          "text": "la",
+          "start": 9.312,
+          "end": 9.4
+        },
+        {
+          "text": "balanza",
+          "start": 9.412,
+          "end": 9.912
+        },
+        {
+          "text": "hacia",
+          "start": 9.925,
+          "end": 10.2
+        },
+        {
+          "text": "la",
+          "start": 10.213,
+          "end": 10.275
+        },
+        {
+          "text": "distracción",
+          "start": 10.287,
+          "end": 11.025
+        }
+      ]
+    },
+    {
+      "start": 11.887,
+      "end": 15.637,
+      "text": "Prueba silenciar el teléfono mientras trabajas Así",
+      "words": [
+        {
+          "text": "Prueba",
+          "start": 11.887,
+          "end": 12.162
+        },
+        {
+          "text": "silenciar",
+          "start": 12.175,
+          "end": 12.713
+        },
+        {
+          "text": "el",
+          "start": 12.725,
+          "end": 12.838
+        },
+        {
+          "text": "teléfono",
+          "start": 12.85,
+          "end": 13.338
+        },
+        {
+          "text": "mientras",
+          "start": 13.35,
+          "end": 13.762
+        },
+        {
+          "text": "trabajas",
+          "start": 13.775,
+          "end": 14.45
+        },
+        {
+          "text": "Así",
+          "start": 15.312,
+          "end": 15.637
+        }
+      ]
+    },
+    {
+      "start": 15.65,
+      "end": 17.725,
+      "text": "llegas a la meta sin tantos rodeos",
+      "words": [
+        {
+          "text": "llegas",
+          "start": 15.65,
+          "end": 16.025
+        },
+        {
+          "text": "a",
+          "start": 16.038,
+          "end": 16.088
+        },
+        {
+          "text": "la",
+          "start": 16.1,
+          "end": 16.2
+        },
+        {
+          "text": "meta",
+          "start": 16.212,
+          "end": 16.512
+        },
+        {
+          "text": "sin",
+          "start": 16.525,
+          "end": 16.762
+        },
+        {
+          "text": "tantos",
+          "start": 16.775,
+          "end": 17.175
+        },
+        {
+          "text": "rodeos",
+          "start": 17.188,
+          "end": 17.725
+        }
+      ]
+    },
+    {
+      "start": 18.587,
+      "end": 20.8,
+      "text": "Una tarea y luego otra con la",
+      "words": [
+        {
+          "text": "Una",
+          "start": 18.587,
+          "end": 18.812
+        },
+        {
+          "text": "tarea",
+          "start": 18.825,
+          "end": 19.262
+        },
+        {
+          "text": "y",
+          "start": 19.525,
+          "end": 19.625
+        },
+        {
+          "text": "luego",
+          "start": 19.637,
+          "end": 19.95
+        },
+        {
+          "text": "otra",
+          "start": 19.962,
+          "end": 20.325
+        },
+        {
+          "text": "con",
+          "start": 20.538,
+          "end": 20.7
+        },
+        {
+          "text": "la",
+          "start": 20.712,
+          "end": 20.8
+        }
+      ]
+    },
+    {
+      "start": 20.812,
+      "end": 21.85,
+      "text": "cabeza tranquila",
+      "words": [
+        {
+          "text": "cabeza",
+          "start": 20.812,
+          "end": 21.238
+        },
+        {
+          "text": "tranquila",
+          "start": 21.25,
+          "end": 21.85
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Basta",
+      "start": 0.1,
+      "end": 0.475
+    },
+    {
+      "text": "un",
+      "start": 0.487,
+      "end": 0.613
+    },
+    {
+      "text": "tonito",
+      "start": 0.625,
+      "end": 1.025
+    },
+    {
+      "text": "del",
+      "start": 1.038,
+      "end": 1.188
+    },
+    {
+      "text": "celular",
+      "start": 1.2,
+      "end": 1.663
+    },
+    {
+      "text": "para",
+      "start": 1.675,
+      "end": 1.887
+    },
+    {
+      "text": "sacarte",
+      "start": 1.9,
+      "end": 2.387
+    },
+    {
+      "text": "de",
+      "start": 2.4,
+      "end": 2.5
+    },
+    {
+      "text": "lo",
+      "start": 2.513,
+      "end": 2.613
+    },
+    {
+      "text": "que",
+      "start": 2.625,
+      "end": 2.775
+    },
+    {
+      "text": "haces",
+      "start": 2.788,
+      "end": 3.263
+    },
+    {
+      "text": "Y",
+      "start": 4.125,
+      "end": 4.263
+    },
+    {
+      "text": "volver",
+      "start": 4.275,
+      "end": 4.638
+    },
+    {
+      "text": "cuesta",
+      "start": 4.65,
+      "end": 4.975
+    },
+    {
+      "text": "trabajo",
+      "start": 4.987,
+      "end": 5.487
+    },
+    {
+      "text": "espera",
+      "start": 5.725,
+      "end": 6.237
+    },
+    {
+      "text": "en",
+      "start": 6.463,
+      "end": 6.625
+    },
+    {
+      "text": "qué",
+      "start": 6.638,
+      "end": 6.763
+    },
+    {
+      "text": "estaba",
+      "start": 6.775,
+      "end": 7.275
+    },
+    {
+      "text": "Un",
+      "start": 8.15,
+      "end": 8.312
+    },
+    {
+      "text": "solo",
+      "start": 8.325,
+      "end": 8.562
+    },
+    {
+      "text": "aviso",
+      "start": 8.575,
+      "end": 8.862
+    },
+    {
+      "text": "inclina",
+      "start": 8.875,
+      "end": 9.3
+    },
+    {
+      "text": "la",
+      "start": 9.312,
+      "end": 9.4
+    },
+    {
+      "text": "balanza",
+      "start": 9.412,
+      "end": 9.912
+    },
+    {
+      "text": "hacia",
+      "start": 9.925,
+      "end": 10.2
+    },
+    {
+      "text": "la",
+      "start": 10.213,
+      "end": 10.275
+    },
+    {
+      "text": "distracción",
+      "start": 10.287,
+      "end": 11.025
+    },
+    {
+      "text": "Prueba",
+      "start": 11.887,
+      "end": 12.162
+    },
+    {
+      "text": "silenciar",
+      "start": 12.175,
+      "end": 12.713
+    },
+    {
+      "text": "el",
+      "start": 12.725,
+      "end": 12.838
+    },
+    {
+      "text": "teléfono",
+      "start": 12.85,
+      "end": 13.338
+    },
+    {
+      "text": "mientras",
+      "start": 13.35,
+      "end": 13.762
+    },
+    {
+      "text": "trabajas",
+      "start": 13.775,
+      "end": 14.45
+    },
+    {
+      "text": "Así",
+      "start": 15.312,
+      "end": 15.637
+    },
+    {
+      "text": "llegas",
+      "start": 15.65,
+      "end": 16.025
+    },
+    {
+      "text": "a",
+      "start": 16.038,
+      "end": 16.088
+    },
+    {
+      "text": "la",
+      "start": 16.1,
+      "end": 16.2
+    },
+    {
+      "text": "meta",
+      "start": 16.212,
+      "end": 16.512
+    },
+    {
+      "text": "sin",
+      "start": 16.525,
+      "end": 16.762
+    },
+    {
+      "text": "tantos",
+      "start": 16.775,
+      "end": 17.175
+    },
+    {
+      "text": "rodeos",
+      "start": 17.188,
+      "end": 17.725
+    },
+    {
+      "text": "Una",
+      "start": 18.587,
+      "end": 18.812
+    },
+    {
+      "text": "tarea",
+      "start": 18.825,
+      "end": 19.262
+    },
+    {
+      "text": "y",
+      "start": 19.525,
+      "end": 19.625
+    },
+    {
+      "text": "luego",
+      "start": 19.637,
+      "end": 19.95
+    },
+    {
+      "text": "otra",
+      "start": 19.962,
+      "end": 20.325
+    },
+    {
+      "text": "con",
+      "start": 20.538,
+      "end": 20.7
+    },
+    {
+      "text": "la",
+      "start": 20.712,
+      "end": 20.8
+    },
+    {
+      "text": "cabeza",
+      "start": 20.812,
+      "end": 21.238
+    },
+    {
+      "text": "tranquila",
+      "start": 21.25,
+      "end": 21.85
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "speculative-ship-systems",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 114,
+  "titleEn": "Sistemas de naves especulativas",
+  "titleZh": "科幻舰体系统剖视",
+  "taglineEn": "Gira alrededor de una nave estelar, quítale el blindaje y sigue un pulso desde el núcleo hasta el escape.",
+  "taglineZh": "环绕星舰，揭开装甲，追踪一道能量脉冲从核心穿过线圈、点亮尾焰的全过程。",
+  "palette": [
+    "#FFCC00",
+    "#0A0B0D",
+    "#F9E3C7",
+    "#DA2139",
+    "#71E8FF",
+    "#F4F6F8"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "¿Puede el Q-drive de la Kestrel duplicar su empuje?",
+  "demoTitleZh": "红隼号的 Q 驱动器如何让推力翻倍？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js hard-surface modeling",
+    "Sectioned hull meshes",
+    "Projected callouts",
+    "Procedural nebula",
+    "Canvas vector lettering"
+  ],
+  "bestForEn": [
+    "Recorridos por naves espaciales ficticias",
+    "Cortes de sistemas de propulsión",
+    "Comparaciones de desempeño de vehículos"
+  ],
+  "bestForZh": [
+    "科幻舰船导览",
+    "推进系统内部剖视",
+    "载具性能对比"
+  ]
+}

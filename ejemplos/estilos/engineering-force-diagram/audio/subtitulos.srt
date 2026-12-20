@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,688
+Cuando el agua corre por un tubo
+
+2
+00:00:01,950 --> 00:00:04,600
+dónde baja su presión Si el área
+
+3
+00:00:04,612 --> 00:00:06,400
+del tubo baja a la mitad el
+
+4
+00:00:06,412 --> 00:00:08,988
+agua va el doble de rápido Para
+
+5
+00:00:09,000 --> 00:00:12,000
+acelerar pierde presión en este ejemplo seis
+
+6
+00:00:12,012 --> 00:00:15,487
+kilopascales Si la salida sube un metro
+
+7
+00:00:15,750 --> 00:00:18,463
+pierde casi diez más Por eso en
+
+8
+00:00:18,475 --> 00:00:20,238
+los pisos altos el agua sale con
+
+9
+00:00:20,250 --> 00:00:21,062
+menos fuerza

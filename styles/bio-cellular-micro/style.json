@@ -1,0 +1,44 @@
+{
+  "id": "bio-cellular-micro",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 88,
+  "titleEn": "Anatomía clínica y cortes celulares",
+  "titleZh": "三维医学解剖与细胞剖面",
+  "taglineEn": "Viaja desde la superficie brillante de un órgano hasta las células y los conductos que hay debajo.",
+  "taglineZh": "从湿润的器官表面深入腺泡细胞，沿导管追踪分泌物流向。",
+  "palette": [
+    "#CDE7FA",
+    "#9F4225",
+    "#F2ACA3",
+    "#EBC184",
+    "#922E48",
+    "#414990"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Anatomía clínica",
+    "Fisiología celular",
+    "Educación para pacientes"
+  ],
+  "bestForZh": [
+    "临床解剖",
+    "细胞生理",
+    "患者科普"
+  ],
+  "demoTitleEn": "Dentro del páncreas",
+  "demoTitleZh": "胰腺里的消化之旅",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Procedural tissue surfaces",
+    "Acinar cross section",
+    "Projected anatomical labels"
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.136,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.275,
+      "text": "Un barco necesita capitán y hay tres",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.1,
+          "end": 0.275
+        },
+        {
+          "text": "barco",
+          "start": 0.287,
+          "end": 0.587
+        },
+        {
+          "text": "necesita",
+          "start": 0.6,
+          "end": 1.15
+        },
+        {
+          "text": "capitán",
+          "start": 1.163,
+          "end": 1.688
+        },
+        {
+          "text": "y",
+          "start": 1.7,
+          "end": 1.812
+        },
+        {
+          "text": "hay",
+          "start": 1.825,
+          "end": 1.975
+        },
+        {
+          "text": "tres",
+          "start": 1.988,
+          "end": 2.275
+        }
+      ]
+    },
+    {
+      "start": 2.288,
+      "end": 6.4,
+      "text": "aspirantes Nueve tripulantes votan cada uno con",
+      "words": [
+        {
+          "text": "aspirantes",
+          "start": 2.288,
+          "end": 3.1
+        },
+        {
+          "text": "Nueve",
+          "start": 3.962,
+          "end": 4.25
+        },
+        {
+          "text": "tripulantes",
+          "start": 4.263,
+          "end": 4.925
+        },
+        {
+          "text": "votan",
+          "start": 4.938,
+          "end": 5.338
+        },
+        {
+          "text": "cada",
+          "start": 5.612,
+          "end": 5.9
+        },
+        {
+          "text": "uno",
+          "start": 5.912,
+          "end": 6.2
+        },
+        {
+          "text": "con",
+          "start": 6.213,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "start": 6.412,
+      "end": 9.5,
+      "text": "un papel El azul saca cuatro votos",
+      "words": [
+        {
+          "text": "un",
+          "start": 6.412,
+          "end": 6.525
+        },
+        {
+          "text": "papel",
+          "start": 6.537,
+          "end": 6.987
+        },
+        {
+          "text": "El",
+          "start": 7.862,
+          "end": 8.062
+        },
+        {
+          "text": "azul",
+          "start": 8.075,
+          "end": 8.375
+        },
+        {
+          "text": "saca",
+          "start": 8.387,
+          "end": 8.7
+        },
+        {
+          "text": "cuatro",
+          "start": 8.713,
+          "end": 9.037
+        },
+        {
+          "text": "votos",
+          "start": 9.05,
+          "end": 9.5
+        }
+      ]
+    },
+    {
+      "start": 9.75,
+      "end": 11.637,
+      "text": "el rojo tres y el verde dos",
+      "words": [
+        {
+          "text": "el",
+          "start": 9.75,
+          "end": 9.912
+        },
+        {
+          "text": "rojo",
+          "start": 9.925,
+          "end": 10.25
+        },
+        {
+          "text": "tres",
+          "start": 10.262,
+          "end": 10.637
+        },
+        {
+          "text": "y",
+          "start": 10.65,
+          "end": 10.763
+        },
+        {
+          "text": "el",
+          "start": 10.775,
+          "end": 10.888
+        },
+        {
+          "text": "verde",
+          "start": 10.9,
+          "end": 11.188
+        },
+        {
+          "text": "dos",
+          "start": 11.2,
+          "end": 11.637
+        }
+      ]
+    },
+    {
+      "start": 12.5,
+      "end": 15.363,
+      "text": "Gana el azul Pero cinco votaron por",
+      "words": [
+        {
+          "text": "Gana",
+          "start": 12.5,
+          "end": 12.838
+        },
+        {
+          "text": "el",
+          "start": 12.85,
+          "end": 12.938
+        },
+        {
+          "text": "azul",
+          "start": 12.95,
+          "end": 13.312
+        },
+        {
+          "text": "Pero",
+          "start": 14.188,
+          "end": 14.387
+        },
+        {
+          "text": "cinco",
+          "start": 14.4,
+          "end": 14.738
+        },
+        {
+          "text": "votaron",
+          "start": 14.75,
+          "end": 15.175
+        },
+        {
+          "text": "por",
+          "start": 15.188,
+          "end": 15.363
+        }
+      ]
+    },
+    {
+      "start": 15.375,
+      "end": 18.538,
+      "text": "otro ganó sin tener la mitad Eso",
+      "words": [
+        {
+          "text": "otro",
+          "start": 15.375,
+          "end": 15.65
+        },
+        {
+          "text": "ganó",
+          "start": 15.925,
+          "end": 16.2
+        },
+        {
+          "text": "sin",
+          "start": 16.212,
+          "end": 16.438
+        },
+        {
+          "text": "tener",
+          "start": 16.45,
+          "end": 16.775
+        },
+        {
+          "text": "la",
+          "start": 16.788,
+          "end": 16.875
+        },
+        {
+          "text": "mitad",
+          "start": 16.887,
+          "end": 17.375
+        },
+        {
+          "text": "Eso",
+          "start": 18.238,
+          "end": 18.538
+        }
+      ]
+    },
+    {
+      "start": 18.55,
+      "end": 20.825,
+      "text": "es la mayoría simple basta con tener",
+      "words": [
+        {
+          "text": "es",
+          "start": 18.55,
+          "end": 18.688
+        },
+        {
+          "text": "la",
+          "start": 18.7,
+          "end": 18.762
+        },
+        {
+          "text": "mayoría",
+          "start": 18.775,
+          "end": 19.212
+        },
+        {
+          "text": "simple",
+          "start": 19.225,
+          "end": 19.663
+        },
+        {
+          "text": "basta",
+          "start": 20.0,
+          "end": 20.3
+        },
+        {
+          "text": "con",
+          "start": 20.312,
+          "end": 20.488
+        },
+        {
+          "text": "tener",
+          "start": 20.5,
+          "end": 20.825
+        }
+      ]
+    },
+    {
+      "start": 20.837,
+      "end": 22.262,
+      "text": "más votos que los demás",
+      "words": [
+        {
+          "text": "más",
+          "start": 20.837,
+          "end": 21.112
+        },
+        {
+          "text": "votos",
+          "start": 21.125,
+          "end": 21.475
+        },
+        {
+          "text": "que",
+          "start": 21.488,
+          "end": 21.6
+        },
+        {
+          "text": "los",
+          "start": 21.613,
+          "end": 21.762
+        },
+        {
+          "text": "demás",
+          "start": 21.775,
+          "end": 22.262
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.1,
+      "end": 0.275
+    },
+    {
+      "text": "barco",
+      "start": 0.287,
+      "end": 0.587
+    },
+    {
+      "text": "necesita",
+      "start": 0.6,
+      "end": 1.15
+    },
+    {
+      "text": "capitán",
+      "start": 1.163,
+      "end": 1.688
+    },
+    {
+      "text": "y",
+      "start": 1.7,
+      "end": 1.812
+    },
+    {
+      "text": "hay",
+      "start": 1.825,
+      "end": 1.975
+    },
+    {
+      "text": "tres",
+      "start": 1.988,
+      "end": 2.275
+    },
+    {
+      "text": "aspirantes",
+      "start": 2.288,
+      "end": 3.1
+    },
+    {
+      "text": "Nueve",
+      "start": 3.962,
+      "end": 4.25
+    },
+    {
+      "text": "tripulantes",
+      "start": 4.263,
+      "end": 4.925
+    },
+    {
+      "text": "votan",
+      "start": 4.938,
+      "end": 5.338
+    },
+    {
+      "text": "cada",
+      "start": 5.612,
+      "end": 5.9
+    },
+    {
+      "text": "uno",
+      "start": 5.912,
+      "end": 6.2
+    },
+    {
+      "text": "con",
+      "start": 6.213,
+      "end": 6.4
+    },
+    {
+      "text": "un",
+      "start": 6.412,
+      "end": 6.525
+    },
+    {
+      "text": "papel",
+      "start": 6.537,
+      "end": 6.987
+    },
+    {
+      "text": "El",
+      "start": 7.862,
+      "end": 8.062
+    },
+    {
+      "text": "azul",
+      "start": 8.075,
+      "end": 8.375
+    },
+    {
+      "text": "saca",
+      "start": 8.387,
+      "end": 8.7
+    },
+    {
+      "text": "cuatro",
+      "start": 8.713,
+      "end": 9.037
+    },
+    {
+      "text": "votos",
+      "start": 9.05,
+      "end": 9.5
+    },
+    {
+      "text": "el",
+      "start": 9.75,
+      "end": 9.912
+    },
+    {
+      "text": "rojo",
+      "start": 9.925,
+      "end": 10.25
+    },
+    {
+      "text": "tres",
+      "start": 10.262,
+      "end": 10.637
+    },
+    {
+      "text": "y",
+      "start": 10.65,
+      "end": 10.763
+    },
+    {
+      "text": "el",
+      "start": 10.775,
+      "end": 10.888
+    },
+    {
+      "text": "verde",
+      "start": 10.9,
+      "end": 11.188
+    },
+    {
+      "text": "dos",
+      "start": 11.2,
+      "end": 11.637
+    },
+    {
+      "text": "Gana",
+      "start": 12.5,
+      "end": 12.838
+    },
+    {
+      "text": "el",
+      "start": 12.85,
+      "end": 12.938
+    },
+    {
+      "text": "azul",
+      "start": 12.95,
+      "end": 13.312
+    },
+    {
+      "text": "Pero",
+      "start": 14.188,
+      "end": 14.387
+    },
+    {
+      "text": "cinco",
+      "start": 14.4,
+      "end": 14.738
+    },
+    {
+      "text": "votaron",
+      "start": 14.75,
+      "end": 15.175
+    },
+    {
+      "text": "por",
+      "start": 15.188,
+      "end": 15.363
+    },
+    {
+      "text": "otro",
+      "start": 15.375,
+      "end": 15.65
+    },
+    {
+      "text": "ganó",
+      "start": 15.925,
+      "end": 16.2
+    },
+    {
+      "text": "sin",
+      "start": 16.212,
+      "end": 16.438
+    },
+    {
+      "text": "tener",
+      "start": 16.45,
+      "end": 16.775
+    },
+    {
+      "text": "la",
+      "start": 16.788,
+      "end": 16.875
+    },
+    {
+      "text": "mitad",
+      "start": 16.887,
+      "end": 17.375
+    },
+    {
+      "text": "Eso",
+      "start": 18.238,
+      "end": 18.538
+    },
+    {
+      "text": "es",
+      "start": 18.55,
+      "end": 18.688
+    },
+    {
+      "text": "la",
+      "start": 18.7,
+      "end": 18.762
+    },
+    {
+      "text": "mayoría",
+      "start": 18.775,
+      "end": 19.212
+    },
+    {
+      "text": "simple",
+      "start": 19.225,
+      "end": 19.663
+    },
+    {
+      "text": "basta",
+      "start": 20.0,
+      "end": 20.3
+    },
+    {
+      "text": "con",
+      "start": 20.312,
+      "end": 20.488
+    },
+    {
+      "text": "tener",
+      "start": 20.5,
+      "end": 20.825
+    },
+    {
+      "text": "más",
+      "start": 20.837,
+      "end": 21.112
+    },
+    {
+      "text": "votos",
+      "start": 21.125,
+      "end": 21.475
+    },
+    {
+      "text": "que",
+      "start": 21.488,
+      "end": 21.6
+    },
+    {
+      "text": "los",
+      "start": 21.613,
+      "end": 21.762
+    },
+    {
+      "text": "demás",
+      "start": 21.775,
+      "end": 22.262
+    }
+  ]
+}

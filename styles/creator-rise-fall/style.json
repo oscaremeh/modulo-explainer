@@ -1,0 +1,45 @@
+{
+  "id": "creator-rise-fall",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 44,
+  "titleEn": "Documental del ascenso y la caída de un creador",
+  "titleZh": "博主兴衰与数据纪实",
+  "taglineEn": "Un patinador pasa cuatro años construyendo una audiencia. En tres minutos se van 4.2 millones de suscriptores.",
+  "taglineZh": "一名滑板创作者用了四年积累观众，却在三分钟内失去 420 万订阅者。",
+  "palette": [
+    "#000000",
+    "#FFFFFF",
+    "#CC0714",
+    "#F8BE58",
+    "#E9A28A"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Retrospectivas de creadores",
+    "Historias con analíticas de audiencia",
+    "Comparaciones con el video original"
+  ],
+  "bestForZh": [
+    "创作者兴衰复盘",
+    "观众数据调查",
+    "原片剪辑比对"
+  ],
+  "demoTitleEn": "Cuatro años en oro",
+  "demoTitleZh": "凝成金碑的四年",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas vector portrait and hand-lettered headlines",
+    "Time-synced subscriber curves",
+    "Three.js ACES filmic lighting and soft shadows",
+    "Eight interlocking brushed-gold solids with emissive fracture faces"
+  ],
+  "featured": true,
+  "featuredRank": 9,
+  "fps": 30
+}

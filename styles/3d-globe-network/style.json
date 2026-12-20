@@ -1,0 +1,45 @@
+{
+  "id": "3d-globe-network",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 54,
+  "titleEn": "Red global 3D: cables submarinos y órbita",
+  "titleZh": "三维全球网络与光缆",
+  "taglineEn": "Sigue una señal a través del Atlántico, dentro de un cable de fibra blindado y por la órbita baja de la Tierra.",
+  "taglineZh": "跟随信号跨越大西洋，剖开铠装海缆，再升至近地轨道。",
+  "palette": [
+    "#142235",
+    "#344A61",
+    "#ECF2F6",
+    "#1761AB",
+    "#65CEDD",
+    "#FFAD52"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Videos de infraestructura global de nube y CDN",
+    "Explicaciones de telecomunicaciones, cables submarinos y satélites",
+    "Historias de geopolítica y pagos entre países"
+  ],
+  "bestForZh": [
+    "全球云计算与 CDN 骨干网宣传片",
+    "海底光缆、低轨星链与通信科普",
+    "跨境金融清算与全球化基础设施叙事"
+  ],
+  "demoTitleEn": "Cómo cruza un mensaje el Atlántico",
+  "demoTitleZh": "一条消息如何跨越大西洋",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Contornos de costas en vectores",
+    "GLSL ocean and atmospheric scattering",
+    "Helical cable cutaway",
+    "Orbital relay and projected labels"
+  ],
+  "fps": 30
+}

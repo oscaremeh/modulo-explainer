@@ -1,0 +1,606 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.496,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.45,
+      "text": "En la Segunda Guerra Mundial los barcos",
+      "words": [
+        {
+          "text": "En",
+          "start": 0.1,
+          "end": 0.287
+        },
+        {
+          "text": "la",
+          "start": 0.3,
+          "end": 0.375
+        },
+        {
+          "text": "Segunda",
+          "start": 0.388,
+          "end": 0.8
+        },
+        {
+          "text": "Guerra",
+          "start": 0.812,
+          "end": 1.075
+        },
+        {
+          "text": "Mundial",
+          "start": 1.087,
+          "end": 1.575
+        },
+        {
+          "text": "los",
+          "start": 1.925,
+          "end": 2.075
+        },
+        {
+          "text": "barcos",
+          "start": 2.087,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "start": 2.462,
+      "end": 4.787,
+      "text": "viajaban en convoy bajo la amenaza de",
+      "words": [
+        {
+          "text": "viajaban",
+          "start": 2.462,
+          "end": 2.9
+        },
+        {
+          "text": "en",
+          "start": 2.913,
+          "end": 3.013
+        },
+        {
+          "text": "convoy",
+          "start": 3.025,
+          "end": 3.5
+        },
+        {
+          "text": "bajo",
+          "start": 3.837,
+          "end": 4.075
+        },
+        {
+          "text": "la",
+          "start": 4.088,
+          "end": 4.188
+        },
+        {
+          "text": "amenaza",
+          "start": 4.2,
+          "end": 4.675
+        },
+        {
+          "text": "de",
+          "start": 4.688,
+          "end": 4.787
+        }
+      ]
+    },
+    {
+      "start": 4.8,
+      "end": 7.9,
+      "text": "aviones Los mercantes iban al centro y",
+      "words": [
+        {
+          "text": "aviones",
+          "start": 4.8,
+          "end": 5.4
+        },
+        {
+          "text": "Los",
+          "start": 6.263,
+          "end": 6.487
+        },
+        {
+          "text": "mercantes",
+          "start": 6.5,
+          "end": 7.075
+        },
+        {
+          "text": "iban",
+          "start": 7.088,
+          "end": 7.325
+        },
+        {
+          "text": "al",
+          "start": 7.338,
+          "end": 7.45
+        },
+        {
+          "text": "centro",
+          "start": 7.463,
+          "end": 7.85
+        },
+        {
+          "text": "y",
+          "start": 7.862,
+          "end": 7.9
+        }
+      ]
+    },
+    {
+      "start": 7.912,
+      "end": 11.688,
+      "text": "las escoltas alrededor Con menos escoltas el",
+      "words": [
+        {
+          "text": "las",
+          "start": 7.912,
+          "end": 8.1
+        },
+        {
+          "text": "escoltas",
+          "start": 8.113,
+          "end": 8.663
+        },
+        {
+          "text": "alrededor",
+          "start": 8.675,
+          "end": 9.325
+        },
+        {
+          "text": "Con",
+          "start": 10.188,
+          "end": 10.363
+        },
+        {
+          "text": "menos",
+          "start": 10.375,
+          "end": 10.675
+        },
+        {
+          "text": "escoltas",
+          "start": 10.688,
+          "end": 11.287
+        },
+        {
+          "text": "el",
+          "start": 11.525,
+          "end": 11.688
+        }
+      ]
+    },
+    {
+      "start": 11.7,
+      "end": 15.475,
+      "text": "grupo quedaba expuesto De noche los submarinos",
+      "words": [
+        {
+          "text": "grupo",
+          "start": 11.7,
+          "end": 12.025
+        },
+        {
+          "text": "quedaba",
+          "start": 12.037,
+          "end": 12.4
+        },
+        {
+          "text": "expuesto",
+          "start": 12.412,
+          "end": 13.012
+        },
+        {
+          "text": "De",
+          "start": 13.875,
+          "end": 14.025
+        },
+        {
+          "text": "noche",
+          "start": 14.037,
+          "end": 14.425
+        },
+        {
+          "text": "los",
+          "start": 14.762,
+          "end": 14.862
+        },
+        {
+          "text": "submarinos",
+          "start": 14.875,
+          "end": 15.475
+        }
+      ]
+    },
+    {
+      "start": 15.488,
+      "end": 18.037,
+      "text": "atacaban y un solo torpedo podía hundir",
+      "words": [
+        {
+          "text": "atacaban",
+          "start": 15.488,
+          "end": 16.038
+        },
+        {
+          "text": "y",
+          "start": 16.35,
+          "end": 16.413
+        },
+        {
+          "text": "un",
+          "start": 16.425,
+          "end": 16.562
+        },
+        {
+          "text": "solo",
+          "start": 16.575,
+          "end": 16.837
+        },
+        {
+          "text": "torpedo",
+          "start": 16.85,
+          "end": 17.325
+        },
+        {
+          "text": "podía",
+          "start": 17.337,
+          "end": 17.7
+        },
+        {
+          "text": "hundir",
+          "start": 17.712,
+          "end": 18.037
+        }
+      ]
+    },
+    {
+      "start": 18.05,
+      "end": 21.163,
+      "text": "un barco enorme Tras un ataque cada",
+      "words": [
+        {
+          "text": "un",
+          "start": 18.05,
+          "end": 18.175
+        },
+        {
+          "text": "barco",
+          "start": 18.188,
+          "end": 18.488
+        },
+        {
+          "text": "enorme",
+          "start": 18.5,
+          "end": 18.95
+        },
+        {
+          "text": "Tras",
+          "start": 19.812,
+          "end": 20.075
+        },
+        {
+          "text": "un",
+          "start": 20.087,
+          "end": 20.2
+        },
+        {
+          "text": "ataque",
+          "start": 20.212,
+          "end": 20.662
+        },
+        {
+          "text": "cada",
+          "start": 20.938,
+          "end": 21.163
+        }
+      ]
+    },
+    {
+      "start": 21.175,
+      "end": 22.613,
+      "text": "barco huía por su lado",
+      "words": [
+        {
+          "text": "barco",
+          "start": 21.175,
+          "end": 21.525
+        },
+        {
+          "text": "huía",
+          "start": 21.538,
+          "end": 21.913
+        },
+        {
+          "text": "por",
+          "start": 21.925,
+          "end": 22.113
+        },
+        {
+          "text": "su",
+          "start": 22.125,
+          "end": 22.238
+        },
+        {
+          "text": "lado",
+          "start": 22.25,
+          "end": 22.613
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "En",
+      "start": 0.1,
+      "end": 0.287
+    },
+    {
+      "text": "la",
+      "start": 0.3,
+      "end": 0.375
+    },
+    {
+      "text": "Segunda",
+      "start": 0.388,
+      "end": 0.8
+    },
+    {
+      "text": "Guerra",
+      "start": 0.812,
+      "end": 1.075
+    },
+    {
+      "text": "Mundial",
+      "start": 1.087,
+      "end": 1.575
+    },
+    {
+      "text": "los",
+      "start": 1.925,
+      "end": 2.075
+    },
+    {
+      "text": "barcos",
+      "start": 2.087,
+      "end": 2.45
+    },
+    {
+      "text": "viajaban",
+      "start": 2.462,
+      "end": 2.9
+    },
+    {
+      "text": "en",
+      "start": 2.913,
+      "end": 3.013
+    },
+    {
+      "text": "convoy",
+      "start": 3.025,
+      "end": 3.5
+    },
+    {
+      "text": "bajo",
+      "start": 3.837,
+      "end": 4.075
+    },
+    {
+      "text": "la",
+      "start": 4.088,
+      "end": 4.188
+    },
+    {
+      "text": "amenaza",
+      "start": 4.2,
+      "end": 4.675
+    },
+    {
+      "text": "de",
+      "start": 4.688,
+      "end": 4.787
+    },
+    {
+      "text": "aviones",
+      "start": 4.8,
+      "end": 5.4
+    },
+    {
+      "text": "Los",
+      "start": 6.263,
+      "end": 6.487
+    },
+    {
+      "text": "mercantes",
+      "start": 6.5,
+      "end": 7.075
+    },
+    {
+      "text": "iban",
+      "start": 7.088,
+      "end": 7.325
+    },
+    {
+      "text": "al",
+      "start": 7.338,
+      "end": 7.45
+    },
+    {
+      "text": "centro",
+      "start": 7.463,
+      "end": 7.85
+    },
+    {
+      "text": "y",
+      "start": 7.862,
+      "end": 7.9
+    },
+    {
+      "text": "las",
+      "start": 7.912,
+      "end": 8.1
+    },
+    {
+      "text": "escoltas",
+      "start": 8.113,
+      "end": 8.663
+    },
+    {
+      "text": "alrededor",
+      "start": 8.675,
+      "end": 9.325
+    },
+    {
+      "text": "Con",
+      "start": 10.188,
+      "end": 10.363
+    },
+    {
+      "text": "menos",
+      "start": 10.375,
+      "end": 10.675
+    },
+    {
+      "text": "escoltas",
+      "start": 10.688,
+      "end": 11.287
+    },
+    {
+      "text": "el",
+      "start": 11.525,
+      "end": 11.688
+    },
+    {
+      "text": "grupo",
+      "start": 11.7,
+      "end": 12.025
+    },
+    {
+      "text": "quedaba",
+      "start": 12.037,
+      "end": 12.4
+    },
+    {
+      "text": "expuesto",
+      "start": 12.412,
+      "end": 13.012
+    },
+    {
+      "text": "De",
+      "start": 13.875,
+      "end": 14.025
+    },
+    {
+      "text": "noche",
+      "start": 14.037,
+      "end": 14.425
+    },
+    {
+      "text": "los",
+      "start": 14.762,
+      "end": 14.862
+    },
+    {
+      "text": "submarinos",
+      "start": 14.875,
+      "end": 15.475
+    },
+    {
+      "text": "atacaban",
+      "start": 15.488,
+      "end": 16.038
+    },
+    {
+      "text": "y",
+      "start": 16.35,
+      "end": 16.413
+    },
+    {
+      "text": "un",
+      "start": 16.425,
+      "end": 16.562
+    },
+    {
+      "text": "solo",
+      "start": 16.575,
+      "end": 16.837
+    },
+    {
+      "text": "torpedo",
+      "start": 16.85,
+      "end": 17.325
+    },
+    {
+      "text": "podía",
+      "start": 17.337,
+      "end": 17.7
+    },
+    {
+      "text": "hundir",
+      "start": 17.712,
+      "end": 18.037
+    },
+    {
+      "text": "un",
+      "start": 18.05,
+      "end": 18.175
+    },
+    {
+      "text": "barco",
+      "start": 18.188,
+      "end": 18.488
+    },
+    {
+      "text": "enorme",
+      "start": 18.5,
+      "end": 18.95
+    },
+    {
+      "text": "Tras",
+      "start": 19.812,
+      "end": 20.075
+    },
+    {
+      "text": "un",
+      "start": 20.087,
+      "end": 20.2
+    },
+    {
+      "text": "ataque",
+      "start": 20.212,
+      "end": 20.662
+    },
+    {
+      "text": "cada",
+      "start": 20.938,
+      "end": 21.163
+    },
+    {
+      "text": "barco",
+      "start": 21.175,
+      "end": 21.525
+    },
+    {
+      "text": "huía",
+      "start": 21.538,
+      "end": 21.913
+    },
+    {
+      "text": "por",
+      "start": 21.925,
+      "end": 22.113
+    },
+    {
+      "text": "su",
+      "start": 22.125,
+      "end": 22.238
+    },
+    {
+      "text": "lado",
+      "start": 22.25,
+      "end": 22.613
+    }
+  ]
+}

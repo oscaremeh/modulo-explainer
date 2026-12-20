@@ -1,0 +1,42 @@
+{
+  "id": "bento-keynote",
+  "station": "01-product-launch",
+  "stationTitleEn": "Productos y apps",
+  "stationTitleZh": "产品揭幕与独立开发",
+  "order": 6,
+  "titleEn": "Cuadrícula Bento de presentación",
+  "titleZh": "发布会级 Bento 矩阵",
+  "taglineEn": "Diseño Bento claro, de día y arquitectónico, con acercamientos macro de cámara a chips propios y mosaicos de rendimiento.",
+  "taglineZh": "昼光银建筑感多宫格排版，支持向芯片核心与性能指标平滑推镜特写。",
+  "palette": [
+    "#FBF9F5",
+    "#E5E0D5",
+    "#18181B",
+    "#D4AF37",
+    "#2563EB"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Presentaciones de hardware premium y lanzamientos v2.0",
+    "Muros de resultados y capacidades de modelos de IA",
+    "Notas de versión de SaaS y videos de lanzamiento con varias funciones"
+  ],
+  "bestForZh": [
+    "极简高端硬件与旗舰产品大版本发布会",
+    "AI 大模型跑分与核心能力全景卡墙",
+    "SaaS 多功能重磅更新与卖点汇总短片"
+  ],
+  "demoTitleEn": "Presenta seis especificaciones estrella en una sola cuadrícula de presentación",
+  "demoTitleZh": "昼光钛银 Bento 矩阵：六大核心卖点一镜到底",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Milled six-pocket tray",
+    "Ceramic compartment liners",
+    "Sculpted hardware lift",
+    "Three.js orbital camera"
+  ]
+}

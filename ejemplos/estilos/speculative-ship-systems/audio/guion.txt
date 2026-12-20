@@ -1,0 +1,5 @@
+¿Dos motores encendidos a la vez dan el doble de empuje?
+Dentro de la nave ficticia Quetzal, un núcleo alimenta dos motores iguales.
+En crucero, los motores se turnan para encender.
+En impulso, encienden juntos, y el empuje se duplica.
+El truco: la misma carga dura la mitad del tiempo.

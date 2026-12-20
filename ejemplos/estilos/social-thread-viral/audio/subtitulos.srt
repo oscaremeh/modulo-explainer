@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:01,900
+La dueña de una taquería publica en
+
+2
+00:00:01,913 --> 00:00:05,012
+redes cómo prepara su salsa Un cliente
+
+3
+00:00:05,025 --> 00:00:07,175
+la comparte y cada copia sigue su
+
+4
+00:00:07,188 --> 00:00:10,050
+propio camino Quien la recibe la vuelve
+
+5
+00:00:10,062 --> 00:00:12,263
+a compartir y cada rama se divide
+
+6
+00:00:12,275 --> 00:00:15,488
+otra vez En pocas horas miles la
+
+7
+00:00:15,500 --> 00:00:17,325
+están viendo sin pagar un anuncio

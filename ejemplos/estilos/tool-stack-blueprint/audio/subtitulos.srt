@@ -1,0 +1,23 @@
+1
+00:00:00,100 --> 00:00:01,975
+Un maestro hace solo sus videos de
+
+2
+00:00:01,988 --> 00:00:05,650
+clase capa por capa Primero investiga tres
+
+3
+00:00:05,662 --> 00:00:08,662
+fuentes Luego escribe un guion con una
+
+4
+00:00:08,675 --> 00:00:12,100
+sola idea Con código dibuja cada cuadro
+
+5
+00:00:12,963 --> 00:00:14,950
+Y publica un video horizontal para el
+
+6
+00:00:14,963 --> 00:00:17,038
+aula y otro vertical para el celular

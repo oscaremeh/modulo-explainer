@@ -1,0 +1,18 @@
+node_modules
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+out
+out/
+renders/
+tmp/
+*.tmp.*
+.env
+.env.*
+!.env.example
+salida/
+
+# Voz original de los 132 ejemplos (en el repo va audio/voz.m4a)
+ejemplos/estilos/*/audio/voz.wav

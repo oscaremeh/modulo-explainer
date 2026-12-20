@@ -1,0 +1,566 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 23.28,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.925,
+      "text": "Historia inventada cómo pierdes cuatro millones de",
+      "words": [
+        {
+          "text": "Historia",
+          "start": 0.1,
+          "end": 0.55
+        },
+        {
+          "text": "inventada",
+          "start": 0.562,
+          "end": 1.137
+        },
+        {
+          "text": "cómo",
+          "start": 1.413,
+          "end": 1.65
+        },
+        {
+          "text": "pierdes",
+          "start": 1.663,
+          "end": 2.075
+        },
+        {
+          "text": "cuatro",
+          "start": 2.087,
+          "end": 2.387
+        },
+        {
+          "text": "millones",
+          "start": 2.4,
+          "end": 2.837
+        },
+        {
+          "text": "de",
+          "start": 2.85,
+          "end": 2.925
+        }
+      ]
+    },
+    {
+      "start": 2.938,
+      "end": 6.175,
+      "text": "seguidores en tres horas En cuatro años",
+      "words": [
+        {
+          "text": "seguidores",
+          "start": 2.938,
+          "end": 3.55
+        },
+        {
+          "text": "en",
+          "start": 3.562,
+          "end": 3.688
+        },
+        {
+          "text": "tres",
+          "start": 3.7,
+          "end": 3.95
+        },
+        {
+          "text": "horas",
+          "start": 3.962,
+          "end": 4.4
+        },
+        {
+          "text": "En",
+          "start": 5.263,
+          "end": 5.45
+        },
+        {
+          "text": "cuatro",
+          "start": 5.463,
+          "end": 5.825
+        },
+        {
+          "text": "años",
+          "start": 5.838,
+          "end": 6.175
+        }
+      ]
+    },
+    {
+      "start": 6.412,
+      "end": 9.975,
+      "text": "sus videos en patineta sumaron fans Llegó",
+      "words": [
+        {
+          "text": "sus",
+          "start": 6.412,
+          "end": 6.662
+        },
+        {
+          "text": "videos",
+          "start": 6.675,
+          "end": 7.087
+        },
+        {
+          "text": "en",
+          "start": 7.1,
+          "end": 7.212
+        },
+        {
+          "text": "patineta",
+          "start": 7.225,
+          "end": 7.75
+        },
+        {
+          "text": "sumaron",
+          "start": 7.763,
+          "end": 8.25
+        },
+        {
+          "text": "fans",
+          "start": 8.262,
+          "end": 8.787
+        },
+        {
+          "text": "Llegó",
+          "start": 9.65,
+          "end": 9.975
+        }
+      ]
+    },
+    {
+      "start": 9.988,
+      "end": 11.7,
+      "text": "a diez millones y ganó su placa",
+      "words": [
+        {
+          "text": "a",
+          "start": 9.988,
+          "end": 10.0
+        },
+        {
+          "text": "diez",
+          "start": 10.012,
+          "end": 10.3
+        },
+        {
+          "text": "millones",
+          "start": 10.312,
+          "end": 10.838
+        },
+        {
+          "text": "y",
+          "start": 10.85,
+          "end": 10.9
+        },
+        {
+          "text": "ganó",
+          "start": 10.912,
+          "end": 11.2
+        },
+        {
+          "text": "su",
+          "start": 11.213,
+          "end": 11.363
+        },
+        {
+          "text": "placa",
+          "start": 11.375,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "start": 11.713,
+      "end": 15.438,
+      "text": "de diamante Luego la plataforma borró cuentas",
+      "words": [
+        {
+          "text": "de",
+          "start": 11.713,
+          "end": 11.812
+        },
+        {
+          "text": "diamante",
+          "start": 11.825,
+          "end": 12.4
+        },
+        {
+          "text": "Luego",
+          "start": 13.262,
+          "end": 13.688
+        },
+        {
+          "text": "la",
+          "start": 14.0,
+          "end": 14.1
+        },
+        {
+          "text": "plataforma",
+          "start": 14.113,
+          "end": 14.7
+        },
+        {
+          "text": "borró",
+          "start": 14.713,
+          "end": 15.013
+        },
+        {
+          "text": "cuentas",
+          "start": 15.025,
+          "end": 15.438
+        }
+      ]
+    },
+    {
+      "start": 15.45,
+      "end": 17.75,
+      "text": "falsas y muchos de sus seguidores eran",
+      "words": [
+        {
+          "text": "falsas",
+          "start": 15.45,
+          "end": 15.95
+        },
+        {
+          "text": "y",
+          "start": 16.188,
+          "end": 16.262
+        },
+        {
+          "text": "muchos",
+          "start": 16.275,
+          "end": 16.675
+        },
+        {
+          "text": "de",
+          "start": 16.688,
+          "end": 16.762
+        },
+        {
+          "text": "sus",
+          "start": 16.775,
+          "end": 16.938
+        },
+        {
+          "text": "seguidores",
+          "start": 16.95,
+          "end": 17.525
+        },
+        {
+          "text": "eran",
+          "start": 17.538,
+          "end": 17.75
+        }
+      ]
+    },
+    {
+      "start": 17.762,
+      "end": 21.875,
+      "text": "comprados Tres horas después tenía cuatro millones",
+      "words": [
+        {
+          "text": "comprados",
+          "start": 17.762,
+          "end": 18.462
+        },
+        {
+          "text": "Tres",
+          "start": 19.325,
+          "end": 19.625
+        },
+        {
+          "text": "horas",
+          "start": 19.637,
+          "end": 19.875
+        },
+        {
+          "text": "después",
+          "start": 19.887,
+          "end": 20.412
+        },
+        {
+          "text": "tenía",
+          "start": 20.675,
+          "end": 21.025
+        },
+        {
+          "text": "cuatro",
+          "start": 21.038,
+          "end": 21.375
+        },
+        {
+          "text": "millones",
+          "start": 21.387,
+          "end": 21.875
+        }
+      ]
+    },
+    {
+      "start": 21.887,
+      "end": 22.4,
+      "text": "menos",
+      "words": [
+        {
+          "text": "menos",
+          "start": 21.887,
+          "end": 22.4
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Historia",
+      "start": 0.1,
+      "end": 0.55
+    },
+    {
+      "text": "inventada",
+      "start": 0.562,
+      "end": 1.137
+    },
+    {
+      "text": "cómo",
+      "start": 1.413,
+      "end": 1.65
+    },
+    {
+      "text": "pierdes",
+      "start": 1.663,
+      "end": 2.075
+    },
+    {
+      "text": "cuatro",
+      "start": 2.087,
+      "end": 2.387
+    },
+    {
+      "text": "millones",
+      "start": 2.4,
+      "end": 2.837
+    },
+    {
+      "text": "de",
+      "start": 2.85,
+      "end": 2.925
+    },
+    {
+      "text": "seguidores",
+      "start": 2.938,
+      "end": 3.55
+    },
+    {
+      "text": "en",
+      "start": 3.562,
+      "end": 3.688
+    },
+    {
+      "text": "tres",
+      "start": 3.7,
+      "end": 3.95
+    },
+    {
+      "text": "horas",
+      "start": 3.962,
+      "end": 4.4
+    },
+    {
+      "text": "En",
+      "start": 5.263,
+      "end": 5.45
+    },
+    {
+      "text": "cuatro",
+      "start": 5.463,
+      "end": 5.825
+    },
+    {
+      "text": "años",
+      "start": 5.838,
+      "end": 6.175
+    },
+    {
+      "text": "sus",
+      "start": 6.412,
+      "end": 6.662
+    },
+    {
+      "text": "videos",
+      "start": 6.675,
+      "end": 7.087
+    },
+    {
+      "text": "en",
+      "start": 7.1,
+      "end": 7.212
+    },
+    {
+      "text": "patineta",
+      "start": 7.225,
+      "end": 7.75
+    },
+    {
+      "text": "sumaron",
+      "start": 7.763,
+      "end": 8.25
+    },
+    {
+      "text": "fans",
+      "start": 8.262,
+      "end": 8.787
+    },
+    {
+      "text": "Llegó",
+      "start": 9.65,
+      "end": 9.975
+    },
+    {
+      "text": "a",
+      "start": 9.988,
+      "end": 10.0
+    },
+    {
+      "text": "diez",
+      "start": 10.012,
+      "end": 10.3
+    },
+    {
+      "text": "millones",
+      "start": 10.312,
+      "end": 10.838
+    },
+    {
+      "text": "y",
+      "start": 10.85,
+      "end": 10.9
+    },
+    {
+      "text": "ganó",
+      "start": 10.912,
+      "end": 11.2
+    },
+    {
+      "text": "su",
+      "start": 11.213,
+      "end": 11.363
+    },
+    {
+      "text": "placa",
+      "start": 11.375,
+      "end": 11.7
+    },
+    {
+      "text": "de",
+      "start": 11.713,
+      "end": 11.812
+    },
+    {
+      "text": "diamante",
+      "start": 11.825,
+      "end": 12.4
+    },
+    {
+      "text": "Luego",
+      "start": 13.262,
+      "end": 13.688
+    },
+    {
+      "text": "la",
+      "start": 14.0,
+      "end": 14.1
+    },
+    {
+      "text": "plataforma",
+      "start": 14.113,
+      "end": 14.7
+    },
+    {
+      "text": "borró",
+      "start": 14.713,
+      "end": 15.013
+    },
+    {
+      "text": "cuentas",
+      "start": 15.025,
+      "end": 15.438
+    },
+    {
+      "text": "falsas",
+      "start": 15.45,
+      "end": 15.95
+    },
+    {
+      "text": "y",
+      "start": 16.188,
+      "end": 16.262
+    },
+    {
+      "text": "muchos",
+      "start": 16.275,
+      "end": 16.675
+    },
+    {
+      "text": "de",
+      "start": 16.688,
+      "end": 16.762
+    },
+    {
+      "text": "sus",
+      "start": 16.775,
+      "end": 16.938
+    },
+    {
+      "text": "seguidores",
+      "start": 16.95,
+      "end": 17.525
+    },
+    {
+      "text": "eran",
+      "start": 17.538,
+      "end": 17.75
+    },
+    {
+      "text": "comprados",
+      "start": 17.762,
+      "end": 18.462
+    },
+    {
+      "text": "Tres",
+      "start": 19.325,
+      "end": 19.625
+    },
+    {
+      "text": "horas",
+      "start": 19.637,
+      "end": 19.875
+    },
+    {
+      "text": "después",
+      "start": 19.887,
+      "end": 20.412
+    },
+    {
+      "text": "tenía",
+      "start": 20.675,
+      "end": 21.025
+    },
+    {
+      "text": "cuatro",
+      "start": 21.038,
+      "end": 21.375
+    },
+    {
+      "text": "millones",
+      "start": 21.387,
+      "end": 21.875
+    },
+    {
+      "text": "menos",
+      "start": 21.887,
+      "end": 22.4
+    }
+  ]
+}

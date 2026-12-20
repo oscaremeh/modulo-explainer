@@ -1,0 +1,566 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.128,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.812,
+      "text": "El primer día empezar cuesta un montón",
+      "words": [
+        {
+          "text": "El",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "primer",
+          "start": 0.312,
+          "end": 0.65
+        },
+        {
+          "text": "día",
+          "start": 0.662,
+          "end": 0.988
+        },
+        {
+          "text": "empezar",
+          "start": 1.225,
+          "end": 1.738
+        },
+        {
+          "text": "cuesta",
+          "start": 1.75,
+          "end": 2.112
+        },
+        {
+          "text": "un",
+          "start": 2.125,
+          "end": 2.263
+        },
+        {
+          "text": "montón",
+          "start": 2.275,
+          "end": 2.812
+        }
+      ]
+    },
+    {
+      "start": 3.675,
+      "end": 5.987,
+      "text": "Suena la alarma esa es la señal",
+      "words": [
+        {
+          "text": "Suena",
+          "start": 3.675,
+          "end": 4.05
+        },
+        {
+          "text": "la",
+          "start": 4.062,
+          "end": 4.188
+        },
+        {
+          "text": "alarma",
+          "start": 4.2,
+          "end": 4.663
+        },
+        {
+          "text": "esa",
+          "start": 4.95,
+          "end": 5.237
+        },
+        {
+          "text": "es",
+          "start": 5.25,
+          "end": 5.4
+        },
+        {
+          "text": "la",
+          "start": 5.412,
+          "end": 5.487
+        },
+        {
+          "text": "señal",
+          "start": 5.5,
+          "end": 5.987
+        }
+      ]
+    },
+    {
+      "start": 6.85,
+      "end": 8.838,
+      "text": "Te levantas y sales a correr la",
+      "words": [
+        {
+          "text": "Te",
+          "start": 6.85,
+          "end": 6.962
+        },
+        {
+          "text": "levantas",
+          "start": 6.975,
+          "end": 7.487
+        },
+        {
+          "text": "y",
+          "start": 7.5,
+          "end": 7.55
+        },
+        {
+          "text": "sales",
+          "start": 7.562,
+          "end": 7.95
+        },
+        {
+          "text": "a",
+          "start": 7.963,
+          "end": 8.025
+        },
+        {
+          "text": "correr",
+          "start": 8.037,
+          "end": 8.412
+        },
+        {
+          "text": "la",
+          "start": 8.738,
+          "end": 8.838
+        }
+      ]
+    },
+    {
+      "start": 8.85,
+      "end": 12.15,
+      "text": "rutina Al terminar te sientes bien la",
+      "words": [
+        {
+          "text": "rutina",
+          "start": 8.85,
+          "end": 9.387
+        },
+        {
+          "text": "Al",
+          "start": 10.25,
+          "end": 10.438
+        },
+        {
+          "text": "terminar",
+          "start": 10.45,
+          "end": 10.925
+        },
+        {
+          "text": "te",
+          "start": 10.938,
+          "end": 11.05
+        },
+        {
+          "text": "sientes",
+          "start": 11.062,
+          "end": 11.488
+        },
+        {
+          "text": "bien",
+          "start": 11.5,
+          "end": 11.75
+        },
+        {
+          "text": "la",
+          "start": 12.062,
+          "end": 12.15
+        }
+      ]
+    },
+    {
+      "start": 12.162,
+      "end": 15.312,
+      "text": "recompensa Y cada vuelta del ciclo une",
+      "words": [
+        {
+          "text": "recompensa",
+          "start": 12.162,
+          "end": 12.912
+        },
+        {
+          "text": "Y",
+          "start": 13.775,
+          "end": 13.912
+        },
+        {
+          "text": "cada",
+          "start": 13.925,
+          "end": 14.175
+        },
+        {
+          "text": "vuelta",
+          "start": 14.188,
+          "end": 14.488
+        },
+        {
+          "text": "del",
+          "start": 14.5,
+          "end": 14.675
+        },
+        {
+          "text": "ciclo",
+          "start": 14.688,
+          "end": 15.062
+        },
+        {
+          "text": "une",
+          "start": 15.075,
+          "end": 15.312
+        }
+      ]
+    },
+    {
+      "start": 15.325,
+      "end": 16.825,
+      "text": "un poco más la alarma con tu",
+      "words": [
+        {
+          "text": "un",
+          "start": 15.325,
+          "end": 15.462
+        },
+        {
+          "text": "poco",
+          "start": 15.475,
+          "end": 15.75
+        },
+        {
+          "text": "más",
+          "start": 15.762,
+          "end": 16.025
+        },
+        {
+          "text": "la",
+          "start": 16.038,
+          "end": 16.125
+        },
+        {
+          "text": "alarma",
+          "start": 16.137,
+          "end": 16.512
+        },
+        {
+          "text": "con",
+          "start": 16.525,
+          "end": 16.712
+        },
+        {
+          "text": "tu",
+          "start": 16.725,
+          "end": 16.825
+        }
+      ]
+    },
+    {
+      "start": 16.837,
+      "end": 20.838,
+      "text": "primer paso Semanas después suena y simplemente",
+      "words": [
+        {
+          "text": "primer",
+          "start": 16.837,
+          "end": 17.175
+        },
+        {
+          "text": "paso",
+          "start": 17.188,
+          "end": 17.587
+        },
+        {
+          "text": "Semanas",
+          "start": 18.45,
+          "end": 18.988
+        },
+        {
+          "text": "después",
+          "start": 19.0,
+          "end": 19.475
+        },
+        {
+          "text": "suena",
+          "start": 19.725,
+          "end": 20.075
+        },
+        {
+          "text": "y",
+          "start": 20.087,
+          "end": 20.15
+        },
+        {
+          "text": "simplemente",
+          "start": 20.163,
+          "end": 20.838
+        }
+      ]
+    },
+    {
+      "start": 20.85,
+      "end": 21.3,
+      "text": "vas",
+      "words": [
+        {
+          "text": "vas",
+          "start": 20.85,
+          "end": 21.263
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "El",
+      "start": 0.1,
+      "end": 0.3
+    },
+    {
+      "text": "primer",
+      "start": 0.312,
+      "end": 0.65
+    },
+    {
+      "text": "día",
+      "start": 0.662,
+      "end": 0.988
+    },
+    {
+      "text": "empezar",
+      "start": 1.225,
+      "end": 1.738
+    },
+    {
+      "text": "cuesta",
+      "start": 1.75,
+      "end": 2.112
+    },
+    {
+      "text": "un",
+      "start": 2.125,
+      "end": 2.263
+    },
+    {
+      "text": "montón",
+      "start": 2.275,
+      "end": 2.812
+    },
+    {
+      "text": "Suena",
+      "start": 3.675,
+      "end": 4.05
+    },
+    {
+      "text": "la",
+      "start": 4.062,
+      "end": 4.188
+    },
+    {
+      "text": "alarma",
+      "start": 4.2,
+      "end": 4.663
+    },
+    {
+      "text": "esa",
+      "start": 4.95,
+      "end": 5.237
+    },
+    {
+      "text": "es",
+      "start": 5.25,
+      "end": 5.4
+    },
+    {
+      "text": "la",
+      "start": 5.412,
+      "end": 5.487
+    },
+    {
+      "text": "señal",
+      "start": 5.5,
+      "end": 5.987
+    },
+    {
+      "text": "Te",
+      "start": 6.85,
+      "end": 6.962
+    },
+    {
+      "text": "levantas",
+      "start": 6.975,
+      "end": 7.487
+    },
+    {
+      "text": "y",
+      "start": 7.5,
+      "end": 7.55
+    },
+    {
+      "text": "sales",
+      "start": 7.562,
+      "end": 7.95
+    },
+    {
+      "text": "a",
+      "start": 7.963,
+      "end": 8.025
+    },
+    {
+      "text": "correr",
+      "start": 8.037,
+      "end": 8.412
+    },
+    {
+      "text": "la",
+      "start": 8.738,
+      "end": 8.838
+    },
+    {
+      "text": "rutina",
+      "start": 8.85,
+      "end": 9.387
+    },
+    {
+      "text": "Al",
+      "start": 10.25,
+      "end": 10.438
+    },
+    {
+      "text": "terminar",
+      "start": 10.45,
+      "end": 10.925
+    },
+    {
+      "text": "te",
+      "start": 10.938,
+      "end": 11.05
+    },
+    {
+      "text": "sientes",
+      "start": 11.062,
+      "end": 11.488
+    },
+    {
+      "text": "bien",
+      "start": 11.5,
+      "end": 11.75
+    },
+    {
+      "text": "la",
+      "start": 12.062,
+      "end": 12.15
+    },
+    {
+      "text": "recompensa",
+      "start": 12.162,
+      "end": 12.912
+    },
+    {
+      "text": "Y",
+      "start": 13.775,
+      "end": 13.912
+    },
+    {
+      "text": "cada",
+      "start": 13.925,
+      "end": 14.175
+    },
+    {
+      "text": "vuelta",
+      "start": 14.188,
+      "end": 14.488
+    },
+    {
+      "text": "del",
+      "start": 14.5,
+      "end": 14.675
+    },
+    {
+      "text": "ciclo",
+      "start": 14.688,
+      "end": 15.062
+    },
+    {
+      "text": "une",
+      "start": 15.075,
+      "end": 15.312
+    },
+    {
+      "text": "un",
+      "start": 15.325,
+      "end": 15.462
+    },
+    {
+      "text": "poco",
+      "start": 15.475,
+      "end": 15.75
+    },
+    {
+      "text": "más",
+      "start": 15.762,
+      "end": 16.025
+    },
+    {
+      "text": "la",
+      "start": 16.038,
+      "end": 16.125
+    },
+    {
+      "text": "alarma",
+      "start": 16.137,
+      "end": 16.512
+    },
+    {
+      "text": "con",
+      "start": 16.525,
+      "end": 16.712
+    },
+    {
+      "text": "tu",
+      "start": 16.725,
+      "end": 16.825
+    },
+    {
+      "text": "primer",
+      "start": 16.837,
+      "end": 17.175
+    },
+    {
+      "text": "paso",
+      "start": 17.188,
+      "end": 17.587
+    },
+    {
+      "text": "Semanas",
+      "start": 18.45,
+      "end": 18.988
+    },
+    {
+      "text": "después",
+      "start": 19.0,
+      "end": 19.475
+    },
+    {
+      "text": "suena",
+      "start": 19.725,
+      "end": 20.075
+    },
+    {
+      "text": "y",
+      "start": 20.087,
+      "end": 20.15
+    },
+    {
+      "text": "simplemente",
+      "start": 20.163,
+      "end": 20.838
+    },
+    {
+      "text": "vas",
+      "start": 20.85,
+      "end": 21.263
+    }
+  ]
+}

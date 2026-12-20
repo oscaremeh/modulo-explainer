@@ -1,0 +1,46 @@
+{
+  "id": "sports-telestrator",
+  "station": "08-creative-brand",
+  "stationTitleEn": "Ensayos de cine y oficio visual",
+  "stationTitleZh": "电影感视觉随笔与先锋美学",
+  "order": 132,
+  "titleEn": "Telestrador táctico deportivo en 3D",
+  "titleZh": "赛场定格战术图解",
+  "taglineEn": "Un extremo jala a un defensa hacia la banda. Congela la jugada, dibuja el carril de pase y mira cómo se desarrolla el movimiento.",
+  "taglineZh": "边锋拉开防线，定格画出传球线路，再回到实战看空当如何形成。",
+  "palette": [
+    "#2BCE7D",
+    "#128455",
+    "#FFDA59",
+    "#101827",
+    "#F5FF40",
+    "#ED3651",
+    "#FFFEF2"
+  ],
+  "bgm": "minimal_pad",
+  "bestForEn": [
+    "Análisis tácticos de futbol y basquetbol",
+    "Analogías de estrategia competitiva y posicionamiento en el mercado",
+    "Revisiones de partidas de esports y jugadas cuadro por cuadro"
+  ],
+  "bestForZh": [
+    "足球与体育赛事战术定格复盘",
+    "商业博弈、错位竞争与战略拆解",
+    "电竞赛事关键团战逐帧画笔精讲"
+  ],
+  "demoTitleEn": "Juego de posición",
+  "demoTitleZh": "位置打法",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js perspective camera",
+    "Cel-shaded vector illustration",
+    "Seeded letterpress type",
+    "Freeze-frame telestration",
+    "Projected goal net and ball physics"
+  ],
+  "fps": 30
+}

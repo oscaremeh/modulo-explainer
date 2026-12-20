@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,650
+Una retícula invisible ordena todo el cartel
+
+2
+00:00:03,513 --> 00:00:05,763
+Hasta una curva respeta la línea base
+
+3
+00:00:06,625 --> 00:00:08,738
+El espacio entre bloques marca el ritmo
+
+4
+00:00:09,600 --> 00:00:11,600
+Lo que falta también habla el ojo
+
+5
+00:00:11,613 --> 00:00:14,550
+cierra el círculo Una diagonal mueve el
+
+6
+00:00:14,562 --> 00:00:16,737
+peso y el espacio en blanco devuelve
+
+7
+00:00:16,750 --> 00:00:17,325
+la calma

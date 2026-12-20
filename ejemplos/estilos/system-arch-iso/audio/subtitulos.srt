@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,887
+Por qué tu perfil carga más rápido
+
+2
+00:00:01,900 --> 00:00:04,987
+la segunda vez Un balanceador manda tu
+
+3
+00:00:05,000 --> 00:00:07,887
+petición a uno de los servidores La
+
+4
+00:00:07,900 --> 00:00:10,300
+caché todavía no tiene tu perfil así
+
+5
+00:00:10,312 --> 00:00:11,637
+que el servidor lo lee de la
+
+6
+00:00:11,650 --> 00:00:14,438
+base de datos y luego guarda una
+
+7
+00:00:14,450 --> 00:00:16,150
+copia de tu perfil en la caché
+
+8
+00:00:17,025 --> 00:00:19,562
+La segunda vez la caché responde sola
+
+9
+00:00:19,825 --> 00:00:21,488
+sin tocar la base de datos

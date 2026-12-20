@@ -1,0 +1,1 @@
+Un chip está lleno de interruptores diminutos. Baja el voltaje de control y la corriente se apaga. Un aislante separa la compuerta del silicio. Con carga positiva, atrae electrones, que cruzan de la fuente al drenador. La corriente se dibuja al revés. La pila no cambia, pero más voltaje da más corriente.

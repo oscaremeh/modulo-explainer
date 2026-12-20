@@ -1,0 +1,46 @@
+{
+  "id": "halftone-editorial-map",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigaciones, fraudes y crímenes reales",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "order": 41,
+  "titleEn": "Editorial en semitonos y mapa en relieve",
+  "titleZh": "新闻地形图与荧光批注",
+  "taglineEn": "Recorre la costa de Vancouver desde la órbita y luego mira cómo una torre delgada se encuentra con la calle.",
+  "taglineZh": "从卫星地形图推近温哥华海岸，拆解细高塔楼如何与街道衔接。",
+  "palette": [
+    "#FFDB26",
+    "#FFFDF7",
+    "#131313",
+    "#E9DBBE",
+    "#8FB4B4",
+    "#183953",
+    "#231425"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Urbanismo y arquitectura",
+    "Comparaciones geográficas",
+    "Investigaciones documentales"
+  ],
+  "bestForZh": [
+    "城市规划与建筑",
+    "区域地理对比",
+    "调查纪录片"
+  ],
+  "demoTitleEn": "Por qué Vancouver crece hacia arriba",
+  "demoTitleZh": "温哥华为什么向上生长？",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Satellite relief with elevation displacement",
+    "Textured print cartography",
+    "Photographic magnification",
+    "Orthographic architectural model",
+    "Spherical night map and great-circle arcs"
+  ]
+}

@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acertijo: la esfera de oro — modulo-explainer</title>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { smoothstep, TAU } from "/core/runtime/motion.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
+
+const DURATION = 20;
+const acts = [
+  ["Busca el oro", "Tres cajas cerradas"],
+  ["Una pista", "La caja más alta"],
+  ["Cinco tiempos", "Elige tu letra"],
+  ["Caja B", "La columna más alta"],
+];
+
+// Guion y tiempos: salen de audio/subtitulos.json (edge-tts, es-MX).
+// Cada línea tiene las mismas palabras que audio/guion.txt, en el mismo orden.
+const LINEAS_TEXTO = [
+  "Acertijo rápido: tres cajas, y solo una guarda una esfera de oro.", // 0 · escena 1
+  "La pista: el premio está en la caja que queda más alta.",           // 1 · escena 2
+  "El metrónomo marca cinco tiempos. Elige tu letra antes del último.", // 2 · escena 3
+  "Es la caja B: su columna es la más alta.",                          // 3 · escena 4
+];
+const datos = await fetch(new URL("./audio/subtitulos.json", import.meta.url)).then((r) => r.json());
+const palabrasVoz = datos.words || [];
+let cursor = 0;
+const LINEAS = LINEAS_TEXTO.map((texto) => {
+  const n = texto.split(/\s+/).filter(Boolean).length;
+  const ws = palabrasVoz.slice(cursor, cursor + n);
+  cursor += n;
+  return { texto, start: ws[0].start, end: ws[ws.length - 1].end };
+});
+LINEAS.forEach((l, i) => {
+  const sig = LINEAS[i + 1];
+  l.hasta = sig ? Math.min(sig.start - 0.06, l.end + 0.9) : Math.min(l.end + 1.0, DURATION - 0.1);
+});
+// tw(línea) = segundo en que la voz dice la primera palabra de esa línea
+const tw = (li) => Math.round(LINEAS[li].start * 100) / 100;
+
+// Cada escena empieza cuando la voz dice su primera palabra.
+const SCENES = [
+  { id: "Busca el oro", start: 0.0, end: tw(1) },
+  { id: "Una pista", start: tw(1), end: tw(2) },
+  { id: "Cinco tiempos", start: tw(2), end: tw(3) },
+  { id: "Caja B", start: tw(3), end: DURATION },
+];
+// La animación del demo usa escenas de 5 s; se reacomoda escena por escena.
+const sceneAt = (t) => { let k = 0; SCENES.forEach((s, i) => { if (t >= s.start) k = i; }); return k; };
+const demoTime = (t) => {
+  const i = sceneAt(t), s = SCENES[i];
+  return 5 * i + 5 * Math.max(0, Math.min(1, (t - s.start) / (s.end - s.start)));
+};
+const realTime = (d) => {
+  const i = Math.min(3, Math.floor(d / 5)), s = SCENES[i];
+  return s.start + (d - 5 * i) / 5 * (s.end - s.start);
+};
+
+const chapters = SCENES.map((s) => ({ title: s.id, start: s.start, end: s.end }));
+const captions = LINEAS.map((l) => ({ start: l.start, end: l.hasta, text: l.texto }));
+// Mismos efectos que el demo: cinco golpes repartidos en la escena 3 y la apertura en la escena 4.
+const events = [0, 1, 2, 3, 4].map(k => ({ t: SCENES[2].start + k * (SCENES[2].end - SCENES[2].start) / 5, sfx: "shutter" }));
+events.push({ t: realTime(15.65), sfx: "whoosh" }, { t: realTime(17.1), sfx: "chime" });
+const st = new ExplainerStage({
+  id: "quiz-countdown-hook", title: "Acertijo: la esfera de oro", bg: "#FBF9F5", duration: DURATION,
+  chapters, captions, events,
+});
+st.meta.lang = "es";
+st.meta.guion = LINEAS_TEXTO.join(" ");
+st.meta.voz = datos.voice;
+st.meta.bgm = "cyber_grid";
+st.meta.narration = LINEAS_TEXTO.join(" ");
+// The physical-world compositor reads logical width and height on every aspect change.
+Object.defineProperties(st, { width: { get: () => st.W }, height: { get: () => st.H } });
+const world = createPhysicalWorld("gallery-daylight", { shadowSpan: 7 });
+const { scene, camera } = world;
+
+function part(geometry, material, x, y, z, parent = scene) {
+  const mesh = new THREE.Mesh(geometry, material);
+  mesh.position.set(x, y, z);
+  mesh.castShadow = mesh.receiveShadow = true;
+  parent.add(mesh);
+  return mesh;
+}
+
+const brass = PhysicalMaterials.brushedMetal("#B38947", 0.87, 0.30);
+const bright = PhysicalMaterials.brushedMetal("#F1C56B");
+const enamel = PhysicalMaterials.matteCeramic("#24477C");
+const ceramic = PhysicalMaterials.matteCeramic("#F6F0E4");
+const plinths = ["#1E293B", "#2563EB", "#D97706"].map(color => PhysicalMaterials.stone(color));
+const ensemble = new THREE.Group();
+ensemble.scale.setScalar(1.5);
+scene.add(ensemble);
+const gold = PhysicalMaterials.brushedMetal("#FFBC38");
+gold.emissive.set("#F9A126");
+
+function block(w, h, d, mat, x, y, z, parent) {
+  return part(new THREE.BoxGeometry(w, h, d), mat, x, y, z, parent);
+}
+function turned(profile, mat, x, y, z, parent) {
+  const points = profile.map(([r, h]) => new THREE.Vector2(r, h));
+  return part(new THREE.LatheGeometry(points, 64), mat, x, y, z, parent);
+}
+const vessels = [];
+for (const [index, letter] of ["A", "B", "C"].entries()) {
+  const station = new THREE.Group();
+  ensemble.add(station);
+  const height = [1.34, 1.74, 1.08][index];
+  turned([[0.01,0],[0.78,0],[0.84,0.06],[0.84,0.15],[0.78,0.19],
+    [0.78,height-0.10],[0.83,height-0.065],[0.83,height],[0.01,height]],
+    plinths[index], 0, 0, 0, station);
+  const piston = part(new THREE.CylinderGeometry(0.39,0.39,1,48), brass, 0, height, 0, station);
+  const box = new THREE.Group();
+  station.add(box);
+  block(1.32, 0.12, 1.32, ceramic, 0, 0.06, 0, box);
+  block(1.32, 1.02, 0.12, ceramic, 0, 0.63, 0.60, box);
+  block(1.32, 1.02, 0.12, ceramic, 0, 0.63, -0.60, box);
+  for (const side of [-1,1]) block(0.12, 1.02, 1.08, ceramic, side * 0.60, 0.63, 0, box);
+  const hinge = new THREE.Group();
+  hinge.position.set(0, 1.15, -0.60);
+  box.add(hinge);
+  block(1.35, 0.13, 1.35, ceramic, 0, 0.068, 0.60, hinge);
+  block(1.28, 0.024, 1.28, brass, 0, 0, 0.60, hinge);
+  const pin = part(new THREE.CylinderGeometry(0.073, 0.073, 1.19, 24), brass, 0, 0, 0, hinge);
+  pin.rotation.z = Math.PI / 2;
+
+  // Transfer lettering fired onto the porcelain front.
+  const decal = document.createElement("canvas");
+  decal.width = decal.height = 192;
+  const g = decal.getContext("2d");
+  g.font = "bold 152px Georgia";
+  g.textAlign = "center"; g.textBaseline = "middle";
+  g.fillStyle = "#233E6B"; g.fillText(letter, 96, 105);
+  const map = new THREE.CanvasTexture(decal);
+  map.colorSpace = THREE.SRGBColorSpace;
+  const transfer = new THREE.MeshStandardMaterial({ map, transparent: true, depthWrite: false });
+  const label = part(new THREE.PlaneGeometry(0.78, 0.78), transfer, 0, 0.59, 0.665, box);
+  label.castShadow = false;
+  vessels.push({ station, height, box, piston, hinge });
+}
+const middle = vessels[1];
+const prize = part(new THREE.SphereGeometry(0.42, 64, 40), gold, 0, 0.58, 0, middle.box);
+const glow = new THREE.PointLight(0xffb83b, 0, 3);
+prize.add(glow);
+
+const clock = new THREE.Group();
+ensemble.add(clock);
+function housing(w0, w1, depth0, depth1, h, mat, y) {
+  const geom = new THREE.BoxGeometry(1, 1, 1);
+  const pos = geom.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const top = pos.getY(i) > 0;
+    pos.setXYZ(i, pos.getX(i) * (top ? w1 : w0), (pos.getY(i) + 0.5) * h,
+      pos.getZ(i) * (top ? depth1 : depth0));
+  }
+  geom.computeVertexNormals();
+  return part(geom, mat, 0, y, 0, clock);
+}
+block(1.02, 0.11, 0.86, enamel, 0, 0.065, 0, clock);
+housing(1.01, 0.25, 0.82, 0.31, 1.93, brass, 0.12);
+const face = housing(0.78, 0.15, 0.01, 0.01, 1.63, enamel, 0.23);
+face.rotation.x = -0.132;
+face.position.z = 0.409;
+for (let i = 0; i < 10; i++) {
+  const y = 0.51 + i * 0.14;
+  const z = 0.425 - (y - 0.23) * 0.132;
+  block(i % 3 === 0 ? 0.22 : 0.115, 0.018, 0.014, bright, 0, y, z, clock);
+}
+const pendulum = new THREE.Group();
+pendulum.position.set(0, 0.39, 0.465);
+clock.add(pendulum);
+block(0.057, 1.65, 0.045, bright, 0, 0.76, 0, pendulum);
+block(0.24, 0.23, 0.13, brass, 0, 1.10, 0.045, pendulum);
+const axle = part(new THREE.CylinderGeometry(0.085, 0.085, 0.12, 32), bright, 0, 0, 0.04, pendulum);
+axle.rotation.x = Math.PI / 2;
+
+st.start(tReal => {
+  const t = demoTime(tReal);
+  const lift = smoothstep(15, 16.0, t);
+  const open = smoothstep(15.65, 17.2, t);
+  const emerge = smoothstep(16.55, 18.0, t);
+  for (const [i, v] of vessels.entries()) {
+    v.station.position.set((i - 1) * (st.isPortrait ? 1.82 : 2.19) + 0.62, 0, i === 1 ? -0.74 : 0);
+    const rise = v === middle ? 0.50 * lift : 0;
+    v.piston.scale.y = Math.max(0.001, rise);
+    v.piston.position.y = v.height + rise / 2;
+    v.box.position.y = v.height + rise;
+  }
+  middle.hinge.rotation.x = -2.33 * open;
+  prize.position.y = 0.58 + 1.15 * emerge;
+  gold.emissiveIntensity = 0.22 * emerge;
+  glow.intensity = 2 * emerge;
+  clock.position.set(st.isPortrait ? -1.60 : -2.32, 0, st.isPortrait ? 1.91 : 1.47);
+  clock.rotation.y = 0.13;
+  pendulum.rotation.z = 0.52 * Math.cos(Math.PI * t) * (1 - smoothstep(15, 16, t));
+  camera.fov = st.isPortrait ? 46 : 38 + 7 * lift;
+  camera.position.set(st.isPortrait ? 3.1 : 3.2, st.isPortrait ? 9.0 : 6.3, st.isPortrait ? 21.2 : 10.9);
+  camera.lookAt(0.13, 2.08 + 0.85 * lift, 0.48);
+  camera.updateProjectionMatrix();
+  world.renderToStage(st);
+  const [text, subtext] = acts[sceneAt(tReal)];
+  drawMonumentType(st, {
+    text, subtext, x: st.safe.left + 8, y: st.safe.top + 4,
+    size: st.isPortrait ? 98 : 86, subSize: st.isPortrait ? 35 : 30,
+    maxWidth: st.safe.w - 16, color: "#14161C", alpha: 1,
+  });
+  const cue = captions.find((c) => tReal >= c.start && tReal < c.end);
+  if (cue) drawPhysicalCaption(st, cue.text, world.preset);
+});
+</script>
+</body>
+</html>

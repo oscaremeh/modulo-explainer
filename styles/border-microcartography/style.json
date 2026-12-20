@@ -1,0 +1,43 @@
+{
+  "id": "border-microcartography",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 71,
+  "titleEn": "Microcartografía de fronteras",
+  "titleZh": "边界微地理图解",
+  "taglineEn": "Sigue un marcador desde un mapa del mundo con relieve hasta las vueltas de una sola frontera.",
+  "taglineZh": "从世界地形图上的一个点，放大看清一条国界的曲折走向。",
+  "palette": [
+    "#0D304E",
+    "#768445",
+    "#DFCB96",
+    "#D00D30",
+    "#050507",
+    "#FFFFFF"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "3 países escondidos dentro de otros países",
+  "demoTitleZh": "藏在别国境内的三个国家",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js orthographic projection",
+    "Canvas vector boundaries and seeded hillshading",
+    "Geographic callouts and magnified border traces",
+    "Area-normalized silhouette comparison"
+  ],
+  "bestForEn": [
+    "Enclaves y exclaves",
+    "Geografía política",
+    "Comparaciones del tamaño de países"
+  ],
+  "bestForZh": [
+    "飞地与内飞地",
+    "政治地理",
+    "国土面积对比"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "casually-minimal-doodle",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 20,
+  "titleEn": "Garabato minimalista de monitos con humor seco",
+  "titleZh": "极简涂鸦冷幽默科普",
+  "taglineEn": "Una línea chueca de marcador, una mirada incómodamente larga y una gráfica que delata el chiste.",
+  "taglineZh": "歪歪扭扭的黑线、尴尬的对视，最后让图表说出笑点。",
+  "palette": [
+    "#FFFFFF",
+    "#000000",
+    "#79C9FF",
+    "#F40000",
+    "#F7BA61",
+    "#C5ECFD",
+    "#FAFF0C",
+    "#BB3EE0",
+    "#75FF59"
+  ],
+  "bgm": "minimal_pad",
+  "bestForEn": [
+    "Sátira del trabajo",
+    "Explicaciones de psicología social",
+    "Rankings y diagramas cómicos"
+  ],
+  "bestForZh": [
+    "职场冷幽默",
+    "社会心理学科普",
+    "趣味盘点与图解"
+  ],
+  "demoTitleEn": "Una junta sobre juntas",
+  "demoTitleZh": "开个会，讨论一下开会太多的问题",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D line art",
+    "Cutout reaction poses",
+    "Stepped chart reveals"
+  ]
+}

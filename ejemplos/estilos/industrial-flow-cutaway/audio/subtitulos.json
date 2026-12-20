@@ -1,0 +1,626 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.752,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.812,
+      "text": "Cómo se separa el alcohol del mosto",
+      "words": [
+        {
+          "text": "Cómo",
+          "start": 0.1,
+          "end": 0.312
+        },
+        {
+          "text": "se",
+          "start": 0.325,
+          "end": 0.438
+        },
+        {
+          "text": "separa",
+          "start": 0.45,
+          "end": 0.812
+        },
+        {
+          "text": "el",
+          "start": 0.825,
+          "end": 0.912
+        },
+        {
+          "text": "alcohol",
+          "start": 0.925,
+          "end": 1.263
+        },
+        {
+          "text": "del",
+          "start": 1.275,
+          "end": 1.438
+        },
+        {
+          "text": "mosto",
+          "start": 1.45,
+          "end": 1.812
+        }
+      ]
+    },
+    {
+      "start": 1.825,
+      "end": 5.6,
+      "text": "fermentado El mosto entra caliente como líquido",
+      "words": [
+        {
+          "text": "fermentado",
+          "start": 1.825,
+          "end": 2.525
+        },
+        {
+          "text": "El",
+          "start": 3.388,
+          "end": 3.575
+        },
+        {
+          "text": "mosto",
+          "start": 3.587,
+          "end": 3.9
+        },
+        {
+          "text": "entra",
+          "start": 3.913,
+          "end": 4.125
+        },
+        {
+          "text": "caliente",
+          "start": 4.138,
+          "end": 4.688
+        },
+        {
+          "text": "como",
+          "start": 4.9,
+          "end": 5.15
+        },
+        {
+          "text": "líquido",
+          "start": 5.162,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "start": 5.612,
+      "end": 8.675,
+      "text": "y vapor El vapor sube burbujeando por",
+      "words": [
+        {
+          "text": "y",
+          "start": 5.612,
+          "end": 5.662
+        },
+        {
+          "text": "vapor",
+          "start": 5.675,
+          "end": 6.15
+        },
+        {
+          "text": "El",
+          "start": 7.025,
+          "end": 7.2
+        },
+        {
+          "text": "vapor",
+          "start": 7.213,
+          "end": 7.525
+        },
+        {
+          "text": "sube",
+          "start": 7.537,
+          "end": 7.8
+        },
+        {
+          "text": "burbujeando",
+          "start": 7.812,
+          "end": 8.475
+        },
+        {
+          "text": "por",
+          "start": 8.488,
+          "end": 8.675
+        }
+      ]
+    },
+    {
+      "start": 8.688,
+      "end": 11.75,
+      "text": "los agujeros de cada plato Arriba hace",
+      "words": [
+        {
+          "text": "los",
+          "start": 8.688,
+          "end": 8.838
+        },
+        {
+          "text": "agujeros",
+          "start": 8.85,
+          "end": 9.35
+        },
+        {
+          "text": "de",
+          "start": 9.363,
+          "end": 9.45
+        },
+        {
+          "text": "cada",
+          "start": 9.463,
+          "end": 9.75
+        },
+        {
+          "text": "plato",
+          "start": 9.762,
+          "end": 10.188
+        },
+        {
+          "text": "Arriba",
+          "start": 11.05,
+          "end": 11.538
+        },
+        {
+          "text": "hace",
+          "start": 11.55,
+          "end": 11.75
+        }
+      ]
+    },
+    {
+      "start": 11.762,
+      "end": 13.887,
+      "text": "más frío el agua se condensa y",
+      "words": [
+        {
+          "text": "más",
+          "start": 11.762,
+          "end": 11.975
+        },
+        {
+          "text": "frío",
+          "start": 11.988,
+          "end": 12.35
+        },
+        {
+          "text": "el",
+          "start": 12.625,
+          "end": 12.812
+        },
+        {
+          "text": "agua",
+          "start": 12.825,
+          "end": 13.0
+        },
+        {
+          "text": "se",
+          "start": 13.012,
+          "end": 13.15
+        },
+        {
+          "text": "condensa",
+          "start": 13.162,
+          "end": 13.737
+        },
+        {
+          "text": "y",
+          "start": 13.75,
+          "end": 13.887
+        }
+      ]
+    },
+    {
+      "start": 13.9,
+      "end": 17.025,
+      "text": "el alcohol sigue subiendo Un tubo lateral",
+      "words": [
+        {
+          "text": "el",
+          "start": 13.9,
+          "end": 14.0
+        },
+        {
+          "text": "alcohol",
+          "start": 14.012,
+          "end": 14.375
+        },
+        {
+          "text": "sigue",
+          "start": 14.387,
+          "end": 14.7
+        },
+        {
+          "text": "subiendo",
+          "start": 14.713,
+          "end": 15.287
+        },
+        {
+          "text": "Un",
+          "start": 16.15,
+          "end": 16.312
+        },
+        {
+          "text": "tubo",
+          "start": 16.325,
+          "end": 16.562
+        },
+        {
+          "text": "lateral",
+          "start": 16.575,
+          "end": 17.025
+        }
+      ]
+    },
+    {
+      "start": 17.038,
+      "end": 19.8,
+      "text": "saca una parte del líquido Y el",
+      "words": [
+        {
+          "text": "saca",
+          "start": 17.038,
+          "end": 17.388
+        },
+        {
+          "text": "una",
+          "start": 17.4,
+          "end": 17.625
+        },
+        {
+          "text": "parte",
+          "start": 17.637,
+          "end": 17.975
+        },
+        {
+          "text": "del",
+          "start": 17.988,
+          "end": 18.137
+        },
+        {
+          "text": "líquido",
+          "start": 18.15,
+          "end": 18.637
+        },
+        {
+          "text": "Y",
+          "start": 19.5,
+          "end": 19.675
+        },
+        {
+          "text": "el",
+          "start": 19.688,
+          "end": 19.8
+        }
+      ]
+    },
+    {
+      "start": 19.812,
+      "end": 21.887,
+      "text": "alcohol más puro se junta hasta arriba",
+      "words": [
+        {
+          "text": "alcohol",
+          "start": 19.812,
+          "end": 20.163
+        },
+        {
+          "text": "más",
+          "start": 20.175,
+          "end": 20.425
+        },
+        {
+          "text": "puro",
+          "start": 20.438,
+          "end": 20.688
+        },
+        {
+          "text": "se",
+          "start": 20.7,
+          "end": 20.837
+        },
+        {
+          "text": "junta",
+          "start": 20.85,
+          "end": 21.225
+        },
+        {
+          "text": "hasta",
+          "start": 21.238,
+          "end": 21.45
+        },
+        {
+          "text": "arriba",
+          "start": 21.462,
+          "end": 21.887
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cómo",
+      "start": 0.1,
+      "end": 0.312
+    },
+    {
+      "text": "se",
+      "start": 0.325,
+      "end": 0.438
+    },
+    {
+      "text": "separa",
+      "start": 0.45,
+      "end": 0.812
+    },
+    {
+      "text": "el",
+      "start": 0.825,
+      "end": 0.912
+    },
+    {
+      "text": "alcohol",
+      "start": 0.925,
+      "end": 1.263
+    },
+    {
+      "text": "del",
+      "start": 1.275,
+      "end": 1.438
+    },
+    {
+      "text": "mosto",
+      "start": 1.45,
+      "end": 1.812
+    },
+    {
+      "text": "fermentado",
+      "start": 1.825,
+      "end": 2.525
+    },
+    {
+      "text": "El",
+      "start": 3.388,
+      "end": 3.575
+    },
+    {
+      "text": "mosto",
+      "start": 3.587,
+      "end": 3.9
+    },
+    {
+      "text": "entra",
+      "start": 3.913,
+      "end": 4.125
+    },
+    {
+      "text": "caliente",
+      "start": 4.138,
+      "end": 4.688
+    },
+    {
+      "text": "como",
+      "start": 4.9,
+      "end": 5.15
+    },
+    {
+      "text": "líquido",
+      "start": 5.162,
+      "end": 5.6
+    },
+    {
+      "text": "y",
+      "start": 5.612,
+      "end": 5.662
+    },
+    {
+      "text": "vapor",
+      "start": 5.675,
+      "end": 6.15
+    },
+    {
+      "text": "El",
+      "start": 7.025,
+      "end": 7.2
+    },
+    {
+      "text": "vapor",
+      "start": 7.213,
+      "end": 7.525
+    },
+    {
+      "text": "sube",
+      "start": 7.537,
+      "end": 7.8
+    },
+    {
+      "text": "burbujeando",
+      "start": 7.812,
+      "end": 8.475
+    },
+    {
+      "text": "por",
+      "start": 8.488,
+      "end": 8.675
+    },
+    {
+      "text": "los",
+      "start": 8.688,
+      "end": 8.838
+    },
+    {
+      "text": "agujeros",
+      "start": 8.85,
+      "end": 9.35
+    },
+    {
+      "text": "de",
+      "start": 9.363,
+      "end": 9.45
+    },
+    {
+      "text": "cada",
+      "start": 9.463,
+      "end": 9.75
+    },
+    {
+      "text": "plato",
+      "start": 9.762,
+      "end": 10.188
+    },
+    {
+      "text": "Arriba",
+      "start": 11.05,
+      "end": 11.538
+    },
+    {
+      "text": "hace",
+      "start": 11.55,
+      "end": 11.75
+    },
+    {
+      "text": "más",
+      "start": 11.762,
+      "end": 11.975
+    },
+    {
+      "text": "frío",
+      "start": 11.988,
+      "end": 12.35
+    },
+    {
+      "text": "el",
+      "start": 12.625,
+      "end": 12.812
+    },
+    {
+      "text": "agua",
+      "start": 12.825,
+      "end": 13.0
+    },
+    {
+      "text": "se",
+      "start": 13.012,
+      "end": 13.15
+    },
+    {
+      "text": "condensa",
+      "start": 13.162,
+      "end": 13.737
+    },
+    {
+      "text": "y",
+      "start": 13.75,
+      "end": 13.887
+    },
+    {
+      "text": "el",
+      "start": 13.9,
+      "end": 14.0
+    },
+    {
+      "text": "alcohol",
+      "start": 14.012,
+      "end": 14.375
+    },
+    {
+      "text": "sigue",
+      "start": 14.387,
+      "end": 14.7
+    },
+    {
+      "text": "subiendo",
+      "start": 14.713,
+      "end": 15.287
+    },
+    {
+      "text": "Un",
+      "start": 16.15,
+      "end": 16.312
+    },
+    {
+      "text": "tubo",
+      "start": 16.325,
+      "end": 16.562
+    },
+    {
+      "text": "lateral",
+      "start": 16.575,
+      "end": 17.025
+    },
+    {
+      "text": "saca",
+      "start": 17.038,
+      "end": 17.388
+    },
+    {
+      "text": "una",
+      "start": 17.4,
+      "end": 17.625
+    },
+    {
+      "text": "parte",
+      "start": 17.637,
+      "end": 17.975
+    },
+    {
+      "text": "del",
+      "start": 17.988,
+      "end": 18.137
+    },
+    {
+      "text": "líquido",
+      "start": 18.15,
+      "end": 18.637
+    },
+    {
+      "text": "Y",
+      "start": 19.5,
+      "end": 19.675
+    },
+    {
+      "text": "el",
+      "start": 19.688,
+      "end": 19.8
+    },
+    {
+      "text": "alcohol",
+      "start": 19.812,
+      "end": 20.163
+    },
+    {
+      "text": "más",
+      "start": 20.175,
+      "end": 20.425
+    },
+    {
+      "text": "puro",
+      "start": 20.438,
+      "end": 20.688
+    },
+    {
+      "text": "se",
+      "start": 20.7,
+      "end": 20.837
+    },
+    {
+      "text": "junta",
+      "start": 20.85,
+      "end": 21.225
+    },
+    {
+      "text": "hasta",
+      "start": 21.238,
+      "end": 21.45
+    },
+    {
+      "text": "arriba",
+      "start": 21.462,
+      "end": 21.887
+    }
+  ]
+}

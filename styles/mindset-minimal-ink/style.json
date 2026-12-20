@@ -1,0 +1,42 @@
+{
+  "id": "mindset-minimal-ink",
+  "station": "07-courses-books",
+  "stationTitleEn": "Mentalidad, psicología y libros",
+  "stationTitleZh": "认知心理、自律觉醒与拆书",
+  "order": 121,
+  "titleEn": "Ensayos de mentalidad en tinta minimalista",
+  "titleZh": "极简思维哲理动画",
+  "taglineEn": "Una persona pierde el hilo de su lectura. Una campanita roja le enseña cómo recuperarlo.",
+  "taglineZh": "一声提示音，忘了读到哪一行。跟着一只红铃铛，找回专注。",
+  "palette": [
+    "#30302F",
+    "#FAF7EF",
+    "#FF6461",
+    "#B6B5AD",
+    "#454542"
+  ],
+  "bgm": "minimal_pad",
+  "demoTitleEn": "El principio de restar el ruido",
+  "demoTitleZh": "噪音减法原理",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Canvas 2D ink contours and hand lettering",
+    "Three.js spatial thought orbits",
+    "Damped balance and pendulum motion",
+    "Seeded maze generation and route tracing"
+  ],
+  "bestForEn": [
+    "Explicaciones sobre atención y hábitos",
+    "Historias de psicología cotidiana",
+    "Lecciones de libros ilustradas"
+  ],
+  "bestForZh": [
+    "专注力与习惯养成",
+    "日常心理故事",
+    "图解读书笔记"
+  ]
+}

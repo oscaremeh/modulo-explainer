@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,462
+Pongamos lunas y planetas enanos en fila
+
+2
+00:00:02,712 --> 00:00:05,212
+de menor a mayor Ceres es un
+
+3
+00:00:05,225 --> 00:00:07,888
+planeta enano pero varias lunas de Saturno
+
+4
+00:00:07,900 --> 00:00:10,887
+lo superan Eris y Plutón son casi
+
+5
+00:00:10,900 --> 00:00:13,938
+gemelos en tamaño Plutón es más chico
+
+6
+00:00:13,950 --> 00:00:16,150
+que nuestra Luna y la volcánica Ío
+
+7
+00:00:16,163 --> 00:00:18,725
+es un poco mayor Y la reina
+
+8
+00:00:19,050 --> 00:00:21,675
+Ganímedes más ancha incluso que el planeta
+
+9
+00:00:21,688 --> 00:00:22,275
+Mercurio

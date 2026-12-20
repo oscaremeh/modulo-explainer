@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,425
+Imagina un puerto antiguo con su granero
+
+2
+00:00:03,288 --> 00:00:05,837
+Tres barcos esperan el trigo pero venderlo
+
+3
+00:00:05,850 --> 00:00:09,200
+lo decide el cabildo Doce regidores votan
+
+4
+00:00:09,213 --> 00:00:11,988
+que sí Otros doce que no.
+
+5
+00:00:12,863 --> 00:00:16,200
+Falta el alcalde Duda camina hacia el
+
+6
+00:00:16,212 --> 00:00:19,350
+no y cruza gana el sí Cargan
+
+7
+00:00:19,363 --> 00:00:21,188
+el trigo y los tres barcos zarpan
+
+8
+00:00:21,200 --> 00:00:21,863
+esa tarde

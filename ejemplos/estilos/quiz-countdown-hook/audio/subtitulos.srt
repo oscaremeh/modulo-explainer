@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:03,062
+Acertijo rápido tres cajas y solo una
+
+2
+00:00:03,075 --> 00:00:05,900
+guarda una esfera de oro La pista
+
+3
+00:00:06,162 --> 00:00:07,588
+el premio está en la caja que
+
+4
+00:00:07,600 --> 00:00:10,863
+queda más alta El metrónomo marca cinco
+
+5
+00:00:10,875 --> 00:00:14,300
+tiempos Elige tu letra antes del último
+
+6
+00:00:15,162 --> 00:00:16,987
+Es la caja B su columna es
+
+7
+00:00:17,000 --> 00:00:17,700
+la más alta

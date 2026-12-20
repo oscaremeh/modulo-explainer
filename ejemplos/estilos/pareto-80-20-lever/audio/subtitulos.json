@@ -1,0 +1,596 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 21.792,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.9,
+      "text": "Cómo vender más en menos horas Por",
+      "words": [
+        {
+          "text": "Cómo",
+          "start": 0.1,
+          "end": 0.325
+        },
+        {
+          "text": "vender",
+          "start": 0.338,
+          "end": 0.688
+        },
+        {
+          "text": "más",
+          "start": 0.7,
+          "end": 0.962
+        },
+        {
+          "text": "en",
+          "start": 0.975,
+          "end": 1.062
+        },
+        {
+          "text": "menos",
+          "start": 1.075,
+          "end": 1.4
+        },
+        {
+          "text": "horas",
+          "start": 1.413,
+          "end": 1.875
+        },
+        {
+          "text": "Por",
+          "start": 2.737,
+          "end": 2.9
+        }
+      ]
+    },
+    {
+      "start": 2.913,
+      "end": 5.025,
+      "text": "ejemplo el veinte por ciento de tus",
+      "words": [
+        {
+          "text": "ejemplo",
+          "start": 2.913,
+          "end": 3.388
+        },
+        {
+          "text": "el",
+          "start": 3.675,
+          "end": 3.85
+        },
+        {
+          "text": "veinte",
+          "start": 3.862,
+          "end": 4.162
+        },
+        {
+          "text": "por",
+          "start": 4.175,
+          "end": 4.35
+        },
+        {
+          "text": "ciento",
+          "start": 4.362,
+          "end": 4.7
+        },
+        {
+          "text": "de",
+          "start": 4.713,
+          "end": 4.825
+        },
+        {
+          "text": "tus",
+          "start": 4.838,
+          "end": 5.025
+        }
+      ]
+    },
+    {
+      "start": 5.037,
+      "end": 7.225,
+      "text": "clientes puede dejar el ochenta por ciento",
+      "words": [
+        {
+          "text": "clientes",
+          "start": 5.037,
+          "end": 5.537
+        },
+        {
+          "text": "puede",
+          "start": 5.55,
+          "end": 5.787
+        },
+        {
+          "text": "dejar",
+          "start": 5.8,
+          "end": 6.112
+        },
+        {
+          "text": "el",
+          "start": 6.125,
+          "end": 6.225
+        },
+        {
+          "text": "ochenta",
+          "start": 6.237,
+          "end": 6.662
+        },
+        {
+          "text": "por",
+          "start": 6.675,
+          "end": 6.862
+        },
+        {
+          "text": "ciento",
+          "start": 6.875,
+          "end": 7.225
+        }
+      ]
+    },
+    {
+      "start": 7.237,
+      "end": 10.275,
+      "text": "de las ventas Ahora pon cuatro tareas",
+      "words": [
+        {
+          "text": "de",
+          "start": 7.237,
+          "end": 7.337
+        },
+        {
+          "text": "las",
+          "start": 7.35,
+          "end": 7.525
+        },
+        {
+          "text": "ventas",
+          "start": 7.537,
+          "end": 8.075
+        },
+        {
+          "text": "Ahora",
+          "start": 8.938,
+          "end": 9.287
+        },
+        {
+          "text": "pon",
+          "start": 9.3,
+          "end": 9.513
+        },
+        {
+          "text": "cuatro",
+          "start": 9.525,
+          "end": 9.863
+        },
+        {
+          "text": "tareas",
+          "start": 9.875,
+          "end": 10.275
+        }
+      ]
+    },
+    {
+      "start": 10.287,
+      "end": 13.212,
+      "text": "pesadas de un lado Del otro un",
+      "words": [
+        {
+          "text": "pesadas",
+          "start": 10.287,
+          "end": 10.775
+        },
+        {
+          "text": "de",
+          "start": 10.787,
+          "end": 10.875
+        },
+        {
+          "text": "un",
+          "start": 10.887,
+          "end": 11.025
+        },
+        {
+          "text": "lado",
+          "start": 11.037,
+          "end": 11.375
+        },
+        {
+          "text": "Del",
+          "start": 12.238,
+          "end": 12.475
+        },
+        {
+          "text": "otro",
+          "start": 12.488,
+          "end": 12.8
+        },
+        {
+          "text": "un",
+          "start": 13.075,
+          "end": 13.212
+        }
+      ]
+    },
+    {
+      "start": 13.225,
+      "end": 17.05,
+      "text": "solo cliente clave Bien atendido hace palanca",
+      "words": [
+        {
+          "text": "solo",
+          "start": 13.225,
+          "end": 13.525
+        },
+        {
+          "text": "cliente",
+          "start": 13.537,
+          "end": 13.95
+        },
+        {
+          "text": "clave",
+          "start": 13.963,
+          "end": 14.363
+        },
+        {
+          "text": "Bien",
+          "start": 15.225,
+          "end": 15.475
+        },
+        {
+          "text": "atendido",
+          "start": 15.488,
+          "end": 16.075
+        },
+        {
+          "text": "hace",
+          "start": 16.275,
+          "end": 16.537
+        },
+        {
+          "text": "palanca",
+          "start": 16.55,
+          "end": 17.05
+        }
+      ]
+    },
+    {
+      "start": 17.062,
+      "end": 19.825,
+      "text": "y todo se eleva Atiende primero a",
+      "words": [
+        {
+          "text": "y",
+          "start": 17.062,
+          "end": 17.15
+        },
+        {
+          "text": "todo",
+          "start": 17.163,
+          "end": 17.463
+        },
+        {
+          "text": "se",
+          "start": 17.475,
+          "end": 17.625
+        },
+        {
+          "text": "eleva",
+          "start": 17.637,
+          "end": 18.05
+        },
+        {
+          "text": "Atiende",
+          "start": 18.913,
+          "end": 19.375
+        },
+        {
+          "text": "primero",
+          "start": 19.387,
+          "end": 19.775
+        },
+        {
+          "text": "a",
+          "start": 19.788,
+          "end": 19.825
+        }
+      ]
+    },
+    {
+      "start": 19.837,
+      "end": 20.913,
+      "text": "tu veinte por ciento",
+      "words": [
+        {
+          "text": "tu",
+          "start": 19.837,
+          "end": 19.962
+        },
+        {
+          "text": "veinte",
+          "start": 19.975,
+          "end": 20.288
+        },
+        {
+          "text": "por",
+          "start": 20.3,
+          "end": 20.475
+        },
+        {
+          "text": "ciento",
+          "start": 20.488,
+          "end": 20.913
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cómo",
+      "start": 0.1,
+      "end": 0.325
+    },
+    {
+      "text": "vender",
+      "start": 0.338,
+      "end": 0.688
+    },
+    {
+      "text": "más",
+      "start": 0.7,
+      "end": 0.962
+    },
+    {
+      "text": "en",
+      "start": 0.975,
+      "end": 1.062
+    },
+    {
+      "text": "menos",
+      "start": 1.075,
+      "end": 1.4
+    },
+    {
+      "text": "horas",
+      "start": 1.413,
+      "end": 1.875
+    },
+    {
+      "text": "Por",
+      "start": 2.737,
+      "end": 2.9
+    },
+    {
+      "text": "ejemplo",
+      "start": 2.913,
+      "end": 3.388
+    },
+    {
+      "text": "el",
+      "start": 3.675,
+      "end": 3.85
+    },
+    {
+      "text": "veinte",
+      "start": 3.862,
+      "end": 4.162
+    },
+    {
+      "text": "por",
+      "start": 4.175,
+      "end": 4.35
+    },
+    {
+      "text": "ciento",
+      "start": 4.362,
+      "end": 4.7
+    },
+    {
+      "text": "de",
+      "start": 4.713,
+      "end": 4.825
+    },
+    {
+      "text": "tus",
+      "start": 4.838,
+      "end": 5.025
+    },
+    {
+      "text": "clientes",
+      "start": 5.037,
+      "end": 5.537
+    },
+    {
+      "text": "puede",
+      "start": 5.55,
+      "end": 5.787
+    },
+    {
+      "text": "dejar",
+      "start": 5.8,
+      "end": 6.112
+    },
+    {
+      "text": "el",
+      "start": 6.125,
+      "end": 6.225
+    },
+    {
+      "text": "ochenta",
+      "start": 6.237,
+      "end": 6.662
+    },
+    {
+      "text": "por",
+      "start": 6.675,
+      "end": 6.862
+    },
+    {
+      "text": "ciento",
+      "start": 6.875,
+      "end": 7.225
+    },
+    {
+      "text": "de",
+      "start": 7.237,
+      "end": 7.337
+    },
+    {
+      "text": "las",
+      "start": 7.35,
+      "end": 7.525
+    },
+    {
+      "text": "ventas",
+      "start": 7.537,
+      "end": 8.075
+    },
+    {
+      "text": "Ahora",
+      "start": 8.938,
+      "end": 9.287
+    },
+    {
+      "text": "pon",
+      "start": 9.3,
+      "end": 9.513
+    },
+    {
+      "text": "cuatro",
+      "start": 9.525,
+      "end": 9.863
+    },
+    {
+      "text": "tareas",
+      "start": 9.875,
+      "end": 10.275
+    },
+    {
+      "text": "pesadas",
+      "start": 10.287,
+      "end": 10.775
+    },
+    {
+      "text": "de",
+      "start": 10.787,
+      "end": 10.875
+    },
+    {
+      "text": "un",
+      "start": 10.887,
+      "end": 11.025
+    },
+    {
+      "text": "lado",
+      "start": 11.037,
+      "end": 11.375
+    },
+    {
+      "text": "Del",
+      "start": 12.238,
+      "end": 12.475
+    },
+    {
+      "text": "otro",
+      "start": 12.488,
+      "end": 12.8
+    },
+    {
+      "text": "un",
+      "start": 13.075,
+      "end": 13.212
+    },
+    {
+      "text": "solo",
+      "start": 13.225,
+      "end": 13.525
+    },
+    {
+      "text": "cliente",
+      "start": 13.537,
+      "end": 13.95
+    },
+    {
+      "text": "clave",
+      "start": 13.963,
+      "end": 14.363
+    },
+    {
+      "text": "Bien",
+      "start": 15.225,
+      "end": 15.475
+    },
+    {
+      "text": "atendido",
+      "start": 15.488,
+      "end": 16.075
+    },
+    {
+      "text": "hace",
+      "start": 16.275,
+      "end": 16.537
+    },
+    {
+      "text": "palanca",
+      "start": 16.55,
+      "end": 17.05
+    },
+    {
+      "text": "y",
+      "start": 17.062,
+      "end": 17.15
+    },
+    {
+      "text": "todo",
+      "start": 17.163,
+      "end": 17.463
+    },
+    {
+      "text": "se",
+      "start": 17.475,
+      "end": 17.625
+    },
+    {
+      "text": "eleva",
+      "start": 17.637,
+      "end": 18.05
+    },
+    {
+      "text": "Atiende",
+      "start": 18.913,
+      "end": 19.375
+    },
+    {
+      "text": "primero",
+      "start": 19.387,
+      "end": 19.775
+    },
+    {
+      "text": "a",
+      "start": 19.788,
+      "end": 19.825
+    },
+    {
+      "text": "tu",
+      "start": 19.837,
+      "end": 19.962
+    },
+    {
+      "text": "veinte",
+      "start": 19.975,
+      "end": 20.288
+    },
+    {
+      "text": "por",
+      "start": 20.3,
+      "end": 20.475
+    },
+    {
+      "text": "ciento",
+      "start": 20.488,
+      "end": 20.913
+    }
+  ]
+}

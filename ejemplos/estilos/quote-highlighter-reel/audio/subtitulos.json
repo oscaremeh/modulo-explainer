@@ -1,0 +1,509 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.248,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.263,
+      "text": "Abres un libro en una página cualquiera",
+      "words": [
+        {
+          "text": "Abres",
+          "start": 0.1,
+          "end": 0.475
+        },
+        {
+          "text": "un",
+          "start": 0.487,
+          "end": 0.613
+        },
+        {
+          "text": "libro",
+          "start": 0.625,
+          "end": 0.9
+        },
+        {
+          "text": "en",
+          "start": 0.912,
+          "end": 1.012
+        },
+        {
+          "text": "una",
+          "start": 1.025,
+          "end": 1.212
+        },
+        {
+          "text": "página",
+          "start": 1.225,
+          "end": 1.663
+        },
+        {
+          "text": "cualquiera",
+          "start": 1.675,
+          "end": 2.263
+        }
+      ]
+    },
+    {
+      "start": 3.125,
+      "end": 5.225,
+      "text": "De pronto una frase te detiene y",
+      "words": [
+        {
+          "text": "De",
+          "start": 3.125,
+          "end": 3.275
+        },
+        {
+          "text": "pronto",
+          "start": 3.288,
+          "end": 3.725
+        },
+        {
+          "text": "una",
+          "start": 4.037,
+          "end": 4.237
+        },
+        {
+          "text": "frase",
+          "start": 4.25,
+          "end": 4.575
+        },
+        {
+          "text": "te",
+          "start": 4.588,
+          "end": 4.688
+        },
+        {
+          "text": "detiene",
+          "start": 4.7,
+          "end": 5.15
+        },
+        {
+          "text": "y",
+          "start": 5.162,
+          "end": 5.225
+        }
+      ]
+    },
+    {
+      "start": 5.237,
+      "end": 8.275,
+      "text": "la subrayas Con otro color sigues la",
+      "words": [
+        {
+          "text": "la",
+          "start": 5.237,
+          "end": 5.35
+        },
+        {
+          "text": "subrayas",
+          "start": 5.362,
+          "end": 6.112
+        },
+        {
+          "text": "Con",
+          "start": 6.975,
+          "end": 7.15
+        },
+        {
+          "text": "otro",
+          "start": 7.162,
+          "end": 7.387
+        },
+        {
+          "text": "color",
+          "start": 7.4,
+          "end": 7.725
+        },
+        {
+          "text": "sigues",
+          "start": 7.737,
+          "end": 8.162
+        },
+        {
+          "text": "la",
+          "start": 8.175,
+          "end": 8.275
+        }
+      ]
+    },
+    {
+      "start": 8.287,
+      "end": 11.137,
+      "text": "idea hasta el final Años después la",
+      "words": [
+        {
+          "text": "idea",
+          "start": 8.287,
+          "end": 8.662
+        },
+        {
+          "text": "hasta",
+          "start": 8.675,
+          "end": 8.9
+        },
+        {
+          "text": "el",
+          "start": 8.912,
+          "end": 8.987
+        },
+        {
+          "text": "final",
+          "start": 9.0,
+          "end": 9.438
+        },
+        {
+          "text": "Años",
+          "start": 10.3,
+          "end": 10.65
+        },
+        {
+          "text": "después",
+          "start": 10.662,
+          "end": 11.062
+        },
+        {
+          "text": "la",
+          "start": 11.075,
+          "end": 11.137
+        }
+      ]
+    },
+    {
+      "start": 11.15,
+      "end": 13.825,
+      "text": "encuentras y recuerdas quién eras al leerla",
+      "words": [
+        {
+          "text": "encuentras",
+          "start": 11.15,
+          "end": 11.763
+        },
+        {
+          "text": "y",
+          "start": 12.0,
+          "end": 12.1
+        },
+        {
+          "text": "recuerdas",
+          "start": 12.113,
+          "end": 12.675
+        },
+        {
+          "text": "quién",
+          "start": 12.688,
+          "end": 12.925
+        },
+        {
+          "text": "eras",
+          "start": 12.938,
+          "end": 13.238
+        },
+        {
+          "text": "al",
+          "start": 13.25,
+          "end": 13.35
+        },
+        {
+          "text": "leerla",
+          "start": 13.363,
+          "end": 13.825
+        }
+      ]
+    },
+    {
+      "start": 14.688,
+      "end": 17.438,
+      "text": "Subrayar es conversar y compartir la frase",
+      "words": [
+        {
+          "text": "Subrayar",
+          "start": 14.688,
+          "end": 15.338
+        },
+        {
+          "text": "es",
+          "start": 15.35,
+          "end": 15.463
+        },
+        {
+          "text": "conversar",
+          "start": 15.475,
+          "end": 16.025
+        },
+        {
+          "text": "y",
+          "start": 16.312,
+          "end": 16.375
+        },
+        {
+          "text": "compartir",
+          "start": 16.387,
+          "end": 16.962
+        },
+        {
+          "text": "la",
+          "start": 16.975,
+          "end": 17.088
+        },
+        {
+          "text": "frase",
+          "start": 17.1,
+          "end": 17.438
+        }
+      ]
+    },
+    {
+      "start": 17.45,
+      "end": 18.387,
+      "text": "la mantiene viva",
+      "words": [
+        {
+          "text": "la",
+          "start": 17.45,
+          "end": 17.55
+        },
+        {
+          "text": "mantiene",
+          "start": 17.562,
+          "end": 18.0
+        },
+        {
+          "text": "viva",
+          "start": 18.012,
+          "end": 18.387
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Abres",
+      "start": 0.1,
+      "end": 0.475
+    },
+    {
+      "text": "un",
+      "start": 0.487,
+      "end": 0.613
+    },
+    {
+      "text": "libro",
+      "start": 0.625,
+      "end": 0.9
+    },
+    {
+      "text": "en",
+      "start": 0.912,
+      "end": 1.012
+    },
+    {
+      "text": "una",
+      "start": 1.025,
+      "end": 1.212
+    },
+    {
+      "text": "página",
+      "start": 1.225,
+      "end": 1.663
+    },
+    {
+      "text": "cualquiera",
+      "start": 1.675,
+      "end": 2.263
+    },
+    {
+      "text": "De",
+      "start": 3.125,
+      "end": 3.275
+    },
+    {
+      "text": "pronto",
+      "start": 3.288,
+      "end": 3.725
+    },
+    {
+      "text": "una",
+      "start": 4.037,
+      "end": 4.237
+    },
+    {
+      "text": "frase",
+      "start": 4.25,
+      "end": 4.575
+    },
+    {
+      "text": "te",
+      "start": 4.588,
+      "end": 4.688
+    },
+    {
+      "text": "detiene",
+      "start": 4.7,
+      "end": 5.15
+    },
+    {
+      "text": "y",
+      "start": 5.162,
+      "end": 5.225
+    },
+    {
+      "text": "la",
+      "start": 5.237,
+      "end": 5.35
+    },
+    {
+      "text": "subrayas",
+      "start": 5.362,
+      "end": 6.112
+    },
+    {
+      "text": "Con",
+      "start": 6.975,
+      "end": 7.15
+    },
+    {
+      "text": "otro",
+      "start": 7.162,
+      "end": 7.387
+    },
+    {
+      "text": "color",
+      "start": 7.4,
+      "end": 7.725
+    },
+    {
+      "text": "sigues",
+      "start": 7.737,
+      "end": 8.162
+    },
+    {
+      "text": "la",
+      "start": 8.175,
+      "end": 8.275
+    },
+    {
+      "text": "idea",
+      "start": 8.287,
+      "end": 8.662
+    },
+    {
+      "text": "hasta",
+      "start": 8.675,
+      "end": 8.9
+    },
+    {
+      "text": "el",
+      "start": 8.912,
+      "end": 8.987
+    },
+    {
+      "text": "final",
+      "start": 9.0,
+      "end": 9.438
+    },
+    {
+      "text": "Años",
+      "start": 10.3,
+      "end": 10.65
+    },
+    {
+      "text": "después",
+      "start": 10.662,
+      "end": 11.062
+    },
+    {
+      "text": "la",
+      "start": 11.075,
+      "end": 11.137
+    },
+    {
+      "text": "encuentras",
+      "start": 11.15,
+      "end": 11.763
+    },
+    {
+      "text": "y",
+      "start": 12.0,
+      "end": 12.1
+    },
+    {
+      "text": "recuerdas",
+      "start": 12.113,
+      "end": 12.675
+    },
+    {
+      "text": "quién",
+      "start": 12.688,
+      "end": 12.925
+    },
+    {
+      "text": "eras",
+      "start": 12.938,
+      "end": 13.238
+    },
+    {
+      "text": "al",
+      "start": 13.25,
+      "end": 13.35
+    },
+    {
+      "text": "leerla",
+      "start": 13.363,
+      "end": 13.825
+    },
+    {
+      "text": "Subrayar",
+      "start": 14.688,
+      "end": 15.338
+    },
+    {
+      "text": "es",
+      "start": 15.35,
+      "end": 15.463
+    },
+    {
+      "text": "conversar",
+      "start": 15.475,
+      "end": 16.025
+    },
+    {
+      "text": "y",
+      "start": 16.312,
+      "end": 16.375
+    },
+    {
+      "text": "compartir",
+      "start": 16.387,
+      "end": 16.962
+    },
+    {
+      "text": "la",
+      "start": 16.975,
+      "end": 17.088
+    },
+    {
+      "text": "frase",
+      "start": 17.1,
+      "end": 17.438
+    },
+    {
+      "text": "la",
+      "start": 17.45,
+      "end": 17.55
+    },
+    {
+      "text": "mantiene",
+      "start": 17.562,
+      "end": 18.0
+    },
+    {
+      "text": "viva",
+      "start": 18.012,
+      "end": 18.387
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "knowledge-map-poster",
+  "order": 124,
+  "station": "07-courses-books",
+  "stationTitleEn": "Mentalidad, psicología y libros",
+  "stationTitleZh": "认知心理、自律觉醒与拆书",
+  "titleEn": "Escalera de una materia",
+  "titleZh": "学科三级阶梯",
+  "taglineEn": "Sube tres bloques planos de color: una bola en un plano inclinado, un reloj de luz en movimiento y un electrón que suelta un fotón.",
+  "taglineZh": "登上三级扁平色块阶梯：斜面上滚动的小球、运动中的光钟，以及释放光子的电子。",
+  "palette": [
+    "#14122B",
+    "#F7F3E3",
+    "#F4A259",
+    "#F25C54",
+    "#5BC0BE",
+    "#8E7DBE"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Panoramas de una materia en pocos pasos",
+    "Resúmenes de ideas clave con sus ecuaciones",
+    "Progresiones de conceptos de lo básico a lo avanzado"
+  ],
+  "bestForZh": [
+    "几步看懂一门学科",
+    "核心概念与公式速览",
+    "由浅入深的概念进阶"
+  ],
+  "demoTitleEn": "La física en tres escalones",
+  "demoTitleZh": "三步看懂物理学",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Flat geometric Canvas 2D blocks",
+    "Heavy system sans typography",
+    "Time-exact physics loops",
+    "Safe-area label fading",
+    "Continuous staircase camera"
+  ]
+}

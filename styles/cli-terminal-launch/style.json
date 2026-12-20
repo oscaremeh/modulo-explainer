@@ -1,0 +1,41 @@
+{
+  "id": "cli-terminal-launch",
+  "station": "03-ai-tech",
+  "stationTitleEn": "Flujos de IA y reseñas de tecnología",
+  "stationTitleZh": "AI 工作流与科技横评",
+  "order": 24,
+  "titleEn": "Recorrido por la CLI en vidrio esmerilado",
+  "titleZh": "毛玻璃终端工具演示",
+  "taglineEn": "Una terminal translúcida sobre un escritorio con aurora corre una compilación de una sola línea junto a una ventana de vista previa en vivo.",
+  "taglineZh": "极光桌面上的半透明现代终端，演示一行命令并行构建与实时预览联动。",
+  "palette": [
+    "#F2EFE9",
+    "#D4D4D8",
+    "#18181B",
+    "#EA580C",
+    "#059669"
+  ],
+  "bgm": "cyber_grid",
+  "bestForEn": [
+    "Lanzamientos de CLI de código abierto y SDK para desarrolladores",
+    "Tráilers de lanzamiento para el README de GitHub y sitios de lanzamientos",
+    "Anuncios de agentes de programación con IA y herramientas de compilación"
+  ],
+  "bestForZh": [
+    "开源 CLI 工具与开发者 SDK 首发大片",
+    "GitHub 高星项目与新品发布平台宣传视频",
+    "AI 编程工具与极速构建引擎发布"
+  ],
+  "demoTitleEn": "De cero a un video de lanzamiento en 1080p con un solo comando",
+  "demoTitleZh": "一行命令：285 毫秒并发直出 1080p 发布大片",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Anodized instrument enclosure",
+    "Key travel and live repo payload",
+    "Recessed CanvasTexture OLED"
+  ]
+}

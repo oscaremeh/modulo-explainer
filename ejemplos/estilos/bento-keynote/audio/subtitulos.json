@@ -1,0 +1,499 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.344,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 3.125,
+      "text": "Qué hay dentro de una computadora Seis",
+      "words": [
+        {
+          "text": "Qué",
+          "start": 0.1,
+          "end": 0.25
+        },
+        {
+          "text": "hay",
+          "start": 0.263,
+          "end": 0.388
+        },
+        {
+          "text": "dentro",
+          "start": 0.4,
+          "end": 0.738
+        },
+        {
+          "text": "de",
+          "start": 0.75,
+          "end": 0.85
+        },
+        {
+          "text": "una",
+          "start": 0.863,
+          "end": 1.075
+        },
+        {
+          "text": "computadora",
+          "start": 1.087,
+          "end": 1.837
+        },
+        {
+          "text": "Seis",
+          "start": 2.712,
+          "end": 3.125
+        }
+      ]
+    },
+    {
+      "start": 3.138,
+      "end": 6.112,
+      "text": "piezas cada una en su hueco El",
+      "words": [
+        {
+          "text": "piezas",
+          "start": 3.138,
+          "end": 3.65
+        },
+        {
+          "text": "cada",
+          "start": 3.9,
+          "end": 4.175
+        },
+        {
+          "text": "una",
+          "start": 4.188,
+          "end": 4.412
+        },
+        {
+          "text": "en",
+          "start": 4.425,
+          "end": 4.513
+        },
+        {
+          "text": "su",
+          "start": 4.525,
+          "end": 4.65
+        },
+        {
+          "text": "hueco",
+          "start": 4.662,
+          "end": 5.062
+        },
+        {
+          "text": "El",
+          "start": 5.925,
+          "end": 6.112
+        }
+      ]
+    },
+    {
+      "start": 6.125,
+      "end": 8.825,
+      "text": "procesador calcula la lente capta luz y",
+      "words": [
+        {
+          "text": "procesador",
+          "start": 6.125,
+          "end": 6.725
+        },
+        {
+          "text": "calcula",
+          "start": 6.737,
+          "end": 7.237
+        },
+        {
+          "text": "la",
+          "start": 7.575,
+          "end": 7.663
+        },
+        {
+          "text": "lente",
+          "start": 7.675,
+          "end": 8.012
+        },
+        {
+          "text": "capta",
+          "start": 8.025,
+          "end": 8.388
+        },
+        {
+          "text": "luz",
+          "start": 8.4,
+          "end": 8.725
+        },
+        {
+          "text": "y",
+          "start": 8.738,
+          "end": 8.825
+        }
+      ]
+    },
+    {
+      "start": 8.838,
+      "end": 10.963,
+      "text": "una bobina de cobre ordena la corriente",
+      "words": [
+        {
+          "text": "una",
+          "start": 8.838,
+          "end": 9.0
+        },
+        {
+          "text": "bobina",
+          "start": 9.012,
+          "end": 9.4
+        },
+        {
+          "text": "de",
+          "start": 9.412,
+          "end": 9.537
+        },
+        {
+          "text": "cobre",
+          "start": 9.55,
+          "end": 9.85
+        },
+        {
+          "text": "ordena",
+          "start": 9.863,
+          "end": 10.225
+        },
+        {
+          "text": "la",
+          "start": 10.238,
+          "end": 10.35
+        },
+        {
+          "text": "corriente",
+          "start": 10.363,
+          "end": 10.963
+        }
+      ]
+    },
+    {
+      "start": 11.825,
+      "end": 14.9,
+      "text": "Luego el núcleo de inteligencia artificial el",
+      "words": [
+        {
+          "text": "Luego",
+          "start": 11.825,
+          "end": 12.275
+        },
+        {
+          "text": "el",
+          "start": 12.537,
+          "end": 12.713
+        },
+        {
+          "text": "núcleo",
+          "start": 12.725,
+          "end": 13.075
+        },
+        {
+          "text": "de",
+          "start": 13.088,
+          "end": 13.175
+        },
+        {
+          "text": "inteligencia",
+          "start": 13.188,
+          "end": 13.85
+        },
+        {
+          "text": "artificial",
+          "start": 13.863,
+          "end": 14.525
+        },
+        {
+          "text": "el",
+          "start": 14.812,
+          "end": 14.9
+        }
+      ]
+    },
+    {
+      "start": 14.912,
+      "end": 17.875,
+      "text": "disipador y el ventilador Todo vuelve a",
+      "words": [
+        {
+          "text": "disipador",
+          "start": 14.912,
+          "end": 15.512
+        },
+        {
+          "text": "y",
+          "start": 15.525,
+          "end": 15.625
+        },
+        {
+          "text": "el",
+          "start": 15.637,
+          "end": 15.712
+        },
+        {
+          "text": "ventilador",
+          "start": 15.725,
+          "end": 16.413
+        },
+        {
+          "text": "Todo",
+          "start": 17.275,
+          "end": 17.512
+        },
+        {
+          "text": "vuelve",
+          "start": 17.525,
+          "end": 17.837
+        },
+        {
+          "text": "a",
+          "start": 17.85,
+          "end": 17.875
+        }
+      ]
+    },
+    {
+      "start": 17.887,
+      "end": 18.475,
+      "text": "su lugar",
+      "words": [
+        {
+          "text": "su",
+          "start": 17.887,
+          "end": 18.025
+        },
+        {
+          "text": "lugar",
+          "start": 18.038,
+          "end": 18.475
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Qué",
+      "start": 0.1,
+      "end": 0.25
+    },
+    {
+      "text": "hay",
+      "start": 0.263,
+      "end": 0.388
+    },
+    {
+      "text": "dentro",
+      "start": 0.4,
+      "end": 0.738
+    },
+    {
+      "text": "de",
+      "start": 0.75,
+      "end": 0.85
+    },
+    {
+      "text": "una",
+      "start": 0.863,
+      "end": 1.075
+    },
+    {
+      "text": "computadora",
+      "start": 1.087,
+      "end": 1.837
+    },
+    {
+      "text": "Seis",
+      "start": 2.712,
+      "end": 3.125
+    },
+    {
+      "text": "piezas",
+      "start": 3.138,
+      "end": 3.65
+    },
+    {
+      "text": "cada",
+      "start": 3.9,
+      "end": 4.175
+    },
+    {
+      "text": "una",
+      "start": 4.188,
+      "end": 4.412
+    },
+    {
+      "text": "en",
+      "start": 4.425,
+      "end": 4.513
+    },
+    {
+      "text": "su",
+      "start": 4.525,
+      "end": 4.65
+    },
+    {
+      "text": "hueco",
+      "start": 4.662,
+      "end": 5.062
+    },
+    {
+      "text": "El",
+      "start": 5.925,
+      "end": 6.112
+    },
+    {
+      "text": "procesador",
+      "start": 6.125,
+      "end": 6.725
+    },
+    {
+      "text": "calcula",
+      "start": 6.737,
+      "end": 7.237
+    },
+    {
+      "text": "la",
+      "start": 7.575,
+      "end": 7.663
+    },
+    {
+      "text": "lente",
+      "start": 7.675,
+      "end": 8.012
+    },
+    {
+      "text": "capta",
+      "start": 8.025,
+      "end": 8.388
+    },
+    {
+      "text": "luz",
+      "start": 8.4,
+      "end": 8.725
+    },
+    {
+      "text": "y",
+      "start": 8.738,
+      "end": 8.825
+    },
+    {
+      "text": "una",
+      "start": 8.838,
+      "end": 9.0
+    },
+    {
+      "text": "bobina",
+      "start": 9.012,
+      "end": 9.4
+    },
+    {
+      "text": "de",
+      "start": 9.412,
+      "end": 9.537
+    },
+    {
+      "text": "cobre",
+      "start": 9.55,
+      "end": 9.85
+    },
+    {
+      "text": "ordena",
+      "start": 9.863,
+      "end": 10.225
+    },
+    {
+      "text": "la",
+      "start": 10.238,
+      "end": 10.35
+    },
+    {
+      "text": "corriente",
+      "start": 10.363,
+      "end": 10.963
+    },
+    {
+      "text": "Luego",
+      "start": 11.825,
+      "end": 12.275
+    },
+    {
+      "text": "el",
+      "start": 12.537,
+      "end": 12.713
+    },
+    {
+      "text": "núcleo",
+      "start": 12.725,
+      "end": 13.075
+    },
+    {
+      "text": "de",
+      "start": 13.088,
+      "end": 13.175
+    },
+    {
+      "text": "inteligencia",
+      "start": 13.188,
+      "end": 13.85
+    },
+    {
+      "text": "artificial",
+      "start": 13.863,
+      "end": 14.525
+    },
+    {
+      "text": "el",
+      "start": 14.812,
+      "end": 14.9
+    },
+    {
+      "text": "disipador",
+      "start": 14.912,
+      "end": 15.512
+    },
+    {
+      "text": "y",
+      "start": 15.525,
+      "end": 15.625
+    },
+    {
+      "text": "el",
+      "start": 15.637,
+      "end": 15.712
+    },
+    {
+      "text": "ventilador",
+      "start": 15.725,
+      "end": 16.413
+    },
+    {
+      "text": "Todo",
+      "start": 17.275,
+      "end": 17.512
+    },
+    {
+      "text": "vuelve",
+      "start": 17.525,
+      "end": 17.837
+    },
+    {
+      "text": "a",
+      "start": 17.85,
+      "end": 17.875
+    },
+    {
+      "text": "su",
+      "start": 17.887,
+      "end": 18.025
+    },
+    {
+      "text": "lugar",
+      "start": 18.038,
+      "end": 18.475
+    }
+  ]
+}

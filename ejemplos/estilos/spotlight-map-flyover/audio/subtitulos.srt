@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,763
+En un archipiélago lejano casi todo llega
+
+2
+00:00:02,775 --> 00:00:05,788
+por barco Pero los grandes cargueros solo
+
+3
+00:00:05,800 --> 00:00:07,312
+paran en el puerto de la isla
+
+4
+00:00:07,325 --> 00:00:11,200
+principal Ahí una grúa levanta cada contenedor
+
+5
+00:00:11,213 --> 00:00:13,762
+y lo baja a una barcaza Un
+
+6
+00:00:13,775 --> 00:00:16,100
+remolcador la jala entre las islas vecinas
+
+7
+00:00:16,113 --> 00:00:18,825
+hasta el puerto de destino Por eso
+
+8
+00:00:19,062 --> 00:00:21,250
+en muchas islas todo tarda más y
+
+9
+00:00:21,262 --> 00:00:22,038
+cuesta más

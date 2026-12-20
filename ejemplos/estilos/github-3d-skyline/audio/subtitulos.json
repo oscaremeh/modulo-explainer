@@ -1,0 +1,549 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.8,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.288,
+      "text": "Este proyecto abierto nació en una laptop",
+      "words": [
+        {
+          "text": "Este",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "proyecto",
+          "start": 0.412,
+          "end": 0.85
+        },
+        {
+          "text": "abierto",
+          "start": 0.863,
+          "end": 1.238
+        },
+        {
+          "text": "nació",
+          "start": 1.25,
+          "end": 1.55
+        },
+        {
+          "text": "en",
+          "start": 1.562,
+          "end": 1.65
+        },
+        {
+          "text": "una",
+          "start": 1.663,
+          "end": 1.825
+        },
+        {
+          "text": "laptop",
+          "start": 1.837,
+          "end": 2.288
+        }
+      ]
+    },
+    {
+      "start": 2.3,
+      "end": 5.125,
+      "text": "en Guadalajara Cada día de trabajo se",
+      "words": [
+        {
+          "text": "en",
+          "start": 2.3,
+          "end": 2.387
+        },
+        {
+          "text": "Guadalajara",
+          "start": 2.4,
+          "end": 3.087
+        },
+        {
+          "text": "Cada",
+          "start": 3.95,
+          "end": 4.175
+        },
+        {
+          "text": "día",
+          "start": 4.188,
+          "end": 4.412
+        },
+        {
+          "text": "de",
+          "start": 4.425,
+          "end": 4.55
+        },
+        {
+          "text": "trabajo",
+          "start": 4.562,
+          "end": 4.975
+        },
+        {
+          "text": "se",
+          "start": 4.987,
+          "end": 5.125
+        }
+      ]
+    },
+    {
+      "start": 5.138,
+      "end": 8.037,
+      "text": "convierte en un edificio Los días con",
+      "words": [
+        {
+          "text": "convierte",
+          "start": 5.138,
+          "end": 5.65
+        },
+        {
+          "text": "en",
+          "start": 5.662,
+          "end": 5.762
+        },
+        {
+          "text": "un",
+          "start": 5.775,
+          "end": 5.9
+        },
+        {
+          "text": "edificio",
+          "start": 5.912,
+          "end": 6.512
+        },
+        {
+          "text": "Los",
+          "start": 7.375,
+          "end": 7.6
+        },
+        {
+          "text": "días",
+          "start": 7.612,
+          "end": 7.862
+        },
+        {
+          "text": "con",
+          "start": 7.875,
+          "end": 8.037
+        }
+      ]
+    },
+    {
+      "start": 8.05,
+      "end": 11.288,
+      "text": "muchos cambios crecen más alto Hay meses",
+      "words": [
+        {
+          "text": "muchos",
+          "start": 8.05,
+          "end": 8.413
+        },
+        {
+          "text": "cambios",
+          "start": 8.425,
+          "end": 8.812
+        },
+        {
+          "text": "crecen",
+          "start": 8.825,
+          "end": 9.212
+        },
+        {
+          "text": "más",
+          "start": 9.225,
+          "end": 9.463
+        },
+        {
+          "text": "alto",
+          "start": 9.475,
+          "end": 9.85
+        },
+        {
+          "text": "Hay",
+          "start": 10.713,
+          "end": 10.912
+        },
+        {
+          "text": "meses",
+          "start": 10.925,
+          "end": 11.288
+        }
+      ]
+    },
+    {
+      "start": 11.3,
+      "end": 13.625,
+      "text": "casi vacíos y luego un empujón final",
+      "words": [
+        {
+          "text": "casi",
+          "start": 11.3,
+          "end": 11.588
+        },
+        {
+          "text": "vacíos",
+          "start": 11.6,
+          "end": 12.162
+        },
+        {
+          "text": "y",
+          "start": 12.175,
+          "end": 12.25
+        },
+        {
+          "text": "luego",
+          "start": 12.262,
+          "end": 12.537
+        },
+        {
+          "text": "un",
+          "start": 12.55,
+          "end": 12.688
+        },
+        {
+          "text": "empujón",
+          "start": 12.7,
+          "end": 13.188
+        },
+        {
+          "text": "final",
+          "start": 13.2,
+          "end": 13.625
+        }
+      ]
+    },
+    {
+      "start": 14.488,
+      "end": 16.938,
+      "text": "Un año después la ciudad está completa",
+      "words": [
+        {
+          "text": "Un",
+          "start": 14.488,
+          "end": 14.663
+        },
+        {
+          "text": "año",
+          "start": 14.675,
+          "end": 14.875
+        },
+        {
+          "text": "después",
+          "start": 14.887,
+          "end": 15.438
+        },
+        {
+          "text": "la",
+          "start": 15.688,
+          "end": 15.8
+        },
+        {
+          "text": "ciudad",
+          "start": 15.812,
+          "end": 16.175
+        },
+        {
+          "text": "está",
+          "start": 16.188,
+          "end": 16.425
+        },
+        {
+          "text": "completa",
+          "start": 16.438,
+          "end": 16.938
+        }
+      ]
+    },
+    {
+      "start": 16.95,
+      "end": 18.925,
+      "text": "y la primera versión ya es pública",
+      "words": [
+        {
+          "text": "y",
+          "start": 16.95,
+          "end": 17.0
+        },
+        {
+          "text": "la",
+          "start": 17.012,
+          "end": 17.137
+        },
+        {
+          "text": "primera",
+          "start": 17.15,
+          "end": 17.525
+        },
+        {
+          "text": "versión",
+          "start": 17.538,
+          "end": 18.0
+        },
+        {
+          "text": "ya",
+          "start": 18.012,
+          "end": 18.212
+        },
+        {
+          "text": "es",
+          "start": 18.225,
+          "end": 18.375
+        },
+        {
+          "text": "pública",
+          "start": 18.387,
+          "end": 18.925
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Este",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "text": "proyecto",
+      "start": 0.412,
+      "end": 0.85
+    },
+    {
+      "text": "abierto",
+      "start": 0.863,
+      "end": 1.238
+    },
+    {
+      "text": "nació",
+      "start": 1.25,
+      "end": 1.55
+    },
+    {
+      "text": "en",
+      "start": 1.562,
+      "end": 1.65
+    },
+    {
+      "text": "una",
+      "start": 1.663,
+      "end": 1.825
+    },
+    {
+      "text": "laptop",
+      "start": 1.837,
+      "end": 2.288
+    },
+    {
+      "text": "en",
+      "start": 2.3,
+      "end": 2.387
+    },
+    {
+      "text": "Guadalajara",
+      "start": 2.4,
+      "end": 3.087
+    },
+    {
+      "text": "Cada",
+      "start": 3.95,
+      "end": 4.175
+    },
+    {
+      "text": "día",
+      "start": 4.188,
+      "end": 4.412
+    },
+    {
+      "text": "de",
+      "start": 4.425,
+      "end": 4.55
+    },
+    {
+      "text": "trabajo",
+      "start": 4.562,
+      "end": 4.975
+    },
+    {
+      "text": "se",
+      "start": 4.987,
+      "end": 5.125
+    },
+    {
+      "text": "convierte",
+      "start": 5.138,
+      "end": 5.65
+    },
+    {
+      "text": "en",
+      "start": 5.662,
+      "end": 5.762
+    },
+    {
+      "text": "un",
+      "start": 5.775,
+      "end": 5.9
+    },
+    {
+      "text": "edificio",
+      "start": 5.912,
+      "end": 6.512
+    },
+    {
+      "text": "Los",
+      "start": 7.375,
+      "end": 7.6
+    },
+    {
+      "text": "días",
+      "start": 7.612,
+      "end": 7.862
+    },
+    {
+      "text": "con",
+      "start": 7.875,
+      "end": 8.037
+    },
+    {
+      "text": "muchos",
+      "start": 8.05,
+      "end": 8.413
+    },
+    {
+      "text": "cambios",
+      "start": 8.425,
+      "end": 8.812
+    },
+    {
+      "text": "crecen",
+      "start": 8.825,
+      "end": 9.212
+    },
+    {
+      "text": "más",
+      "start": 9.225,
+      "end": 9.463
+    },
+    {
+      "text": "alto",
+      "start": 9.475,
+      "end": 9.85
+    },
+    {
+      "text": "Hay",
+      "start": 10.713,
+      "end": 10.912
+    },
+    {
+      "text": "meses",
+      "start": 10.925,
+      "end": 11.288
+    },
+    {
+      "text": "casi",
+      "start": 11.3,
+      "end": 11.588
+    },
+    {
+      "text": "vacíos",
+      "start": 11.6,
+      "end": 12.162
+    },
+    {
+      "text": "y",
+      "start": 12.175,
+      "end": 12.25
+    },
+    {
+      "text": "luego",
+      "start": 12.262,
+      "end": 12.537
+    },
+    {
+      "text": "un",
+      "start": 12.55,
+      "end": 12.688
+    },
+    {
+      "text": "empujón",
+      "start": 12.7,
+      "end": 13.188
+    },
+    {
+      "text": "final",
+      "start": 13.2,
+      "end": 13.625
+    },
+    {
+      "text": "Un",
+      "start": 14.488,
+      "end": 14.663
+    },
+    {
+      "text": "año",
+      "start": 14.675,
+      "end": 14.875
+    },
+    {
+      "text": "después",
+      "start": 14.887,
+      "end": 15.438
+    },
+    {
+      "text": "la",
+      "start": 15.688,
+      "end": 15.8
+    },
+    {
+      "text": "ciudad",
+      "start": 15.812,
+      "end": 16.175
+    },
+    {
+      "text": "está",
+      "start": 16.188,
+      "end": 16.425
+    },
+    {
+      "text": "completa",
+      "start": 16.438,
+      "end": 16.938
+    },
+    {
+      "text": "y",
+      "start": 16.95,
+      "end": 17.0
+    },
+    {
+      "text": "la",
+      "start": 17.012,
+      "end": 17.137
+    },
+    {
+      "text": "primera",
+      "start": 17.15,
+      "end": 17.525
+    },
+    {
+      "text": "versión",
+      "start": 17.538,
+      "end": 18.0
+    },
+    {
+      "text": "ya",
+      "start": 18.012,
+      "end": 18.212
+    },
+    {
+      "text": "es",
+      "start": 18.225,
+      "end": 18.375
+    },
+    {
+      "text": "pública",
+      "start": 18.387,
+      "end": 18.925
+    }
+  ]
+}

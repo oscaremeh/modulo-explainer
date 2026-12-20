@@ -1,0 +1,13 @@
+{
+  "name": "modulo-explainer",
+  "owner": {
+    "name": "Oscar Medina"
+  },
+  "plugins": [
+    {
+      "name": "modulo-explainer",
+      "source": "./",
+      "description": "Haz videos explicativos con más de 100 estilos en 3D y animación, solo con código y sin pagar APIs de imagen o video. Elige entre 132 plantillas en 8 categorías, con lanzamientos de productos en 3D, demos de terminal y videos cortos."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "day30-challenge-tracker",
+  "station": "02-viral-shorts",
+  "stationTitleEn": "Videos cortos virales y conteos",
+  "stationTitleZh": "爆款短视频与盘点打榜",
+  "order": 17,
+  "titleEn": "Marcador de un experimento de 30 días",
+  "titleZh": "30 天副业挑战实测榜",
+  "taglineEn": "El registro de pedidos de un grabador marca cada venta y cada día sin ventas.",
+  "taglineZh": "看版画工作室逐日盖章，把每次开单和零单都记进挑战日历。",
+  "palette": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#D97706",
+    "#059669",
+    "#18181B"
+  ],
+  "bgm": "bento_warm",
+  "bestForEn": [
+    "Experimentos de negocios extra",
+    "Resúmenes mensuales de hábitos",
+    "Diarios de ingresos de creadores"
+  ],
+  "bestForZh": [
+    "副业实测",
+    "月度习惯复盘",
+    "创作者营收日记"
+  ],
+  "demoTitleEn": "Treinta días vendiendo juegos de grabados",
+  "demoTitleZh": "卖版画套装的三十天",
+  "duration": 20,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js physical world (sunlit-concrete)",
+    "Six-by-five oak frame with brass axles",
+    "Double-sided numbered wood and gold tiles",
+    "Time-indexed mechanical half-turns"
+  ]
+}

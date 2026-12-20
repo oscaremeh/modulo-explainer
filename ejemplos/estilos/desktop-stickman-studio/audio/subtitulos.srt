@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,075
+Un cursor tiene atrapado a un monito
+
+2
+00:00:02,087 --> 00:00:05,088
+de palitos El monito rompe la caja
+
+3
+00:00:05,362 --> 00:00:07,062
+esquiva un golpe y trepa por la
+
+4
+00:00:07,075 --> 00:00:10,050
+ventana Ahí se roba la herramienta de
+
+5
+00:00:10,062 --> 00:00:14,238
+selección Salta al editor de código El
+
+6
+00:00:14,250 --> 00:00:16,287
+cursor se lanza al ataque pero el
+
+7
+00:00:16,300 --> 00:00:18,463
+monito cambia una palabra y lo encierra
+
+8
+00:00:19,325 --> 00:00:21,337
+Lo hace chiquito y al final los
+
+9
+00:00:21,350 --> 00:00:22,600
+dos hacen las paces

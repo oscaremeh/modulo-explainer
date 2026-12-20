@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:01,987
+Cuenta una leyenda que un rey quiso
+
+2
+00:00:02,000 --> 00:00:05,175
+premiar al inventor del ajedrez El sabio
+
+3
+00:00:05,188 --> 00:00:06,513
+pidió un grano de trigo en la
+
+4
+00:00:06,525 --> 00:00:08,800
+primera casilla dos en la segunda y
+
+5
+00:00:08,812 --> 00:00:11,837
+el doble en cada casilla siguiente Al
+
+6
+00:00:11,850 --> 00:00:14,750
+rey le pareció un premio pequeño Pero
+
+7
+00:00:14,762 --> 00:00:17,525
+tras cuatro duplicaciones ya eran dieciséis y
+
+8
+00:00:17,538 --> 00:00:19,587
+al final no alcanzaba todo el trigo
+
+9
+00:00:19,600 --> 00:00:20,188
+del mundo

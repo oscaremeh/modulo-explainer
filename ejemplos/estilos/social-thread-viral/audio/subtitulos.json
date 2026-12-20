@@ -1,0 +1,539 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 18.192,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.9,
+      "text": "La dueña de una taquería publica en",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.1,
+          "end": 0.25
+        },
+        {
+          "text": "dueña",
+          "start": 0.263,
+          "end": 0.538
+        },
+        {
+          "text": "de",
+          "start": 0.55,
+          "end": 0.663
+        },
+        {
+          "text": "una",
+          "start": 0.675,
+          "end": 0.888
+        },
+        {
+          "text": "taquería",
+          "start": 0.9,
+          "end": 1.363
+        },
+        {
+          "text": "publica",
+          "start": 1.375,
+          "end": 1.788
+        },
+        {
+          "text": "en",
+          "start": 1.8,
+          "end": 1.9
+        }
+      ]
+    },
+    {
+      "start": 1.913,
+      "end": 5.012,
+      "text": "redes cómo prepara su salsa Un cliente",
+      "words": [
+        {
+          "text": "redes",
+          "start": 1.913,
+          "end": 2.25
+        },
+        {
+          "text": "cómo",
+          "start": 2.263,
+          "end": 2.513
+        },
+        {
+          "text": "prepara",
+          "start": 2.525,
+          "end": 2.925
+        },
+        {
+          "text": "su",
+          "start": 2.938,
+          "end": 3.075
+        },
+        {
+          "text": "salsa",
+          "start": 3.087,
+          "end": 3.575
+        },
+        {
+          "text": "Un",
+          "start": 4.438,
+          "end": 4.588
+        },
+        {
+          "text": "cliente",
+          "start": 4.6,
+          "end": 5.012
+        }
+      ]
+    },
+    {
+      "start": 5.025,
+      "end": 7.175,
+      "text": "la comparte y cada copia sigue su",
+      "words": [
+        {
+          "text": "la",
+          "start": 5.025,
+          "end": 5.113
+        },
+        {
+          "text": "comparte",
+          "start": 5.125,
+          "end": 5.675
+        },
+        {
+          "text": "y",
+          "start": 5.95,
+          "end": 6.05
+        },
+        {
+          "text": "cada",
+          "start": 6.062,
+          "end": 6.325
+        },
+        {
+          "text": "copia",
+          "start": 6.338,
+          "end": 6.675
+        },
+        {
+          "text": "sigue",
+          "start": 6.688,
+          "end": 7.013
+        },
+        {
+          "text": "su",
+          "start": 7.025,
+          "end": 7.175
+        }
+      ]
+    },
+    {
+      "start": 7.188,
+      "end": 10.05,
+      "text": "propio camino Quien la recibe la vuelve",
+      "words": [
+        {
+          "text": "propio",
+          "start": 7.188,
+          "end": 7.55
+        },
+        {
+          "text": "camino",
+          "start": 7.562,
+          "end": 8.062
+        },
+        {
+          "text": "Quien",
+          "start": 8.925,
+          "end": 9.15
+        },
+        {
+          "text": "la",
+          "start": 9.162,
+          "end": 9.25
+        },
+        {
+          "text": "recibe",
+          "start": 9.262,
+          "end": 9.662
+        },
+        {
+          "text": "la",
+          "start": 9.675,
+          "end": 9.763
+        },
+        {
+          "text": "vuelve",
+          "start": 9.775,
+          "end": 10.05
+        }
+      ]
+    },
+    {
+      "start": 10.062,
+      "end": 12.263,
+      "text": "a compartir y cada rama se divide",
+      "words": [
+        {
+          "text": "a",
+          "start": 10.062,
+          "end": 10.1
+        },
+        {
+          "text": "compartir",
+          "start": 10.113,
+          "end": 10.688
+        },
+        {
+          "text": "y",
+          "start": 11.0,
+          "end": 11.075
+        },
+        {
+          "text": "cada",
+          "start": 11.088,
+          "end": 11.35
+        },
+        {
+          "text": "rama",
+          "start": 11.363,
+          "end": 11.675
+        },
+        {
+          "text": "se",
+          "start": 11.688,
+          "end": 11.85
+        },
+        {
+          "text": "divide",
+          "start": 11.863,
+          "end": 12.263
+        }
+      ]
+    },
+    {
+      "start": 12.275,
+      "end": 15.488,
+      "text": "otra vez En pocas horas miles la",
+      "words": [
+        {
+          "text": "otra",
+          "start": 12.275,
+          "end": 12.525
+        },
+        {
+          "text": "vez",
+          "start": 12.537,
+          "end": 12.938
+        },
+        {
+          "text": "En",
+          "start": 13.8,
+          "end": 14.0
+        },
+        {
+          "text": "pocas",
+          "start": 14.012,
+          "end": 14.375
+        },
+        {
+          "text": "horas",
+          "start": 14.387,
+          "end": 14.75
+        },
+        {
+          "text": "miles",
+          "start": 15.037,
+          "end": 15.412
+        },
+        {
+          "text": "la",
+          "start": 15.425,
+          "end": 15.488
+        }
+      ]
+    },
+    {
+      "start": 15.5,
+      "end": 17.325,
+      "text": "están viendo sin pagar un anuncio",
+      "words": [
+        {
+          "text": "están",
+          "start": 15.5,
+          "end": 15.787
+        },
+        {
+          "text": "viendo",
+          "start": 15.8,
+          "end": 16.125
+        },
+        {
+          "text": "sin",
+          "start": 16.137,
+          "end": 16.35
+        },
+        {
+          "text": "pagar",
+          "start": 16.363,
+          "end": 16.675
+        },
+        {
+          "text": "un",
+          "start": 16.688,
+          "end": 16.8
+        },
+        {
+          "text": "anuncio",
+          "start": 16.812,
+          "end": 17.325
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "La",
+      "start": 0.1,
+      "end": 0.25
+    },
+    {
+      "text": "dueña",
+      "start": 0.263,
+      "end": 0.538
+    },
+    {
+      "text": "de",
+      "start": 0.55,
+      "end": 0.663
+    },
+    {
+      "text": "una",
+      "start": 0.675,
+      "end": 0.888
+    },
+    {
+      "text": "taquería",
+      "start": 0.9,
+      "end": 1.363
+    },
+    {
+      "text": "publica",
+      "start": 1.375,
+      "end": 1.788
+    },
+    {
+      "text": "en",
+      "start": 1.8,
+      "end": 1.9
+    },
+    {
+      "text": "redes",
+      "start": 1.913,
+      "end": 2.25
+    },
+    {
+      "text": "cómo",
+      "start": 2.263,
+      "end": 2.513
+    },
+    {
+      "text": "prepara",
+      "start": 2.525,
+      "end": 2.925
+    },
+    {
+      "text": "su",
+      "start": 2.938,
+      "end": 3.075
+    },
+    {
+      "text": "salsa",
+      "start": 3.087,
+      "end": 3.575
+    },
+    {
+      "text": "Un",
+      "start": 4.438,
+      "end": 4.588
+    },
+    {
+      "text": "cliente",
+      "start": 4.6,
+      "end": 5.012
+    },
+    {
+      "text": "la",
+      "start": 5.025,
+      "end": 5.113
+    },
+    {
+      "text": "comparte",
+      "start": 5.125,
+      "end": 5.675
+    },
+    {
+      "text": "y",
+      "start": 5.95,
+      "end": 6.05
+    },
+    {
+      "text": "cada",
+      "start": 6.062,
+      "end": 6.325
+    },
+    {
+      "text": "copia",
+      "start": 6.338,
+      "end": 6.675
+    },
+    {
+      "text": "sigue",
+      "start": 6.688,
+      "end": 7.013
+    },
+    {
+      "text": "su",
+      "start": 7.025,
+      "end": 7.175
+    },
+    {
+      "text": "propio",
+      "start": 7.188,
+      "end": 7.55
+    },
+    {
+      "text": "camino",
+      "start": 7.562,
+      "end": 8.062
+    },
+    {
+      "text": "Quien",
+      "start": 8.925,
+      "end": 9.15
+    },
+    {
+      "text": "la",
+      "start": 9.162,
+      "end": 9.25
+    },
+    {
+      "text": "recibe",
+      "start": 9.262,
+      "end": 9.662
+    },
+    {
+      "text": "la",
+      "start": 9.675,
+      "end": 9.763
+    },
+    {
+      "text": "vuelve",
+      "start": 9.775,
+      "end": 10.05
+    },
+    {
+      "text": "a",
+      "start": 10.062,
+      "end": 10.1
+    },
+    {
+      "text": "compartir",
+      "start": 10.113,
+      "end": 10.688
+    },
+    {
+      "text": "y",
+      "start": 11.0,
+      "end": 11.075
+    },
+    {
+      "text": "cada",
+      "start": 11.088,
+      "end": 11.35
+    },
+    {
+      "text": "rama",
+      "start": 11.363,
+      "end": 11.675
+    },
+    {
+      "text": "se",
+      "start": 11.688,
+      "end": 11.85
+    },
+    {
+      "text": "divide",
+      "start": 11.863,
+      "end": 12.263
+    },
+    {
+      "text": "otra",
+      "start": 12.275,
+      "end": 12.525
+    },
+    {
+      "text": "vez",
+      "start": 12.537,
+      "end": 12.938
+    },
+    {
+      "text": "En",
+      "start": 13.8,
+      "end": 14.0
+    },
+    {
+      "text": "pocas",
+      "start": 14.012,
+      "end": 14.375
+    },
+    {
+      "text": "horas",
+      "start": 14.387,
+      "end": 14.75
+    },
+    {
+      "text": "miles",
+      "start": 15.037,
+      "end": 15.412
+    },
+    {
+      "text": "la",
+      "start": 15.425,
+      "end": 15.488
+    },
+    {
+      "text": "están",
+      "start": 15.5,
+      "end": 15.787
+    },
+    {
+      "text": "viendo",
+      "start": 15.8,
+      "end": 16.125
+    },
+    {
+      "text": "sin",
+      "start": 16.137,
+      "end": 16.35
+    },
+    {
+      "text": "pagar",
+      "start": 16.363,
+      "end": 16.675
+    },
+    {
+      "text": "un",
+      "start": 16.688,
+      "end": 16.8
+    },
+    {
+      "text": "anuncio",
+      "start": 16.812,
+      "end": 17.325
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.944,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.45,
+      "text": "Imagina un establo francés donde queda una",
+      "words": [
+        {
+          "text": "Imagina",
+          "start": 0.1,
+          "end": 0.65
+        },
+        {
+          "text": "un",
+          "start": 0.662,
+          "end": 0.787
+        },
+        {
+          "text": "establo",
+          "start": 0.8,
+          "end": 1.188
+        },
+        {
+          "text": "francés",
+          "start": 1.2,
+          "end": 1.65
+        },
+        {
+          "text": "donde",
+          "start": 1.663,
+          "end": 1.925
+        },
+        {
+          "text": "queda",
+          "start": 1.938,
+          "end": 2.225
+        },
+        {
+          "text": "una",
+          "start": 2.237,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "start": 2.462,
+      "end": 6.3,
+      "text": "sola zanahoria Francia y Gran Bretaña viejas",
+      "words": [
+        {
+          "text": "sola",
+          "start": 2.462,
+          "end": 2.788
+        },
+        {
+          "text": "zanahoria",
+          "start": 2.8,
+          "end": 3.462
+        },
+        {
+          "text": "Francia",
+          "start": 4.325,
+          "end": 4.775
+        },
+        {
+          "text": "y",
+          "start": 4.787,
+          "end": 4.837
+        },
+        {
+          "text": "Gran",
+          "start": 4.85,
+          "end": 5.075
+        },
+        {
+          "text": "Bretaña",
+          "start": 5.088,
+          "end": 5.6
+        },
+        {
+          "text": "viejas",
+          "start": 5.912,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "start": 6.312,
+      "end": 9.875,
+      "text": "rivales mandan sus ejércitos por ella Los",
+      "words": [
+        {
+          "text": "rivales",
+          "start": 6.312,
+          "end": 6.812
+        },
+        {
+          "text": "mandan",
+          "start": 7.075,
+          "end": 7.463
+        },
+        {
+          "text": "sus",
+          "start": 7.475,
+          "end": 7.662
+        },
+        {
+          "text": "ejércitos",
+          "start": 7.675,
+          "end": 8.275
+        },
+        {
+          "text": "por",
+          "start": 8.287,
+          "end": 8.475
+        },
+        {
+          "text": "ella",
+          "start": 8.488,
+          "end": 8.812
+        },
+        {
+          "text": "Los",
+          "start": 9.675,
+          "end": 9.875
+        }
+      ]
+    },
+    {
+      "start": 9.887,
+      "end": 11.712,
+      "text": "generales se plantan frente a frente y",
+      "words": [
+        {
+          "text": "generales",
+          "start": 9.887,
+          "end": 10.412
+        },
+        {
+          "text": "se",
+          "start": 10.425,
+          "end": 10.538
+        },
+        {
+          "text": "plantan",
+          "start": 10.55,
+          "end": 10.975
+        },
+        {
+          "text": "frente",
+          "start": 10.988,
+          "end": 11.263
+        },
+        {
+          "text": "a",
+          "start": 11.275,
+          "end": 11.312
+        },
+        {
+          "text": "frente",
+          "start": 11.325,
+          "end": 11.625
+        },
+        {
+          "text": "y",
+          "start": 11.637,
+          "end": 11.712
+        }
+      ]
+    },
+    {
+      "start": 11.725,
+      "end": 15.25,
+      "text": "nadie cede Mientras discuten el caballo se",
+      "words": [
+        {
+          "text": "nadie",
+          "start": 11.725,
+          "end": 12.062
+        },
+        {
+          "text": "cede",
+          "start": 12.075,
+          "end": 12.462
+        },
+        {
+          "text": "Mientras",
+          "start": 13.325,
+          "end": 13.737
+        },
+        {
+          "text": "discuten",
+          "start": 13.75,
+          "end": 14.3
+        },
+        {
+          "text": "el",
+          "start": 14.588,
+          "end": 14.688
+        },
+        {
+          "text": "caballo",
+          "start": 14.7,
+          "end": 15.1
+        },
+        {
+          "text": "se",
+          "start": 15.113,
+          "end": 15.25
+        }
+      ]
+    },
+    {
+      "start": 15.262,
+      "end": 18.8,
+      "text": "la come Quién ganó Ni Francia ni",
+      "words": [
+        {
+          "text": "la",
+          "start": 15.262,
+          "end": 15.35
+        },
+        {
+          "text": "come",
+          "start": 15.363,
+          "end": 15.738
+        },
+        {
+          "text": "Quién",
+          "start": 16.6,
+          "end": 16.838
+        },
+        {
+          "text": "ganó",
+          "start": 16.85,
+          "end": 17.213
+        },
+        {
+          "text": "Ni",
+          "start": 18.087,
+          "end": 18.262
+        },
+        {
+          "text": "Francia",
+          "start": 18.275,
+          "end": 18.675
+        },
+        {
+          "text": "ni",
+          "start": 18.688,
+          "end": 18.8
+        }
+      ]
+    },
+    {
+      "start": 18.812,
+      "end": 21.5,
+      "text": "Gran Bretaña cuando dos pelean gana el",
+      "words": [
+        {
+          "text": "Gran",
+          "start": 18.812,
+          "end": 19.038
+        },
+        {
+          "text": "Bretaña",
+          "start": 19.05,
+          "end": 19.575
+        },
+        {
+          "text": "cuando",
+          "start": 19.85,
+          "end": 20.125
+        },
+        {
+          "text": "dos",
+          "start": 20.137,
+          "end": 20.363
+        },
+        {
+          "text": "pelean",
+          "start": 20.375,
+          "end": 20.812
+        },
+        {
+          "text": "gana",
+          "start": 21.125,
+          "end": 21.387
+        },
+        {
+          "text": "el",
+          "start": 21.4,
+          "end": 21.5
+        }
+      ]
+    },
+    {
+      "start": 21.512,
+      "end": 22.075,
+      "text": "tercero",
+      "words": [
+        {
+          "text": "tercero",
+          "start": 21.512,
+          "end": 22.075
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Imagina",
+      "start": 0.1,
+      "end": 0.65
+    },
+    {
+      "text": "un",
+      "start": 0.662,
+      "end": 0.787
+    },
+    {
+      "text": "establo",
+      "start": 0.8,
+      "end": 1.188
+    },
+    {
+      "text": "francés",
+      "start": 1.2,
+      "end": 1.65
+    },
+    {
+      "text": "donde",
+      "start": 1.663,
+      "end": 1.925
+    },
+    {
+      "text": "queda",
+      "start": 1.938,
+      "end": 2.225
+    },
+    {
+      "text": "una",
+      "start": 2.237,
+      "end": 2.45
+    },
+    {
+      "text": "sola",
+      "start": 2.462,
+      "end": 2.788
+    },
+    {
+      "text": "zanahoria",
+      "start": 2.8,
+      "end": 3.462
+    },
+    {
+      "text": "Francia",
+      "start": 4.325,
+      "end": 4.775
+    },
+    {
+      "text": "y",
+      "start": 4.787,
+      "end": 4.837
+    },
+    {
+      "text": "Gran",
+      "start": 4.85,
+      "end": 5.075
+    },
+    {
+      "text": "Bretaña",
+      "start": 5.088,
+      "end": 5.6
+    },
+    {
+      "text": "viejas",
+      "start": 5.912,
+      "end": 6.3
+    },
+    {
+      "text": "rivales",
+      "start": 6.312,
+      "end": 6.812
+    },
+    {
+      "text": "mandan",
+      "start": 7.075,
+      "end": 7.463
+    },
+    {
+      "text": "sus",
+      "start": 7.475,
+      "end": 7.662
+    },
+    {
+      "text": "ejércitos",
+      "start": 7.675,
+      "end": 8.275
+    },
+    {
+      "text": "por",
+      "start": 8.287,
+      "end": 8.475
+    },
+    {
+      "text": "ella",
+      "start": 8.488,
+      "end": 8.812
+    },
+    {
+      "text": "Los",
+      "start": 9.675,
+      "end": 9.875
+    },
+    {
+      "text": "generales",
+      "start": 9.887,
+      "end": 10.412
+    },
+    {
+      "text": "se",
+      "start": 10.425,
+      "end": 10.538
+    },
+    {
+      "text": "plantan",
+      "start": 10.55,
+      "end": 10.975
+    },
+    {
+      "text": "frente",
+      "start": 10.988,
+      "end": 11.263
+    },
+    {
+      "text": "a",
+      "start": 11.275,
+      "end": 11.312
+    },
+    {
+      "text": "frente",
+      "start": 11.325,
+      "end": 11.625
+    },
+    {
+      "text": "y",
+      "start": 11.637,
+      "end": 11.712
+    },
+    {
+      "text": "nadie",
+      "start": 11.725,
+      "end": 12.062
+    },
+    {
+      "text": "cede",
+      "start": 12.075,
+      "end": 12.462
+    },
+    {
+      "text": "Mientras",
+      "start": 13.325,
+      "end": 13.737
+    },
+    {
+      "text": "discuten",
+      "start": 13.75,
+      "end": 14.3
+    },
+    {
+      "text": "el",
+      "start": 14.588,
+      "end": 14.688
+    },
+    {
+      "text": "caballo",
+      "start": 14.7,
+      "end": 15.1
+    },
+    {
+      "text": "se",
+      "start": 15.113,
+      "end": 15.25
+    },
+    {
+      "text": "la",
+      "start": 15.262,
+      "end": 15.35
+    },
+    {
+      "text": "come",
+      "start": 15.363,
+      "end": 15.738
+    },
+    {
+      "text": "Quién",
+      "start": 16.6,
+      "end": 16.838
+    },
+    {
+      "text": "ganó",
+      "start": 16.85,
+      "end": 17.213
+    },
+    {
+      "text": "Ni",
+      "start": 18.087,
+      "end": 18.262
+    },
+    {
+      "text": "Francia",
+      "start": 18.275,
+      "end": 18.675
+    },
+    {
+      "text": "ni",
+      "start": 18.688,
+      "end": 18.8
+    },
+    {
+      "text": "Gran",
+      "start": 18.812,
+      "end": 19.038
+    },
+    {
+      "text": "Bretaña",
+      "start": 19.05,
+      "end": 19.575
+    },
+    {
+      "text": "cuando",
+      "start": 19.85,
+      "end": 20.125
+    },
+    {
+      "text": "dos",
+      "start": 20.137,
+      "end": 20.363
+    },
+    {
+      "text": "pelean",
+      "start": 20.375,
+      "end": 20.812
+    },
+    {
+      "text": "gana",
+      "start": 21.125,
+      "end": 21.387
+    },
+    {
+      "text": "el",
+      "start": 21.4,
+      "end": 21.5
+    },
+    {
+      "text": "tercero",
+      "start": 21.512,
+      "end": 22.075
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.68,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.538,
+      "text": "Detrás del estómago se esconde el páncreas",
+      "words": [
+        {
+          "text": "Detrás",
+          "start": 0.1,
+          "end": 0.537
+        },
+        {
+          "text": "del",
+          "start": 0.55,
+          "end": 0.675
+        },
+        {
+          "text": "estómago",
+          "start": 0.688,
+          "end": 1.212
+        },
+        {
+          "text": "se",
+          "start": 1.225,
+          "end": 1.363
+        },
+        {
+          "text": "esconde",
+          "start": 1.375,
+          "end": 1.788
+        },
+        {
+          "text": "el",
+          "start": 1.8,
+          "end": 1.9
+        },
+        {
+          "text": "páncreas",
+          "start": 1.913,
+          "end": 2.538
+        }
+      ]
+    },
+    {
+      "start": 3.4,
+      "end": 6.912,
+      "text": "Su superficie forma pequeños lobulillos como racimos",
+      "words": [
+        {
+          "text": "Su",
+          "start": 3.4,
+          "end": 3.612
+        },
+        {
+          "text": "superficie",
+          "start": 3.625,
+          "end": 4.275
+        },
+        {
+          "text": "forma",
+          "start": 4.287,
+          "end": 4.625
+        },
+        {
+          "text": "pequeños",
+          "start": 4.638,
+          "end": 5.138
+        },
+        {
+          "text": "lobulillos",
+          "start": 5.15,
+          "end": 5.775
+        },
+        {
+          "text": "como",
+          "start": 6.0,
+          "end": 6.237
+        },
+        {
+          "text": "racimos",
+          "start": 6.25,
+          "end": 6.912
+        }
+      ]
+    },
+    {
+      "start": 7.775,
+      "end": 10.55,
+      "text": "En cada uno las células acinares fabrican",
+      "words": [
+        {
+          "text": "En",
+          "start": 7.775,
+          "end": 7.975
+        },
+        {
+          "text": "cada",
+          "start": 7.987,
+          "end": 8.262
+        },
+        {
+          "text": "uno",
+          "start": 8.275,
+          "end": 8.613
+        },
+        {
+          "text": "las",
+          "start": 8.963,
+          "end": 9.088
+        },
+        {
+          "text": "células",
+          "start": 9.1,
+          "end": 9.512
+        },
+        {
+          "text": "acinares",
+          "start": 9.525,
+          "end": 10.013
+        },
+        {
+          "text": "fabrican",
+          "start": 10.025,
+          "end": 10.55
+        }
+      ]
+    },
+    {
+      "start": 10.562,
+      "end": 12.9,
+      "text": "jugo digestivo y lo sueltan al centro",
+      "words": [
+        {
+          "text": "jugo",
+          "start": 10.562,
+          "end": 10.875
+        },
+        {
+          "text": "digestivo",
+          "start": 10.887,
+          "end": 11.625
+        },
+        {
+          "text": "y",
+          "start": 11.637,
+          "end": 11.725
+        },
+        {
+          "text": "lo",
+          "start": 11.738,
+          "end": 11.85
+        },
+        {
+          "text": "sueltan",
+          "start": 11.863,
+          "end": 12.3
+        },
+        {
+          "text": "al",
+          "start": 12.312,
+          "end": 12.412
+        },
+        {
+          "text": "centro",
+          "start": 12.425,
+          "end": 12.9
+        }
+      ]
+    },
+    {
+      "start": 13.762,
+      "end": 16.275,
+      "text": "Ese jugo corre por el conducto pancreático",
+      "words": [
+        {
+          "text": "Ese",
+          "start": 13.762,
+          "end": 14.025
+        },
+        {
+          "text": "jugo",
+          "start": 14.037,
+          "end": 14.4
+        },
+        {
+          "text": "corre",
+          "start": 14.412,
+          "end": 14.737
+        },
+        {
+          "text": "por",
+          "start": 14.75,
+          "end": 14.925
+        },
+        {
+          "text": "el",
+          "start": 14.938,
+          "end": 15.025
+        },
+        {
+          "text": "conducto",
+          "start": 15.037,
+          "end": 15.512
+        },
+        {
+          "text": "pancreático",
+          "start": 15.525,
+          "end": 16.275
+        }
+      ]
+    },
+    {
+      "start": 16.288,
+      "end": 18.275,
+      "text": "y llega al duodeno el inicio del",
+      "words": [
+        {
+          "text": "y",
+          "start": 16.288,
+          "end": 16.363
+        },
+        {
+          "text": "llega",
+          "start": 16.375,
+          "end": 16.688
+        },
+        {
+          "text": "al",
+          "start": 16.7,
+          "end": 16.787
+        },
+        {
+          "text": "duodeno",
+          "start": 16.8,
+          "end": 17.262
+        },
+        {
+          "text": "el",
+          "start": 17.5,
+          "end": 17.675
+        },
+        {
+          "text": "inicio",
+          "start": 17.688,
+          "end": 18.113
+        },
+        {
+          "text": "del",
+          "start": 18.125,
+          "end": 18.275
+        }
+      ]
+    },
+    {
+      "start": 18.288,
+      "end": 21.8,
+      "text": "intestino Ahí ayuda a digerir cada bocado",
+      "words": [
+        {
+          "text": "intestino",
+          "start": 18.288,
+          "end": 18.95
+        },
+        {
+          "text": "Ahí",
+          "start": 19.812,
+          "end": 20.087
+        },
+        {
+          "text": "ayuda",
+          "start": 20.1,
+          "end": 20.475
+        },
+        {
+          "text": "a",
+          "start": 20.488,
+          "end": 20.5
+        },
+        {
+          "text": "digerir",
+          "start": 20.512,
+          "end": 20.988
+        },
+        {
+          "text": "cada",
+          "start": 21.0,
+          "end": 21.262
+        },
+        {
+          "text": "bocado",
+          "start": 21.275,
+          "end": 21.8
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Detrás",
+      "start": 0.1,
+      "end": 0.537
+    },
+    {
+      "text": "del",
+      "start": 0.55,
+      "end": 0.675
+    },
+    {
+      "text": "estómago",
+      "start": 0.688,
+      "end": 1.212
+    },
+    {
+      "text": "se",
+      "start": 1.225,
+      "end": 1.363
+    },
+    {
+      "text": "esconde",
+      "start": 1.375,
+      "end": 1.788
+    },
+    {
+      "text": "el",
+      "start": 1.8,
+      "end": 1.9
+    },
+    {
+      "text": "páncreas",
+      "start": 1.913,
+      "end": 2.538
+    },
+    {
+      "text": "Su",
+      "start": 3.4,
+      "end": 3.612
+    },
+    {
+      "text": "superficie",
+      "start": 3.625,
+      "end": 4.275
+    },
+    {
+      "text": "forma",
+      "start": 4.287,
+      "end": 4.625
+    },
+    {
+      "text": "pequeños",
+      "start": 4.638,
+      "end": 5.138
+    },
+    {
+      "text": "lobulillos",
+      "start": 5.15,
+      "end": 5.775
+    },
+    {
+      "text": "como",
+      "start": 6.0,
+      "end": 6.237
+    },
+    {
+      "text": "racimos",
+      "start": 6.25,
+      "end": 6.912
+    },
+    {
+      "text": "En",
+      "start": 7.775,
+      "end": 7.975
+    },
+    {
+      "text": "cada",
+      "start": 7.987,
+      "end": 8.262
+    },
+    {
+      "text": "uno",
+      "start": 8.275,
+      "end": 8.613
+    },
+    {
+      "text": "las",
+      "start": 8.963,
+      "end": 9.088
+    },
+    {
+      "text": "células",
+      "start": 9.1,
+      "end": 9.512
+    },
+    {
+      "text": "acinares",
+      "start": 9.525,
+      "end": 10.013
+    },
+    {
+      "text": "fabrican",
+      "start": 10.025,
+      "end": 10.55
+    },
+    {
+      "text": "jugo",
+      "start": 10.562,
+      "end": 10.875
+    },
+    {
+      "text": "digestivo",
+      "start": 10.887,
+      "end": 11.625
+    },
+    {
+      "text": "y",
+      "start": 11.637,
+      "end": 11.725
+    },
+    {
+      "text": "lo",
+      "start": 11.738,
+      "end": 11.85
+    },
+    {
+      "text": "sueltan",
+      "start": 11.863,
+      "end": 12.3
+    },
+    {
+      "text": "al",
+      "start": 12.312,
+      "end": 12.412
+    },
+    {
+      "text": "centro",
+      "start": 12.425,
+      "end": 12.9
+    },
+    {
+      "text": "Ese",
+      "start": 13.762,
+      "end": 14.025
+    },
+    {
+      "text": "jugo",
+      "start": 14.037,
+      "end": 14.4
+    },
+    {
+      "text": "corre",
+      "start": 14.412,
+      "end": 14.737
+    },
+    {
+      "text": "por",
+      "start": 14.75,
+      "end": 14.925
+    },
+    {
+      "text": "el",
+      "start": 14.938,
+      "end": 15.025
+    },
+    {
+      "text": "conducto",
+      "start": 15.037,
+      "end": 15.512
+    },
+    {
+      "text": "pancreático",
+      "start": 15.525,
+      "end": 16.275
+    },
+    {
+      "text": "y",
+      "start": 16.288,
+      "end": 16.363
+    },
+    {
+      "text": "llega",
+      "start": 16.375,
+      "end": 16.688
+    },
+    {
+      "text": "al",
+      "start": 16.7,
+      "end": 16.787
+    },
+    {
+      "text": "duodeno",
+      "start": 16.8,
+      "end": 17.262
+    },
+    {
+      "text": "el",
+      "start": 17.5,
+      "end": 17.675
+    },
+    {
+      "text": "inicio",
+      "start": 17.688,
+      "end": 18.113
+    },
+    {
+      "text": "del",
+      "start": 18.125,
+      "end": 18.275
+    },
+    {
+      "text": "intestino",
+      "start": 18.288,
+      "end": 18.95
+    },
+    {
+      "text": "Ahí",
+      "start": 19.812,
+      "end": 20.087
+    },
+    {
+      "text": "ayuda",
+      "start": 20.1,
+      "end": 20.475
+    },
+    {
+      "text": "a",
+      "start": 20.488,
+      "end": 20.5
+    },
+    {
+      "text": "digerir",
+      "start": 20.512,
+      "end": 20.988
+    },
+    {
+      "text": "cada",
+      "start": 21.0,
+      "end": 21.262
+    },
+    {
+      "text": "bocado",
+      "start": 21.275,
+      "end": 21.8
+    }
+  ]
+}

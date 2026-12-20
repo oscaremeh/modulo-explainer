@@ -1,0 +1,44 @@
+{
+  "id": "ops-room-track",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Negocios, dinero y mapas del mundo",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 65,
+  "titleEn": "Radar táctico y trayectorias de unidades navales",
+  "titleZh": "战术海空单位航迹推演",
+  "taglineEn": "Sigue a una flota y a un ala aérea junto a una costa iluminada por la luna, una posición GMT a la vez.",
+  "taglineZh": "月色下的海岸浮雕上，舰队与机群沿曲线交错，每个航迹点都与格林尼治时钟同步。",
+  "palette": [
+    "#071C29",
+    "#226065",
+    "#81905A",
+    "#64DBFF",
+    "#FF6552",
+    "#FFCF78",
+    "#FFF9E9"
+  ],
+  "bgm": "docu_drone",
+  "demoTitleEn": "Operación Watchtower: trazado en tiempo real de la fuerza de tarea",
+  "demoTitleZh": "瞭望塔行动：特遣舰队实时航迹图",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Procedural coastal hillshade and bathymetric contours",
+    "Three.js arc-length Catmull–Rom tracks",
+    "Canvas vector formations and foaming wakes",
+    "Time-synced GMT dial and range rings"
+  ],
+  "bestForEn": [
+    "Historia marítima animada",
+    "Líneas de tiempo de movimientos de flotas y aviones",
+    "Geografía de islas y rutas de expediciones"
+  ],
+  "bestForZh": [
+    "海上历史事件地图动画",
+    "舰队与机群的同步航迹复盘",
+    "群岛地理与远征路线解说"
+  ]
+}

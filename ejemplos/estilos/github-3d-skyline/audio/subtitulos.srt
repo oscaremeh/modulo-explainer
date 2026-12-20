@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,288
+Este proyecto abierto nació en una laptop
+
+2
+00:00:02,300 --> 00:00:05,125
+en Guadalajara Cada día de trabajo se
+
+3
+00:00:05,138 --> 00:00:08,037
+convierte en un edificio Los días con
+
+4
+00:00:08,050 --> 00:00:11,288
+muchos cambios crecen más alto Hay meses
+
+5
+00:00:11,300 --> 00:00:13,625
+casi vacíos y luego un empujón final
+
+6
+00:00:14,488 --> 00:00:16,938
+Un año después la ciudad está completa
+
+7
+00:00:16,950 --> 00:00:18,925
+y la primera versión ya es pública

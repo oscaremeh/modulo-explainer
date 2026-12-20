@@ -1,0 +1,519 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 19.536,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.738,
+      "text": "Me propuse aprender náhuatl durante treinta días",
+      "words": [
+        {
+          "text": "Me",
+          "start": 0.1,
+          "end": 0.263
+        },
+        {
+          "text": "propuse",
+          "start": 0.275,
+          "end": 0.713
+        },
+        {
+          "text": "aprender",
+          "start": 0.725,
+          "end": 1.163
+        },
+        {
+          "text": "náhuatl",
+          "start": 1.175,
+          "end": 1.625
+        },
+        {
+          "text": "durante",
+          "start": 1.637,
+          "end": 2.013
+        },
+        {
+          "text": "treinta",
+          "start": 2.025,
+          "end": 2.312
+        },
+        {
+          "text": "días",
+          "start": 2.325,
+          "end": 2.738
+        }
+      ]
+    },
+    {
+      "start": 2.95,
+      "end": 6.113,
+      "text": "con quince minutos diarios Al cerrar la",
+      "words": [
+        {
+          "text": "con",
+          "start": 2.95,
+          "end": 3.138
+        },
+        {
+          "text": "quince",
+          "start": 3.15,
+          "end": 3.512
+        },
+        {
+          "text": "minutos",
+          "start": 3.525,
+          "end": 4.0
+        },
+        {
+          "text": "diarios",
+          "start": 4.013,
+          "end": 4.575
+        },
+        {
+          "text": "Al",
+          "start": 5.438,
+          "end": 5.638
+        },
+        {
+          "text": "cerrar",
+          "start": 5.65,
+          "end": 6.013
+        },
+        {
+          "text": "la",
+          "start": 6.025,
+          "end": 6.113
+        }
+      ]
+    },
+    {
+      "start": 6.125,
+      "end": 9.012,
+      "text": "primera semana ya podía saludar y presentarme",
+      "words": [
+        {
+          "text": "primera",
+          "start": 6.125,
+          "end": 6.487
+        },
+        {
+          "text": "semana",
+          "start": 6.5,
+          "end": 6.938
+        },
+        {
+          "text": "ya",
+          "start": 7.225,
+          "end": 7.362
+        },
+        {
+          "text": "podía",
+          "start": 7.375,
+          "end": 7.737
+        },
+        {
+          "text": "saludar",
+          "start": 7.75,
+          "end": 8.188
+        },
+        {
+          "text": "y",
+          "start": 8.2,
+          "end": 8.25
+        },
+        {
+          "text": "presentarme",
+          "start": 8.262,
+          "end": 9.012
+        }
+      ]
+    },
+    {
+      "start": 9.875,
+      "end": 11.713,
+      "text": "A la mitad del reto armaba frases",
+      "words": [
+        {
+          "text": "A",
+          "start": 9.875,
+          "end": 10.0
+        },
+        {
+          "text": "la",
+          "start": 10.012,
+          "end": 10.125
+        },
+        {
+          "text": "mitad",
+          "start": 10.137,
+          "end": 10.462
+        },
+        {
+          "text": "del",
+          "start": 10.475,
+          "end": 10.625
+        },
+        {
+          "text": "reto",
+          "start": 10.637,
+          "end": 10.9
+        },
+        {
+          "text": "armaba",
+          "start": 10.912,
+          "end": 11.287
+        },
+        {
+          "text": "frases",
+          "start": 11.3,
+          "end": 11.713
+        }
+      ]
+    },
+    {
+      "start": 11.725,
+      "end": 13.637,
+      "text": "cortas sobre la comida y la familia",
+      "words": [
+        {
+          "text": "cortas",
+          "start": 11.725,
+          "end": 12.112
+        },
+        {
+          "text": "sobre",
+          "start": 12.125,
+          "end": 12.387
+        },
+        {
+          "text": "la",
+          "start": 12.4,
+          "end": 12.488
+        },
+        {
+          "text": "comida",
+          "start": 12.5,
+          "end": 12.9
+        },
+        {
+          "text": "y",
+          "start": 12.912,
+          "end": 12.963
+        },
+        {
+          "text": "la",
+          "start": 12.975,
+          "end": 13.088
+        },
+        {
+          "text": "familia",
+          "start": 13.1,
+          "end": 13.637
+        }
+      ]
+    },
+    {
+      "start": 14.5,
+      "end": 16.75,
+      "text": "Y el día treinta por fin tuve",
+      "words": [
+        {
+          "text": "Y",
+          "start": 14.5,
+          "end": 14.675
+        },
+        {
+          "text": "el",
+          "start": 14.688,
+          "end": 14.8
+        },
+        {
+          "text": "día",
+          "start": 14.812,
+          "end": 15.037
+        },
+        {
+          "text": "treinta",
+          "start": 15.05,
+          "end": 15.5
+        },
+        {
+          "text": "por",
+          "start": 15.725,
+          "end": 15.912
+        },
+        {
+          "text": "fin",
+          "start": 15.925,
+          "end": 16.238
+        },
+        {
+          "text": "tuve",
+          "start": 16.525,
+          "end": 16.75
+        }
+      ]
+    },
+    {
+      "start": 16.762,
+      "end": 18.65,
+      "text": "mi primera conversación sencilla",
+      "words": [
+        {
+          "text": "mi",
+          "start": 16.762,
+          "end": 16.887
+        },
+        {
+          "text": "primera",
+          "start": 16.9,
+          "end": 17.287
+        },
+        {
+          "text": "conversación",
+          "start": 17.3,
+          "end": 18.012
+        },
+        {
+          "text": "sencilla",
+          "start": 18.025,
+          "end": 18.65
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Me",
+      "start": 0.1,
+      "end": 0.263
+    },
+    {
+      "text": "propuse",
+      "start": 0.275,
+      "end": 0.713
+    },
+    {
+      "text": "aprender",
+      "start": 0.725,
+      "end": 1.163
+    },
+    {
+      "text": "náhuatl",
+      "start": 1.175,
+      "end": 1.625
+    },
+    {
+      "text": "durante",
+      "start": 1.637,
+      "end": 2.013
+    },
+    {
+      "text": "treinta",
+      "start": 2.025,
+      "end": 2.312
+    },
+    {
+      "text": "días",
+      "start": 2.325,
+      "end": 2.738
+    },
+    {
+      "text": "con",
+      "start": 2.95,
+      "end": 3.138
+    },
+    {
+      "text": "quince",
+      "start": 3.15,
+      "end": 3.512
+    },
+    {
+      "text": "minutos",
+      "start": 3.525,
+      "end": 4.0
+    },
+    {
+      "text": "diarios",
+      "start": 4.013,
+      "end": 4.575
+    },
+    {
+      "text": "Al",
+      "start": 5.438,
+      "end": 5.638
+    },
+    {
+      "text": "cerrar",
+      "start": 5.65,
+      "end": 6.013
+    },
+    {
+      "text": "la",
+      "start": 6.025,
+      "end": 6.113
+    },
+    {
+      "text": "primera",
+      "start": 6.125,
+      "end": 6.487
+    },
+    {
+      "text": "semana",
+      "start": 6.5,
+      "end": 6.938
+    },
+    {
+      "text": "ya",
+      "start": 7.225,
+      "end": 7.362
+    },
+    {
+      "text": "podía",
+      "start": 7.375,
+      "end": 7.737
+    },
+    {
+      "text": "saludar",
+      "start": 7.75,
+      "end": 8.188
+    },
+    {
+      "text": "y",
+      "start": 8.2,
+      "end": 8.25
+    },
+    {
+      "text": "presentarme",
+      "start": 8.262,
+      "end": 9.012
+    },
+    {
+      "text": "A",
+      "start": 9.875,
+      "end": 10.0
+    },
+    {
+      "text": "la",
+      "start": 10.012,
+      "end": 10.125
+    },
+    {
+      "text": "mitad",
+      "start": 10.137,
+      "end": 10.462
+    },
+    {
+      "text": "del",
+      "start": 10.475,
+      "end": 10.625
+    },
+    {
+      "text": "reto",
+      "start": 10.637,
+      "end": 10.9
+    },
+    {
+      "text": "armaba",
+      "start": 10.912,
+      "end": 11.287
+    },
+    {
+      "text": "frases",
+      "start": 11.3,
+      "end": 11.713
+    },
+    {
+      "text": "cortas",
+      "start": 11.725,
+      "end": 12.112
+    },
+    {
+      "text": "sobre",
+      "start": 12.125,
+      "end": 12.387
+    },
+    {
+      "text": "la",
+      "start": 12.4,
+      "end": 12.488
+    },
+    {
+      "text": "comida",
+      "start": 12.5,
+      "end": 12.9
+    },
+    {
+      "text": "y",
+      "start": 12.912,
+      "end": 12.963
+    },
+    {
+      "text": "la",
+      "start": 12.975,
+      "end": 13.088
+    },
+    {
+      "text": "familia",
+      "start": 13.1,
+      "end": 13.637
+    },
+    {
+      "text": "Y",
+      "start": 14.5,
+      "end": 14.675
+    },
+    {
+      "text": "el",
+      "start": 14.688,
+      "end": 14.8
+    },
+    {
+      "text": "día",
+      "start": 14.812,
+      "end": 15.037
+    },
+    {
+      "text": "treinta",
+      "start": 15.05,
+      "end": 15.5
+    },
+    {
+      "text": "por",
+      "start": 15.725,
+      "end": 15.912
+    },
+    {
+      "text": "fin",
+      "start": 15.925,
+      "end": 16.238
+    },
+    {
+      "text": "tuve",
+      "start": 16.525,
+      "end": 16.75
+    },
+    {
+      "text": "mi",
+      "start": 16.762,
+      "end": 16.887
+    },
+    {
+      "text": "primera",
+      "start": 16.9,
+      "end": 17.287
+    },
+    {
+      "text": "conversación",
+      "start": 17.3,
+      "end": 18.012
+    },
+    {
+      "text": "sencilla",
+      "start": 18.025,
+      "end": 18.65
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:01,725
+Así se infla una burbuja en la
+
+2
+00:00:01,738 --> 00:00:05,188
+bolsa de valores Los precios suben todos
+
+3
+00:00:05,200 --> 00:00:07,312
+quieren entrar y muchos compran con dinero
+
+4
+00:00:07,325 --> 00:00:11,512
+prestado De noche en oficinas cerradas algunos
+
+5
+00:00:11,525 --> 00:00:13,975
+mueven fondos con recibos que nadie revisa
+
+6
+00:00:14,838 --> 00:00:16,987
+Cuando alguien pide ver el respaldo el
+
+7
+00:00:17,000 --> 00:00:20,000
+recibo no vale nada Se descubre el
+
+8
+00:00:20,012 --> 00:00:21,600
+hueco y la burbuja revienta

@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,850
+Qué hay dentro de una consola Unos
+
+2
+00:00:02,862 --> 00:00:05,150
+reguladores le dan energía estable al chip
+
+3
+00:00:06,013 --> 00:00:08,100
+Bajo la tapa hay silicio sobre capas
+
+4
+00:00:08,113 --> 00:00:10,888
+de tarjeta Pistas de cobre llevan las
+
+5
+00:00:10,900 --> 00:00:14,762
+señales entre niveles Al final un transistor
+
+6
+00:00:15,062 --> 00:00:17,587
+si la compuerta recibe voltaje pasan los
+
+7
+00:00:17,600 --> 00:00:20,900
+electrones Miles de millones de ellos caben
+
+8
+00:00:20,913 --> 00:00:22,312
+en una consola portátil

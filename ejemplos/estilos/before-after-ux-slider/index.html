@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagar el predial sin hacer fila</title>
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
+import { lerp, smoothstep } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "/node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js";
+
+const DURATION = 20;
+// Guion y tiempos: salen de audio/subtitulos.json (edge-tts, es-MX).
+// Cada línea tiene las mismas palabras que audio/guion.txt, en el mismo orden.
+const LINEAS_TEXTO = [
+  "Pagar el predial solía ser un laberinto:",                         // 0 · escena 1
+  "botones, avisos y formularios peleando por tu atención.",          // 1
+  "El rediseño pasa como una lupa y ordena cada pantalla.",           // 2 · escena 2
+  "Se van los campos repetidos y quedan tres pasos.",                 // 3 · escena 3
+  "Escribes tu cuenta, confirmas el monto y pagas desde el celular.", // 4 · escena 4
+];
+const datos = await fetch(new URL("./audio/subtitulos.json", import.meta.url)).then((r) => r.json());
+const palabrasVoz = datos.words || [];
+let cursor = 0;
+const LINEAS = LINEAS_TEXTO.map((texto) => {
+  const n = texto.split(/\s+/).filter(Boolean).length;
+  const ws = palabrasVoz.slice(cursor, cursor + n);
+  cursor += n;
+  return { texto, start: ws[0].start, end: ws[ws.length - 1].end };
+});
+LINEAS.forEach((l, i) => {
+  const sig = LINEAS[i + 1];
+  l.hasta = sig ? Math.min(sig.start - 0.06, l.end + 0.9) : Math.min(l.end + 1.0, DURATION - 0.1);
+});
+// tw(línea) = segundo en que la voz dice la primera palabra de esa línea
+const tw = (li) => Math.round(LINEAS[li].start * 100) / 100;
+
+const acts = [
+  ["Pagar sin fila", "Un trámite del predial"],
+  ["Una pasada", "La lupa del rediseño"],
+  ["Todo en su lugar", "Solo tres pasos"],
+  ["Un camino claro", "Pagas desde el celular"],
+];
+// Cada escena empieza cuando la voz dice su primera palabra.
+const SCENES = [
+  { start: 0.0, end: tw(2) },
+  { start: tw(2), end: tw(3) },
+  { start: tw(3), end: tw(4) },
+  { start: tw(4), end: DURATION },
+];
+const CORTES = SCENES.slice(1).map((s) => s.start);
+const actAt = (t) => { let k = 0; for (let i = 0; i < CORTES.length; i++) if (t >= CORTES[i]) k = i + 1; return k; };
+const captions = LINEAS.map((l) => ({ start: l.start, end: l.hasta, text: l.texto }));
+const st = new ExplainerStage({
+  id: "before-after-ux-slider", title: document.title, duration: DURATION, fps: 30, bg: "#FBF9F5", captions,
+  chapters: acts.map(([title], i) => ({ title, start: SCENES[i].start, end: SCENES[i].end })),
+  // Mismos efectos que el demo, con el mismo desfase respecto al inicio de su escena.
+  events: [
+    { t: SCENES[0].start + 0.15, sfx: "pop" }, { t: SCENES[1].start + 0.15, sfx: "whoosh" },
+    { t: SCENES[2].start + 0.15, sfx: "ping" }, { t: SCENES[3].start + 0.15, sfx: "chime" },
+  ],
+});
+st.meta.narration = LINEAS_TEXTO.join(" ");
+st.meta.lang = "es";
+st.meta.guion = LINEAS_TEXTO.join(" ");
+st.meta.voz = datos.voice;
+st.meta.bgm = "editorial_pulse";
+st.minimalHud = new URLSearchParams(location.search).get("hud") !== "1";
+Object.defineProperties(st, { width: { get: () => st.W }, height: { get: () => st.H } });
+
+const world = createPhysicalWorld("gallery-daylight", { shadowSpan: 10, fogDensity: 0.008 });
+const { scene, camera } = world;
+world.sun.position.set(-6, 12, 7);
+const hero = new THREE.Group();
+scene.add(hero);
+const limestone = PhysicalMaterials.stone("#e5ddce");
+const porcelain = PhysicalMaterials.matteCeramic("#FBF9F5");
+const brass = PhysicalMaterials.brushedMetal("#bd9457", 0.86, 0.29);
+const glass = PhysicalMaterials.glass("#dff4ff", 0.92);
+glass.thickness = 0.75;
+const rubber = PhysicalMaterials.brushedMetal("#34383e", 0.35, 0.54);
+function mesh(parent, geometry, material, x = 0, y = 0, z = 0) {
+  const object = new THREE.Mesh(geometry, material);
+  object.position.set(x, y, z);
+  object.castShadow = true;
+  object.receiveShadow = true;
+  parent.add(object);
+  return object;
+}
+
+// A honed slab with chamfered edges and two inset trestles.
+mesh(hero, new RoundedBoxGeometry(9.1, 0.38, 5.45, 2, 0.10), limestone, 0, 1.04, 0);
+for (const x of [-2.94, 2.94]) {
+  mesh(hero, new RoundedBoxGeometry(0.66, 0.87, 3.85, 2, 0.09), limestone, x, 0.435);
+}
+const surface = 1.23;
+const lens = new THREE.Group();
+hero.add(lens);
+const lensHeight = surface + 1.37;
+function sleeve(radius, length, material, z) {
+  const part = mesh(lens, new THREE.CylinderGeometry(radius, radius, length, 64), material, 0, lensHeight, z);
+  part.rotation.x = Math.PI / 2;
+  return part;
+}
+sleeve(0.32, 4.42, glass, 0);
+sleeve(0.038, 4.44, brass, 0);
+for (const side of [-1, 1]) {
+  const z = side * 2.22;
+  sleeve(0.36, 0.26, brass, z);
+  sleeve(0.24, 0.085, rubber, z + side * 0.15);
+  sleeve(0.13, 0.10, brass, z + side * 0.20);
+  mesh(lens, new RoundedBoxGeometry(0.21, 1.27, 0.18, 2, 0.06), brass, 0, surface + 0.75, z);
+  const roller = mesh(lens, new THREE.CylinderGeometry(0.18, 0.18, 0.25, 32), rubber, 0, surface + 0.18, z);
+  roller.rotation.x = Math.PI / 2;
+}
+const grey = new THREE.Color("#89939e");
+const darkGrey = new THREE.Color("#636b79");
+const cobalt = new THREE.Color("#2563EB");
+const chalk = new THREE.Color("#FBF9F5");
+const blocks = [];
+for (let row = 0; row < 3; row++) {
+  for (let col = 0; col < 7; col++) {
+    const i = row * 7 + col;
+    const x = (col - 3) * 1.03;
+    const z = (row - 1) * 1.13;
+    const material = porcelain.clone();
+    const block = mesh(hero, new RoundedBoxGeometry(0.73, 1, 0.68, 2, 0.07), material);
+    blocks.push({ block, x, z, col, row, i, initial: grey.clone().lerp(darkGrey, 0.5 + 0.48 * Math.sin(i * 6.91)),
+      // Solo tres cubos (los del centro) quedan azules: son los «tres pasos» que dice la voz.
+      step: row === 1 && col >= 2 && col <= 4, final: row === 1 && col >= 2 && col <= 4 ? cobalt : chalk });
+  }
+}
+
+function stageSculpture(t) {
+  const scan = smoothstep(2.2, 16.4, t);
+  lens.position.x = lerp(3.98, -3.98, scan);
+  for (const { block, x, z, col, row, i, initial, final, step } of blocks) {
+    const sorted = smoothstep(-0.39, 0.39, x - lens.position.x);
+    const loose = 1 - sorted;
+    const angle = loose * Math.sin(i * 2.7 + 0.4) * 0.86;
+    const tilt = loose * 0.32 * Math.cos(i * 4.1);
+    const h = lerp(0.52 + 0.35 * Math.sin(i * 4.2), step ? 0.66 + (col - 2) * 0.24 : 0.41, sorted);
+    block.scale.set(1 + loose * 0.22, h, 1 - loose * 0.24);
+    block.rotation.set(0, angle, tilt, "YXZ");
+    // The lowest corner remains on the slab while the block tips upright.
+    const support = (Math.cos(tilt) * h + Math.abs(Math.sin(tilt)) * 0.73 * block.scale.x) / 2;
+    block.position.set(x + loose * 0.34 * Math.cos(i * 1.94),
+      surface + support, z + loose * 0.42 * Math.sin(i * 3.74));
+    block.material.color.copy(initial).lerp(final, sorted);
+    block.material.roughness = lerp(0.91, 0.24, sorted);
+  }
+  const portrait = st.isPortrait;
+  const distance = portrait ? 34 : 13.1;
+  const angle = (portrait ? 0.67 : 0.37) - scan * 0.1;
+  camera.fov = portrait ? 37 : 34;
+  camera.position.set(distance * Math.sin(angle), 2 + distance * 0.74, distance * Math.cos(angle));
+  camera.lookAt(0, portrait ? 1.5 : 1.71, 0);
+  camera.updateProjectionMatrix();
+}
+
+
+st.start(t => {
+  stageSculpture(t);
+  world.renderToStage(st);
+  const [text, subtext] = acts[actAt(t)];
+  const linea = LINEAS.find((l) => t >= l.start && t < l.hasta);
+  const captionText = linea ? linea.texto : "";
+  drawMonumentType(st, {
+    text, subtext, x: st.safe.left, y: st.safe.top, size: st.isPortrait ? 92 : 86,
+    subSize: st.isPortrait ? 34 : 30, maxWidth: st.safe.w, color: "#14161C",
+    subColor: "#343943", alpha: 1,
+  });
+  drawPhysicalCaption(st, captionText, world.preset);
+});
+</script>
+</body>
+</html>

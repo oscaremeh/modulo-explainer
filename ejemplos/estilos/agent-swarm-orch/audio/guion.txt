@@ -1,0 +1,1 @@
+Un orquestador recibe una tarea grande y despierta a sus agentes. Cada agente trabaja por su lado, girando alrededor del centro. Luego el orquestador revisa cada aporte y lo acomoda en su sitio. Al final, todo encaja en un solo resultado y los agentes giran juntos.

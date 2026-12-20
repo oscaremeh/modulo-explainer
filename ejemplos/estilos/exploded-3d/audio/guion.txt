@@ -1,0 +1,1 @@
+¿Cómo se enfría un chip de inteligencia artificial? Por un tubo entra líquido frío y sale caliente por el otro lado. Los dos ventiladores soplan aire para enfriar el resto de la tarjeta. Debajo, la memoria envía datos a los dos procesadores a través de una base de silicio. La cámara de vapor reparte ese calor y el cobre lo pasa al líquido.

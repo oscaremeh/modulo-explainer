@@ -1,0 +1,673 @@
+{
+  "engine": "edge-tts",
+  "voice": "es-MX-JorgeNeural",
+  "lang": "es",
+  "duration": 22.824,
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 2.812,
+      "text": "Todo edificio resuelve un problema cómo cubrir",
+      "words": [
+        {
+          "text": "Todo",
+          "start": 0.1,
+          "end": 0.312
+        },
+        {
+          "text": "edificio",
+          "start": 0.325,
+          "end": 0.825
+        },
+        {
+          "text": "resuelve",
+          "start": 0.838,
+          "end": 1.275
+        },
+        {
+          "text": "un",
+          "start": 1.288,
+          "end": 1.4
+        },
+        {
+          "text": "problema",
+          "start": 1.413,
+          "end": 1.925
+        },
+        {
+          "text": "cómo",
+          "start": 2.163,
+          "end": 2.425
+        },
+        {
+          "text": "cubrir",
+          "start": 2.438,
+          "end": 2.812
+        }
+      ]
+    },
+    {
+      "start": 2.825,
+      "end": 5.888,
+      "text": "un hueco En la columnata vigas de",
+      "words": [
+        {
+          "text": "un",
+          "start": 2.825,
+          "end": 2.938
+        },
+        {
+          "text": "hueco",
+          "start": 2.95,
+          "end": 3.338
+        },
+        {
+          "text": "En",
+          "start": 4.2,
+          "end": 4.388
+        },
+        {
+          "text": "la",
+          "start": 4.4,
+          "end": 4.488
+        },
+        {
+          "text": "columnata",
+          "start": 4.5,
+          "end": 5.138
+        },
+        {
+          "text": "vigas",
+          "start": 5.487,
+          "end": 5.787
+        },
+        {
+          "text": "de",
+          "start": 5.8,
+          "end": 5.888
+        }
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 7.888,
+      "text": "piedra van de una columna a otra",
+      "words": [
+        {
+          "text": "piedra",
+          "start": 5.9,
+          "end": 6.25
+        },
+        {
+          "text": "van",
+          "start": 6.263,
+          "end": 6.475
+        },
+        {
+          "text": "de",
+          "start": 6.487,
+          "end": 6.6
+        },
+        {
+          "text": "una",
+          "start": 6.612,
+          "end": 6.837
+        },
+        {
+          "text": "columna",
+          "start": 6.85,
+          "end": 7.337
+        },
+        {
+          "text": "a",
+          "start": 7.35,
+          "end": 7.5
+        },
+        {
+          "text": "otra",
+          "start": 7.513,
+          "end": 7.888
+        }
+      ]
+    },
+    {
+      "start": 8.75,
+      "end": 10.688,
+      "text": "En el arco piedras en cuña se",
+      "words": [
+        {
+          "text": "En",
+          "start": 8.75,
+          "end": 8.925
+        },
+        {
+          "text": "el",
+          "start": 8.938,
+          "end": 9.062
+        },
+        {
+          "text": "arco",
+          "start": 9.075,
+          "end": 9.425
+        },
+        {
+          "text": "piedras",
+          "start": 9.725,
+          "end": 10.125
+        },
+        {
+          "text": "en",
+          "start": 10.137,
+          "end": 10.262
+        },
+        {
+          "text": "cuña",
+          "start": 10.275,
+          "end": 10.562
+        },
+        {
+          "text": "se",
+          "start": 10.575,
+          "end": 10.688
+        }
+      ]
+    },
+    {
+      "start": 10.7,
+      "end": 12.263,
+      "text": "empujan y bajan el peso a los",
+      "words": [
+        {
+          "text": "empujan",
+          "start": 10.7,
+          "end": 11.162
+        },
+        {
+          "text": "y",
+          "start": 11.175,
+          "end": 11.225
+        },
+        {
+          "text": "bajan",
+          "start": 11.238,
+          "end": 11.575
+        },
+        {
+          "text": "el",
+          "start": 11.588,
+          "end": 11.725
+        },
+        {
+          "text": "peso",
+          "start": 11.738,
+          "end": 12.038
+        },
+        {
+          "text": "a",
+          "start": 12.05,
+          "end": 12.075
+        },
+        {
+          "text": "los",
+          "start": 12.088,
+          "end": 12.263
+        }
+      ]
+    },
+    {
+      "start": 12.275,
+      "end": 15.6,
+      "text": "pilares En el techo una viga amarra",
+      "words": [
+        {
+          "text": "pilares",
+          "start": 12.275,
+          "end": 12.875
+        },
+        {
+          "text": "En",
+          "start": 13.738,
+          "end": 13.913
+        },
+        {
+          "text": "el",
+          "start": 13.925,
+          "end": 14.062
+        },
+        {
+          "text": "techo",
+          "start": 14.075,
+          "end": 14.475
+        },
+        {
+          "text": "una",
+          "start": 14.812,
+          "end": 14.963
+        },
+        {
+          "text": "viga",
+          "start": 14.975,
+          "end": 15.237
+        },
+        {
+          "text": "amarra",
+          "start": 15.25,
+          "end": 15.6
+        }
+      ]
+    },
+    {
+      "start": 15.613,
+      "end": 17.363,
+      "text": "la armadura para que no se abra",
+      "words": [
+        {
+          "text": "la",
+          "start": 15.613,
+          "end": 15.713
+        },
+        {
+          "text": "armadura",
+          "start": 15.725,
+          "end": 16.238
+        },
+        {
+          "text": "para",
+          "start": 16.25,
+          "end": 16.488
+        },
+        {
+          "text": "que",
+          "start": 16.5,
+          "end": 16.637
+        },
+        {
+          "text": "no",
+          "start": 16.65,
+          "end": 16.812
+        },
+        {
+          "text": "se",
+          "start": 16.825,
+          "end": 17.0
+        },
+        {
+          "text": "abra",
+          "start": 17.012,
+          "end": 17.363
+        }
+      ]
+    },
+    {
+      "start": 18.225,
+      "end": 20.488,
+      "text": "Con esas tres ideas se levantaron plazas",
+      "words": [
+        {
+          "text": "Con",
+          "start": 18.225,
+          "end": 18.413
+        },
+        {
+          "text": "esas",
+          "start": 18.425,
+          "end": 18.725
+        },
+        {
+          "text": "tres",
+          "start": 18.738,
+          "end": 19.0
+        },
+        {
+          "text": "ideas",
+          "start": 19.012,
+          "end": 19.35
+        },
+        {
+          "text": "se",
+          "start": 19.363,
+          "end": 19.463
+        },
+        {
+          "text": "levantaron",
+          "start": 19.475,
+          "end": 20.038
+        },
+        {
+          "text": "plazas",
+          "start": 20.05,
+          "end": 20.488
+        }
+      ]
+    },
+    {
+      "start": 20.5,
+      "end": 21.95,
+      "text": "y templos durante siglos",
+      "words": [
+        {
+          "text": "y",
+          "start": 20.5,
+          "end": 20.575
+        },
+        {
+          "text": "templos",
+          "start": 20.587,
+          "end": 20.987
+        },
+        {
+          "text": "durante",
+          "start": 21.0,
+          "end": 21.35
+        },
+        {
+          "text": "siglos",
+          "start": 21.363,
+          "end": 21.95
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Todo",
+      "start": 0.1,
+      "end": 0.312
+    },
+    {
+      "text": "edificio",
+      "start": 0.325,
+      "end": 0.825
+    },
+    {
+      "text": "resuelve",
+      "start": 0.838,
+      "end": 1.275
+    },
+    {
+      "text": "un",
+      "start": 1.288,
+      "end": 1.4
+    },
+    {
+      "text": "problema",
+      "start": 1.413,
+      "end": 1.925
+    },
+    {
+      "text": "cómo",
+      "start": 2.163,
+      "end": 2.425
+    },
+    {
+      "text": "cubrir",
+      "start": 2.438,
+      "end": 2.812
+    },
+    {
+      "text": "un",
+      "start": 2.825,
+      "end": 2.938
+    },
+    {
+      "text": "hueco",
+      "start": 2.95,
+      "end": 3.338
+    },
+    {
+      "text": "En",
+      "start": 4.2,
+      "end": 4.388
+    },
+    {
+      "text": "la",
+      "start": 4.4,
+      "end": 4.488
+    },
+    {
+      "text": "columnata",
+      "start": 4.5,
+      "end": 5.138
+    },
+    {
+      "text": "vigas",
+      "start": 5.487,
+      "end": 5.787
+    },
+    {
+      "text": "de",
+      "start": 5.8,
+      "end": 5.888
+    },
+    {
+      "text": "piedra",
+      "start": 5.9,
+      "end": 6.25
+    },
+    {
+      "text": "van",
+      "start": 6.263,
+      "end": 6.475
+    },
+    {
+      "text": "de",
+      "start": 6.487,
+      "end": 6.6
+    },
+    {
+      "text": "una",
+      "start": 6.612,
+      "end": 6.837
+    },
+    {
+      "text": "columna",
+      "start": 6.85,
+      "end": 7.337
+    },
+    {
+      "text": "a",
+      "start": 7.35,
+      "end": 7.5
+    },
+    {
+      "text": "otra",
+      "start": 7.513,
+      "end": 7.888
+    },
+    {
+      "text": "En",
+      "start": 8.75,
+      "end": 8.925
+    },
+    {
+      "text": "el",
+      "start": 8.938,
+      "end": 9.062
+    },
+    {
+      "text": "arco",
+      "start": 9.075,
+      "end": 9.425
+    },
+    {
+      "text": "piedras",
+      "start": 9.725,
+      "end": 10.125
+    },
+    {
+      "text": "en",
+      "start": 10.137,
+      "end": 10.262
+    },
+    {
+      "text": "cuña",
+      "start": 10.275,
+      "end": 10.562
+    },
+    {
+      "text": "se",
+      "start": 10.575,
+      "end": 10.688
+    },
+    {
+      "text": "empujan",
+      "start": 10.7,
+      "end": 11.162
+    },
+    {
+      "text": "y",
+      "start": 11.175,
+      "end": 11.225
+    },
+    {
+      "text": "bajan",
+      "start": 11.238,
+      "end": 11.575
+    },
+    {
+      "text": "el",
+      "start": 11.588,
+      "end": 11.725
+    },
+    {
+      "text": "peso",
+      "start": 11.738,
+      "end": 12.038
+    },
+    {
+      "text": "a",
+      "start": 12.05,
+      "end": 12.075
+    },
+    {
+      "text": "los",
+      "start": 12.088,
+      "end": 12.263
+    },
+    {
+      "text": "pilares",
+      "start": 12.275,
+      "end": 12.875
+    },
+    {
+      "text": "En",
+      "start": 13.738,
+      "end": 13.913
+    },
+    {
+      "text": "el",
+      "start": 13.925,
+      "end": 14.062
+    },
+    {
+      "text": "techo",
+      "start": 14.075,
+      "end": 14.475
+    },
+    {
+      "text": "una",
+      "start": 14.812,
+      "end": 14.963
+    },
+    {
+      "text": "viga",
+      "start": 14.975,
+      "end": 15.237
+    },
+    {
+      "text": "amarra",
+      "start": 15.25,
+      "end": 15.6
+    },
+    {
+      "text": "la",
+      "start": 15.613,
+      "end": 15.713
+    },
+    {
+      "text": "armadura",
+      "start": 15.725,
+      "end": 16.238
+    },
+    {
+      "text": "para",
+      "start": 16.25,
+      "end": 16.488
+    },
+    {
+      "text": "que",
+      "start": 16.5,
+      "end": 16.637
+    },
+    {
+      "text": "no",
+      "start": 16.65,
+      "end": 16.812
+    },
+    {
+      "text": "se",
+      "start": 16.825,
+      "end": 17.0
+    },
+    {
+      "text": "abra",
+      "start": 17.012,
+      "end": 17.363
+    },
+    {
+      "text": "Con",
+      "start": 18.225,
+      "end": 18.413
+    },
+    {
+      "text": "esas",
+      "start": 18.425,
+      "end": 18.725
+    },
+    {
+      "text": "tres",
+      "start": 18.738,
+      "end": 19.0
+    },
+    {
+      "text": "ideas",
+      "start": 19.012,
+      "end": 19.35
+    },
+    {
+      "text": "se",
+      "start": 19.363,
+      "end": 19.463
+    },
+    {
+      "text": "levantaron",
+      "start": 19.475,
+      "end": 20.038
+    },
+    {
+      "text": "plazas",
+      "start": 20.05,
+      "end": 20.488
+    },
+    {
+      "text": "y",
+      "start": 20.5,
+      "end": 20.575
+    },
+    {
+      "text": "templos",
+      "start": 20.587,
+      "end": 20.987
+    },
+    {
+      "text": "durante",
+      "start": 21.0,
+      "end": 21.35
+    },
+    {
+      "text": "siglos",
+      "start": 21.363,
+      "end": 21.95
+    }
+  ]
+}

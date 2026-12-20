@@ -1,0 +1,43 @@
+{
+  "id": "cosmos-ambient-odyssey",
+  "station": "06-science-3d",
+  "stationTitleEn": "Cómo funcionan las cosas y cortes en 3D",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 113,
+  "titleEn": "Odisea cósmica ambiental",
+  "titleZh": "氛围宇宙漫游片",
+  "taglineEn": "Flota a través de una galaxia espiral, sigue los filamentos alrededor de un vacío y aléjate hasta el horizonte del espacio visible.",
+  "taglineZh": "穿过旋涡星系，沿着纤维状结构掠过宇宙空洞，再拉远至可观测宇宙的边界。",
+  "palette": [
+    "#02040C",
+    "#235796",
+    "#91DFFF",
+    "#856ACD",
+    "#FE948E",
+    "#FFF6E9"
+  ],
+  "bgm": "editorial_pulse",
+  "demoTitleEn": "Más allá del universo observable",
+  "demoTitleZh": "可观测宇宙之外",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js perspective camera",
+    "Seeded 3D particle fields",
+    "Canvas 2D additive star sprites",
+    "Procedural nebulae"
+  ],
+  "bestForEn": [
+    "Documentales de astronomía con narración",
+    "Comparaciones de distancias cósmicas",
+    "Recorridos por la estructura a gran escala"
+  ],
+  "bestForZh": [
+    "天文解说纪录片",
+    "宇宙距离与尺度对比",
+    "宇宙大尺度结构漫游"
+  ]
+}

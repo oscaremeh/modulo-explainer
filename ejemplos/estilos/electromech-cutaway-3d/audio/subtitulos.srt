@@ -1,0 +1,31 @@
+1
+00:00:00,100 --> 00:00:02,362
+El motor del ventilador de una computadora
+
+2
+00:00:02,375 --> 00:00:05,325
+no tiene carbones que se gasten Sus
+
+3
+00:00:05,338 --> 00:00:06,938
+imanes van en la tapa que gira
+
+4
+00:00:07,250 --> 00:00:10,325
+las bobinas se quedan quietas Un pequeño
+
+5
+00:00:10,338 --> 00:00:13,787
+circuito enciende las bobinas por turnos Así
+
+6
+00:00:13,800 --> 00:00:16,012
+el campo magnético da vueltas y arrastra
+
+7
+00:00:16,025 --> 00:00:18,875
+a los imanes Y con ellos las
+
+8
+00:00:18,887 --> 00:00:21,363
+aspas empujan el aire caliente hacia afuera

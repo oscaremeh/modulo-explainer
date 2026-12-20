@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,213
+Pagar el predial solía ser un laberinto
+
+2
+00:00:02,487 --> 00:00:05,325
+botones avisos y formularios peleando por tu
+
+3
+00:00:05,338 --> 00:00:08,675
+atención El rediseño pasa como una lupa
+
+4
+00:00:08,688 --> 00:00:11,500
+y ordena cada pantalla Se van los
+
+5
+00:00:11,512 --> 00:00:15,275
+campos repetidos y quedan tres pasos Escribes
+
+6
+00:00:15,287 --> 00:00:17,612
+tu cuenta confirmas el monto y pagas
+
+7
+00:00:17,625 --> 00:00:18,550
+desde el celular

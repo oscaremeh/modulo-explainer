@@ -1,0 +1,47 @@
+{
+  "id": "illustrated-civilization-story",
+  "order": 123,
+  "station": "07-courses-books",
+  "stationTitleEn": "Mentalidad, psicología y libros",
+  "stationTitleZh": "认知心理、自律觉醒与拆书",
+  "titleEn": "Historia dibujada a mano en pizarrón",
+  "titleZh": "深色网格手绘历史插画",
+  "taglineEn": "Una ceja levantada, una impresión en barro y una pregunta que nos dejó el valle del Indo.",
+  "taglineZh": "挑起的眉毛、黏土上的印痕，还有印度河文明留下的一道难题。",
+  "demoTitleEn": "¿Puedes leer este sello?",
+  "demoTitleZh": "这枚印章，你读得懂吗？",
+  "palette": [
+    "#232726",
+    "#242328",
+    "#DCDCDC",
+    "#171219",
+    "#F3C441",
+    "#E6C68B",
+    "#BD2A3A",
+    "#27728B",
+    "#614B78"
+  ],
+  "bgm": "editorial_pulse",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "bestForEn": [
+    "Historia ilustrada",
+    "Explicaciones de arqueología",
+    "Comedia de personajes"
+  ],
+  "bestForZh": [
+    "手绘历史故事",
+    "考古知识解说",
+    "人物喜剧短剧"
+  ],
+  "tech": [
+    "Canvas 2D ink paths",
+    "Articulated cutouts",
+    "Seeded paper grain",
+    "Three.js orthographic seal projection"
+  ]
+}
