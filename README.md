@@ -1,6 +1,27 @@
+<p align="center"><img src="docs/hero.jpg" width="100%" alt="Módulo Explainer: tu video explicativo, animado con Claude"></p>
+
 <p align="center">
-  <img src="docs/hero.jpg" width="100%" alt="Módulo Explainer" />
+  <img src="https://img.shields.io/badge/licencia-MIT-green" alt="Licencia MIT">
+  <img src="https://img.shields.io/badge/node-%E2%89%A5%2020-339933?logo=node.js&logoColor=white" alt="Node ≥ 20">
+  <img src="https://img.shields.io/badge/Claude%20Code-skill-D97757" alt="Skill de Claude Code">
+  <img src="https://img.shields.io/badge/pruebas-8%2F8%20pasan-success" alt="Pruebas 8/8">
 </p>
+
+<p align="center"><a href="https://github.com/oscaremeh/modulo-explainer"><b>github.com/oscaremeh/modulo-explainer</b></a> · by <a href="https://www.instagram.com/oscar.emeh/">@oscar.emeh</a></p>
+
+**Arranca (1 paso)**
+
+```bash
+git clone https://github.com/oscaremeh/modulo-explainer.git ~/modulo-explainer && cd ~/modulo-explainer && npm install && python3 -m venv .venv && .venv/bin/pip install edge-tts numpy scipy pillow && mkdir -p ~/.claude/skills && ln -s ~/modulo-explainer/skills/modulo-explainer ~/.claude/skills/modulo-explainer
+```
+
+**Mini ejemplo** (en Claude Code)
+
+> **Tú:** «Con Módulo Explainer, haz un video de 30 segundos en 16:9, estilo caricatura de ciencia (flat-vector-cosmos), que explique qué es la inteligencia artificial. Con voz en español y subtítulos.»
+> **Resultado:** `Listo: salida/ia-en-30s.mp4 ahora lleva voz + música + efectos (31.5 s, música editorial_pulse).` → MP4 1920×1080
+
+---
+
 
 # Módulo Explainer
 
