@@ -8,7 +8,7 @@
  * 4. Plugin manifests validation (`.antigravity-plugin/plugin.json`, `plugin.json`, `.claude-plugin`, `.cursor-plugin`).
  * 5. Procedural audio SFX, offline TTS fallback, and -14 LUFS loudness mixer tests.
  * 6. Dual-aspect (`16:9` & `9:16`) headless browser Readcheck QA across all 132 styles!
- * 7. Gallery & Spanish README broken-link / missing-asset verification.
+ * 7. Gallery rebuild diff (docs/ al día), Spanish README broken-link / missing-asset verification.
  * 8. Repo-to-video CLI, custom payload and launch trailer verification.
  */
 
@@ -290,8 +290,49 @@ async function testAllStylesReadcheck(styles) {
   pass(`All ${styles.length} styles passed 16:9 & 9:16 boundary, collision, and motion QA`);
 }
 
+// docs/ es una copia generada: se reconstruye en una copia limpia y el diff debe quedar vacío.
+function testGalleryBuildUpToDate() {
+  // realpath: en macOS /var es un enlace a /private/var y el script no se reconocería como principal.
+  const tmp = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), "modulo-explainer-gallery-")));
+  try {
+    for (const dir of ["core", "styles", "docs"]) {
+      fs.cpSync(path.join(REPO_ROOT, dir), path.join(tmp, dir), { recursive: true });
+    }
+    fs.copyFileSync(path.join(REPO_ROOT, "package.json"), path.join(tmp, "package.json"));
+    fs.symlinkSync(path.join(REPO_ROOT, "node_modules"), path.join(tmp, "node_modules"));
+    const buildOut = execFileSync(process.execPath, [path.join(tmp, "core/scripts/build-gallery.mjs")], { encoding: "utf-8" });
+    assert.match(buildOut, /Galería en español lista/, "El build de la galería no corrió en la copia limpia");
+
+    // La fecha del sitemap cambia cada día; no cuenta como diferencia.
+    const normalize = (rel, buf) =>
+      rel === "sitemap.xml" ? Buffer.from(buf.toString("utf-8").replace(/<lastmod>[^<]*<\/lastmod>/g, "<lastmod/>")) : buf;
+    const listFiles = (root, base = root) =>
+      fs.readdirSync(root, { withFileTypes: true }).flatMap((e) => {
+        const abs = path.join(root, e.name);
+        if (e.name === ".DS_Store") return [];
+        return e.isDirectory() ? listFiles(abs, base) : [path.relative(base, abs)];
+      });
+    const repoDocs = path.join(REPO_ROOT, "docs");
+    const freshDocs = path.join(tmp, "docs");
+    const repoSet = new Set(listFiles(repoDocs));
+    const freshSet = new Set(listFiles(freshDocs));
+    const diffs = [];
+    for (const rel of new Set([...repoSet, ...freshSet])) {
+      if (!repoSet.has(rel)) diffs.push(`falta en docs/: ${rel}`);
+      else if (!freshSet.has(rel)) diffs.push(`sobra en docs/: ${rel}`);
+      else if (!normalize(rel, fs.readFileSync(path.join(repoDocs, rel))).equals(normalize(rel, fs.readFileSync(path.join(freshDocs, rel)))))
+        diffs.push(`distinto: docs/${rel}`);
+    }
+    assert.deepEqual(diffs, [], `docs/ está viejo; corre \`npm run build:gallery\` y haz commit:\n  ${diffs.slice(0, 20).join("\n  ")}`);
+    pass(`docs/ coincide con un build limpio de la galería (${freshSet.size} archivos)`);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+}
+
 async function testDocsAndReadmes(styles) {
   console.log("\n[7/8] Spanish Gallery, SEO Assets & README Integrity Checks");
+  testGalleryBuildUpToDate();
   const styleIds = new Set(styles.map((s) => s.id));
   assert.equal(LOCALES.length, 1, "Only the Spanish locale is published");
   assert.equal(LOCALES[0].code, "es");
@@ -471,7 +512,7 @@ async function main() {
   await testAllStylesReadcheck(styles);
   await testDocsAndReadmes(styles);
   await testRepoCliAndTrailer();
-  console.log(`\n🎉 ALL ${passedCount}/8 TEST SUITES PASSED CLEANLY!`);
+  console.log(`\n🎉 ALL 8/8 TEST SUITES PASSED CLEANLY! (${passedCount} revisiones)`);
 }
 
 main().catch((err) => {
