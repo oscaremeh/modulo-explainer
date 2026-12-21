@@ -1,5 +1,9 @@
 <p align="center"><img src="docs/hero.jpg" width="100%" alt="Módulo Explainer: tu video explicativo, animado con Claude"></p>
 
+<p align="center"><b>132 animaciones incluidas</b> · cada una con su nombre</p>
+
+<p align="center"><a href="docs/readme/galeria.jpg"><img src="docs/readme/galeria.jpg" width="100%" alt="Las 132 animaciones de Módulo Explainer, cada una con su nombre"></a></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/licencia-MIT-green" alt="Licencia MIT">
   <img src="https://img.shields.io/badge/node-%E2%89%A5%2020-339933?logo=node.js&logoColor=white" alt="Node ≥ 20">

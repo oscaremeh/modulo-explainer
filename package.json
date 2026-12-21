@@ -42,6 +42,7 @@
     "build:catalog": "node core/scripts/build-catalog.mjs",
     "build:gallery": "node core/scripts/build-gallery.mjs",
     "build:cards": "node core/scripts/build-readme-assets.mjs",
+    "build:readme-gallery": "node core/scripts/build-readme-gallery.mjs",
     "mcp": "node core/mcp/server.mjs",
     "trailer": "node core/scripts/build-trailer-lanzamiento.mjs",
     "test": "node core/tests/run-all-tests.mjs"

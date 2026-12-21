@@ -362,6 +362,7 @@ async function testDocsAndReadmes(styles) {
     ...styles.map((s) => `docs/demos/${s.id}/index.html`),
     "docs/og-cover.png",
     "docs/readme/trailer-hero.webp",
+    "docs/readme/galeria.jpg",
     "docs/sitemap.xml",
     "docs/robots.txt",
     "docs/trailer/trailer-lanzamiento-16x9.mp4",
@@ -441,6 +442,11 @@ async function testDocsAndReadmes(styles) {
 
   const trailerWebpSize = fs.statSync(path.join(REPO_ROOT, "docs/readme/trailer-hero.webp")).size;
   assert.ok(trailerWebpSize > 500_000 && trailerWebpSize < 5_000_000, `trailer-hero.webp must stay under 5MB Camo limit (got ${trailerWebpSize})`);
+  // Galería del README: la imagen existe y el README dice cuántas animaciones hay (npm run build:readme-gallery).
+  const readmeTop = fs.readFileSync(path.join(REPO_ROOT, "README.md"), "utf-8");
+  assert.ok(readmeTop.includes(`${styles.length} animaciones incluidas`), `README.md debe decir «${styles.length} animaciones incluidas»`);
+  const galeriaSize = fs.statSync(path.join(REPO_ROOT, "docs/readme/galeria.jpg")).size;
+  assert.ok(galeriaSize > 200_000 && galeriaSize < 5_000_000, `galeria.jpg debe pesar menos de 5MB (pesa ${galeriaSize})`);
   const galleryHtml = fs.readFileSync(path.join(REPO_ROOT, "docs/index.html"), "utf-8");
   assert.match(galleryHtml, /<title>Módulo Explainer[^<]*Más de 100 estilos/);
   assert.match(galleryHtml, /<html lang="es/);
