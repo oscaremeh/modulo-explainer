@@ -104,9 +104,19 @@ node ejemplos/poner-voz.mjs ejemplos/ia-short-vertical/index.html salida/ia-shor
 
 El video queda en la carpeta `salida/`. La carpeta `muestras/` solo trae los dos MP4 de ejemplo ya hechos, para verlos sin correr nada.
 
+## Videos hechos con Módulo Explainer
+
+| Video | Qué es |
+| --- | --- |
+| <a href="muestras/que-es-la-ia.mp4"><img src="muestras/que-es-la-ia.jpg" width="180" alt="¿Qué es la IA?" /></a> | **[¿Qué es la IA?](muestras/que-es-la-ia.mp4)**<br>81 segundos, vertical (9:16), estilo diorama 3D de juguete. Un niño y su compu explican la inteligencia artificial con voz y subtítulos en español. |
+| <a href="muestras/ia-en-30s.mp4"><img src="muestras/ia-en-30s.webp" width="180" alt="La IA en 30 segundos" /></a> | **[La IA en 30 segundos](muestras/ia-en-30s.mp4)**<br>Horizontal (16:9), estilo caricatura de ciencia. Es la demo `ejemplos/ia-en-30s`. |
+| <a href="muestras/ia-short-vertical.mp4"><img src="muestras/ia-short-vertical.webp" width="180" alt="Short vertical" /></a> | **[Short vertical](muestras/ia-short-vertical.mp4)**<br>Unos 20 segundos, vertical (9:16), para Reels o Shorts. Es la demo `ejemplos/ia-short-vertical`. |
+
+Toca la imagen para abrir el video.
+
 ## Un ejemplo en español por cada estilo
 
-En `ejemplos/estilos/` hay **132 videos de ejemplo**, uno por estilo, cada uno con su propio tema en español, voz de México y subtítulos. Míralos todos con su vista previa en [ejemplos/estilos/LEEME.md](ejemplos/estilos/LEEME.md). Los MP4 terminados están en la sección **Releases** del repo.
+En `ejemplos/estilos/` hay **132 ejemplos**, uno por estilo, cada uno con su propio tema en español, voz de México y subtítulos. Míralos todos con su vista previa en [ejemplos/estilos/LEEME.md](ejemplos/estilos/LEEME.md). Para sacar el MP4 de cualquiera, usa los mismos comandos de las demos con su `index.html`.
 
 <p align="center">
   <img src="ejemplos/estilos/flat-vector-cosmos/vista.webp" width="32%" alt="Cada gota, un prisma" />

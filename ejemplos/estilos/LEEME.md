@@ -17,7 +17,7 @@ Notas de arte:
 - `halftone-editorial-map`: la ciudad está dibujada a propósito.
 - `finance-diorama-3d` y `polity-year-morph` usan pinturas y relieve incrustados.
 
-Los MP4 terminados van aparte, en la sección **Releases** del repo, para que el repo pese poco.
+Los MP4 no vienen en el repo, para que pese poco: se sacan con los dos comandos de abajo.
 
 ## Hacer cualquiera de los videos
 
