@@ -13,6 +13,6 @@ Una sola toma continua de mapa con el lenguaje de un atlas animado año por año
 
 Edita `east`, `west` e `iberia` como filas con fecha de pares de longitud y latitud que se corresponden. Mantén el mismo número de puntos y el mismo orden dentro de cada secuencia. Usa `details` para las vistas locales y `milestones` para los subtítulos. Cada entrada de recuadro indica su primer año, nombre, longitud, latitud, año del evento y ancho en grados.
 
-Las costas, lagos y ríos incluidos son trazos físicos simplificados a escala de continente. El relieve sombreado se genera en el propio demo con ruido determinista y cordilleras aproximadas. Los contornos políticos son ilustrativos y se interpolan entre fechas elegidas. La tierra gris incluye zonas que este relato deja fuera. Para comparar áreas con números, usa un conjunto de datos de fronteras con fecha.
+Las costas, lagos y ríos incluidos son trazos físicos simplificados a escala de continente. El relieve sombreado es una imagen de dominio público incrustada en el demo, muestreada a 10 celdas por grado. Los contornos políticos son ilustrativos y se interpolan entre fechas elegidas. La tierra gris incluye zonas que este relato deja fuera. Para comparar áreas con números, usa un conjunto de datos de fronteras con fecha.
 
 La cronología sigue las fechas generales de las conquistas de los primeros califatos; verifica cada fecha con fuentes históricas propias antes de publicar.

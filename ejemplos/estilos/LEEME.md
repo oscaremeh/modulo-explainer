@@ -12,6 +12,11 @@ Cada carpeta tiene:
 | `audio/voz.m4a` | La voz ya grabada (es-MX-JorgeNeural). |
 | `audio/subtitulos.json` y `.srt` | Tiempos de cada palabra. |
 
+Notas de arte:
+
+- `halftone-editorial-map`: la ciudad está dibujada a propósito.
+- `finance-diorama-3d` y `polity-year-morph` usan pinturas y relieve incrustados.
+
 Los MP4 terminados van aparte, en la sección **Releases** del repo, para que el repo pese poco.
 
 ## Hacer cualquiera de los videos
